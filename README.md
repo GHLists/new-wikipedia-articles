@@ -13,44 +13,50 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-11-28 22:20 UTC](data/en/new-articles-2026-11-28T22-20-05Z.csv) | 12 |
-| Japanese | `ja` | [2026-11-28 22:20 UTC](data/ja/new-articles-2026-11-28T22-20-05Z.csv) | 1 |
-| Chinese | `zh` | [2026-11-28 22:20 UTC](data/zh/new-articles-2026-11-28T22-20-05Z.csv) | 4 |
-| French | `fr` | [2026-11-28 22:20 UTC](data/fr/new-articles-2026-11-28T22-20-05Z.csv) | 7 |
-| German | `de` | [2026-11-28 22:20 UTC](data/de/new-articles-2026-11-28T22-20-05Z.csv) | 20 |
-| Russian | `ru` | [2026-11-28 22:20 UTC](data/ru/new-articles-2026-11-28T22-20-05Z.csv) | 5 |
-| Spanish | `es` | [2026-11-28 22:20 UTC](data/es/new-articles-2026-11-28T22-20-05Z.csv) | 1 |
-| Italian | `it` | [2026-11-28 22:20 UTC](data/it/new-articles-2026-11-28T22-20-05Z.csv) | 6 |
-| Portuguese | `pt` | [2026-11-28 22:20 UTC](data/pt/new-articles-2026-11-28T22-20-05Z.csv) | 11 |
-| Polish | `pl` | [2026-11-28 22:20 UTC](data/pl/new-articles-2026-11-28T22-20-05Z.csv) | 7 |
-| Arabic | `ar` | [2026-11-28 22:20 UTC](data/ar/new-articles-2026-11-28T22-20-05Z.csv) | 8 |
-| Persian | `fa` | [2026-11-28 22:20 UTC](data/fa/new-articles-2026-11-28T22-20-05Z.csv) | 6 |
-| Turkish | `tr` | [2026-11-28 22:20 UTC](data/tr/new-articles-2026-11-28T22-20-05Z.csv) | 1 |
-| Hebrew | `he` | [2026-11-28 22:20 UTC](data/he/new-articles-2026-11-28T22-20-05Z.csv) | 5 |
-| Swedish | `sv` | [2026-11-28 22:20 UTC](data/sv/new-articles-2026-11-28T22-20-05Z.csv) | 4 |
-| Dutch | `nl` | [2026-11-28 21:19 UTC](data/nl/new-articles-2026-11-28T21-19-22Z.csv) | 3 |
+| English | `en` | [2026-11-28 23:21 UTC](data/en/new-articles-2026-11-28T23-21-36Z.csv) | 18 |
+| Japanese | `ja` | [2026-11-28 23:21 UTC](data/ja/new-articles-2026-11-28T23-21-36Z.csv) | 4 |
+| Chinese | `zh` | [2026-11-28 23:21 UTC](data/zh/new-articles-2026-11-28T23-21-36Z.csv) | 8 |
+| French | `fr` | [2026-11-28 23:21 UTC](data/fr/new-articles-2026-11-28T23-21-36Z.csv) | 5 |
+| German | `de` | [2026-11-28 23:21 UTC](data/de/new-articles-2026-11-28T23-21-36Z.csv) | 12 |
+| Russian | `ru` | [2026-11-28 23:21 UTC](data/ru/new-articles-2026-11-28T23-21-36Z.csv) | 4 |
+| Spanish | `es` | [2026-11-28 23:21 UTC](data/es/new-articles-2026-11-28T23-21-36Z.csv) | 9 |
+| Italian | `it` | [2026-11-28 23:21 UTC](data/it/new-articles-2026-11-28T23-21-36Z.csv) | 7 |
+| Portuguese | `pt` | [2026-11-28 23:21 UTC](data/pt/new-articles-2026-11-28T23-21-36Z.csv) | 11 |
+| Polish | `pl` | [2026-11-28 23:21 UTC](data/pl/new-articles-2026-11-28T23-21-36Z.csv) | 12 |
+| Arabic | `ar` | [2026-11-28 23:21 UTC](data/ar/new-articles-2026-11-28T23-21-36Z.csv) | 12 |
+| Persian | `fa` | [2026-11-28 23:21 UTC](data/fa/new-articles-2026-11-28T23-21-36Z.csv) | 2 |
+| Turkish | `tr` | [2026-11-28 23:21 UTC](data/tr/new-articles-2026-11-28T23-21-36Z.csv) | 1 |
+| Hebrew | `he` | [2026-11-28 23:21 UTC](data/he/new-articles-2026-11-28T23-21-36Z.csv) | 3 |
+| Swedish | `sv` | [2026-11-28 23:21 UTC](data/sv/new-articles-2026-11-28T23-21-36Z.csv) | 3 |
+| Dutch | `nl` | [2026-11-28 23:21 UTC](data/nl/new-articles-2026-11-28T23-21-36Z.csv) | 2 |
 | Korean | `ko` | [2026-11-28 22:20 UTC](data/ko/new-articles-2026-11-28T22-20-05Z.csv) | 1 |
 | Indonesian | `id` | [2026-11-28 22:20 UTC](data/id/new-articles-2026-11-28T22-20-05Z.csv) | 1 |
-| Ukrainian | `uk` | [2026-11-28 22:20 UTC](data/uk/new-articles-2026-11-28T22-20-05Z.csv) | 19 |
-| Vietnamese | `vi` | [2026-11-28 22:20 UTC](data/vi/new-articles-2026-11-28T22-20-05Z.csv) | 2 |
+| Ukrainian | `uk` | [2026-11-28 23:21 UTC](data/uk/new-articles-2026-11-28T23-21-36Z.csv) | 15 |
+| Vietnamese | `vi` | [2026-11-28 23:21 UTC](data/vi/new-articles-2026-11-28T23-21-36Z.csv) | 1 |
 
-## English (en) — 2026-11-28 22:20 UTC
+## English (en) — 2026-11-28 23:21 UTC
 
-New articles created between 2026-11-28 21:19 UTC and 2026-11-28 22:20 UTC.
+New articles created between 2026-11-28 22:20 UTC and 2026-11-28 23:21 UTC.
 
-[Full CSV](data/en/new-articles-2026-11-28T22-20-05Z.csv)
+[Full CSV](data/en/new-articles-2026-11-28T23-21-36Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-11-28 21:24:00 | [Great Western Furnace](https://en.wikipedia.org/wiki/Great_Western_Furnace) | [TheCatalyst31](https://en.wikipedia.org/wiki/User:TheCatalyst31) | 3,221 |
-| 2026-11-28 21:24:34 | [TOI-1231](https://en.wikipedia.org/wiki/TOI-1231) | [Itsvankaitsvanko](https://en.wikipedia.org/wiki/User:Itsvankaitsvanko) | 298 |
-| 2026-11-28 21:24:40 | [Infradentary](https://en.wikipedia.org/wiki/Infradentary) | [Dysalatornis](https://en.wikipedia.org/wiki/User:Dysalatornis) | 1,568 |
-| 2026-11-28 21:30:16 | [The Heroic Legend of Arslan (films)](https://en.wikipedia.org/wiki/The_Heroic_Legend_of_Arslan_%28films%29) | [Tintor2](https://en.wikipedia.org/wiki/User:Tintor2) | 10,432 |
-| 2026-11-28 21:33:29 | [Jacob Terman](https://en.wikipedia.org/wiki/Jacob_Terman) | [FactotumOvid](https://en.wikipedia.org/wiki/User:FactotumOvid) | 18,694 |
-| 2026-11-28 21:38:15 | [Stefan Nemanja Hilandar Charter (1198)](https://en.wikipedia.org/wiki/Stefan_Nemanja_Hilandar_Charter_%281198%29) | [Korenic6](https://en.wikipedia.org/wiki/User:Korenic6) | 7,044 |
-| 2026-11-28 21:51:19 | [July Breazeale Waters](https://en.wikipedia.org/wiki/July_Breazeale_Waters) | [Penny Richards](https://en.wikipedia.org/wiki/User:Penny_Richards) | 7,346 |
-| 2026-11-28 21:52:48 | [Vincent Kletschka](https://en.wikipedia.org/wiki/Vincent_Kletschka) | [Jordano53](https://en.wikipedia.org/wiki/User:Jordano53) | 7,291 |
-| 2026-11-28 22:06:49 | [Vedhörn](https://en.wikipedia.org/wiki/Vedh%C3%B6rn) | [Historieforskaren98](https://en.wikipedia.org/wiki/User:Historieforskaren98) | 20,771 |
-| 2026-11-28 22:14:23 | [Ferenc Zay](https://en.wikipedia.org/wiki/Ferenc_Zay) | [Newklear007](https://en.wikipedia.org/wiki/User:Newklear007) | 13,214 |
-| 2026-11-28 22:15:40 | [2026 Washington elections](https://en.wikipedia.org/wiki/2026_Washington_elections) | [Trebor xela](https://en.wikipedia.org/wiki/User:Trebor_xela) | 12,783 |
-| 2026-11-28 22:16:38 | [Valdiviodina](https://en.wikipedia.org/wiki/Valdiviodina) | [Chazbrew](https://en.wikipedia.org/wiki/User:Chazbrew) | 1,449 |
+| 2026-11-28 22:21:26 | [United Fidelity Bank](https://en.wikipedia.org/wiki/United_Fidelity_Bank) | [Folkezoft](https://en.wikipedia.org/wiki/User:Folkezoft) | 563 |
+| 2026-11-28 22:22:52 | [2028 United States House of Representatives elections in Texas](https://en.wikipedia.org/wiki/2028_United_States_House_of_Representatives_elections_in_Texas) | [Marpatrob](https://en.wikipedia.org/wiki/User:Marpatrob) | 38,303 |
+| 2026-11-28 22:24:59 | [USCGC Gannet](https://en.wikipedia.org/wiki/USCGC_Gannet) | [Zackmann08](https://en.wikipedia.org/wiki/User:Zackmann08) | 6,813 |
+| 2026-11-28 22:28:05 | [Vladimir Savelyev](https://en.wikipedia.org/wiki/Vladimir_Savelyev) | [Athanasius238](https://en.wikipedia.org/wiki/User:Athanasius238) | 2,556 |
+| 2026-11-28 22:28:19 | [Phyllotocus macleayi](https://en.wikipedia.org/wiki/Phyllotocus_macleayi) | [Prosperosity](https://en.wikipedia.org/wiki/User:Prosperosity) | 4,353 |
+| 2026-11-28 22:30:47 | [IFMAR PRO 10 World Championship](https://en.wikipedia.org/wiki/IFMAR_PRO_10_World_Championship) | [Yachty4000](https://en.wikipedia.org/wiki/User:Yachty4000) | 4,880 |
+| 2026-11-28 22:40:03 | [Carol V. Abney](https://en.wikipedia.org/wiki/Carol_V._Abney) | [WillBowen](https://en.wikipedia.org/wiki/User:WillBowen) | 3,028 |
+| 2026-11-28 22:41:48 | [Earl Beistline](https://en.wikipedia.org/wiki/Earl_Beistline) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 3,017 |
+| 2026-11-28 22:52:41 | [The Pelicot Trial](https://en.wikipedia.org/wiki/The_Pelicot_Trial) | [Victuallers](https://en.wikipedia.org/wiki/User:Victuallers) | 3,763 |
+| 2026-11-28 22:54:35 | [2026 Open Angers Arena Loire – Singles](https://en.wikipedia.org/wiki/2026_Open_Angers_Arena_Loire_%E2%80%93_Singles) | [Yimingbao](https://en.wikipedia.org/wiki/User:Yimingbao) | 7,652 |
+| 2026-11-28 22:55:11 | [205th](https://en.wikipedia.org/wiki/205th) | [BD2412](https://en.wikipedia.org/wiki/User:BD2412) | 300 |
+| 2026-11-28 22:57:39 | [François Dauphin de la Forest](https://en.wikipedia.org/wiki/Fran%C3%A7ois_Dauphin_de_la_Forest) | [Isinbill](https://en.wikipedia.org/wiki/User:Isinbill) | 2,093 |
+| 2026-11-28 22:58:37 | [44th Battalion](https://en.wikipedia.org/wiki/44th_Battalion) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 749 |
+| 2026-11-28 22:59:24 | [Will Linley](https://en.wikipedia.org/wiki/Will_Linley) | [EGilham](https://en.wikipedia.org/wiki/User:EGilham) | 14,134 |
+| 2026-11-28 23:01:38 | [Aramite](https://en.wikipedia.org/wiki/Aramite) | [Marshy60000](https://en.wikipedia.org/wiki/User:Marshy60000) | 4,069 |
+| 2026-11-28 23:02:47 | [Triple J's Hottest 100 of 2026](https://en.wikipedia.org/wiki/Triple_J%27s_Hottest_100_of_2026) | [Trippnthelight](https://en.wikipedia.org/wiki/User:Trippnthelight) | 2,659 |
+| 2026-11-28 23:09:38 | [45th Battalion](https://en.wikipedia.org/wiki/45th_Battalion) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 828 |
+| 2026-11-28 23:10:50 | [New Town Hall (Potsdam)](https://en.wikipedia.org/wiki/New_Town_Hall_%28Potsdam%29) | [Dormskirk](https://en.wikipedia.org/wiki/User:Dormskirk) | 7,278 |
