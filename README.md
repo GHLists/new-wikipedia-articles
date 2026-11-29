@@ -13,52 +13,54 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-11-29 16:21 UTC](data/en/new-articles-2026-11-29T16-21-15Z.csv) | 20 |
-| Japanese | `ja` | [2026-11-29 16:21 UTC](data/ja/new-articles-2026-11-29T16-21-15Z.csv) | 8 |
-| Chinese | `zh` | [2026-11-29 16:21 UTC](data/zh/new-articles-2026-11-29T16-21-15Z.csv) | 14 |
-| French | `fr` | [2026-11-29 16:21 UTC](data/fr/new-articles-2026-11-29T16-21-15Z.csv) | 11 |
-| German | `de` | [2026-11-29 16:21 UTC](data/de/new-articles-2026-11-29T16-21-15Z.csv) | 13 |
-| Russian | `ru` | [2026-11-29 16:21 UTC](data/ru/new-articles-2026-11-29T16-21-15Z.csv) | 20 |
-| Spanish | `es` | [2026-11-29 16:21 UTC](data/es/new-articles-2026-11-29T16-21-15Z.csv) | 15 |
-| Italian | `it` | [2026-11-29 16:21 UTC](data/it/new-articles-2026-11-29T16-21-15Z.csv) | 15 |
-| Portuguese | `pt` | [2026-11-29 16:21 UTC](data/pt/new-articles-2026-11-29T16-21-15Z.csv) | 55 |
-| Polish | `pl` | [2026-11-29 16:21 UTC](data/pl/new-articles-2026-11-29T16-21-15Z.csv) | 6 |
-| Arabic | `ar` | [2026-11-29 16:21 UTC](data/ar/new-articles-2026-11-29T16-21-15Z.csv) | 11 |
-| Persian | `fa` | [2026-11-29 16:21 UTC](data/fa/new-articles-2026-11-29T16-21-15Z.csv) | 9 |
+| English | `en` | [2026-11-29 17:18 UTC](data/en/new-articles-2026-11-29T17-18-36Z.csv) | 22 |
+| Japanese | `ja` | [2026-11-29 17:18 UTC](data/ja/new-articles-2026-11-29T17-18-36Z.csv) | 4 |
+| Chinese | `zh` | [2026-11-29 17:18 UTC](data/zh/new-articles-2026-11-29T17-18-36Z.csv) | 28 |
+| French | `fr` | [2026-11-29 17:18 UTC](data/fr/new-articles-2026-11-29T17-18-36Z.csv) | 8 |
+| German | `de` | [2026-11-29 17:18 UTC](data/de/new-articles-2026-11-29T17-18-36Z.csv) | 21 |
+| Russian | `ru` | [2026-11-29 17:18 UTC](data/ru/new-articles-2026-11-29T17-18-36Z.csv) | 17 |
+| Spanish | `es` | [2026-11-29 17:18 UTC](data/es/new-articles-2026-11-29T17-18-36Z.csv) | 7 |
+| Italian | `it` | [2026-11-29 17:18 UTC](data/it/new-articles-2026-11-29T17-18-36Z.csv) | 10 |
+| Portuguese | `pt` | [2026-11-29 17:18 UTC](data/pt/new-articles-2026-11-29T17-18-36Z.csv) | 55 |
+| Polish | `pl` | [2026-11-29 17:18 UTC](data/pl/new-articles-2026-11-29T17-18-36Z.csv) | 7 |
+| Arabic | `ar` | [2026-11-29 17:18 UTC](data/ar/new-articles-2026-11-29T17-18-36Z.csv) | 8 |
+| Persian | `fa` | [2026-11-29 17:18 UTC](data/fa/new-articles-2026-11-29T17-18-36Z.csv) | 9 |
 | Turkish | `tr` | [2026-11-29 16:21 UTC](data/tr/new-articles-2026-11-29T16-21-15Z.csv) | 2 |
-| Hebrew | `he` | [2026-11-29 16:21 UTC](data/he/new-articles-2026-11-29T16-21-15Z.csv) | 9 |
-| Swedish | `sv` | [2026-11-29 16:21 UTC](data/sv/new-articles-2026-11-29T16-21-15Z.csv) | 2 |
-| Dutch | `nl` | [2026-11-29 16:21 UTC](data/nl/new-articles-2026-11-29T16-21-15Z.csv) | 2 |
-| Korean | `ko` | [2026-11-29 16:21 UTC](data/ko/new-articles-2026-11-29T16-21-15Z.csv) | 4 |
+| Hebrew | `he` | [2026-11-29 17:18 UTC](data/he/new-articles-2026-11-29T17-18-36Z.csv) | 6 |
+| Swedish | `sv` | [2026-11-29 17:18 UTC](data/sv/new-articles-2026-11-29T17-18-36Z.csv) | 2 |
+| Dutch | `nl` | [2026-11-29 17:18 UTC](data/nl/new-articles-2026-11-29T17-18-36Z.csv) | 3 |
+| Korean | `ko` | [2026-11-29 17:18 UTC](data/ko/new-articles-2026-11-29T17-18-36Z.csv) | 2 |
 | Indonesian | `id` | [2026-11-29 16:21 UTC](data/id/new-articles-2026-11-29T16-21-15Z.csv) | 3 |
-| Ukrainian | `uk` | [2026-11-29 16:21 UTC](data/uk/new-articles-2026-11-29T16-21-15Z.csv) | 21 |
-| Vietnamese | `vi` | [2026-11-29 16:21 UTC](data/vi/new-articles-2026-11-29T16-21-15Z.csv) | 1 |
+| Ukrainian | `uk` | [2026-11-29 17:18 UTC](data/uk/new-articles-2026-11-29T17-18-36Z.csv) | 11 |
+| Vietnamese | `vi` | [2026-11-29 17:18 UTC](data/vi/new-articles-2026-11-29T17-18-36Z.csv) | 1 |
 
-## English (en) — 2026-11-29 16:21 UTC
+## English (en) — 2026-11-29 17:18 UTC
 
-New articles created between 2026-11-29 15:19 UTC and 2026-11-29 16:21 UTC.
+New articles created between 2026-11-29 16:21 UTC and 2026-11-29 17:18 UTC.
 
-[Full CSV](data/en/new-articles-2026-11-29T16-21-15Z.csv)
+[Full CSV](data/en/new-articles-2026-11-29T17-18-36Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-11-29 15:20:22 | [Luitfried von Salvini-Plawen](https://en.wikipedia.org/wiki/Luitfried_von_Salvini-Plawen) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
-| 2026-11-29 15:25:13 | [Navalny: Putin's Nemesis, Russia's Future?](https://en.wikipedia.org/wiki/Navalny%3A_Putin%27s_Nemesis%2C_Russia%27s_Future%3F) | [Zix001](https://en.wikipedia.org/wiki/User:Zix001) | 22,946 |
-| 2026-11-29 15:28:17 | [Nymphatelina](https://en.wikipedia.org/wiki/Nymphatelina) | [UltraLuther](https://en.wikipedia.org/wiki/User:UltraLuther) | 4,966 |
-| 2026-11-29 15:33:50 | [Hong Su-jung](https://en.wikipedia.org/wiki/Hong_Su-jung) | [Spiderpig662](https://en.wikipedia.org/wiki/User:Spiderpig662) | 2,956 |
-| 2026-11-29 15:37:48 | [Alexander Cattanach](https://en.wikipedia.org/wiki/Alexander_Cattanach) | [Tassedethe](https://en.wikipedia.org/wiki/User:Tassedethe) | 212 |
-| 2026-11-29 15:38:57 | [Andreas Braun](https://en.wikipedia.org/wiki/Andreas_Braun) | [Cilidus](https://en.wikipedia.org/wiki/User:Cilidus) | 1,905 |
-| 2026-11-29 15:40:43 | [Víctor Velázquez (businessman)](https://en.wikipedia.org/wiki/V%C3%ADctor_Vel%C3%A1zquez_%28businessman%29) | [Lf20](https://en.wikipedia.org/wiki/User:Lf20) | 13,827 |
-| 2026-11-29 15:48:03 | [Petro Siredzhuk](https://en.wikipedia.org/wiki/Petro_Siredzhuk) | [Замішанець](https://en.wikipedia.org/wiki/User:%D0%97%D0%B0%D0%BC%D1%96%D1%88%D0%B0%D0%BD%D0%B5%D1%86%D1%8C) | 6,550 |
-| 2026-11-29 15:58:30 | [Jonas Labokas](https://en.wikipedia.org/wiki/Jonas_Labokas) | [Pofka](https://en.wikipedia.org/wiki/User:Pofka) | 5,369 |
-| 2026-11-29 15:58:53 | [Matej Grah](https://en.wikipedia.org/wiki/Matej_Grah) | [Cilidus](https://en.wikipedia.org/wiki/User:Cilidus) | 1,698 |
-| 2026-11-29 16:01:18 | [Kilkilu Ana Comedy Show](https://en.wikipedia.org/wiki/Kilkilu_Ana_Comedy_Show) | [Thilio](https://en.wikipedia.org/wiki/User:Thilio) | 4,978 |
-| 2026-11-29 16:01:39 | [Akyu](https://en.wikipedia.org/wiki/Akyu) | [Lol1VNIO](https://en.wikipedia.org/wiki/User:Lol1VNIO) | 485 |
-| 2026-11-29 16:04:18 | [Letters from the Silenced Country](https://en.wikipedia.org/wiki/Letters_from_the_Silenced_Country) | [Cavarrone](https://en.wikipedia.org/wiki/User:Cavarrone) | 3,877 |
-| 2026-11-29 16:04:25 | [Royal Academy Exhibition of 1907](https://en.wikipedia.org/wiki/Royal_Academy_Exhibition_of_1907) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 2,239 |
-| 2026-11-29 16:05:31 | [Chen Xinwu](https://en.wikipedia.org/wiki/Chen_Xinwu) | [Shwangtianyuan](https://en.wikipedia.org/wiki/User:Shwangtianyuan) | 7,852 |
-| 2026-11-29 16:11:42 | [Irma Kolassi](https://en.wikipedia.org/wiki/Irma_Kolassi) | [Tim riley](https://en.wikipedia.org/wiki/User:Tim_riley) | 9,423 |
-| 2026-11-29 16:12:00 | [Kamilah Bywaters](https://en.wikipedia.org/wiki/Kamilah_Bywaters) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 2,807 |
-| 2026-11-29 16:13:37 | [Hilda Neal](https://en.wikipedia.org/wiki/Hilda_Neal) | [BJCHK](https://en.wikipedia.org/wiki/User:BJCHK) | 6,855 |
-| 2026-11-29 16:14:26 | [Jin Bei Group](https://en.wikipedia.org/wiki/Jin_Bei_Group) | [The Account 2](https://en.wikipedia.org/wiki/User:The_Account_2) | 29,578 |
-| 2026-11-29 16:20:53 | [Kamilah](https://en.wikipedia.org/wiki/Kamilah) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 302 |
+| 2026-11-29 16:21:57 | [George (cat)](https://en.wikipedia.org/wiki/George_%28cat%29) | [Launchballer](https://en.wikipedia.org/wiki/User:Launchballer) | 6,523 |
+| 2026-11-29 16:22:33 | [Rosengard (disambiguation)](https://en.wikipedia.org/wiki/Rosengard_%28disambiguation%29) | [Jax 0677](https://en.wikipedia.org/wiki/User:Jax_0677) | 139 |
+| 2026-11-29 16:23:57 | [Haudenosaunee culture](https://en.wikipedia.org/wiki/Haudenosaunee_culture) | [SargassoShearwater](https://en.wikipedia.org/wiki/User:SargassoShearwater) | 33,239 |
+| 2026-11-29 16:25:06 | [Ardashir Investiture Relief at Firuzabad](https://en.wikipedia.org/wiki/Ardashir_Investiture_Relief_at_Firuzabad) | [Iranianhistory1](https://en.wikipedia.org/wiki/User:Iranianhistory1) | 1,603 |
+| 2026-11-29 16:25:29 | [National Security Adviser (Iraq)](https://en.wikipedia.org/wiki/National_Security_Adviser_%28Iraq%29) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 4,621 |
+| 2026-11-29 16:26:28 | [List of Established Student Organizations at the University of Massachusetts Amherst](https://en.wikipedia.org/wiki/List_of_Established_Student_Organizations_at_the_University_of_Massachusetts_Amherst) | [Crazyhothippiechick](https://en.wikipedia.org/wiki/User:Crazyhothippiechick) | 15,990 |
+| 2026-11-29 16:29:26 | [Eileen Eady](https://en.wikipedia.org/wiki/Eileen_Eady) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 2,592 |
+| 2026-11-29 16:35:18 | [Digitalideae](https://en.wikipedia.org/wiki/Digitalideae) | [Chazbrew](https://en.wikipedia.org/wiki/User:Chazbrew) | 1,332 |
+| 2026-11-29 16:36:00 | [2026–27 Skeleton World Cup](https://en.wikipedia.org/wiki/2026%E2%80%9327_Skeleton_World_Cup) | [Ivaneurope](https://en.wikipedia.org/wiki/User:Ivaneurope) | 16,974 |
+| 2026-11-29 16:36:40 | [Henry I. Mills](https://en.wikipedia.org/wiki/Henry_I._Mills) | [Patapsco913](https://en.wikipedia.org/wiki/User:Patapsco913) | 2,742 |
+| 2026-11-29 16:37:18 | [Jacob Koenig](https://en.wikipedia.org/wiki/Jacob_Koenig) | [Penale52](https://en.wikipedia.org/wiki/User:Penale52) | 3,766 |
+| 2026-11-29 16:39:55 | [1987 Norwich City Council election](https://en.wikipedia.org/wiki/1987_Norwich_City_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 22,483 |
+| 2026-11-29 16:42:37 | [Vicky Licorish](https://en.wikipedia.org/wiki/Vicky_Licorish) | [BJCHK](https://en.wikipedia.org/wiki/User:BJCHK) | 18,470 |
+| 2026-11-29 16:45:57 | [Love, Light and Peace](https://en.wikipedia.org/wiki/Love%2C_Light_and_Peace) | [Skyrack95](https://en.wikipedia.org/wiki/User:Skyrack95) | 4,149 |
+| 2026-11-29 16:47:18 | [2027 Superbike World Championship](https://en.wikipedia.org/wiki/2027_Superbike_World_Championship) | [Dazza20006](https://en.wikipedia.org/wiki/User:Dazza20006) | 6,405 |
+| 2026-11-29 16:47:19 | [Pepa Blanes](https://en.wikipedia.org/wiki/Pepa_Blanes) | [Asqueladd](https://en.wikipedia.org/wiki/User:Asqueladd) | 4,257 |
+| 2026-11-29 16:49:07 | [De Soto station (Missouri)](https://en.wikipedia.org/wiki/De_Soto_station_%28Missouri%29) | [FunksBrother](https://en.wikipedia.org/wiki/User:FunksBrother) | 6,039 |
+| 2026-11-29 16:58:36 | [Hannah Palmer](https://en.wikipedia.org/wiki/Hannah_Palmer) | [Tassedethe](https://en.wikipedia.org/wiki/User:Tassedethe) | 257 |
+| 2026-11-29 17:11:18 | [University Duel](https://en.wikipedia.org/wiki/University_Duel) | [Ayodejiades](https://en.wikipedia.org/wiki/User:Ayodejiades) | 12,214 |
+| 2026-11-29 17:12:50 | [Krillion](https://en.wikipedia.org/wiki/Krillion) | [Lemonladybug](https://en.wikipedia.org/wiki/User:Lemonladybug) | 2,619 |
+| 2026-11-29 17:14:57 | [Rolex Cellini](https://en.wikipedia.org/wiki/Rolex_Cellini) | [Blimperator](https://en.wikipedia.org/wiki/User:Blimperator) | 1,902 |
+| 2026-11-29 17:16:02 | [List of city and town halls in Germany](https://en.wikipedia.org/wiki/List_of_city_and_town_halls_in_Germany) | [Dormskirk](https://en.wikipedia.org/wiki/User:Dormskirk) | 3,440 |
