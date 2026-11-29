@@ -13,53 +13,46 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-11-29 03:20 UTC](data/en/new-articles-2026-11-29T03-20-19Z.csv) | 21 |
-| Japanese | `ja` | [2026-11-29 03:20 UTC](data/ja/new-articles-2026-11-29T03-20-19Z.csv) | 12 |
-| Chinese | `zh` | [2026-11-29 03:20 UTC](data/zh/new-articles-2026-11-29T03-20-19Z.csv) | 5 |
-| French | `fr` | [2026-11-29 03:20 UTC](data/fr/new-articles-2026-11-29T03-20-19Z.csv) | 1 |
+| English | `en` | [2026-11-29 04:20 UTC](data/en/new-articles-2026-11-29T04-20-15Z.csv) | 14 |
+| Japanese | `ja` | [2026-11-29 04:20 UTC](data/ja/new-articles-2026-11-29T04-20-15Z.csv) | 11 |
+| Chinese | `zh` | [2026-11-29 04:20 UTC](data/zh/new-articles-2026-11-29T04-20-15Z.csv) | 6 |
+| French | `fr` | [2026-11-29 04:20 UTC](data/fr/new-articles-2026-11-29T04-20-15Z.csv) | 2 |
 | German | `de` | [2026-11-29 03:20 UTC](data/de/new-articles-2026-11-29T03-20-19Z.csv) | 3 |
-| Russian | `ru` | [2026-11-29 03:20 UTC](data/ru/new-articles-2026-11-29T03-20-19Z.csv) | 3 |
-| Spanish | `es` | [2026-11-29 03:20 UTC](data/es/new-articles-2026-11-29T03-20-19Z.csv) | 8 |
-| Italian | `it` | [2026-11-29 03:20 UTC](data/it/new-articles-2026-11-29T03-20-19Z.csv) | 3 |
-| Portuguese | `pt` | [2026-11-29 03:20 UTC](data/pt/new-articles-2026-11-29T03-20-19Z.csv) | 1 |
+| Russian | `ru` | [2026-11-29 04:20 UTC](data/ru/new-articles-2026-11-29T04-20-15Z.csv) | 4 |
+| Spanish | `es` | [2026-11-29 04:20 UTC](data/es/new-articles-2026-11-29T04-20-15Z.csv) | 8 |
+| Italian | `it` | [2026-11-29 04:20 UTC](data/it/new-articles-2026-11-29T04-20-15Z.csv) | 2 |
+| Portuguese | `pt` | [2026-11-29 04:20 UTC](data/pt/new-articles-2026-11-29T04-20-15Z.csv) | 2 |
 | Polish | `pl` | [2026-11-29 02:19 UTC](data/pl/new-articles-2026-11-29T02-19-04Z.csv) | 1 |
-| Arabic | `ar` | [2026-11-29 03:20 UTC](data/ar/new-articles-2026-11-29T03-20-19Z.csv) | 3 |
-| Persian | `fa` | [2026-11-29 03:20 UTC](data/fa/new-articles-2026-11-29T03-20-19Z.csv) | 5 |
-| Turkish | `tr` | [2026-11-29 03:20 UTC](data/tr/new-articles-2026-11-29T03-20-19Z.csv) | 1 |
-| Hebrew | `he` | [2026-11-29 03:20 UTC](data/he/new-articles-2026-11-29T03-20-19Z.csv) | 1 |
-| Swedish | `sv` | [2026-11-29 03:20 UTC](data/sv/new-articles-2026-11-29T03-20-19Z.csv) | 2 |
+| Arabic | `ar` | [2026-11-29 04:20 UTC](data/ar/new-articles-2026-11-29T04-20-15Z.csv) | 2 |
+| Persian | `fa` | [2026-11-29 04:20 UTC](data/fa/new-articles-2026-11-29T04-20-15Z.csv) | 2 |
+| Turkish | `tr` | [2026-11-29 04:20 UTC](data/tr/new-articles-2026-11-29T04-20-15Z.csv) | 1 |
+| Hebrew | `he` | [2026-11-29 04:20 UTC](data/he/new-articles-2026-11-29T04-20-15Z.csv) | 2 |
+| Swedish | `sv` | [2026-11-29 04:20 UTC](data/sv/new-articles-2026-11-29T04-20-15Z.csv) | 2 |
 | Dutch | `nl` | [2026-11-29 02:19 UTC](data/nl/new-articles-2026-11-29T02-19-04Z.csv) | 2 |
-| Korean | `ko` | [2026-11-29 03:20 UTC](data/ko/new-articles-2026-11-29T03-20-19Z.csv) | 4 |
-| Indonesian | `id` | [2026-11-29 03:20 UTC](data/id/new-articles-2026-11-29T03-20-19Z.csv) | 6 |
-| Ukrainian | `uk` | [2026-11-29 03:20 UTC](data/uk/new-articles-2026-11-29T03-20-19Z.csv) | 2 |
-| Vietnamese | `vi` | [2026-11-29 03:20 UTC](data/vi/new-articles-2026-11-29T03-20-19Z.csv) | 8 |
+| Korean | `ko` | [2026-11-29 04:20 UTC](data/ko/new-articles-2026-11-29T04-20-15Z.csv) | 1 |
+| Indonesian | `id` | [2026-11-29 04:20 UTC](data/id/new-articles-2026-11-29T04-20-15Z.csv) | 4 |
+| Ukrainian | `uk` | [2026-11-29 04:20 UTC](data/uk/new-articles-2026-11-29T04-20-15Z.csv) | 3 |
+| Vietnamese | `vi` | [2026-11-29 04:20 UTC](data/vi/new-articles-2026-11-29T04-20-15Z.csv) | 3 |
 
-## English (en) — 2026-11-29 03:20 UTC
+## English (en) — 2026-11-29 04:20 UTC
 
-New articles created between 2026-11-29 02:19 UTC and 2026-11-29 03:20 UTC.
+New articles created between 2026-11-29 03:20 UTC and 2026-11-29 04:20 UTC.
 
-[Full CSV](data/en/new-articles-2026-11-29T03-20-19Z.csv)
+[Full CSV](data/en/new-articles-2026-11-29T04-20-15Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-11-29 02:22:14 | [Cheryl Nystrom Ball](https://en.wikipedia.org/wiki/Cheryl_Nystrom_Ball) | [Mark010101](https://en.wikipedia.org/wiki/User:Mark010101) | 2,727 |
-| 2026-11-29 02:22:30 | [Kongsberg (disambigutation)](https://en.wikipedia.org/wiki/Kongsberg_%28disambigutation%29) | [Jay1279](https://en.wikipedia.org/wiki/User:Jay1279) | 1,736 |
-| 2026-11-29 02:22:49 | [Gerard Lecoq](https://en.wikipedia.org/wiki/Gerard_Lecoq) | [KaidoF1](https://en.wikipedia.org/wiki/User:KaidoF1) | 2,483 |
-| 2026-11-29 02:25:27 | [Pauly Kannookadan](https://en.wikipedia.org/wiki/Pauly_Kannookadan) | [Eyeseven2025](https://en.wikipedia.org/wiki/User:Eyeseven2025) | 1,623 |
-| 2026-11-29 02:27:26 | [Bakado Lake](https://en.wikipedia.org/wiki/Bakado_Lake) | [Qui1che](https://en.wikipedia.org/wiki/User:Qui1che) | 3,531 |
-| 2026-11-29 02:29:04 | [Deathbringer (album)](https://en.wikipedia.org/wiki/Deathbringer_%28album%29) | [SirZPthundergod9001](https://en.wikipedia.org/wiki/User:SirZPthundergod9001) | 5,240 |
-| 2026-11-29 02:30:26 | [Margaret Fisher (disambiguation)](https://en.wikipedia.org/wiki/Margaret_Fisher_%28disambiguation%29) | [Laterthanyouthink](https://en.wikipedia.org/wiki/User:Laterthanyouthink) | 424 |
-| 2026-11-29 02:34:17 | [Nawng Mo](https://en.wikipedia.org/wiki/Nawng_Mo) | [Giuliotf](https://en.wikipedia.org/wiki/User:Giuliotf) | 200 |
-| 2026-11-29 02:35:30 | [Lucas Píriz](https://en.wikipedia.org/wiki/Lucas_P%C3%ADriz) | [Turtlewithabaseball](https://en.wikipedia.org/wiki/User:Turtlewithabaseball) | 2,727 |
-| 2026-11-29 02:35:57 | [2021 New Zealand Formula Ford Championship](https://en.wikipedia.org/wiki/2021_New_Zealand_Formula_Ford_Championship) | [SquirrelIAm](https://en.wikipedia.org/wiki/User:SquirrelIAm) | 16,212 |
-| 2026-11-29 02:36:02 | [The Paramount (Huntington, New York)](https://en.wikipedia.org/wiki/The_Paramount_%28Huntington%2C_New_York%29) | [Cterranova31](https://en.wikipedia.org/wiki/User:Cterranova31) | 10,487 |
-| 2026-11-29 02:42:46 | [Colin Brown (BaggedMilk)](https://en.wikipedia.org/wiki/Colin_Brown_%28BaggedMilk%29) | [Cooloooniy](https://en.wikipedia.org/wiki/User:Cooloooniy) | 916 |
-| 2026-11-29 02:43:35 | [1986 Norwich City Council election](https://en.wikipedia.org/wiki/1986_Norwich_City_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 24,442 |
-| 2026-11-29 02:44:50 | [USCGC Haddock](https://en.wikipedia.org/wiki/USCGC_Haddock) | [Zackmann08](https://en.wikipedia.org/wiki/User:Zackmann08) | 7,988 |
-| 2026-11-29 02:48:43 | [James T. Palmer](https://en.wikipedia.org/wiki/James_T._Palmer) | [Thriley](https://en.wikipedia.org/wiki/User:Thriley) | 1,140 |
-| 2026-11-29 02:55:48 | [Flying Fox (roller coaster)](https://en.wikipedia.org/wiki/Flying_Fox_%28roller_coaster%29) | [BlueShirtz](https://en.wikipedia.org/wiki/User:BlueShirtz) | 6,093 |
-| 2026-11-29 02:58:26 | [Lin Jie-shin](https://en.wikipedia.org/wiki/Lin_Jie-shin) | [ViewerSide](https://en.wikipedia.org/wiki/User:ViewerSide) | 2,482 |
-| 2026-11-29 03:03:49 | [Ann Nelson (actress)](https://en.wikipedia.org/wiki/Ann_Nelson_%28actress%29) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 4,228 |
-| 2026-11-29 03:13:18 | [Ollie Wilson Nabors](https://en.wikipedia.org/wiki/Ollie_Wilson_Nabors) | [Rublamb](https://en.wikipedia.org/wiki/User:Rublamb) | 5,702 |
-| 2026-11-29 03:14:05 | [Sextus Turpilius](https://en.wikipedia.org/wiki/Sextus_Turpilius) | [Graearms](https://en.wikipedia.org/wiki/User:Graearms) | 2,378 |
-| 2026-11-29 03:20:12 | [Brule River (disambiguation)](https://en.wikipedia.org/wiki/Brule_River_%28disambiguation%29) | [DontCallMeLateForDinner](https://en.wikipedia.org/wiki/User:DontCallMeLateForDinner) | 376 |
+| 2026-11-29 03:20:28 | [Marco Huamán](https://en.wikipedia.org/wiki/Marco_Huam%C3%A1n) | [Lolo de caujul](https://en.wikipedia.org/wiki/User:Lolo_de_caujul) | 5,369 |
+| 2026-11-29 03:20:41 | [Pavel Heřman](https://en.wikipedia.org/wiki/Pavel_He%C5%99man) | [Thriley](https://en.wikipedia.org/wiki/User:Thriley) | 426 |
+| 2026-11-29 03:21:19 | [List of urban art galleries](https://en.wikipedia.org/wiki/List_of_urban_art_galleries) | [Eatgreens2](https://en.wikipedia.org/wiki/User:Eatgreens2) | 87,081 |
+| 2026-11-29 03:22:46 | [List of longest runs and wheelchair journeys](https://en.wikipedia.org/wiki/List_of_longest_runs_and_wheelchair_journeys) | [Bgbg4444](https://en.wikipedia.org/wiki/User:Bgbg4444) | 9,089 |
+| 2026-11-29 03:23:38 | [Týr (album)](https://en.wikipedia.org/wiki/T%C3%BDr_%28album%29) | [SirZPthundergod9001](https://en.wikipedia.org/wiki/User:SirZPthundergod9001) | 4,030 |
+| 2026-11-29 03:24:29 | [USCGC Moray](https://en.wikipedia.org/wiki/USCGC_Moray) | [Zackmann08](https://en.wikipedia.org/wiki/User:Zackmann08) | 6,577 |
+| 2026-11-29 03:29:41 | [I Thought This Story Wasn't About Me](https://en.wikipedia.org/wiki/I_Thought_This_Story_Wasn%27t_About_Me) | [Prosperosity](https://en.wikipedia.org/wiki/User:Prosperosity) | 16,963 |
+| 2026-11-29 03:33:58 | [2022 New Zealand Formula Ford Championship](https://en.wikipedia.org/wiki/2022_New_Zealand_Formula_Ford_Championship) | [SquirrelIAm](https://en.wikipedia.org/wiki/User:SquirrelIAm) | 11,465 |
+| 2026-11-29 03:38:55 | [Louise Brissette](https://en.wikipedia.org/wiki/Louise_Brissette) | [Dr vulpes](https://en.wikipedia.org/wiki/User:Dr_vulpes) | 3,195 |
+| 2026-11-29 03:46:58 | [Summer '36](https://en.wikipedia.org/wiki/Summer_%2736) | [SnowFire](https://en.wikipedia.org/wiki/User:SnowFire) | 12,773 |
+| 2026-11-29 03:54:15 | [MV Terje Viken (1936)](https://en.wikipedia.org/wiki/MV_Terje_Viken_%281936%29) | [Indylover2010](https://en.wikipedia.org/wiki/User:Indylover2010) | 7,055 |
+| 2026-11-29 03:54:58 | [Antrorbis tennesseensis](https://en.wikipedia.org/wiki/Antrorbis_tennesseensis) | [NShehan](https://en.wikipedia.org/wiki/User:NShehan) | 1,912 |
+| 2026-11-29 04:08:04 | [State Biruni Prize](https://en.wikipedia.org/wiki/State_Biruni_Prize) | [Nataev](https://en.wikipedia.org/wiki/User:Nataev) | 10,017 |
+| 2026-11-29 04:20:04 | [Orders, decorations, and medals of Venezuela](https://en.wikipedia.org/wiki/Orders%2C_decorations%2C_and_medals_of_Venezuela) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 4,134 |
