@@ -13,44 +13,52 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-11-29 15:19 UTC](data/en/new-articles-2026-11-29T15-19-02Z.csv) | 12 |
-| Japanese | `ja` | [2026-11-29 15:19 UTC](data/ja/new-articles-2026-11-29T15-19-02Z.csv) | 9 |
-| Chinese | `zh` | [2026-11-29 15:19 UTC](data/zh/new-articles-2026-11-29T15-19-02Z.csv) | 17 |
-| French | `fr` | [2026-11-29 15:19 UTC](data/fr/new-articles-2026-11-29T15-19-02Z.csv) | 13 |
-| German | `de` | [2026-11-29 15:19 UTC](data/de/new-articles-2026-11-29T15-19-02Z.csv) | 11 |
-| Russian | `ru` | [2026-11-29 15:19 UTC](data/ru/new-articles-2026-11-29T15-19-02Z.csv) | 16 |
-| Spanish | `es` | [2026-11-29 15:19 UTC](data/es/new-articles-2026-11-29T15-19-02Z.csv) | 12 |
-| Italian | `it` | [2026-11-29 15:19 UTC](data/it/new-articles-2026-11-29T15-19-02Z.csv) | 7 |
-| Portuguese | `pt` | [2026-11-29 15:19 UTC](data/pt/new-articles-2026-11-29T15-19-02Z.csv) | 11 |
-| Polish | `pl` | [2026-11-29 15:19 UTC](data/pl/new-articles-2026-11-29T15-19-02Z.csv) | 12 |
-| Arabic | `ar` | [2026-11-29 15:19 UTC](data/ar/new-articles-2026-11-29T15-19-02Z.csv) | 6 |
-| Persian | `fa` | [2026-11-29 15:19 UTC](data/fa/new-articles-2026-11-29T15-19-02Z.csv) | 5 |
-| Turkish | `tr` | [2026-11-29 15:19 UTC](data/tr/new-articles-2026-11-29T15-19-02Z.csv) | 1 |
-| Hebrew | `he` | [2026-11-29 15:19 UTC](data/he/new-articles-2026-11-29T15-19-02Z.csv) | 6 |
-| Swedish | `sv` | [2026-11-29 15:19 UTC](data/sv/new-articles-2026-11-29T15-19-02Z.csv) | 5 |
-| Dutch | `nl` | [2026-11-29 15:19 UTC](data/nl/new-articles-2026-11-29T15-19-02Z.csv) | 5 |
-| Korean | `ko` | [2026-11-29 15:19 UTC](data/ko/new-articles-2026-11-29T15-19-02Z.csv) | 4 |
-| Indonesian | `id` | [2026-11-29 15:19 UTC](data/id/new-articles-2026-11-29T15-19-02Z.csv) | 3 |
-| Ukrainian | `uk` | [2026-11-29 15:19 UTC](data/uk/new-articles-2026-11-29T15-19-02Z.csv) | 29 |
-| Vietnamese | `vi` | [2026-11-29 15:19 UTC](data/vi/new-articles-2026-11-29T15-19-02Z.csv) | 13 |
+| English | `en` | [2026-11-29 16:21 UTC](data/en/new-articles-2026-11-29T16-21-15Z.csv) | 20 |
+| Japanese | `ja` | [2026-11-29 16:21 UTC](data/ja/new-articles-2026-11-29T16-21-15Z.csv) | 8 |
+| Chinese | `zh` | [2026-11-29 16:21 UTC](data/zh/new-articles-2026-11-29T16-21-15Z.csv) | 14 |
+| French | `fr` | [2026-11-29 16:21 UTC](data/fr/new-articles-2026-11-29T16-21-15Z.csv) | 11 |
+| German | `de` | [2026-11-29 16:21 UTC](data/de/new-articles-2026-11-29T16-21-15Z.csv) | 13 |
+| Russian | `ru` | [2026-11-29 16:21 UTC](data/ru/new-articles-2026-11-29T16-21-15Z.csv) | 20 |
+| Spanish | `es` | [2026-11-29 16:21 UTC](data/es/new-articles-2026-11-29T16-21-15Z.csv) | 15 |
+| Italian | `it` | [2026-11-29 16:21 UTC](data/it/new-articles-2026-11-29T16-21-15Z.csv) | 15 |
+| Portuguese | `pt` | [2026-11-29 16:21 UTC](data/pt/new-articles-2026-11-29T16-21-15Z.csv) | 55 |
+| Polish | `pl` | [2026-11-29 16:21 UTC](data/pl/new-articles-2026-11-29T16-21-15Z.csv) | 6 |
+| Arabic | `ar` | [2026-11-29 16:21 UTC](data/ar/new-articles-2026-11-29T16-21-15Z.csv) | 11 |
+| Persian | `fa` | [2026-11-29 16:21 UTC](data/fa/new-articles-2026-11-29T16-21-15Z.csv) | 9 |
+| Turkish | `tr` | [2026-11-29 16:21 UTC](data/tr/new-articles-2026-11-29T16-21-15Z.csv) | 2 |
+| Hebrew | `he` | [2026-11-29 16:21 UTC](data/he/new-articles-2026-11-29T16-21-15Z.csv) | 9 |
+| Swedish | `sv` | [2026-11-29 16:21 UTC](data/sv/new-articles-2026-11-29T16-21-15Z.csv) | 2 |
+| Dutch | `nl` | [2026-11-29 16:21 UTC](data/nl/new-articles-2026-11-29T16-21-15Z.csv) | 2 |
+| Korean | `ko` | [2026-11-29 16:21 UTC](data/ko/new-articles-2026-11-29T16-21-15Z.csv) | 4 |
+| Indonesian | `id` | [2026-11-29 16:21 UTC](data/id/new-articles-2026-11-29T16-21-15Z.csv) | 3 |
+| Ukrainian | `uk` | [2026-11-29 16:21 UTC](data/uk/new-articles-2026-11-29T16-21-15Z.csv) | 21 |
+| Vietnamese | `vi` | [2026-11-29 16:21 UTC](data/vi/new-articles-2026-11-29T16-21-15Z.csv) | 1 |
 
-## English (en) — 2026-11-29 15:19 UTC
+## English (en) — 2026-11-29 16:21 UTC
 
-New articles created between 2026-11-29 14:22 UTC and 2026-11-29 15:19 UTC.
+New articles created between 2026-11-29 15:19 UTC and 2026-11-29 16:21 UTC.
 
-[Full CSV](data/en/new-articles-2026-11-29T15-19-02Z.csv)
+[Full CSV](data/en/new-articles-2026-11-29T16-21-15Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-11-29 14:36:10 | [Orders, decorations, and medals of Yemen](https://en.wikipedia.org/wiki/Orders%2C_decorations%2C_and_medals_of_Yemen) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 4,293 |
-| 2026-11-29 14:39:31 | [Hagen (album)](https://en.wikipedia.org/wiki/Hagen_%28album%29) | [Justiyaya](https://en.wikipedia.org/wiki/User:Justiyaya) | 2,860 |
-| 2026-11-29 14:40:52 | [Aphelandra scabra](https://en.wikipedia.org/wiki/Aphelandra_scabra) | [Gaiacoyote](https://en.wikipedia.org/wiki/User:Gaiacoyote) | 11,136 |
-| 2026-11-29 14:40:57 | [2026–27 Derde Divisie](https://en.wikipedia.org/wiki/2026%E2%80%9327_Derde_Divisie) | [Bocanegra](https://en.wikipedia.org/wiki/User:Bocanegra) | 41,587 |
-| 2026-11-29 14:44:27 | [Mirwais Niazi](https://en.wikipedia.org/wiki/Mirwais_Niazi) | [Iamkniazi](https://en.wikipedia.org/wiki/User:Iamkniazi) | 585 |
-| 2026-11-29 14:48:00 | [2027 VCT Americas season](https://en.wikipedia.org/wiki/2027_VCT_Americas_season) | [Swishpav25](https://en.wikipedia.org/wiki/User:Swishpav25) | 11,232 |
-| 2026-11-29 14:51:55 | [Artesia Banking Corporation](https://en.wikipedia.org/wiki/Artesia_Banking_Corporation) | [Boubloub](https://en.wikipedia.org/wiki/User:Boubloub) | 8,574 |
-| 2026-11-29 14:53:33 | [Adererror](https://en.wikipedia.org/wiki/Adererror) | [Kumid](https://en.wikipedia.org/wiki/User:Kumid) | 4,669 |
-| 2026-11-29 14:53:39 | [Gekko dam](https://en.wikipedia.org/wiki/Gekko_dam) | [Elmidae](https://en.wikipedia.org/wiki/User:Elmidae) | 953 |
-| 2026-11-29 14:58:03 | [Nahid Shashaani](https://en.wikipedia.org/wiki/Nahid_Shashaani) | [Zoe3456](https://en.wikipedia.org/wiki/User:Zoe3456) | 2,656 |
-| 2026-11-29 15:08:57 | [Bristol's Creme](https://en.wikipedia.org/wiki/Bristol%27s_Creme) | [Caro7200](https://en.wikipedia.org/wiki/User:Caro7200) | 3,492 |
-| 2026-11-29 15:11:01 | [2027 Islamabad SCO summit](https://en.wikipedia.org/wiki/2027_Islamabad_SCO_summit) | [Anxious Existence](https://en.wikipedia.org/wiki/User:Anxious_Existence) | 4,046 |
+| 2026-11-29 15:20:22 | [Luitfried von Salvini-Plawen](https://en.wikipedia.org/wiki/Luitfried_von_Salvini-Plawen) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
+| 2026-11-29 15:25:13 | [Navalny: Putin's Nemesis, Russia's Future?](https://en.wikipedia.org/wiki/Navalny%3A_Putin%27s_Nemesis%2C_Russia%27s_Future%3F) | [Zix001](https://en.wikipedia.org/wiki/User:Zix001) | 22,946 |
+| 2026-11-29 15:28:17 | [Nymphatelina](https://en.wikipedia.org/wiki/Nymphatelina) | [UltraLuther](https://en.wikipedia.org/wiki/User:UltraLuther) | 4,966 |
+| 2026-11-29 15:33:50 | [Hong Su-jung](https://en.wikipedia.org/wiki/Hong_Su-jung) | [Spiderpig662](https://en.wikipedia.org/wiki/User:Spiderpig662) | 2,956 |
+| 2026-11-29 15:37:48 | [Alexander Cattanach](https://en.wikipedia.org/wiki/Alexander_Cattanach) | [Tassedethe](https://en.wikipedia.org/wiki/User:Tassedethe) | 212 |
+| 2026-11-29 15:38:57 | [Andreas Braun](https://en.wikipedia.org/wiki/Andreas_Braun) | [Cilidus](https://en.wikipedia.org/wiki/User:Cilidus) | 1,905 |
+| 2026-11-29 15:40:43 | [Víctor Velázquez (businessman)](https://en.wikipedia.org/wiki/V%C3%ADctor_Vel%C3%A1zquez_%28businessman%29) | [Lf20](https://en.wikipedia.org/wiki/User:Lf20) | 13,827 |
+| 2026-11-29 15:48:03 | [Petro Siredzhuk](https://en.wikipedia.org/wiki/Petro_Siredzhuk) | [Замішанець](https://en.wikipedia.org/wiki/User:%D0%97%D0%B0%D0%BC%D1%96%D1%88%D0%B0%D0%BD%D0%B5%D1%86%D1%8C) | 6,550 |
+| 2026-11-29 15:58:30 | [Jonas Labokas](https://en.wikipedia.org/wiki/Jonas_Labokas) | [Pofka](https://en.wikipedia.org/wiki/User:Pofka) | 5,369 |
+| 2026-11-29 15:58:53 | [Matej Grah](https://en.wikipedia.org/wiki/Matej_Grah) | [Cilidus](https://en.wikipedia.org/wiki/User:Cilidus) | 1,698 |
+| 2026-11-29 16:01:18 | [Kilkilu Ana Comedy Show](https://en.wikipedia.org/wiki/Kilkilu_Ana_Comedy_Show) | [Thilio](https://en.wikipedia.org/wiki/User:Thilio) | 4,978 |
+| 2026-11-29 16:01:39 | [Akyu](https://en.wikipedia.org/wiki/Akyu) | [Lol1VNIO](https://en.wikipedia.org/wiki/User:Lol1VNIO) | 485 |
+| 2026-11-29 16:04:18 | [Letters from the Silenced Country](https://en.wikipedia.org/wiki/Letters_from_the_Silenced_Country) | [Cavarrone](https://en.wikipedia.org/wiki/User:Cavarrone) | 3,877 |
+| 2026-11-29 16:04:25 | [Royal Academy Exhibition of 1907](https://en.wikipedia.org/wiki/Royal_Academy_Exhibition_of_1907) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 2,239 |
+| 2026-11-29 16:05:31 | [Chen Xinwu](https://en.wikipedia.org/wiki/Chen_Xinwu) | [Shwangtianyuan](https://en.wikipedia.org/wiki/User:Shwangtianyuan) | 7,852 |
+| 2026-11-29 16:11:42 | [Irma Kolassi](https://en.wikipedia.org/wiki/Irma_Kolassi) | [Tim riley](https://en.wikipedia.org/wiki/User:Tim_riley) | 9,423 |
+| 2026-11-29 16:12:00 | [Kamilah Bywaters](https://en.wikipedia.org/wiki/Kamilah_Bywaters) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 2,807 |
+| 2026-11-29 16:13:37 | [Hilda Neal](https://en.wikipedia.org/wiki/Hilda_Neal) | [BJCHK](https://en.wikipedia.org/wiki/User:BJCHK) | 6,855 |
+| 2026-11-29 16:14:26 | [Jin Bei Group](https://en.wikipedia.org/wiki/Jin_Bei_Group) | [The Account 2](https://en.wikipedia.org/wiki/User:The_Account_2) | 29,578 |
+| 2026-11-29 16:20:53 | [Kamilah](https://en.wikipedia.org/wiki/Kamilah) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 302 |
