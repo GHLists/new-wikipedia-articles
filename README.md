@@ -13,57 +13,57 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-11-30 18:20 UTC](data/en/new-articles-2026-11-30T18-20-44Z.csv) | 25 |
-| Japanese | `ja` | [2026-11-30 18:20 UTC](data/ja/new-articles-2026-11-30T18-20-44Z.csv) | 3 |
-| Chinese | `zh` | [2026-11-30 18:20 UTC](data/zh/new-articles-2026-11-30T18-20-44Z.csv) | 7 |
-| French | `fr` | [2026-11-30 18:20 UTC](data/fr/new-articles-2026-11-30T18-20-44Z.csv) | 9 |
-| German | `de` | [2026-11-30 18:20 UTC](data/de/new-articles-2026-11-30T18-20-44Z.csv) | 9 |
-| Russian | `ru` | [2026-11-30 18:20 UTC](data/ru/new-articles-2026-11-30T18-20-44Z.csv) | 7 |
-| Spanish | `es` | [2026-11-30 18:20 UTC](data/es/new-articles-2026-11-30T18-20-44Z.csv) | 11 |
-| Italian | `it` | [2026-11-30 18:20 UTC](data/it/new-articles-2026-11-30T18-20-44Z.csv) | 6 |
-| Portuguese | `pt` | [2026-11-30 18:20 UTC](data/pt/new-articles-2026-11-30T18-20-44Z.csv) | 14 |
-| Polish | `pl` | [2026-11-30 18:20 UTC](data/pl/new-articles-2026-11-30T18-20-44Z.csv) | 8 |
-| Arabic | `ar` | [2026-11-30 18:20 UTC](data/ar/new-articles-2026-11-30T18-20-44Z.csv) | 13 |
-| Persian | `fa` | [2026-11-30 18:20 UTC](data/fa/new-articles-2026-11-30T18-20-44Z.csv) | 7 |
-| Turkish | `tr` | [2026-11-30 18:20 UTC](data/tr/new-articles-2026-11-30T18-20-44Z.csv) | 7 |
-| Hebrew | `he` | [2026-11-30 18:20 UTC](data/he/new-articles-2026-11-30T18-20-44Z.csv) | 7 |
-| Swedish | `sv` | [2026-11-30 18:20 UTC](data/sv/new-articles-2026-11-30T18-20-44Z.csv) | 14 |
-| Dutch | `nl` | [2026-11-30 17:21 UTC](data/nl/new-articles-2026-11-30T17-21-31Z.csv) | 5 |
-| Korean | `ko` | [2026-11-30 18:20 UTC](data/ko/new-articles-2026-11-30T18-20-44Z.csv) | 2 |
-| Indonesian | `id` | [2026-11-30 18:20 UTC](data/id/new-articles-2026-11-30T18-20-44Z.csv) | 1 |
-| Ukrainian | `uk` | [2026-11-30 18:20 UTC](data/uk/new-articles-2026-11-30T18-20-44Z.csv) | 10 |
+| English | `en` | [2026-11-30 19:21 UTC](data/en/new-articles-2026-11-30T19-21-55Z.csv) | 25 |
+| Japanese | `ja` | [2026-11-30 19:21 UTC](data/ja/new-articles-2026-11-30T19-21-55Z.csv) | 1 |
+| Chinese | `zh` | [2026-11-30 19:21 UTC](data/zh/new-articles-2026-11-30T19-21-55Z.csv) | 2 |
+| French | `fr` | [2026-11-30 19:21 UTC](data/fr/new-articles-2026-11-30T19-21-55Z.csv) | 18 |
+| German | `de` | [2026-11-30 19:21 UTC](data/de/new-articles-2026-11-30T19-21-55Z.csv) | 17 |
+| Russian | `ru` | [2026-11-30 19:21 UTC](data/ru/new-articles-2026-11-30T19-21-55Z.csv) | 10 |
+| Spanish | `es` | [2026-11-30 19:21 UTC](data/es/new-articles-2026-11-30T19-21-55Z.csv) | 17 |
+| Italian | `it` | [2026-11-30 19:21 UTC](data/it/new-articles-2026-11-30T19-21-55Z.csv) | 3 |
+| Portuguese | `pt` | [2026-11-30 19:21 UTC](data/pt/new-articles-2026-11-30T19-21-55Z.csv) | 43 |
+| Polish | `pl` | [2026-11-30 19:21 UTC](data/pl/new-articles-2026-11-30T19-21-55Z.csv) | 5 |
+| Arabic | `ar` | [2026-11-30 19:21 UTC](data/ar/new-articles-2026-11-30T19-21-55Z.csv) | 10 |
+| Persian | `fa` | [2026-11-30 19:21 UTC](data/fa/new-articles-2026-11-30T19-21-55Z.csv) | 12 |
+| Turkish | `tr` | [2026-11-30 19:21 UTC](data/tr/new-articles-2026-11-30T19-21-55Z.csv) | 7 |
+| Hebrew | `he` | [2026-11-30 19:21 UTC](data/he/new-articles-2026-11-30T19-21-55Z.csv) | 4 |
+| Swedish | `sv` | [2026-11-30 19:21 UTC](data/sv/new-articles-2026-11-30T19-21-55Z.csv) | 19 |
+| Dutch | `nl` | [2026-11-30 19:21 UTC](data/nl/new-articles-2026-11-30T19-21-55Z.csv) | 2 |
+| Korean | `ko` | [2026-11-30 19:21 UTC](data/ko/new-articles-2026-11-30T19-21-55Z.csv) | 1 |
+| Indonesian | `id` | [2026-11-30 19:21 UTC](data/id/new-articles-2026-11-30T19-21-55Z.csv) | 1 |
+| Ukrainian | `uk` | [2026-11-30 19:21 UTC](data/uk/new-articles-2026-11-30T19-21-55Z.csv) | 12 |
 | Vietnamese | `vi` | [2026-11-30 17:21 UTC](data/vi/new-articles-2026-11-30T17-21-31Z.csv) | 2 |
 
-## English (en) — 2026-11-30 18:20 UTC
+## English (en) — 2026-11-30 19:21 UTC
 
-New articles created between 2026-11-30 17:21 UTC and 2026-11-30 18:20 UTC.
+New articles created between 2026-11-30 18:20 UTC and 2026-11-30 19:21 UTC.
 
-[Full CSV](data/en/new-articles-2026-11-30T18-20-44Z.csv)
+[Full CSV](data/en/new-articles-2026-11-30T19-21-55Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-11-30 17:22:00 | [Thomas Duivenvoorden](https://en.wikipedia.org/wiki/Thomas_Duivenvoorden) | [Bocanegra](https://en.wikipedia.org/wiki/User:Bocanegra) | 35,808 |
-| 2026-11-30 17:23:00 | [Such Great Heights (book)](https://en.wikipedia.org/wiki/Such_Great_Heights_%28book%29) | [Thitherandthon](https://en.wikipedia.org/wiki/User:Thitherandthon) | 1,926 |
-| 2026-11-30 17:23:12 | [Umberto Aubry](https://en.wikipedia.org/wiki/Umberto_Aubry) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
-| 2026-11-30 17:27:33 | [Hoya concava](https://en.wikipedia.org/wiki/Hoya_concava) | [Another Believer](https://en.wikipedia.org/wiki/User:Another_Believer) | 592 |
-| 2026-11-30 17:31:26 | [Marcus Reed (footballer)](https://en.wikipedia.org/wiki/Marcus_Reed_%28footballer%29) | [Geschichte](https://en.wikipedia.org/wiki/User:Geschichte) | 3,611 |
-| 2026-11-30 17:31:42 | [Hoya foxii](https://en.wikipedia.org/wiki/Hoya_foxii) | [Another Believer](https://en.wikipedia.org/wiki/User:Another_Believer) | 423 |
-| 2026-11-30 17:35:09 | [Compañía Nacional Productora de Películas](https://en.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_Nacional_Productora_de_Pel%C3%ADculas) | [Baylor.likeschalupas](https://en.wikipedia.org/wiki/User:Baylor.likeschalupas) | 2,359 |
-| 2026-11-30 17:36:58 | [2026 World Aquatics Swimming Championships (25 m) – Men's 4 × 100 metre freestyle relay](https://en.wikipedia.org/wiki/2026_World_Aquatics_Swimming_Championships_%2825_m%29_%E2%80%93_Men%27s_4_%C3%97_100_metre_freestyle_relay) | [Almagestas](https://en.wikipedia.org/wiki/User:Almagestas) | 3,383 |
-| 2026-11-30 17:40:41 | [2026 World Aquatics Swimming Championships (25 m) – Women's 4 × 100 metre freestyle relay](https://en.wikipedia.org/wiki/2026_World_Aquatics_Swimming_Championships_%2825_m%29_%E2%80%93_Women%27s_4_%C3%97_100_metre_freestyle_relay) | [Almagestas](https://en.wikipedia.org/wiki/User:Almagestas) | 2,997 |
-| 2026-11-30 17:43:30 | [Logan Township, Washington County, Kansas](https://en.wikipedia.org/wiki/Logan_Township%2C_Washington_County%2C_Kansas) | [Mtcat101](https://en.wikipedia.org/wiki/User:Mtcat101) | 5,830 |
-| 2026-11-30 17:45:17 | [Haplidia claudii](https://en.wikipedia.org/wiki/Haplidia_claudii) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,850 |
-| 2026-11-30 17:47:07 | [Haplidia endroedii](https://en.wikipedia.org/wiki/Haplidia_endroedii) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,796 |
-| 2026-11-30 17:52:50 | [Herasym Smotrytsky](https://en.wikipedia.org/wiki/Herasym_Smotrytsky) | [Skoropadsky](https://en.wikipedia.org/wiki/User:Skoropadsky) | 4,436 |
-| 2026-11-30 17:55:13 | [Rani Rupmati (film)](https://en.wikipedia.org/wiki/Rani_Rupmati_%28film%29) | [LivingLife1976](https://en.wikipedia.org/wiki/User:LivingLife1976) | 1,162 |
-| 2026-11-30 17:55:52 | [Felix Lorenz](https://en.wikipedia.org/wiki/Felix_Lorenz) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
-| 2026-11-30 18:00:32 | [Ana Luisa Devés](https://en.wikipedia.org/wiki/Ana_Luisa_Dev%C3%A9s) | [TomasVial](https://en.wikipedia.org/wiki/User:TomasVial) | 5,727 |
-| 2026-11-30 18:05:34 | [Stop Antizionism](https://en.wikipedia.org/wiki/Stop_Antizionism) | [Terabyte646](https://en.wikipedia.org/wiki/User:Terabyte646) | 3,443 |
-| 2026-11-30 18:06:29 | [Miguelsoria](https://en.wikipedia.org/wiki/Miguelsoria) | [Hellckan](https://en.wikipedia.org/wiki/User:Hellckan) | 2,909 |
-| 2026-11-30 18:06:31 | [Ascensión Gómez](https://en.wikipedia.org/wiki/Ascensi%C3%B3n_G%C3%B3mez) | [Cilidus](https://en.wikipedia.org/wiki/User:Cilidus) | 2,391 |
-| 2026-11-30 18:06:59 | [Mossel Bay Municipality Libraries](https://en.wikipedia.org/wiki/Mossel_Bay_Municipality_Libraries) | [Mattlibrarian](https://en.wikipedia.org/wiki/User:Mattlibrarian) | 2,851 |
-| 2026-11-30 18:09:59 | [Lowe Township, Kansas](https://en.wikipedia.org/wiki/Lowe_Township%2C_Kansas) | [Mtcat101](https://en.wikipedia.org/wiki/User:Mtcat101) | 5,303 |
-| 2026-11-30 18:10:07 | [The Republic of Memory](https://en.wikipedia.org/wiki/The_Republic_of_Memory) | [Johnraymassoud](https://en.wikipedia.org/wiki/User:Johnraymassoud) | 5,143 |
-| 2026-11-30 18:12:13 | [Tim Merrick](https://en.wikipedia.org/wiki/Tim_Merrick) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 2,475 |
-| 2026-11-30 18:13:17 | [Julia Lee (boxer)](https://en.wikipedia.org/wiki/Julia_Lee_%28boxer%29) | [Onptl](https://en.wikipedia.org/wiki/User:Onptl) | 5,149 |
-| 2026-11-30 18:13:46 | [2026–27 Biathlon World Cup – Stage 1](https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup_%E2%80%93_Stage_1) | [Dem1997](https://en.wikipedia.org/wiki/User:Dem1997) | 9,368 |
+| 2026-11-30 18:21:39 | [Disappearance of Raquel Lipsky Prada](https://en.wikipedia.org/wiki/Disappearance_of_Raquel_Lipsky_Prada) | [Davidgoodheart](https://en.wikipedia.org/wiki/User:Davidgoodheart) | 3,430 |
+| 2026-11-30 18:25:22 | [The Sisters Lloyd](https://en.wikipedia.org/wiki/The_Sisters_Lloyd) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 1,862 |
+| 2026-11-30 18:27:30 | [Alexis Esparza (politician)](https://en.wikipedia.org/wiki/Alexis_Esparza_%28politician%29) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 3,023 |
+| 2026-11-30 18:28:19 | [2027 SVNS 3 – Women's tour](https://en.wikipedia.org/wiki/2027_SVNS_3_%E2%80%93_Women%27s_tour) | [Sports7s](https://en.wikipedia.org/wiki/User:Sports7s) | 5,696 |
+| 2026-11-30 18:29:11 | [Arieh Simon](https://en.wikipedia.org/wiki/Arieh_Simon) | [Lynngol](https://en.wikipedia.org/wiki/User:Lynngol) | 1,930 |
+| 2026-11-30 18:38:24 | [Albert E. Bowen Jr.](https://en.wikipedia.org/wiki/Albert_E._Bowen_Jr.) | [Thatdiguy55](https://en.wikipedia.org/wiki/User:Thatdiguy55) | 18,035 |
+| 2026-11-30 18:39:16 | [Sheep Rock, Fair Isle](https://en.wikipedia.org/wiki/Sheep_Rock%2C_Fair_Isle) | [Quince&Medlar](https://en.wikipedia.org/wiki/User:Quince%26Medlar) | 4,065 |
+| 2026-11-30 18:40:10 | [1934–35 American Basketball League season](https://en.wikipedia.org/wiki/1934%E2%80%9335_American_Basketball_League_season) | [QBKennedy](https://en.wikipedia.org/wiki/User:QBKennedy) | 26,996 |
+| 2026-11-30 18:43:07 | [List of Uganda ODI cricketers](https://en.wikipedia.org/wiki/List_of_Uganda_ODI_cricketers) | [Mitratanmoy](https://en.wikipedia.org/wiki/User:Mitratanmoy) | 10,462 |
+| 2026-11-30 18:46:38 | [Bourbon Manor in Przystań](https://en.wikipedia.org/wiki/Bourbon_Manor_in_Przysta%C5%84) | [Marcelus](https://en.wikipedia.org/wiki/User:Marcelus) | 7,005 |
+| 2026-11-30 18:46:58 | [Tafsik](https://en.wikipedia.org/wiki/Tafsik) | [Terabyte646](https://en.wikipedia.org/wiki/User:Terabyte646) | 2,472 |
+| 2026-11-30 18:48:43 | [1933–34 American Basketball League season](https://en.wikipedia.org/wiki/1933%E2%80%9334_American_Basketball_League_season) | [QBKennedy](https://en.wikipedia.org/wiki/User:QBKennedy) | 25,730 |
+| 2026-11-30 18:54:20 | [Terry Waters (politician)](https://en.wikipedia.org/wiki/Terry_Waters_%28politician%29) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 2,464 |
+| 2026-11-30 18:56:14 | [Ira commune](https://en.wikipedia.org/wiki/Ira_commune) | [Altenmann](https://en.wikipedia.org/wiki/User:Altenmann) | 3,330 |
+| 2026-11-30 18:57:42 | [Daz shields](https://en.wikipedia.org/wiki/Daz_shields) | [159 Woodview](https://en.wikipedia.org/wiki/User:159_Woodview) | 9,066 |
+| 2026-11-30 18:59:19 | [2027 HerLENS Cup](https://en.wikipedia.org/wiki/2027_HerLENS_Cup) | [Kodak11111](https://en.wikipedia.org/wiki/User:Kodak11111) | 8,067 |
+| 2026-11-30 19:00:23 | [1930–31 American Basketball League season](https://en.wikipedia.org/wiki/1930%E2%80%9331_American_Basketball_League_season) | [QBKennedy](https://en.wikipedia.org/wiki/User:QBKennedy) | 30,119 |
+| 2026-11-30 19:03:59 | [Mill Creek Township, Washington County, Kansas](https://en.wikipedia.org/wiki/Mill_Creek_Township%2C_Washington_County%2C_Kansas) | [Mtcat101](https://en.wikipedia.org/wiki/User:Mtcat101) | 6,272 |
+| 2026-11-30 19:05:01 | [2013–14 FC Emmen season](https://en.wikipedia.org/wiki/2013%E2%80%9314_FC_Emmen_season) | [Magawla61](https://en.wikipedia.org/wiki/User:Magawla61) | 2,986 |
+| 2026-11-30 19:06:16 | [The Music Hall (painting)](https://en.wikipedia.org/wiki/The_Music_Hall_%28painting%29) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 2,252 |
+| 2026-11-30 19:06:26 | [1935–36 American Basketball League season](https://en.wikipedia.org/wiki/1935%E2%80%9336_American_Basketball_League_season) | [QBKennedy](https://en.wikipedia.org/wiki/User:QBKennedy) | 18,766 |
+| 2026-11-30 19:07:10 | [Բազմատիրույթ գործողություններ](https://en.wikipedia.org/wiki/%D4%B2%D5%A1%D5%A6%D5%B4%D5%A1%D5%BF%D5%AB%D6%80%D5%B8%D6%82%D5%B5%D5%A9_%D5%A3%D5%B8%D6%80%D5%AE%D5%B8%D5%B2%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6%D5%B6%D5%A5%D6%80) | [Amur7708](https://en.wikipedia.org/wiki/User:Amur7708) | 10,601 |
+| 2026-11-30 19:10:01 | [Enteor](https://en.wikipedia.org/wiki/Enteor) | [The Discoverer](https://en.wikipedia.org/wiki/User:The_Discoverer) | 6,083 |
+| 2026-11-30 19:14:59 | [Craniosynostosis-hydrocephalus-Arnold-Chiari malformation type I-radioulnar synostosis syndrome](https://en.wikipedia.org/wiki/Craniosynostosis-hydrocephalus-Arnold-Chiari_malformation_type_I-radioulnar_synostosis_syndrome) | [Runabout5921](https://en.wikipedia.org/wiki/User:Runabout5921) | 1,694 |
+| 2026-11-30 19:16:16 | [Girmisani](https://en.wikipedia.org/wiki/Girmisani) | [Sntshkumar750](https://en.wikipedia.org/wiki/User:Sntshkumar750) | 2,938 |
