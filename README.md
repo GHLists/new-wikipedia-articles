@@ -13,61 +13,53 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-11-30 22:20 UTC](data/en/new-articles-2026-11-30T22-20-33Z.csv) | 29 |
-| Japanese | `ja` | [2026-11-30 22:20 UTC](data/ja/new-articles-2026-11-30T22-20-33Z.csv) | 1 |
-| Chinese | `zh` | [2026-11-30 22:20 UTC](data/zh/new-articles-2026-11-30T22-20-33Z.csv) | 3 |
-| French | `fr` | [2026-11-30 22:20 UTC](data/fr/new-articles-2026-11-30T22-20-33Z.csv) | 20 |
-| German | `de` | [2026-11-30 22:20 UTC](data/de/new-articles-2026-11-30T22-20-33Z.csv) | 11 |
-| Russian | `ru` | [2026-11-30 22:20 UTC](data/ru/new-articles-2026-11-30T22-20-33Z.csv) | 10 |
-| Spanish | `es` | [2026-11-30 22:20 UTC](data/es/new-articles-2026-11-30T22-20-33Z.csv) | 5 |
-| Italian | `it` | [2026-11-30 22:20 UTC](data/it/new-articles-2026-11-30T22-20-33Z.csv) | 3 |
-| Portuguese | `pt` | [2026-11-30 22:20 UTC](data/pt/new-articles-2026-11-30T22-20-33Z.csv) | 45 |
+| English | `en` | [2026-11-30 23:19 UTC](data/en/new-articles-2026-11-30T23-19-17Z.csv) | 21 |
+| Japanese | `ja` | [2026-11-30 23:19 UTC](data/ja/new-articles-2026-11-30T23-19-17Z.csv) | 6 |
+| Chinese | `zh` | [2026-11-30 23:19 UTC](data/zh/new-articles-2026-11-30T23-19-17Z.csv) | 2 |
+| French | `fr` | [2026-11-30 23:19 UTC](data/fr/new-articles-2026-11-30T23-19-17Z.csv) | 14 |
+| German | `de` | [2026-11-30 23:19 UTC](data/de/new-articles-2026-11-30T23-19-17Z.csv) | 11 |
+| Russian | `ru` | [2026-11-30 23:19 UTC](data/ru/new-articles-2026-11-30T23-19-17Z.csv) | 4 |
+| Spanish | `es` | [2026-11-30 23:19 UTC](data/es/new-articles-2026-11-30T23-19-17Z.csv) | 8 |
+| Italian | `it` | [2026-11-30 23:19 UTC](data/it/new-articles-2026-11-30T23-19-17Z.csv) | 11 |
+| Portuguese | `pt` | [2026-11-30 23:19 UTC](data/pt/new-articles-2026-11-30T23-19-17Z.csv) | 55 |
 | Polish | `pl` | [2026-11-30 22:20 UTC](data/pl/new-articles-2026-11-30T22-20-33Z.csv) | 3 |
-| Arabic | `ar` | [2026-11-30 22:20 UTC](data/ar/new-articles-2026-11-30T22-20-33Z.csv) | 9 |
+| Arabic | `ar` | [2026-11-30 23:19 UTC](data/ar/new-articles-2026-11-30T23-19-17Z.csv) | 7 |
 | Persian | `fa` | [2026-11-30 22:20 UTC](data/fa/new-articles-2026-11-30T22-20-33Z.csv) | 2 |
-| Turkish | `tr` | [2026-11-30 22:20 UTC](data/tr/new-articles-2026-11-30T22-20-33Z.csv) | 3 |
-| Hebrew | `he` | [2026-11-30 22:20 UTC](data/he/new-articles-2026-11-30T22-20-33Z.csv) | 2 |
-| Swedish | `sv` | [2026-11-30 22:20 UTC](data/sv/new-articles-2026-11-30T22-20-33Z.csv) | 3 |
-| Dutch | `nl` | [2026-11-30 22:20 UTC](data/nl/new-articles-2026-11-30T22-20-33Z.csv) | 9 |
+| Turkish | `tr` | [2026-11-30 23:19 UTC](data/tr/new-articles-2026-11-30T23-19-17Z.csv) | 3 |
+| Hebrew | `he` | [2026-11-30 23:19 UTC](data/he/new-articles-2026-11-30T23-19-17Z.csv) | 1 |
+| Swedish | `sv` | [2026-11-30 23:19 UTC](data/sv/new-articles-2026-11-30T23-19-17Z.csv) | 2 |
+| Dutch | `nl` | [2026-11-30 23:19 UTC](data/nl/new-articles-2026-11-30T23-19-17Z.csv) | 2 |
 | Korean | `ko` | [2026-11-30 21:20 UTC](data/ko/new-articles-2026-11-30T21-20-53Z.csv) | 1 |
 | Indonesian | `id` | [2026-11-30 22:20 UTC](data/id/new-articles-2026-11-30T22-20-33Z.csv) | 2 |
-| Ukrainian | `uk` | [2026-11-30 22:20 UTC](data/uk/new-articles-2026-11-30T22-20-33Z.csv) | 15 |
+| Ukrainian | `uk` | [2026-11-30 23:19 UTC](data/uk/new-articles-2026-11-30T23-19-17Z.csv) | 3 |
 | Vietnamese | `vi` | [2026-11-30 17:21 UTC](data/vi/new-articles-2026-11-30T17-21-31Z.csv) | 2 |
 
-## English (en) — 2026-11-30 22:20 UTC
+## English (en) — 2026-11-30 23:19 UTC
 
-New articles created between 2026-11-30 21:20 UTC and 2026-11-30 22:20 UTC.
+New articles created between 2026-11-30 22:20 UTC and 2026-11-30 23:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-11-30T22-20-33Z.csv)
+[Full CSV](data/en/new-articles-2026-11-30T23-19-17Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-11-30 21:22:37 | [Reinholds](https://en.wikipedia.org/wiki/Reinholds) | [Altenmann](https://en.wikipedia.org/wiki/User:Altenmann) | 784 |
-| 2026-11-30 21:23:22 | [Murder of Wu Kai](https://en.wikipedia.org/wiki/Murder_of_Wu_Kai) | [The Account 2](https://en.wikipedia.org/wiki/User:The_Account_2) | 55,526 |
-| 2026-11-30 21:26:18 | [2027 Scottish Rally Championship](https://en.wikipedia.org/wiki/2027_Scottish_Rally_Championship) | [Scanbus](https://en.wikipedia.org/wiki/User:Scanbus) | 4,263 |
-| 2026-11-30 21:28:12 | [Stuttgart Town Hall](https://en.wikipedia.org/wiki/Stuttgart_Town_Hall) | [Dormskirk](https://en.wikipedia.org/wiki/User:Dormskirk) | 7,484 |
-| 2026-11-30 21:28:58 | [Grīva (surname)](https://en.wikipedia.org/wiki/Gr%C4%ABva_%28surname%29) | [Altenmann](https://en.wikipedia.org/wiki/User:Altenmann) | 284 |
-| 2026-11-30 21:29:09 | [Meriania macrophylla](https://en.wikipedia.org/wiki/Meriania_macrophylla) | [Tom Radulovich](https://en.wikipedia.org/wiki/User:Tom_Radulovich) | 4,362 |
-| 2026-11-30 21:31:36 | [River Port Beverages](https://en.wikipedia.org/wiki/River_Port_Beverages) | [Pidzz](https://en.wikipedia.org/wiki/User:Pidzz) | 1,695 |
-| 2026-11-30 21:32:35 | [Vincent Minuto](https://en.wikipedia.org/wiki/Vincent_Minuto) | [Wolftoriver](https://en.wikipedia.org/wiki/User:Wolftoriver) | 4,230 |
-| 2026-11-30 21:42:45 | [Marina Jakob](https://en.wikipedia.org/wiki/Marina_Jakob) | [Cilidus](https://en.wikipedia.org/wiki/User:Cilidus) | 1,466 |
-| 2026-11-30 21:43:01 | [Desmond Gallagher Flower Hill Veterans Memorial Park](https://en.wikipedia.org/wiki/Desmond_Gallagher_Flower_Hill_Veterans_Memorial_Park) | [Infrastorian](https://en.wikipedia.org/wiki/User:Infrastorian) | 8,619 |
-| 2026-11-30 21:45:47 | [Archaeomeles](https://en.wikipedia.org/wiki/Archaeomeles) | [Anteosaurus magnificus](https://en.wikipedia.org/wiki/User:Anteosaurus_magnificus) | 2,095 |
-| 2026-11-30 21:45:49 | [Drypetes vernicosa](https://en.wikipedia.org/wiki/Drypetes_vernicosa) | [Junglenut](https://en.wikipedia.org/wiki/User:Junglenut) | 3,038 |
-| 2026-11-30 21:46:56 | [Siege of Mashhad (1785)](https://en.wikipedia.org/wiki/Siege_of_Mashhad_%281785%29) | [Barbarischster](https://en.wikipedia.org/wiki/User:Barbarischster) | 3,843 |
-| 2026-11-30 21:48:26 | [Berts Soft Drinks](https://en.wikipedia.org/wiki/Berts_Soft_Drinks) | [Pidzz](https://en.wikipedia.org/wiki/User:Pidzz) | 1,762 |
-| 2026-11-30 21:51:53 | [2027 Snohomish County Executive election](https://en.wikipedia.org/wiki/2027_Snohomish_County_Executive_election) | [Trebor xela](https://en.wikipedia.org/wiki/User:Trebor_xela) | 3,583 |
-| 2026-11-30 21:52:36 | [MTX2](https://en.wikipedia.org/wiki/MTX2) | [Rkott](https://en.wikipedia.org/wiki/User:Rkott) | 850 |
-| 2026-11-30 21:57:20 | [MTX3](https://en.wikipedia.org/wiki/MTX3) | [Rkott](https://en.wikipedia.org/wiki/User:Rkott) | 982 |
-| 2026-11-30 21:58:45 | [Chicago Conference on Race and Religion](https://en.wikipedia.org/wiki/Chicago_Conference_on_Race_and_Religion) | [Nataliacgj](https://en.wikipedia.org/wiki/User:Nataliacgj) | 6,380 |
-| 2026-11-30 21:59:41 | [Nebraskocitellus](https://en.wikipedia.org/wiki/Nebraskocitellus) | [Anteosaurus magnificus](https://en.wikipedia.org/wiki/User:Anteosaurus_magnificus) | 1,825 |
-| 2026-11-30 22:02:22 | [Laeticia Petit](https://en.wikipedia.org/wiki/Laeticia_Petit) | [David Eppstein](https://en.wikipedia.org/wiki/User:David_Eppstein) | 3,843 |
-| 2026-11-30 22:03:49 | [John Tweedie-Smith](https://en.wikipedia.org/wiki/John_Tweedie-Smith) | [Warofdreams](https://en.wikipedia.org/wiki/User:Warofdreams) | 2,142 |
-| 2026-11-30 22:04:14 | [Negative parliamentarism](https://en.wikipedia.org/wiki/Negative_parliamentarism) | [Lovkal](https://en.wikipedia.org/wiki/User:Lovkal) | 3,210 |
-| 2026-11-30 22:05:55 | [Amphilochoidea](https://en.wikipedia.org/wiki/Amphilochoidea) | [NShehan](https://en.wikipedia.org/wiki/User:NShehan) | 1,967 |
-| 2026-11-30 22:09:46 | [Ionuţ Paul Strejac](https://en.wikipedia.org/wiki/Ionu%C5%A3_Paul_Strejac) | [Roberto221](https://en.wikipedia.org/wiki/User:Roberto221) | 3,365 |
-| 2026-11-30 22:10:11 | [Spermophora maros](https://en.wikipedia.org/wiki/Spermophora_maros) | [Chazbrew](https://en.wikipedia.org/wiki/User:Chazbrew) | 1,027 |
-| 2026-11-30 22:10:14 | [Spermophora deelemanae](https://en.wikipedia.org/wiki/Spermophora_deelemanae) | [Chazbrew](https://en.wikipedia.org/wiki/User:Chazbrew) | 1,065 |
-| 2026-11-30 22:10:41 | [Mats Sander](https://en.wikipedia.org/wiki/Mats_Sander) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 6,519 |
-| 2026-11-30 22:13:43 | [Rowland Hibbard](https://en.wikipedia.org/wiki/Rowland_Hibbard) | [Thief-River-Faller](https://en.wikipedia.org/wiki/User:Thief-River-Faller) | 1,119 |
-| 2026-11-30 22:13:51 | [Turma do Gueto](https://en.wikipedia.org/wiki/Turma_do_Gueto) | [PootisHeavy](https://en.wikipedia.org/wiki/User:PootisHeavy) | 4,412 |
+| 2026-11-30 22:22:01 | [Charge of Flowerdew's Squadron](https://en.wikipedia.org/wiki/Charge_of_Flowerdew%27s_Squadron) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 2,218 |
+| 2026-11-30 22:23:03 | [Drypetes iodoformis](https://en.wikipedia.org/wiki/Drypetes_iodoformis) | [Junglenut](https://en.wikipedia.org/wiki/User:Junglenut) | 3,737 |
+| 2026-11-30 22:23:37 | [1974 North Dakota Fighting Sioux football team](https://en.wikipedia.org/wiki/1974_North_Dakota_Fighting_Sioux_football_team) | [Patriarca12](https://en.wikipedia.org/wiki/User:Patriarca12) | 7,261 |
+| 2026-11-30 22:24:52 | [2026–27 Odense Boldklub season](https://en.wikipedia.org/wiki/2026%E2%80%9327_Odense_Boldklub_season) | [JonasJepsen](https://en.wikipedia.org/wiki/User:JonasJepsen) | 11,314 |
+| 2026-11-30 22:25:44 | [Drypetes acuminata](https://en.wikipedia.org/wiki/Drypetes_acuminata) | [Junglenut](https://en.wikipedia.org/wiki/User:Junglenut) | 3,737 |
+| 2026-11-30 22:25:47 | [Sofia Bekhaled](https://en.wikipedia.org/wiki/Sofia_Bekhaled) | [Lunar Spectrum96](https://en.wikipedia.org/wiki/User:Lunar_Spectrum96) | 10,236 |
+| 2026-11-30 22:35:08 | [White Rabbit (Law & Order)](https://en.wikipedia.org/wiki/White_Rabbit_%28Law_%26_Order%29) | [Iconoclasty](https://en.wikipedia.org/wiki/User:Iconoclasty) | 8,302 |
+| 2026-11-30 22:35:48 | [Sallalagus](https://en.wikipedia.org/wiki/Sallalagus) | [Anteosaurus magnificus](https://en.wikipedia.org/wiki/User:Anteosaurus_magnificus) | 1,905 |
+| 2026-11-30 22:38:40 | [Girl Group (disambiguation)](https://en.wikipedia.org/wiki/Girl_Group_%28disambiguation%29) | [1brianm7](https://en.wikipedia.org/wiki/User:1brianm7) | 316 |
+| 2026-11-30 22:45:54 | [Juraelops](https://en.wikipedia.org/wiki/Juraelops) | [Anteosaurus magnificus](https://en.wikipedia.org/wiki/User:Anteosaurus_magnificus) | 1,849 |
+| 2026-11-30 22:46:36 | [Justice Denied: The Donald Marshall Story](https://en.wikipedia.org/wiki/Justice_Denied%3A_The_Donald_Marshall_Story) | [Bearcat](https://en.wikipedia.org/wiki/User:Bearcat) | 5,853 |
+| 2026-11-30 22:51:40 | [List of reality television show franchises (S–Z)](https://en.wikipedia.org/wiki/List_of_reality_television_show_franchises_%28S%E2%80%93Z%29) | [Ahecht](https://en.wikipedia.org/wiki/User:Ahecht) | 2,524 |
+| 2026-11-30 22:52:25 | [Subordinate legislation in India](https://en.wikipedia.org/wiki/Subordinate_legislation_in_India) | [Ar1201u1](https://en.wikipedia.org/wiki/User:Ar1201u1) | 1,896 |
+| 2026-11-30 22:54:16 | [Paweł Edmund Strzelecki Memorial (187 Głuszyna Street, Poznań)](https://en.wikipedia.org/wiki/Pawe%C5%82_Edmund_Strzelecki_Memorial_%28187_G%C5%82uszyna_Street%2C_Pozna%C5%84%29) | [Artemis Andromeda](https://en.wikipedia.org/wiki/User:Artemis_Andromeda) | 4,598 |
+| 2026-11-30 22:55:23 | [2001 UCI Road World Championships – Women's road race](https://en.wikipedia.org/wiki/2001_UCI_Road_World_Championships_%E2%80%93_Women%27s_road_race) | [Kiwipete](https://en.wikipedia.org/wiki/User:Kiwipete) | 7,929 |
+| 2026-11-30 22:59:34 | [List of reality television show franchises (U–Z)](https://en.wikipedia.org/wiki/List_of_reality_television_show_franchises_%28U%E2%80%93Z%29) | [Ahecht](https://en.wikipedia.org/wiki/User:Ahecht) | 1,122 |
+| 2026-11-30 23:00:48 | [Seborgiidae](https://en.wikipedia.org/wiki/Seborgiidae) | [NShehan](https://en.wikipedia.org/wiki/User:NShehan) | 827 |
+| 2026-11-30 23:04:37 | [1974 South Dakota Coyotes football team](https://en.wikipedia.org/wiki/1974_South_Dakota_Coyotes_football_team) | [Patriarca12](https://en.wikipedia.org/wiki/User:Patriarca12) | 7,808 |
+| 2026-11-30 23:05:05 | [Cam Ward (basketball)](https://en.wikipedia.org/wiki/Cam_Ward_%28basketball%29) | [Butters.From.SouthPark](https://en.wikipedia.org/wiki/User:Butters.From.SouthPark) | 5,150 |
+| 2026-11-30 23:11:02 | [Fisk Communications](https://en.wikipedia.org/wiki/Fisk_Communications) | [DigitalIceAge](https://en.wikipedia.org/wiki/User:DigitalIceAge) | 6,579 |
+| 2026-11-30 23:17:57 | [Edmund Custis III](https://en.wikipedia.org/wiki/Edmund_Custis_III) | [Theblackgecko](https://en.wikipedia.org/wiki/User:Theblackgecko) | 9,524 |
