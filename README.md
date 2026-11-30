@@ -13,57 +13,55 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-11-30 19:21 UTC](data/en/new-articles-2026-11-30T19-21-55Z.csv) | 25 |
+| English | `en` | [2026-11-30 20:19 UTC](data/en/new-articles-2026-11-30T20-19-04Z.csv) | 23 |
 | Japanese | `ja` | [2026-11-30 19:21 UTC](data/ja/new-articles-2026-11-30T19-21-55Z.csv) | 1 |
-| Chinese | `zh` | [2026-11-30 19:21 UTC](data/zh/new-articles-2026-11-30T19-21-55Z.csv) | 2 |
-| French | `fr` | [2026-11-30 19:21 UTC](data/fr/new-articles-2026-11-30T19-21-55Z.csv) | 18 |
-| German | `de` | [2026-11-30 19:21 UTC](data/de/new-articles-2026-11-30T19-21-55Z.csv) | 17 |
-| Russian | `ru` | [2026-11-30 19:21 UTC](data/ru/new-articles-2026-11-30T19-21-55Z.csv) | 10 |
-| Spanish | `es` | [2026-11-30 19:21 UTC](data/es/new-articles-2026-11-30T19-21-55Z.csv) | 17 |
-| Italian | `it` | [2026-11-30 19:21 UTC](data/it/new-articles-2026-11-30T19-21-55Z.csv) | 3 |
-| Portuguese | `pt` | [2026-11-30 19:21 UTC](data/pt/new-articles-2026-11-30T19-21-55Z.csv) | 43 |
-| Polish | `pl` | [2026-11-30 19:21 UTC](data/pl/new-articles-2026-11-30T19-21-55Z.csv) | 5 |
-| Arabic | `ar` | [2026-11-30 19:21 UTC](data/ar/new-articles-2026-11-30T19-21-55Z.csv) | 10 |
-| Persian | `fa` | [2026-11-30 19:21 UTC](data/fa/new-articles-2026-11-30T19-21-55Z.csv) | 12 |
-| Turkish | `tr` | [2026-11-30 19:21 UTC](data/tr/new-articles-2026-11-30T19-21-55Z.csv) | 7 |
-| Hebrew | `he` | [2026-11-30 19:21 UTC](data/he/new-articles-2026-11-30T19-21-55Z.csv) | 4 |
-| Swedish | `sv` | [2026-11-30 19:21 UTC](data/sv/new-articles-2026-11-30T19-21-55Z.csv) | 19 |
-| Dutch | `nl` | [2026-11-30 19:21 UTC](data/nl/new-articles-2026-11-30T19-21-55Z.csv) | 2 |
+| Chinese | `zh` | [2026-11-30 20:19 UTC](data/zh/new-articles-2026-11-30T20-19-04Z.csv) | 1 |
+| French | `fr` | [2026-11-30 20:19 UTC](data/fr/new-articles-2026-11-30T20-19-04Z.csv) | 8 |
+| German | `de` | [2026-11-30 20:19 UTC](data/de/new-articles-2026-11-30T20-19-04Z.csv) | 16 |
+| Russian | `ru` | [2026-11-30 20:19 UTC](data/ru/new-articles-2026-11-30T20-19-04Z.csv) | 6 |
+| Spanish | `es` | [2026-11-30 20:19 UTC](data/es/new-articles-2026-11-30T20-19-04Z.csv) | 14 |
+| Italian | `it` | [2026-11-30 20:19 UTC](data/it/new-articles-2026-11-30T20-19-04Z.csv) | 7 |
+| Portuguese | `pt` | [2026-11-30 20:19 UTC](data/pt/new-articles-2026-11-30T20-19-04Z.csv) | 20 |
+| Polish | `pl` | [2026-11-30 20:19 UTC](data/pl/new-articles-2026-11-30T20-19-04Z.csv) | 5 |
+| Arabic | `ar` | [2026-11-30 20:19 UTC](data/ar/new-articles-2026-11-30T20-19-04Z.csv) | 7 |
+| Persian | `fa` | [2026-11-30 20:19 UTC](data/fa/new-articles-2026-11-30T20-19-04Z.csv) | 5 |
+| Turkish | `tr` | [2026-11-30 20:19 UTC](data/tr/new-articles-2026-11-30T20-19-04Z.csv) | 13 |
+| Hebrew | `he` | [2026-11-30 20:19 UTC](data/he/new-articles-2026-11-30T20-19-04Z.csv) | 5 |
+| Swedish | `sv` | [2026-11-30 20:19 UTC](data/sv/new-articles-2026-11-30T20-19-04Z.csv) | 22 |
+| Dutch | `nl` | [2026-11-30 20:19 UTC](data/nl/new-articles-2026-11-30T20-19-04Z.csv) | 7 |
 | Korean | `ko` | [2026-11-30 19:21 UTC](data/ko/new-articles-2026-11-30T19-21-55Z.csv) | 1 |
 | Indonesian | `id` | [2026-11-30 19:21 UTC](data/id/new-articles-2026-11-30T19-21-55Z.csv) | 1 |
-| Ukrainian | `uk` | [2026-11-30 19:21 UTC](data/uk/new-articles-2026-11-30T19-21-55Z.csv) | 12 |
+| Ukrainian | `uk` | [2026-11-30 20:19 UTC](data/uk/new-articles-2026-11-30T20-19-04Z.csv) | 6 |
 | Vietnamese | `vi` | [2026-11-30 17:21 UTC](data/vi/new-articles-2026-11-30T17-21-31Z.csv) | 2 |
 
-## English (en) — 2026-11-30 19:21 UTC
+## English (en) — 2026-11-30 20:19 UTC
 
-New articles created between 2026-11-30 18:20 UTC and 2026-11-30 19:21 UTC.
+New articles created between 2026-11-30 19:21 UTC and 2026-11-30 20:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-11-30T19-21-55Z.csv)
+[Full CSV](data/en/new-articles-2026-11-30T20-19-04Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-11-30 18:21:39 | [Disappearance of Raquel Lipsky Prada](https://en.wikipedia.org/wiki/Disappearance_of_Raquel_Lipsky_Prada) | [Davidgoodheart](https://en.wikipedia.org/wiki/User:Davidgoodheart) | 3,430 |
-| 2026-11-30 18:25:22 | [The Sisters Lloyd](https://en.wikipedia.org/wiki/The_Sisters_Lloyd) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 1,862 |
-| 2026-11-30 18:27:30 | [Alexis Esparza (politician)](https://en.wikipedia.org/wiki/Alexis_Esparza_%28politician%29) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 3,023 |
-| 2026-11-30 18:28:19 | [2027 SVNS 3 – Women's tour](https://en.wikipedia.org/wiki/2027_SVNS_3_%E2%80%93_Women%27s_tour) | [Sports7s](https://en.wikipedia.org/wiki/User:Sports7s) | 5,696 |
-| 2026-11-30 18:29:11 | [Arieh Simon](https://en.wikipedia.org/wiki/Arieh_Simon) | [Lynngol](https://en.wikipedia.org/wiki/User:Lynngol) | 1,930 |
-| 2026-11-30 18:38:24 | [Albert E. Bowen Jr.](https://en.wikipedia.org/wiki/Albert_E._Bowen_Jr.) | [Thatdiguy55](https://en.wikipedia.org/wiki/User:Thatdiguy55) | 18,035 |
-| 2026-11-30 18:39:16 | [Sheep Rock, Fair Isle](https://en.wikipedia.org/wiki/Sheep_Rock%2C_Fair_Isle) | [Quince&Medlar](https://en.wikipedia.org/wiki/User:Quince%26Medlar) | 4,065 |
-| 2026-11-30 18:40:10 | [1934–35 American Basketball League season](https://en.wikipedia.org/wiki/1934%E2%80%9335_American_Basketball_League_season) | [QBKennedy](https://en.wikipedia.org/wiki/User:QBKennedy) | 26,996 |
-| 2026-11-30 18:43:07 | [List of Uganda ODI cricketers](https://en.wikipedia.org/wiki/List_of_Uganda_ODI_cricketers) | [Mitratanmoy](https://en.wikipedia.org/wiki/User:Mitratanmoy) | 10,462 |
-| 2026-11-30 18:46:38 | [Bourbon Manor in Przystań](https://en.wikipedia.org/wiki/Bourbon_Manor_in_Przysta%C5%84) | [Marcelus](https://en.wikipedia.org/wiki/User:Marcelus) | 7,005 |
-| 2026-11-30 18:46:58 | [Tafsik](https://en.wikipedia.org/wiki/Tafsik) | [Terabyte646](https://en.wikipedia.org/wiki/User:Terabyte646) | 2,472 |
-| 2026-11-30 18:48:43 | [1933–34 American Basketball League season](https://en.wikipedia.org/wiki/1933%E2%80%9334_American_Basketball_League_season) | [QBKennedy](https://en.wikipedia.org/wiki/User:QBKennedy) | 25,730 |
-| 2026-11-30 18:54:20 | [Terry Waters (politician)](https://en.wikipedia.org/wiki/Terry_Waters_%28politician%29) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 2,464 |
-| 2026-11-30 18:56:14 | [Ira commune](https://en.wikipedia.org/wiki/Ira_commune) | [Altenmann](https://en.wikipedia.org/wiki/User:Altenmann) | 3,330 |
-| 2026-11-30 18:57:42 | [Daz shields](https://en.wikipedia.org/wiki/Daz_shields) | [159 Woodview](https://en.wikipedia.org/wiki/User:159_Woodview) | 9,066 |
-| 2026-11-30 18:59:19 | [2027 HerLENS Cup](https://en.wikipedia.org/wiki/2027_HerLENS_Cup) | [Kodak11111](https://en.wikipedia.org/wiki/User:Kodak11111) | 8,067 |
-| 2026-11-30 19:00:23 | [1930–31 American Basketball League season](https://en.wikipedia.org/wiki/1930%E2%80%9331_American_Basketball_League_season) | [QBKennedy](https://en.wikipedia.org/wiki/User:QBKennedy) | 30,119 |
-| 2026-11-30 19:03:59 | [Mill Creek Township, Washington County, Kansas](https://en.wikipedia.org/wiki/Mill_Creek_Township%2C_Washington_County%2C_Kansas) | [Mtcat101](https://en.wikipedia.org/wiki/User:Mtcat101) | 6,272 |
-| 2026-11-30 19:05:01 | [2013–14 FC Emmen season](https://en.wikipedia.org/wiki/2013%E2%80%9314_FC_Emmen_season) | [Magawla61](https://en.wikipedia.org/wiki/User:Magawla61) | 2,986 |
-| 2026-11-30 19:06:16 | [The Music Hall (painting)](https://en.wikipedia.org/wiki/The_Music_Hall_%28painting%29) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 2,252 |
-| 2026-11-30 19:06:26 | [1935–36 American Basketball League season](https://en.wikipedia.org/wiki/1935%E2%80%9336_American_Basketball_League_season) | [QBKennedy](https://en.wikipedia.org/wiki/User:QBKennedy) | 18,766 |
-| 2026-11-30 19:07:10 | [Բազմատիրույթ գործողություններ](https://en.wikipedia.org/wiki/%D4%B2%D5%A1%D5%A6%D5%B4%D5%A1%D5%BF%D5%AB%D6%80%D5%B8%D6%82%D5%B5%D5%A9_%D5%A3%D5%B8%D6%80%D5%AE%D5%B8%D5%B2%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6%D5%B6%D5%A5%D6%80) | [Amur7708](https://en.wikipedia.org/wiki/User:Amur7708) | 10,601 |
-| 2026-11-30 19:10:01 | [Enteor](https://en.wikipedia.org/wiki/Enteor) | [The Discoverer](https://en.wikipedia.org/wiki/User:The_Discoverer) | 6,083 |
-| 2026-11-30 19:14:59 | [Craniosynostosis-hydrocephalus-Arnold-Chiari malformation type I-radioulnar synostosis syndrome](https://en.wikipedia.org/wiki/Craniosynostosis-hydrocephalus-Arnold-Chiari_malformation_type_I-radioulnar_synostosis_syndrome) | [Runabout5921](https://en.wikipedia.org/wiki/User:Runabout5921) | 1,694 |
-| 2026-11-30 19:16:16 | [Girmisani](https://en.wikipedia.org/wiki/Girmisani) | [Sntshkumar750](https://en.wikipedia.org/wiki/User:Sntshkumar750) | 2,938 |
+| 2026-11-30 19:28:38 | [Malus (mythology)](https://en.wikipedia.org/wiki/Malus_%28mythology%29) | [Markx121993](https://en.wikipedia.org/wiki/User:Markx121993) | 1,081 |
+| 2026-11-30 19:31:13 | [2028 United States House of Representatives election in American Samoa](https://en.wikipedia.org/wiki/2028_United_States_House_of_Representatives_election_in_American_Samoa) | [Marpatrob](https://en.wikipedia.org/wiki/User:Marpatrob) | 2,190 |
+| 2026-11-30 19:32:05 | [Lakhan Thapa Magar (saint)](https://en.wikipedia.org/wiki/Lakhan_Thapa_Magar_%28saint%29) | [PunsingHKUK](https://en.wikipedia.org/wiki/User:PunsingHKUK) | 4,299 |
+| 2026-11-30 19:32:18 | [Stari Grad Museum](https://en.wikipedia.org/wiki/Stari_Grad_Museum) | [Alessandra.A.Palma](https://en.wikipedia.org/wiki/User:Alessandra.A.Palma) | 6,410 |
+| 2026-11-30 19:35:06 | [Richard Eales](https://en.wikipedia.org/wiki/Richard_Eales) | [Richard Nevell](https://en.wikipedia.org/wiki/User:Richard_Nevell) | 1,801 |
+| 2026-11-30 19:41:06 | [List of presidential trips made by Richard Nixon (1970)](https://en.wikipedia.org/wiki/List_of_presidential_trips_made_by_Richard_Nixon_%281970%29) | [Reschultzed](https://en.wikipedia.org/wiki/User:Reschultzed) | 20,141 |
+| 2026-11-30 19:41:22 | [Aziz Waisi (general)](https://en.wikipedia.org/wiki/Aziz_Waisi_%28general%29) | [PawWiki2](https://en.wikipedia.org/wiki/User:PawWiki2) | 2,852 |
+| 2026-11-30 19:42:28 | [2028 United States House of Representatives election in Guam](https://en.wikipedia.org/wiki/2028_United_States_House_of_Representatives_election_in_Guam) | [Marpatrob](https://en.wikipedia.org/wiki/User:Marpatrob) | 2,272 |
+| 2026-11-30 19:43:43 | [Aziz Waisi (disambiguation)](https://en.wikipedia.org/wiki/Aziz_Waisi_%28disambiguation%29) | [PawWiki2](https://en.wikipedia.org/wiki/User:PawWiki2) | 114 |
+| 2026-11-30 19:44:11 | [John Reed (Indiana politician)](https://en.wikipedia.org/wiki/John_Reed_%28Indiana_politician%29) | [Arrewelt](https://en.wikipedia.org/wiki/User:Arrewelt) | 6,675 |
+| 2026-11-30 19:44:46 | [Sheridan Township, Washington County, Kansas](https://en.wikipedia.org/wiki/Sheridan_Township%2C_Washington_County%2C_Kansas) | [Mtcat101](https://en.wikipedia.org/wiki/User:Mtcat101) | 5,694 |
+| 2026-11-30 19:50:37 | [2028 United States House of Representatives election in Northern Mariana Islands](https://en.wikipedia.org/wiki/2028_United_States_House_of_Representatives_election_in_Northern_Mariana_Islands) | [Marpatrob](https://en.wikipedia.org/wiki/User:Marpatrob) | 2,298 |
+| 2026-11-30 19:51:29 | [Edmond Saurin](https://en.wikipedia.org/wiki/Edmond_Saurin) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
+| 2026-11-30 19:52:09 | [Maha al-Mutairi](https://en.wikipedia.org/wiki/Maha_al-Mutairi) | [Animaliak](https://en.wikipedia.org/wiki/User:Animaliak) | 8,580 |
+| 2026-11-30 19:53:29 | [Stuart Beare (farmer)](https://en.wikipedia.org/wiki/Stuart_Beare_%28farmer%29) | [Андрій Гриценко](https://en.wikipedia.org/wiki/User:%D0%90%D0%BD%D0%B4%D1%80%D1%96%D0%B9_%D0%93%D1%80%D0%B8%D1%86%D0%B5%D0%BD%D0%BA%D0%BE) | 848 |
+| 2026-11-30 20:01:02 | [2028 United States House of Representatives election in United States Virgin Islands](https://en.wikipedia.org/wiki/2028_United_States_House_of_Representatives_election_in_United_States_Virgin_Islands) | [Marpatrob](https://en.wikipedia.org/wiki/User:Marpatrob) | 2,361 |
+| 2026-11-30 20:07:30 | [Illinois Commission on Human Relations](https://en.wikipedia.org/wiki/Illinois_Commission_on_Human_Relations) | [Nataliacgj](https://en.wikipedia.org/wiki/User:Nataliacgj) | 5,966 |
+| 2026-11-30 20:07:41 | [JSA League](https://en.wikipedia.org/wiki/JSA_League) | [Ogambo obmagom](https://en.wikipedia.org/wiki/User:Ogambo_obmagom) | 12,458 |
+| 2026-11-30 20:08:09 | [The Red Shop](https://en.wikipedia.org/wiki/The_Red_Shop) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 1,871 |
+| 2026-11-30 20:09:25 | [Saldanha Bay Municipality Libraries](https://en.wikipedia.org/wiki/Saldanha_Bay_Municipality_Libraries) | [Mattlibrarian](https://en.wikipedia.org/wiki/User:Mattlibrarian) | 2,974 |
+| 2026-11-30 20:09:48 | [Bağlarbaşı Armenian Cemetery](https://en.wikipedia.org/wiki/Ba%C4%9Flarba%C5%9F%C4%B1_Armenian_Cemetery) | [Evangelidis](https://en.wikipedia.org/wiki/User:Evangelidis) | 7,990 |
+| 2026-11-30 20:10:11 | [Ing Dara](https://en.wikipedia.org/wiki/Ing_Dara) | [The Account 2](https://en.wikipedia.org/wiki/User:The_Account_2) | 19,072 |
+| 2026-11-30 20:15:40 | [2028 United States House of Representatives elections in the District of Columbia](https://en.wikipedia.org/wiki/2028_United_States_House_of_Representatives_elections_in_the_District_of_Columbia) | [Marpatrob](https://en.wikipedia.org/wiki/User:Marpatrob) | 2,171 |
