@@ -13,47 +13,47 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-01 05:19 UTC](data/en/new-articles-2026-12-01T05-19-43Z.csv) | 15 |
-| Japanese | `ja` | [2026-12-01 05:19 UTC](data/ja/new-articles-2026-12-01T05-19-43Z.csv) | 15 |
-| Chinese | `zh` | [2026-12-01 05:19 UTC](data/zh/new-articles-2026-12-01T05-19-43Z.csv) | 15 |
+| English | `en` | [2026-12-01 06:19 UTC](data/en/new-articles-2026-12-01T06-19-50Z.csv) | 15 |
+| Japanese | `ja` | [2026-12-01 06:19 UTC](data/ja/new-articles-2026-12-01T06-19-50Z.csv) | 9 |
+| Chinese | `zh` | [2026-12-01 06:19 UTC](data/zh/new-articles-2026-12-01T06-19-50Z.csv) | 11 |
 | French | `fr` | [2026-12-01 05:19 UTC](data/fr/new-articles-2026-12-01T05-19-43Z.csv) | 1 |
-| German | `de` | [2026-12-01 05:19 UTC](data/de/new-articles-2026-12-01T05-19-43Z.csv) | 3 |
-| Russian | `ru` | [2026-12-01 05:19 UTC](data/ru/new-articles-2026-12-01T05-19-43Z.csv) | 5 |
-| Spanish | `es` | [2026-12-01 05:19 UTC](data/es/new-articles-2026-12-01T05-19-43Z.csv) | 4 |
-| Italian | `it` | [2026-12-01 05:19 UTC](data/it/new-articles-2026-12-01T05-19-43Z.csv) | 6 |
-| Portuguese | `pt` | [2026-12-01 05:19 UTC](data/pt/new-articles-2026-12-01T05-19-43Z.csv) | 3 |
+| German | `de` | [2026-12-01 06:19 UTC](data/de/new-articles-2026-12-01T06-19-50Z.csv) | 4 |
+| Russian | `ru` | [2026-12-01 06:19 UTC](data/ru/new-articles-2026-12-01T06-19-50Z.csv) | 8 |
+| Spanish | `es` | [2026-12-01 06:19 UTC](data/es/new-articles-2026-12-01T06-19-50Z.csv) | 4 |
+| Italian | `it` | [2026-12-01 06:19 UTC](data/it/new-articles-2026-12-01T06-19-50Z.csv) | 5 |
+| Portuguese | `pt` | [2026-12-01 06:19 UTC](data/pt/new-articles-2026-12-01T06-19-50Z.csv) | 3 |
 | Polish | `pl` | [2026-12-01 05:19 UTC](data/pl/new-articles-2026-12-01T05-19-43Z.csv) | 3 |
-| Arabic | `ar` | [2026-12-01 05:19 UTC](data/ar/new-articles-2026-12-01T05-19-43Z.csv) | 3 |
+| Arabic | `ar` | [2026-12-01 06:19 UTC](data/ar/new-articles-2026-12-01T06-19-50Z.csv) | 4 |
 | Persian | `fa` | [2026-12-01 05:19 UTC](data/fa/new-articles-2026-12-01T05-19-43Z.csv) | 1 |
-| Turkish | `tr` | [2026-12-01 05:19 UTC](data/tr/new-articles-2026-12-01T05-19-43Z.csv) | 1 |
-| Hebrew | `he` | [2026-12-01 05:19 UTC](data/he/new-articles-2026-12-01T05-19-43Z.csv) | 2 |
-| Swedish | `sv` | [2026-12-01 05:19 UTC](data/sv/new-articles-2026-12-01T05-19-43Z.csv) | 1 |
-| Dutch | `nl` | [2026-12-01 03:19 UTC](data/nl/new-articles-2026-12-01T03-19-35Z.csv) | 1 |
+| Turkish | `tr` | [2026-12-01 06:19 UTC](data/tr/new-articles-2026-12-01T06-19-50Z.csv) | 5 |
+| Hebrew | `he` | [2026-12-01 06:19 UTC](data/he/new-articles-2026-12-01T06-19-50Z.csv) | 2 |
+| Swedish | `sv` | [2026-12-01 06:19 UTC](data/sv/new-articles-2026-12-01T06-19-50Z.csv) | 5 |
+| Dutch | `nl` | [2026-12-01 06:19 UTC](data/nl/new-articles-2026-12-01T06-19-50Z.csv) | 1 |
 | Korean | `ko` | [2026-12-01 05:19 UTC](data/ko/new-articles-2026-12-01T05-19-43Z.csv) | 4 |
-| Indonesian | `id` | [2026-12-01 05:19 UTC](data/id/new-articles-2026-12-01T05-19-43Z.csv) | 11 |
-| Ukrainian | `uk` | [2026-12-01 05:19 UTC](data/uk/new-articles-2026-12-01T05-19-43Z.csv) | 1 |
+| Indonesian | `id` | [2026-12-01 06:19 UTC](data/id/new-articles-2026-12-01T06-19-50Z.csv) | 3 |
+| Ukrainian | `uk` | [2026-12-01 06:19 UTC](data/uk/new-articles-2026-12-01T06-19-50Z.csv) | 1 |
 | Vietnamese | `vi` | [2026-12-01 05:19 UTC](data/vi/new-articles-2026-12-01T05-19-43Z.csv) | 4 |
 
-## English (en) — 2026-12-01 05:19 UTC
+## English (en) — 2026-12-01 06:19 UTC
 
-New articles created between 2026-12-01 04:21 UTC and 2026-12-01 05:19 UTC.
+New articles created between 2026-12-01 05:19 UTC and 2026-12-01 06:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-01T05-19-43Z.csv)
+[Full CSV](data/en/new-articles-2026-12-01T06-19-50Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-01 04:24:23 | [Down With the King (film)](https://en.wikipedia.org/wiki/Down_With_the_King_%28film%29) | [Visceralrealism](https://en.wikipedia.org/wiki/User:Visceralrealism) | 1,885 |
-| 2026-12-01 04:26:24 | [2026 Liga 4 (Georgia)](https://en.wikipedia.org/wiki/2026_Liga_4_%28Georgia%29) | [Gorgin18](https://en.wikipedia.org/wiki/User:Gorgin18) | 16,944 |
-| 2026-12-01 04:29:14 | [Seilhamer](https://en.wikipedia.org/wiki/Seilhamer) | [Animalparty](https://en.wikipedia.org/wiki/User:Animalparty) | 278 |
-| 2026-12-01 04:42:31 | [Belinda Stojcevski](https://en.wikipedia.org/wiki/Belinda_Stojcevski) | [LivelyRatification](https://en.wikipedia.org/wiki/User:LivelyRatification) | 4,359 |
-| 2026-12-01 04:49:04 | [List of presidential trips made by Richard Nixon (1969)](https://en.wikipedia.org/wiki/List_of_presidential_trips_made_by_Richard_Nixon_%281969%29) | [Reschultzed](https://en.wikipedia.org/wiki/User:Reschultzed) | 15,363 |
-| 2026-12-01 04:52:55 | [Mihail (Marcel) Avramescu](https://en.wikipedia.org/wiki/Mihail_%28Marcel%29_Avramescu) | [Dahn](https://en.wikipedia.org/wiki/User:Dahn) | 53,486 |
-| 2026-12-01 04:54:32 | [Oriental Sketch (Rachmaninoff)](https://en.wikipedia.org/wiki/Oriental_Sketch_%28Rachmaninoff%29) | [Amakuha](https://en.wikipedia.org/wiki/User:Amakuha) | 22,112 |
-| 2026-12-01 04:55:15 | [2027 Scotties Tournament of Hearts](https://en.wikipedia.org/wiki/2027_Scotties_Tournament_of_Hearts) | [TracyFleuryFan](https://en.wikipedia.org/wiki/User:TracyFleuryFan) | 25,076 |
-| 2026-12-01 04:55:35 | [The Wild Swan (poetry collection)](https://en.wikipedia.org/wiki/The_Wild_Swan_%28poetry_collection%29) | [Perry Middlemiss](https://en.wikipedia.org/wiki/User:Perry_Middlemiss) | 7,456 |
-| 2026-12-01 05:07:31 | [Sun World Ba Den Mountain](https://en.wikipedia.org/wiki/Sun_World_Ba_Den_Mountain) | [Min968](https://en.wikipedia.org/wiki/User:Min968) | 74,894 |
-| 2026-12-01 05:09:26 | [Black Butler (TV series)](https://en.wikipedia.org/wiki/Black_Butler_%28TV_series%29) | [Kokoy Kalidin](https://en.wikipedia.org/wiki/User:Kokoy_Kalidin) | 35,212 |
-| 2026-12-01 05:13:04 | [Félix Salgado Macedonio](https://en.wikipedia.org/wiki/F%C3%A9lix_Salgado_Macedonio) | [Tbhotch](https://en.wikipedia.org/wiki/User:Tbhotch) | 3,399 |
-| 2026-12-01 05:14:41 | [Pragmatic theory of logical fallacies](https://en.wikipedia.org/wiki/Pragmatic_theory_of_logical_fallacies) | [PicoMath](https://en.wikipedia.org/wiki/User:PicoMath) | 1,699 |
-| 2026-12-01 05:15:42 | [Prime Planet Energy & Solutions](https://en.wikipedia.org/wiki/Prime_Planet_Energy_%26_Solutions) | [Sora Fujita](https://en.wikipedia.org/wiki/User:Sora_Fujita) | 2,075 |
-| 2026-12-01 05:19:29 | [2011 Jupiter incident](https://en.wikipedia.org/wiki/2011_Jupiter_incident) | [Srynotsry263](https://en.wikipedia.org/wiki/User:Srynotsry263) | 425 |
+| 2026-12-01 05:19:51 | [Sweet Beginnings](https://en.wikipedia.org/wiki/Sweet_Beginnings) | [KARANSUTTA](https://en.wikipedia.org/wiki/User:KARANSUTTA) | 10,723 |
+| 2026-12-01 05:20:03 | [List of Saskatchewan Grid Roads](https://en.wikipedia.org/wiki/List_of_Saskatchewan_Grid_Roads) | [MuzikMachine](https://en.wikipedia.org/wiki/User:MuzikMachine) | 97,535 |
+| 2026-12-01 05:25:32 | [Ricardocifellia](https://en.wikipedia.org/wiki/Ricardocifellia) | [Hellckan](https://en.wikipedia.org/wiki/User:Hellckan) | 4,861 |
+| 2026-12-01 05:29:33 | [Albert Ammerman](https://en.wikipedia.org/wiki/Albert_Ammerman) | [V. S. Video](https://en.wikipedia.org/wiki/User:V._S._Video) | 2,022 |
+| 2026-12-01 05:41:43 | [Lasioglossum veronicae](https://en.wikipedia.org/wiki/Lasioglossum_veronicae) | [Maias](https://en.wikipedia.org/wiki/User:Maias) | 2,593 |
+| 2026-12-01 05:42:29 | [Louis E. Lord](https://en.wikipedia.org/wiki/Louis_E._Lord) | [V. S. Video](https://en.wikipedia.org/wiki/User:V._S._Video) | 3,927 |
+| 2026-12-01 05:46:34 | [Ankur Aggarwal (Entrepreneur)](https://en.wikipedia.org/wiki/Ankur_Aggarwal_%28Entrepreneur%29) | [Samtheeditor1](https://en.wikipedia.org/wiki/User:Samtheeditor1) | 524 |
+| 2026-12-01 05:48:20 | [Stella umutoni](https://en.wikipedia.org/wiki/Stella_umutoni) | [Mutagubyajonathan7](https://en.wikipedia.org/wiki/User:Mutagubyajonathan7) | 3,958 |
+| 2026-12-01 05:49:53 | [List of Nine Emperor Gods temples in Southeast Asia](https://en.wikipedia.org/wiki/List_of_Nine_Emperor_Gods_temples_in_Southeast_Asia) | [Slabain258](https://en.wikipedia.org/wiki/User:Slabain258) | 18,764 |
+| 2026-12-01 05:55:14 | [Kouhu Qianshuizhang](https://en.wikipedia.org/wiki/Kouhu_Qianshuizhang) | [Heeheemalu](https://en.wikipedia.org/wiki/User:Heeheemalu) | 7,171 |
+| 2026-12-01 05:55:20 | [2027 Montana's Brier](https://en.wikipedia.org/wiki/2027_Montana%27s_Brier) | [TracyFleuryFan](https://en.wikipedia.org/wiki/User:TracyFleuryFan) | 23,227 |
+| 2026-12-01 05:55:42 | [Ramón Catalá](https://en.wikipedia.org/wiki/Ram%C3%B3n_Catal%C3%A1) | [Das osmnezz](https://en.wikipedia.org/wiki/User:Das_osmnezz) | 4,836 |
+| 2026-12-01 05:59:59 | [Duron (name)](https://en.wikipedia.org/wiki/Duron_%28name%29) | [Clarityfiend](https://en.wikipedia.org/wiki/User:Clarityfiend) | 910 |
+| 2026-12-01 06:17:43 | [Ali Gul Malah](https://en.wikipedia.org/wiki/Ali_Gul_Malah) | [Kashif123m](https://en.wikipedia.org/wiki/User:Kashif123m) | 1,526 |
+| 2026-12-01 06:19:10 | [African Love Story](https://en.wikipedia.org/wiki/African_Love_Story) | [Itumeleng Kingsley](https://en.wikipedia.org/wiki/User:Itumeleng_Kingsley) | 5,045 |
