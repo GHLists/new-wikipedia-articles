@@ -13,67 +13,60 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-01 14:23 UTC](data/en/new-articles-2026-12-01T14-23-51Z.csv) | 35 |
-| Japanese | `ja` | [2026-12-01 14:23 UTC](data/ja/new-articles-2026-12-01T14-23-51Z.csv) | 21 |
-| Chinese | `zh` | [2026-12-01 14:23 UTC](data/zh/new-articles-2026-12-01T14-23-51Z.csv) | 11 |
-| French | `fr` | [2026-12-01 14:23 UTC](data/fr/new-articles-2026-12-01T14-23-51Z.csv) | 5 |
-| German | `de` | [2026-12-01 14:23 UTC](data/de/new-articles-2026-12-01T14-23-51Z.csv) | 12 |
-| Russian | `ru` | [2026-12-01 14:23 UTC](data/ru/new-articles-2026-12-01T14-23-51Z.csv) | 11 |
-| Spanish | `es` | [2026-12-01 14:23 UTC](data/es/new-articles-2026-12-01T14-23-51Z.csv) | 35 |
-| Italian | `it` | [2026-12-01 14:23 UTC](data/it/new-articles-2026-12-01T14-23-51Z.csv) | 16 |
-| Portuguese | `pt` | [2026-12-01 14:23 UTC](data/pt/new-articles-2026-12-01T14-23-51Z.csv) | 16 |
-| Polish | `pl` | [2026-12-01 14:23 UTC](data/pl/new-articles-2026-12-01T14-23-51Z.csv) | 3 |
-| Arabic | `ar` | [2026-12-01 14:23 UTC](data/ar/new-articles-2026-12-01T14-23-51Z.csv) | 8 |
-| Persian | `fa` | [2026-12-01 14:23 UTC](data/fa/new-articles-2026-12-01T14-23-51Z.csv) | 13 |
-| Turkish | `tr` | [2026-12-01 14:23 UTC](data/tr/new-articles-2026-12-01T14-23-51Z.csv) | 3 |
-| Hebrew | `he` | [2026-12-01 14:23 UTC](data/he/new-articles-2026-12-01T14-23-51Z.csv) | 6 |
-| Swedish | `sv` | [2026-12-01 14:23 UTC](data/sv/new-articles-2026-12-01T14-23-51Z.csv) | 4 |
-| Dutch | `nl` | [2026-12-01 14:23 UTC](data/nl/new-articles-2026-12-01T14-23-51Z.csv) | 3 |
-| Korean | `ko` | [2026-12-01 13:20 UTC](data/ko/new-articles-2026-12-01T13-20-35Z.csv) | 5 |
-| Indonesian | `id` | [2026-12-01 14:23 UTC](data/id/new-articles-2026-12-01T14-23-51Z.csv) | 2 |
-| Ukrainian | `uk` | [2026-12-01 14:23 UTC](data/uk/new-articles-2026-12-01T14-23-51Z.csv) | 14 |
-| Vietnamese | `vi` | [2026-12-01 14:23 UTC](data/vi/new-articles-2026-12-01T14-23-51Z.csv) | 2 |
+| English | `en` | [2026-12-01 15:20 UTC](data/en/new-articles-2026-12-01T15-20-36Z.csv) | 28 |
+| Japanese | `ja` | [2026-12-01 15:20 UTC](data/ja/new-articles-2026-12-01T15-20-36Z.csv) | 23 |
+| Chinese | `zh` | [2026-12-01 15:20 UTC](data/zh/new-articles-2026-12-01T15-20-36Z.csv) | 5 |
+| French | `fr` | [2026-12-01 15:20 UTC](data/fr/new-articles-2026-12-01T15-20-36Z.csv) | 13 |
+| German | `de` | [2026-12-01 15:20 UTC](data/de/new-articles-2026-12-01T15-20-36Z.csv) | 13 |
+| Russian | `ru` | [2026-12-01 15:20 UTC](data/ru/new-articles-2026-12-01T15-20-36Z.csv) | 15 |
+| Spanish | `es` | [2026-12-01 15:20 UTC](data/es/new-articles-2026-12-01T15-20-36Z.csv) | 8 |
+| Italian | `it` | [2026-12-01 15:20 UTC](data/it/new-articles-2026-12-01T15-20-36Z.csv) | 9 |
+| Portuguese | `pt` | [2026-12-01 15:20 UTC](data/pt/new-articles-2026-12-01T15-20-36Z.csv) | 15 |
+| Polish | `pl` | [2026-12-01 15:20 UTC](data/pl/new-articles-2026-12-01T15-20-36Z.csv) | 4 |
+| Arabic | `ar` | [2026-12-01 15:20 UTC](data/ar/new-articles-2026-12-01T15-20-36Z.csv) | 4 |
+| Persian | `fa` | [2026-12-01 15:20 UTC](data/fa/new-articles-2026-12-01T15-20-36Z.csv) | 53 |
+| Turkish | `tr` | [2026-12-01 15:20 UTC](data/tr/new-articles-2026-12-01T15-20-36Z.csv) | 3 |
+| Hebrew | `he` | [2026-12-01 15:20 UTC](data/he/new-articles-2026-12-01T15-20-36Z.csv) | 7 |
+| Swedish | `sv` | [2026-12-01 15:20 UTC](data/sv/new-articles-2026-12-01T15-20-36Z.csv) | 3 |
+| Dutch | `nl` | [2026-12-01 15:20 UTC](data/nl/new-articles-2026-12-01T15-20-36Z.csv) | 7 |
+| Korean | `ko` | [2026-12-01 15:20 UTC](data/ko/new-articles-2026-12-01T15-20-36Z.csv) | 3 |
+| Indonesian | `id` | [2026-12-01 15:20 UTC](data/id/new-articles-2026-12-01T15-20-36Z.csv) | 5 |
+| Ukrainian | `uk` | [2026-12-01 15:20 UTC](data/uk/new-articles-2026-12-01T15-20-36Z.csv) | 10 |
+| Vietnamese | `vi` | [2026-12-01 15:20 UTC](data/vi/new-articles-2026-12-01T15-20-36Z.csv) | 4 |
 
-## English (en) — 2026-12-01 14:23 UTC
+## English (en) — 2026-12-01 15:20 UTC
 
-New articles created between 2026-12-01 13:20 UTC and 2026-12-01 14:23 UTC.
+New articles created between 2026-12-01 14:23 UTC and 2026-12-01 15:20 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-01T14-23-51Z.csv)
+[Full CSV](data/en/new-articles-2026-12-01T15-20-36Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-01 13:22:14 | [Bloodlines (New Zealand TV drama)](https://en.wikipedia.org/wiki/Bloodlines_%28New_Zealand_TV_drama%29) | [Duffbeerforme](https://en.wikipedia.org/wiki/User:Duffbeerforme) | 4,400 |
-| 2026-12-01 13:22:28 | [Anisoplia andreae](https://en.wikipedia.org/wiki/Anisoplia_andreae) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,981 |
-| 2026-12-01 13:24:38 | [Barleeia rubrooperculata](https://en.wikipedia.org/wiki/Barleeia_rubrooperculata) | [JoJan](https://en.wikipedia.org/wiki/User:JoJan) | 1,197 |
-| 2026-12-01 13:26:29 | [Anisoplia bureschi](https://en.wikipedia.org/wiki/Anisoplia_bureschi) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,126 |
-| 2026-12-01 13:26:45 | [Wound (2010 film)](https://en.wikipedia.org/wiki/Wound_%282010_film%29) | [Duffbeerforme](https://en.wikipedia.org/wiki/User:Duffbeerforme) | 3,915 |
-| 2026-12-01 13:28:04 | [The Waimate Conspiracy](https://en.wikipedia.org/wiki/The_Waimate_Conspiracy) | [Duffbeerforme](https://en.wikipedia.org/wiki/User:Duffbeerforme) | 2,719 |
-| 2026-12-01 13:29:46 | [David Letch](https://en.wikipedia.org/wiki/David_Letch) | [Duffbeerforme](https://en.wikipedia.org/wiki/User:Duffbeerforme) | 3,763 |
-| 2026-12-01 13:30:35 | [Mountain Pass](https://en.wikipedia.org/wiki/Mountain_Pass) | [Wisdood](https://en.wikipedia.org/wiki/User:Wisdood) | 351 |
-| 2026-12-01 13:31:37 | [Anisoplia flavipennis](https://en.wikipedia.org/wiki/Anisoplia_flavipennis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,142 |
-| 2026-12-01 13:32:07 | [Henry Edmund Butler, 13th Viscount Mountgarret](https://en.wikipedia.org/wiki/Henry_Edmund_Butler%2C_13th_Viscount_Mountgarret) | [Amateur History Luke 24](https://en.wikipedia.org/wiki/User:Amateur_History_Luke_24) | 4,440 |
-| 2026-12-01 13:32:11 | [Kerry Mack](https://en.wikipedia.org/wiki/Kerry_Mack) | [Duffbeerforme](https://en.wikipedia.org/wiki/User:Duffbeerforme) | 2,540 |
-| 2026-12-01 13:37:33 | [Rebecca Hobbs](https://en.wikipedia.org/wiki/Rebecca_Hobbs) | [Duffbeerforme](https://en.wikipedia.org/wiki/User:Duffbeerforme) | 3,812 |
-| 2026-12-01 13:38:38 | [Chris Hobbs](https://en.wikipedia.org/wiki/Chris_Hobbs) | [Duffbeerforme](https://en.wikipedia.org/wiki/User:Duffbeerforme) | 3,232 |
-| 2026-12-01 13:40:03 | [Anisoplia lanuginosa](https://en.wikipedia.org/wiki/Anisoplia_lanuginosa) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,157 |
-| 2026-12-01 13:41:58 | [The Whistle (Jump Project song)](https://en.wikipedia.org/wiki/The_Whistle_%28Jump_Project_song%29) | [Ludakov](https://en.wikipedia.org/wiki/User:Ludakov) | 2,335 |
-| 2026-12-01 13:43:32 | [4th BIFA Awards](https://en.wikipedia.org/wiki/4th_BIFA_Awards) | [Aqsis Bey](https://en.wikipedia.org/wiki/User:Aqsis_Bey) | 8,370 |
-| 2026-12-01 13:44:23 | [2027 Norwegian Fourth Division](https://en.wikipedia.org/wiki/2027_Norwegian_Fourth_Division) | [Citanoo](https://en.wikipedia.org/wiki/User:Citanoo) | 8,949 |
-| 2026-12-01 13:46:37 | [Blue Giant (film)](https://en.wikipedia.org/wiki/Blue_Giant_%28film%29) | [Gray eyes](https://en.wikipedia.org/wiki/User:Gray_eyes) | 7,611 |
-| 2026-12-01 13:47:30 | [Barleeia seminulum](https://en.wikipedia.org/wiki/Barleeia_seminulum) | [JoJan](https://en.wikipedia.org/wiki/User:JoJan) | 2,213 |
-| 2026-12-01 13:49:08 | [Key to Lit](https://en.wikipedia.org/wiki/Key_to_Lit) | [Yukinotane](https://en.wikipedia.org/wiki/User:Yukinotane) | 4,945 |
-| 2026-12-01 13:49:46 | [César Gabriel Cervantes Tezcucano](https://en.wikipedia.org/wiki/C%C3%A9sar_Gabriel_Cervantes_Tezcucano) | [Mushiti](https://en.wikipedia.org/wiki/User:Mushiti) | 8,304 |
-| 2026-12-01 13:50:36 | [Anisoplia lata](https://en.wikipedia.org/wiki/Anisoplia_lata) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,637 |
-| 2026-12-01 13:51:18 | [Out of Control (Sonny Rhodes album)](https://en.wikipedia.org/wiki/Out_of_Control_%28Sonny_Rhodes_album%29) | [Caro7200](https://en.wikipedia.org/wiki/User:Caro7200) | 4,269 |
-| 2026-12-01 13:53:29 | [Mikel Otero](https://en.wikipedia.org/wiki/Mikel_Otero) | [Obi2canibe](https://en.wikipedia.org/wiki/User:Obi2canibe) | 9,550 |
-| 2026-12-01 14:06:07 | [2026–27 SVNS squads](https://en.wikipedia.org/wiki/2026%E2%80%9327_SVNS_squads) | [StefanCoetzee5739](https://en.wikipedia.org/wiki/User:StefanCoetzee5739) | 30,374 |
-| 2026-12-01 14:09:06 | [Anisoplia zwicki](https://en.wikipedia.org/wiki/Anisoplia_zwicki) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,043 |
-| 2026-12-01 14:11:34 | [Toby Heaney](https://en.wikipedia.org/wiki/Toby_Heaney) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 2,220 |
-| 2026-12-01 14:12:41 | [Highway 350 (Thailand)](https://en.wikipedia.org/wiki/Highway_350_%28Thailand%29) | [PewPewSkytrainLover](https://en.wikipedia.org/wiki/User:PewPewSkytrainLover) | 3,607 |
-| 2026-12-01 14:15:06 | [Daniyawan](https://en.wikipedia.org/wiki/Daniyawan) | [Ivecos](https://en.wikipedia.org/wiki/User:Ivecos) | 7,663 |
-| 2026-12-01 14:17:16 | [Aura (beer)](https://en.wikipedia.org/wiki/Aura_%28beer%29) | [EAKI78](https://en.wikipedia.org/wiki/User:EAKI78) | 1,222 |
-| 2026-12-01 14:17:30 | [Lance Wheeler](https://en.wikipedia.org/wiki/Lance_Wheeler) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 2,477 |
-| 2026-12-01 14:18:55 | [Anisoplia deserticola](https://en.wikipedia.org/wiki/Anisoplia_deserticola) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,047 |
-| 2026-12-01 14:19:21 | [92nd New York Film Critics Circle Awards](https://en.wikipedia.org/wiki/92nd_New_York_Film_Critics_Circle_Awards) | [OTAKU796312](https://en.wikipedia.org/wiki/User:OTAKU796312) | 1,227 |
-| 2026-12-01 14:21:53 | [Barleeia similis](https://en.wikipedia.org/wiki/Barleeia_similis) | [JoJan](https://en.wikipedia.org/wiki/User:JoJan) | 1,067 |
-| 2026-12-01 14:23:33 | [Rutgers School of Criminal Justice](https://en.wikipedia.org/wiki/Rutgers_School_of_Criminal_Justice) | [MichaelGormanEditor](https://en.wikipedia.org/wiki/User:MichaelGormanEditor) | 104 |
+| 2026-12-01 14:26:10 | [Edmund Somerset Butler, 15th Viscount Mountgarret](https://en.wikipedia.org/wiki/Edmund_Somerset_Butler%2C_15th_Viscount_Mountgarret) | [Amateur History Luke 24](https://en.wikipedia.org/wiki/User:Amateur_History_Luke_24) | 5,277 |
+| 2026-12-01 14:30:04 | [Anisoplia imitatrix](https://en.wikipedia.org/wiki/Anisoplia_imitatrix) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,091 |
+| 2026-12-01 14:30:55 | [Olesya Ostafieva](https://en.wikipedia.org/wiki/Olesya_Ostafieva) | [Yerushalayim.IL](https://en.wikipedia.org/wiki/User:Yerushalayim.IL) | 5,511 |
+| 2026-12-01 14:33:15 | [Anisoplia tenebralis](https://en.wikipedia.org/wiki/Anisoplia_tenebralis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,936 |
+| 2026-12-01 14:37:35 | [Barleeia simplex](https://en.wikipedia.org/wiki/Barleeia_simplex) | [JoJan](https://en.wikipedia.org/wiki/User:JoJan) | 2,003 |
+| 2026-12-01 14:42:31 | [Sophie Dawe](https://en.wikipedia.org/wiki/Sophie_Dawe) | [Hameltion](https://en.wikipedia.org/wiki/User:Hameltion) | 6,467 |
+| 2026-12-01 14:42:33 | [Jenny Thacker](https://en.wikipedia.org/wiki/Jenny_Thacker) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 2,042 |
+| 2026-12-01 14:45:18 | [Hugo Pérez Sañudo](https://en.wikipedia.org/wiki/Hugo_P%C3%A9rez_Sa%C3%B1udo) | [BrazilianDude70](https://en.wikipedia.org/wiki/User:BrazilianDude70) | 4,228 |
+| 2026-12-01 14:48:37 | [Anisoplia thessalica](https://en.wikipedia.org/wiki/Anisoplia_thessalica) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,113 |
+| 2026-12-01 14:50:34 | [Wilhelm Vischer (died 1849)](https://en.wikipedia.org/wiki/Wilhelm_Vischer_%28died_1849%29) | [7804j](https://en.wikipedia.org/wiki/User:7804j) | 3,035 |
+| 2026-12-01 14:50:37 | [Peter Vischer (1751–1823)](https://en.wikipedia.org/wiki/Peter_Vischer_%281751%E2%80%931823%29) | [7804j](https://en.wikipedia.org/wiki/User:7804j) | 4,572 |
+| 2026-12-01 14:50:41 | [Anna Barbara Hess-Wegmann](https://en.wikipedia.org/wiki/Anna_Barbara_Hess-Wegmann) | [7804j](https://en.wikipedia.org/wiki/User:7804j) | 3,164 |
+| 2026-12-01 14:50:44 | [Johann Carl Hedlinger](https://en.wikipedia.org/wiki/Johann_Carl_Hedlinger) | [7804j](https://en.wikipedia.org/wiki/User:7804j) | 5,421 |
+| 2026-12-01 14:50:47 | [Josef Ulrich Reding](https://en.wikipedia.org/wiki/Josef_Ulrich_Reding) | [7804j](https://en.wikipedia.org/wiki/User:7804j) | 2,722 |
+| 2026-12-01 14:51:42 | [Anisoplia lodosi](https://en.wikipedia.org/wiki/Anisoplia_lodosi) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,913 |
+| 2026-12-01 15:01:01 | [Cliff Bere](https://en.wikipedia.org/wiki/Cliff_Bere) | [JacGawr](https://en.wikipedia.org/wiki/User:JacGawr) | 3,869 |
+| 2026-12-01 15:02:39 | [2026 Orange County Board of Supervisors election](https://en.wikipedia.org/wiki/2026_Orange_County_Board_of_Supervisors_election) | [OCMapper2007](https://en.wikipedia.org/wiki/User:OCMapper2007) | 1,956 |
+| 2026-12-01 15:02:47 | [Pasupuleti Brahmaiah](https://en.wikipedia.org/wiki/Pasupuleti_Brahmaiah) | [Davidindia](https://en.wikipedia.org/wiki/User:Davidindia) | 1,847 |
+| 2026-12-01 15:04:50 | [Anisoplia dispar](https://en.wikipedia.org/wiki/Anisoplia_dispar) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,956 |
+| 2026-12-01 15:05:11 | [Barleeia tincta](https://en.wikipedia.org/wiki/Barleeia_tincta) | [JoJan](https://en.wikipedia.org/wiki/User:JoJan) | 2,055 |
+| 2026-12-01 15:09:33 | [Anisoplia tempestiva](https://en.wikipedia.org/wiki/Anisoplia_tempestiva) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 3,284 |
+| 2026-12-01 15:13:13 | [List of acts of the Legislative Council of New South Wales from 1849](https://en.wikipedia.org/wiki/List_of_acts_of_the_Legislative_Council_of_New_South_Wales_from_1849) | [Mauls](https://en.wikipedia.org/wiki/User:Mauls) | 3,188 |
+| 2026-12-01 15:13:29 | [List of acts of the Legislative Council of New South Wales from 1848](https://en.wikipedia.org/wiki/List_of_acts_of_the_Legislative_Council_of_New_South_Wales_from_1848) | [Mauls](https://en.wikipedia.org/wiki/User:Mauls) | 3,188 |
+| 2026-12-01 15:13:41 | [List of acts of the Legislative Council of New South Wales from 1847](https://en.wikipedia.org/wiki/List_of_acts_of_the_Legislative_Council_of_New_South_Wales_from_1847) | [Mauls](https://en.wikipedia.org/wiki/User:Mauls) | 3,188 |
+| 2026-12-01 15:13:52 | [List of acts of the Legislative Council of New South Wales from 1846](https://en.wikipedia.org/wiki/List_of_acts_of_the_Legislative_Council_of_New_South_Wales_from_1846) | [Mauls](https://en.wikipedia.org/wiki/User:Mauls) | 3,188 |
+| 2026-12-01 15:16:14 | [You Made Me / Skin on Linen](https://en.wikipedia.org/wiki/You_Made_Me_/_Skin_on_Linen) | [Sock](https://en.wikipedia.org/wiki/User:Sock) | 15,280 |
+| 2026-12-01 15:17:37 | [Loon Lake (Saskatchewan–Manitoba)](https://en.wikipedia.org/wiki/Loon_Lake_%28Saskatchewan%E2%80%93Manitoba%29) | [Masterhatch](https://en.wikipedia.org/wiki/User:Masterhatch) | 5,772 |
+| 2026-12-01 15:20:21 | [James J. Pitman](https://en.wikipedia.org/wiki/James_J._Pitman) | [EditDude](https://en.wikipedia.org/wiki/User:EditDude) | 4,264 |
