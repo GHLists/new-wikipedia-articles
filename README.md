@@ -13,46 +13,46 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-01 08:22 UTC](data/en/new-articles-2026-12-01T08-22-21Z.csv) | 14 |
-| Japanese | `ja` | [2026-12-01 08:22 UTC](data/ja/new-articles-2026-12-01T08-22-21Z.csv) | 11 |
-| Chinese | `zh` | [2026-12-01 08:22 UTC](data/zh/new-articles-2026-12-01T08-22-21Z.csv) | 11 |
-| French | `fr` | [2026-12-01 08:22 UTC](data/fr/new-articles-2026-12-01T08-22-21Z.csv) | 6 |
-| German | `de` | [2026-12-01 08:22 UTC](data/de/new-articles-2026-12-01T08-22-21Z.csv) | 5 |
-| Russian | `ru` | [2026-12-01 08:22 UTC](data/ru/new-articles-2026-12-01T08-22-21Z.csv) | 8 |
-| Spanish | `es` | [2026-12-01 08:22 UTC](data/es/new-articles-2026-12-01T08-22-21Z.csv) | 2 |
-| Italian | `it` | [2026-12-01 08:22 UTC](data/it/new-articles-2026-12-01T08-22-21Z.csv) | 10 |
-| Portuguese | `pt` | [2026-12-01 08:22 UTC](data/pt/new-articles-2026-12-01T08-22-21Z.csv) | 43 |
-| Polish | `pl` | [2026-12-01 08:22 UTC](data/pl/new-articles-2026-12-01T08-22-21Z.csv) | 2 |
-| Arabic | `ar` | [2026-12-01 08:22 UTC](data/ar/new-articles-2026-12-01T08-22-21Z.csv) | 5 |
-| Persian | `fa` | [2026-12-01 08:22 UTC](data/fa/new-articles-2026-12-01T08-22-21Z.csv) | 2 |
-| Turkish | `tr` | [2026-12-01 08:22 UTC](data/tr/new-articles-2026-12-01T08-22-21Z.csv) | 3 |
+| English | `en` | [2026-12-01 09:21 UTC](data/en/new-articles-2026-12-01T09-21-15Z.csv) | 14 |
+| Japanese | `ja` | [2026-12-01 09:21 UTC](data/ja/new-articles-2026-12-01T09-21-15Z.csv) | 3 |
+| Chinese | `zh` | [2026-12-01 09:21 UTC](data/zh/new-articles-2026-12-01T09-21-15Z.csv) | 11 |
+| French | `fr` | [2026-12-01 09:21 UTC](data/fr/new-articles-2026-12-01T09-21-15Z.csv) | 5 |
+| German | `de` | [2026-12-01 09:21 UTC](data/de/new-articles-2026-12-01T09-21-15Z.csv) | 15 |
+| Russian | `ru` | [2026-12-01 09:21 UTC](data/ru/new-articles-2026-12-01T09-21-15Z.csv) | 11 |
+| Spanish | `es` | [2026-12-01 09:21 UTC](data/es/new-articles-2026-12-01T09-21-15Z.csv) | 1 |
+| Italian | `it` | [2026-12-01 09:21 UTC](data/it/new-articles-2026-12-01T09-21-15Z.csv) | 7 |
+| Portuguese | `pt` | [2026-12-01 09:21 UTC](data/pt/new-articles-2026-12-01T09-21-15Z.csv) | 2 |
+| Polish | `pl` | [2026-12-01 09:21 UTC](data/pl/new-articles-2026-12-01T09-21-15Z.csv) | 4 |
+| Arabic | `ar` | [2026-12-01 09:21 UTC](data/ar/new-articles-2026-12-01T09-21-15Z.csv) | 2 |
+| Persian | `fa` | [2026-12-01 09:21 UTC](data/fa/new-articles-2026-12-01T09-21-15Z.csv) | 6 |
+| Turkish | `tr` | [2026-12-01 09:21 UTC](data/tr/new-articles-2026-12-01T09-21-15Z.csv) | 3 |
 | Hebrew | `he` | [2026-12-01 08:22 UTC](data/he/new-articles-2026-12-01T08-22-21Z.csv) | 5 |
-| Swedish | `sv` | [2026-12-01 08:22 UTC](data/sv/new-articles-2026-12-01T08-22-21Z.csv) | 4 |
-| Dutch | `nl` | [2026-12-01 08:22 UTC](data/nl/new-articles-2026-12-01T08-22-21Z.csv) | 4 |
-| Korean | `ko` | [2026-12-01 08:22 UTC](data/ko/new-articles-2026-12-01T08-22-21Z.csv) | 11 |
-| Indonesian | `id` | [2026-12-01 08:22 UTC](data/id/new-articles-2026-12-01T08-22-21Z.csv) | 9 |
-| Ukrainian | `uk` | [2026-12-01 08:22 UTC](data/uk/new-articles-2026-12-01T08-22-21Z.csv) | 5 |
-| Vietnamese | `vi` | [2026-12-01 08:22 UTC](data/vi/new-articles-2026-12-01T08-22-21Z.csv) | 2 |
+| Swedish | `sv` | [2026-12-01 09:21 UTC](data/sv/new-articles-2026-12-01T09-21-15Z.csv) | 5 |
+| Dutch | `nl` | [2026-12-01 09:21 UTC](data/nl/new-articles-2026-12-01T09-21-15Z.csv) | 5 |
+| Korean | `ko` | [2026-12-01 09:21 UTC](data/ko/new-articles-2026-12-01T09-21-15Z.csv) | 1 |
+| Indonesian | `id` | [2026-12-01 09:21 UTC](data/id/new-articles-2026-12-01T09-21-15Z.csv) | 11 |
+| Ukrainian | `uk` | [2026-12-01 09:21 UTC](data/uk/new-articles-2026-12-01T09-21-15Z.csv) | 6 |
+| Vietnamese | `vi` | [2026-12-01 09:21 UTC](data/vi/new-articles-2026-12-01T09-21-15Z.csv) | 1 |
 
-## English (en) — 2026-12-01 08:22 UTC
+## English (en) — 2026-12-01 09:21 UTC
 
-New articles created between 2026-12-01 07:19 UTC and 2026-12-01 08:22 UTC.
+New articles created between 2026-12-01 08:22 UTC and 2026-12-01 09:21 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-01T08-22-21Z.csv)
+[Full CSV](data/en/new-articles-2026-12-01T09-21-15Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-01 07:20:22 | [Sikh Philosophy: Exploring gurmat Concepts in a Decolonizing World](https://en.wikipedia.org/wiki/Sikh_Philosophy%3A_Exploring_gurmat_Concepts_in_a_Decolonizing_World) | [RetiredResearchKing123](https://en.wikipedia.org/wiki/User:RetiredResearchKing123) | 19,827 |
-| 2026-12-01 07:25:13 | [Kei Henderson](https://en.wikipedia.org/wiki/Kei_Henderson) | [TessiDon](https://en.wikipedia.org/wiki/User:TessiDon) | 4,543 |
-| 2026-12-01 07:30:51 | [Adaugo Nwachukwu](https://en.wikipedia.org/wiki/Adaugo_Nwachukwu) | [Fixer88](https://en.wikipedia.org/wiki/User:Fixer88) | 13,883 |
-| 2026-12-01 07:32:36 | [The Silence of Others (2011)](https://en.wikipedia.org/wiki/The_Silence_of_Others_%282011%29) | [The bell beneath the moon](https://en.wikipedia.org/wiki/User:The_bell_beneath_the_moon) | 4,298 |
-| 2026-12-01 07:48:10 | [Jolanda Prinsen](https://en.wikipedia.org/wiki/Jolanda_Prinsen) | [Jvhertum](https://en.wikipedia.org/wiki/User:Jvhertum) | 8,850 |
-| 2026-12-01 07:58:19 | [Closing motion](https://en.wikipedia.org/wiki/Closing_motion) | [The bell beneath the moon](https://en.wikipedia.org/wiki/User:The_bell_beneath_the_moon) | 6,248 |
-| 2026-12-01 08:02:27 | [Rhonda Lewis](https://en.wikipedia.org/wiki/Rhonda_Lewis) | [Bpuddin](https://en.wikipedia.org/wiki/User:Bpuddin) | 2,142 |
-| 2026-12-01 08:05:31 | [Keonjhargarh Municipality](https://en.wikipedia.org/wiki/Keonjhargarh_Municipality) | [Jyoti.mohanta31](https://en.wikipedia.org/wiki/User:Jyoti.mohanta31) | 3,063 |
-| 2026-12-01 08:11:15 | [Alusa Why Are You Topless? (album)](https://en.wikipedia.org/wiki/Alusa_Why_Are_You_Topless%3F_%28album%29) | [Mundia Nick](https://en.wikipedia.org/wiki/User:Mundia_Nick) | 20,470 |
-| 2026-12-01 08:11:36 | [James Erwin (businessman)](https://en.wikipedia.org/wiki/James_Erwin_%28businessman%29) | [Jengod](https://en.wikipedia.org/wiki/User:Jengod) | 24,125 |
-| 2026-12-01 08:12:44 | [Leipzig Sportforum](https://en.wikipedia.org/wiki/Leipzig_Sportforum) | [Andreas Wolf 01](https://en.wikipedia.org/wiki/User:Andreas_Wolf_01) | 36,822 |
-| 2026-12-01 08:16:12 | [TBS Energi Utama](https://en.wikipedia.org/wiki/TBS_Energi_Utama) | [Eru62](https://en.wikipedia.org/wiki/User:Eru62) | 2,505 |
-| 2026-12-01 08:16:53 | [Roman Zhidkov](https://en.wikipedia.org/wiki/Roman_Zhidkov) | [DetroitFan7](https://en.wikipedia.org/wiki/User:DetroitFan7) | 4,769 |
-| 2026-12-01 08:22:19 | [Medeotrogus fissus](https://en.wikipedia.org/wiki/Medeotrogus_fissus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,058 |
+| 2026-12-01 08:23:55 | [Alle elsker Rasmus](https://en.wikipedia.org/wiki/Alle_elsker_Rasmus) | [SnowFire](https://en.wikipedia.org/wiki/User:SnowFire) | 19,303 |
+| 2026-12-01 08:25:49 | [Medeotrogus krejciri](https://en.wikipedia.org/wiki/Medeotrogus_krejciri) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,161 |
+| 2026-12-01 08:27:48 | [Medeotrogus shamsi](https://en.wikipedia.org/wiki/Medeotrogus_shamsi) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,052 |
+| 2026-12-01 08:29:44 | [Medeotrogus rumii](https://en.wikipedia.org/wiki/Medeotrogus_rumii) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,068 |
+| 2026-12-01 08:36:10 | [Egor Proshin](https://en.wikipedia.org/wiki/Egor_Proshin) | [DetroitFan7](https://en.wikipedia.org/wiki/User:DetroitFan7) | 5,016 |
+| 2026-12-01 08:38:34 | [Proshin](https://en.wikipedia.org/wiki/Proshin) | [DetroitFan7](https://en.wikipedia.org/wiki/User:DetroitFan7) | 236 |
+| 2026-12-01 08:46:38 | [Shohin Airlines](https://en.wikipedia.org/wiki/Shohin_Airlines) | [Antonbabich](https://en.wikipedia.org/wiki/User:Antonbabich) | 5,467 |
+| 2026-12-01 08:47:47 | [Lupoi](https://en.wikipedia.org/wiki/Lupoi) | [Bagumba](https://en.wikipedia.org/wiki/User:Bagumba) | 189 |
+| 2026-12-01 08:47:49 | [Barr Rosenberg](https://en.wikipedia.org/wiki/Barr_Rosenberg) | [Fintor](https://en.wikipedia.org/wiki/User:Fintor) | 2,858 |
+| 2026-12-01 08:49:55 | [Mega (band)](https://en.wikipedia.org/wiki/Mega_%28band%29) | [WESTERN01](https://en.wikipedia.org/wiki/User:WESTERN01) | 18,699 |
+| 2026-12-01 08:54:32 | [Alusa Continua (album)](https://en.wikipedia.org/wiki/Alusa_Continua_%28album%29) | [Mundia Nick](https://en.wikipedia.org/wiki/User:Mundia_Nick) | 24,094 |
+| 2026-12-01 08:58:56 | [Ped Chalta Hai](https://en.wikipedia.org/wiki/Ped_Chalta_Hai) | [PQR01](https://en.wikipedia.org/wiki/User:PQR01) | 6,793 |
+| 2026-12-01 08:59:44 | [Qatar Biomedical Research Institute](https://en.wikipedia.org/wiki/Qatar_Biomedical_Research_Institute) | [DiscendoCurare](https://en.wikipedia.org/wiki/User:DiscendoCurare) | 3,709 |
+| 2026-12-01 09:19:27 | [Alina Gaifutdinova](https://en.wikipedia.org/wiki/Alina_Gaifutdinova) | [DetroitFan7](https://en.wikipedia.org/wiki/User:DetroitFan7) | 5,415 |
