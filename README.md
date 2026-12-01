@@ -13,51 +13,51 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-01 21:21 UTC](data/en/new-articles-2026-12-01T21-21-20Z.csv) | 19 |
-| Japanese | `ja` | [2026-12-01 21:21 UTC](data/ja/new-articles-2026-12-01T21-21-20Z.csv) | 2 |
-| Chinese | `zh` | [2026-12-01 21:21 UTC](data/zh/new-articles-2026-12-01T21-21-20Z.csv) | 4 |
-| French | `fr` | [2026-12-01 21:21 UTC](data/fr/new-articles-2026-12-01T21-21-20Z.csv) | 10 |
-| German | `de` | [2026-12-01 21:21 UTC](data/de/new-articles-2026-12-01T21-21-20Z.csv) | 9 |
-| Russian | `ru` | [2026-12-01 21:21 UTC](data/ru/new-articles-2026-12-01T21-21-20Z.csv) | 6 |
-| Spanish | `es` | [2026-12-01 21:21 UTC](data/es/new-articles-2026-12-01T21-21-20Z.csv) | 15 |
-| Italian | `it` | [2026-12-01 21:21 UTC](data/it/new-articles-2026-12-01T21-21-20Z.csv) | 13 |
-| Portuguese | `pt` | [2026-12-01 21:21 UTC](data/pt/new-articles-2026-12-01T21-21-20Z.csv) | 4 |
-| Polish | `pl` | [2026-12-01 21:21 UTC](data/pl/new-articles-2026-12-01T21-21-20Z.csv) | 9 |
-| Arabic | `ar` | [2026-12-01 21:21 UTC](data/ar/new-articles-2026-12-01T21-21-20Z.csv) | 10 |
-| Persian | `fa` | [2026-12-01 21:21 UTC](data/fa/new-articles-2026-12-01T21-21-20Z.csv) | 11 |
-| Turkish | `tr` | [2026-12-01 21:21 UTC](data/tr/new-articles-2026-12-01T21-21-20Z.csv) | 75 |
-| Hebrew | `he` | [2026-12-01 21:21 UTC](data/he/new-articles-2026-12-01T21-21-20Z.csv) | 2 |
+| English | `en` | [2026-12-01 22:21 UTC](data/en/new-articles-2026-12-01T22-21-23Z.csv) | 19 |
+| Japanese | `ja` | [2026-12-01 22:21 UTC](data/ja/new-articles-2026-12-01T22-21-23Z.csv) | 4 |
+| Chinese | `zh` | [2026-12-01 22:21 UTC](data/zh/new-articles-2026-12-01T22-21-23Z.csv) | 3 |
+| French | `fr` | [2026-12-01 22:21 UTC](data/fr/new-articles-2026-12-01T22-21-23Z.csv) | 14 |
+| German | `de` | [2026-12-01 22:21 UTC](data/de/new-articles-2026-12-01T22-21-23Z.csv) | 12 |
+| Russian | `ru` | [2026-12-01 22:21 UTC](data/ru/new-articles-2026-12-01T22-21-23Z.csv) | 7 |
+| Spanish | `es` | [2026-12-01 22:21 UTC](data/es/new-articles-2026-12-01T22-21-23Z.csv) | 14 |
+| Italian | `it` | [2026-12-01 22:21 UTC](data/it/new-articles-2026-12-01T22-21-23Z.csv) | 8 |
+| Portuguese | `pt` | [2026-12-01 22:21 UTC](data/pt/new-articles-2026-12-01T22-21-23Z.csv) | 4 |
+| Polish | `pl` | [2026-12-01 22:21 UTC](data/pl/new-articles-2026-12-01T22-21-23Z.csv) | 2 |
+| Arabic | `ar` | [2026-12-01 22:21 UTC](data/ar/new-articles-2026-12-01T22-21-23Z.csv) | 12 |
+| Persian | `fa` | [2026-12-01 22:21 UTC](data/fa/new-articles-2026-12-01T22-21-23Z.csv) | 6 |
+| Turkish | `tr` | [2026-12-01 22:21 UTC](data/tr/new-articles-2026-12-01T22-21-23Z.csv) | 70 |
+| Hebrew | `he` | [2026-12-01 22:21 UTC](data/he/new-articles-2026-12-01T22-21-23Z.csv) | 7 |
 | Swedish | `sv` | [2026-12-01 21:21 UTC](data/sv/new-articles-2026-12-01T21-21-20Z.csv) | 4 |
-| Dutch | `nl` | [2026-12-01 21:21 UTC](data/nl/new-articles-2026-12-01T21-21-20Z.csv) | 2 |
+| Dutch | `nl` | [2026-12-01 22:21 UTC](data/nl/new-articles-2026-12-01T22-21-23Z.csv) | 5 |
 | Korean | `ko` | [2026-12-01 18:19 UTC](data/ko/new-articles-2026-12-01T18-19-09Z.csv) | 1 |
-| Indonesian | `id` | [2026-12-01 18:19 UTC](data/id/new-articles-2026-12-01T18-19-09Z.csv) | 2 |
-| Ukrainian | `uk` | [2026-12-01 21:21 UTC](data/uk/new-articles-2026-12-01T21-21-20Z.csv) | 10 |
+| Indonesian | `id` | [2026-12-01 22:21 UTC](data/id/new-articles-2026-12-01T22-21-23Z.csv) | 5 |
+| Ukrainian | `uk` | [2026-12-01 22:21 UTC](data/uk/new-articles-2026-12-01T22-21-23Z.csv) | 6 |
 | Vietnamese | `vi` | [2026-12-01 21:21 UTC](data/vi/new-articles-2026-12-01T21-21-20Z.csv) | 1 |
 
-## English (en) — 2026-12-01 21:21 UTC
+## English (en) — 2026-12-01 22:21 UTC
 
-New articles created between 2026-12-01 20:22 UTC and 2026-12-01 21:21 UTC.
+New articles created between 2026-12-01 21:21 UTC and 2026-12-01 22:21 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-01T21-21-20Z.csv)
+[Full CSV](data/en/new-articles-2026-12-01T22-21-23Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-01 20:22:44 | [James P. Mackenzie](https://en.wikipedia.org/wiki/James_P._Mackenzie) | [Penale52](https://en.wikipedia.org/wiki/User:Penale52) | 5,443 |
-| 2026-12-01 20:31:51 | [2026 Cantine-Aloya Ebola clinic massacre](https://en.wikipedia.org/wiki/2026_Cantine-Aloya_Ebola_clinic_massacre) | [JulDer](https://en.wikipedia.org/wiki/User:JulDer) | 8,686 |
-| 2026-12-01 20:34:26 | [Anisoplia reitteriana](https://en.wikipedia.org/wiki/Anisoplia_reitteriana) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,052 |
-| 2026-12-01 20:35:36 | [New sandbox](https://en.wikipedia.org/wiki/New_sandbox) | [BigBeeble](https://en.wikipedia.org/wiki/User:BigBeeble) | 107 |
-| 2026-12-01 20:36:08 | [Gaslow Diamonds](https://en.wikipedia.org/wiki/Gaslow_Diamonds) | [BigBeeble](https://en.wikipedia.org/wiki/User:BigBeeble) | 394 |
-| 2026-12-01 20:38:07 | [Anisoplia seleucidis](https://en.wikipedia.org/wiki/Anisoplia_seleucidis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,981 |
-| 2026-12-01 20:40:00 | [Niraja (goddess)](https://en.wikipedia.org/wiki/Niraja_%28goddess%29) | [Sanjev Rajaram](https://en.wikipedia.org/wiki/User:Sanjev_Rajaram) | 4,953 |
-| 2026-12-01 20:41:01 | [Government House, Kos](https://en.wikipedia.org/wiki/Government_House%2C_Kos) | [Plumbago Capensis](https://en.wikipedia.org/wiki/User:Plumbago_Capensis) | 2,535 |
-| 2026-12-01 20:42:00 | [2008 Westmeath Senior Hurling Championship](https://en.wikipedia.org/wiki/2008_Westmeath_Senior_Hurling_Championship) | [Panto Anto](https://en.wikipedia.org/wiki/User:Panto_Anto) | 2,981 |
-| 2026-12-01 20:48:46 | [Randa (surname)](https://en.wikipedia.org/wiki/Randa_%28surname%29) | [Altenmann](https://en.wikipedia.org/wiki/User:Altenmann) | 1,792 |
-| 2026-12-01 20:54:29 | [Alexander Jocheles](https://en.wikipedia.org/wiki/Alexander_Jocheles) | [RabidTuberculosis](https://en.wikipedia.org/wiki/User:RabidTuberculosis) | 19,772 |
-| 2026-12-01 20:59:46 | [Fangoria Chainsaw Award for Best Series](https://en.wikipedia.org/wiki/Fangoria_Chainsaw_Award_for_Best_Series) | [Elekimante](https://en.wikipedia.org/wiki/User:Elekimante) | 7,845 |
-| 2026-12-01 21:01:21 | [Orders, decorations, and medals of Dominica](https://en.wikipedia.org/wiki/Orders%2C_decorations%2C_and_medals_of_Dominica) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 3,106 |
-| 2026-12-01 21:03:42 | [1984 Broadland District Council election](https://en.wikipedia.org/wiki/1984_Broadland_District_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 21,287 |
-| 2026-12-01 21:04:00 | [Brooke DiDonato](https://en.wikipedia.org/wiki/Brooke_DiDonato) | [Sphygmographist](https://en.wikipedia.org/wiki/User:Sphygmographist) | 5,126 |
-| 2026-12-01 21:09:15 | [2025 Tuvalu A-Division](https://en.wikipedia.org/wiki/2025_Tuvalu_A-Division) | [Brioche23](https://en.wikipedia.org/wiki/User:Brioche23) | 2,401 |
-| 2026-12-01 21:10:09 | [2010 Westmeath Senior Hurling Championship](https://en.wikipedia.org/wiki/2010_Westmeath_Senior_Hurling_Championship) | [Panto Anto](https://en.wikipedia.org/wiki/User:Panto_Anto) | 2,853 |
-| 2026-12-01 21:12:05 | [Coniothyrium palmarum](https://en.wikipedia.org/wiki/Coniothyrium_palmarum) | [Wi9](https://en.wikipedia.org/wiki/User:Wi9) | 1,480 |
-| 2026-12-01 21:19:28 | [Stealth democracy](https://en.wikipedia.org/wiki/Stealth_democracy) | [Erel Segal](https://en.wikipedia.org/wiki/User:Erel_Segal) | 13,082 |
+| 2026-12-01 21:21:47 | [Lawrence Williams (wide receiver)](https://en.wikipedia.org/wiki/Lawrence_Williams_%28wide_receiver%29) | [WikiOriginal-9](https://en.wikipedia.org/wiki/User:WikiOriginal-9) | 6,467 |
+| 2026-12-01 21:24:15 | [Bassem El Hamaraoui](https://en.wikipedia.org/wiki/Bassem_El_Hamaraoui) | [Theencyclopedian.tn](https://en.wikipedia.org/wiki/User:Theencyclopedian.tn) | 7,057 |
+| 2026-12-01 21:25:33 | [Selig J. Seligman](https://en.wikipedia.org/wiki/Selig_J._Seligman) | [Altenmann](https://en.wikipedia.org/wiki/User:Altenmann) | 986 |
+| 2026-12-01 21:26:42 | [Lady Alix Egerton](https://en.wikipedia.org/wiki/Lady_Alix_Egerton) | [Arkistointi](https://en.wikipedia.org/wiki/User:Arkistointi) | 2,497 |
+| 2026-12-01 21:38:14 | [Hattie Love](https://en.wikipedia.org/wiki/Hattie_Love) | [Arrewelt](https://en.wikipedia.org/wiki/User:Arrewelt) | 3,074 |
+| 2026-12-01 21:40:02 | [Artini](https://en.wikipedia.org/wiki/Artini) | [EytanMelech](https://en.wikipedia.org/wiki/User:EytanMelech) | 407 |
+| 2026-12-01 21:47:57 | [Robert F. Bornstein](https://en.wikipedia.org/wiki/Robert_F._Bornstein) | [BlockArranger](https://en.wikipedia.org/wiki/User:BlockArranger) | 1,800 |
+| 2026-12-01 21:48:33 | [Rani Elwy](https://en.wikipedia.org/wiki/Rani_Elwy) | [Lampyre](https://en.wikipedia.org/wiki/User:Lampyre) | 7,782 |
+| 2026-12-01 21:52:56 | [165th Signal Photo Company](https://en.wikipedia.org/wiki/165th_Signal_Photo_Company) | [Nathanivic](https://en.wikipedia.org/wiki/User:Nathanivic) | 11,510 |
+| 2026-12-01 21:55:27 | [Antoinette Tassaert](https://en.wikipedia.org/wiki/Antoinette_Tassaert) | [Simon Ellistrand](https://en.wikipedia.org/wiki/User:Simon_Ellistrand) | 3,716 |
+| 2026-12-01 21:55:36 | [Charles J. Arrigoni](https://en.wikipedia.org/wiki/Charles_J._Arrigoni) | [Birdlab](https://en.wikipedia.org/wiki/User:Birdlab) | 4,947 |
+| 2026-12-01 21:56:12 | [Randova](https://en.wikipedia.org/wiki/Randova) | [Altenmann](https://en.wikipedia.org/wiki/User:Altenmann) | 174 |
+| 2026-12-01 22:00:41 | [Zebra Mission](https://en.wikipedia.org/wiki/Zebra_Mission) | [Nathanivic](https://en.wikipedia.org/wiki/User:Nathanivic) | 10,628 |
+| 2026-12-01 22:00:50 | [Hiram M. Sheetz](https://en.wikipedia.org/wiki/Hiram_M._Sheetz) | [HappyHistorian1862](https://en.wikipedia.org/wiki/User:HappyHistorian1862) | 6,494 |
+| 2026-12-01 22:01:03 | [Badge of Merit to Transport of the Polish People's Republic](https://en.wikipedia.org/wiki/Badge_of_Merit_to_Transport_of_the_Polish_People%27s_Republic) | [Artemis Andromeda](https://en.wikipedia.org/wiki/User:Artemis_Andromeda) | 6,833 |
+| 2026-12-01 22:02:32 | [Ghyslaine McClure](https://en.wikipedia.org/wiki/Ghyslaine_McClure) | [David Eppstein](https://en.wikipedia.org/wiki/User:David_Eppstein) | 4,023 |
+| 2026-12-01 22:11:43 | [Camberwell Fire Station](https://en.wikipedia.org/wiki/Camberwell_Fire_Station) | [Rcsprinter123](https://en.wikipedia.org/wiki/User:Rcsprinter123) | 6,687 |
+| 2026-12-01 22:12:37 | [Chido Madiwa](https://en.wikipedia.org/wiki/Chido_Madiwa) | [Victuallers](https://en.wikipedia.org/wiki/User:Victuallers) | 3,272 |
+| 2026-12-01 22:16:02 | [Max Schad (politician)](https://en.wikipedia.org/wiki/Max_Schad_%28politician%29) | [Cilidus](https://en.wikipedia.org/wiki/User:Cilidus) | 1,721 |
