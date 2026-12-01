@@ -13,49 +13,59 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-01 12:21 UTC](data/en/new-articles-2026-12-01T12-21-56Z.csv) | 17 |
-| Japanese | `ja` | [2026-12-01 12:21 UTC](data/ja/new-articles-2026-12-01T12-21-56Z.csv) | 9 |
-| Chinese | `zh` | [2026-12-01 12:21 UTC](data/zh/new-articles-2026-12-01T12-21-56Z.csv) | 7 |
-| French | `fr` | [2026-12-01 12:21 UTC](data/fr/new-articles-2026-12-01T12-21-56Z.csv) | 7 |
-| German | `de` | [2026-12-01 12:21 UTC](data/de/new-articles-2026-12-01T12-21-56Z.csv) | 15 |
-| Russian | `ru` | [2026-12-01 12:21 UTC](data/ru/new-articles-2026-12-01T12-21-56Z.csv) | 11 |
-| Spanish | `es` | [2026-12-01 12:21 UTC](data/es/new-articles-2026-12-01T12-21-56Z.csv) | 12 |
-| Italian | `it` | [2026-12-01 12:21 UTC](data/it/new-articles-2026-12-01T12-21-56Z.csv) | 6 |
-| Portuguese | `pt` | [2026-12-01 12:21 UTC](data/pt/new-articles-2026-12-01T12-21-56Z.csv) | 4 |
-| Polish | `pl` | [2026-12-01 12:21 UTC](data/pl/new-articles-2026-12-01T12-21-56Z.csv) | 9 |
-| Arabic | `ar` | [2026-12-01 12:21 UTC](data/ar/new-articles-2026-12-01T12-21-56Z.csv) | 6 |
-| Persian | `fa` | [2026-12-01 12:21 UTC](data/fa/new-articles-2026-12-01T12-21-56Z.csv) | 2 |
-| Turkish | `tr` | [2026-12-01 12:21 UTC](data/tr/new-articles-2026-12-01T12-21-56Z.csv) | 5 |
-| Hebrew | `he` | [2026-12-01 12:21 UTC](data/he/new-articles-2026-12-01T12-21-56Z.csv) | 10 |
-| Swedish | `sv` | [2026-12-01 12:21 UTC](data/sv/new-articles-2026-12-01T12-21-56Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-01 12:21 UTC](data/nl/new-articles-2026-12-01T12-21-56Z.csv) | 1 |
-| Korean | `ko` | [2026-12-01 12:21 UTC](data/ko/new-articles-2026-12-01T12-21-56Z.csv) | 5 |
-| Indonesian | `id` | [2026-12-01 12:21 UTC](data/id/new-articles-2026-12-01T12-21-56Z.csv) | 8 |
-| Ukrainian | `uk` | [2026-12-01 12:21 UTC](data/uk/new-articles-2026-12-01T12-21-56Z.csv) | 11 |
+| English | `en` | [2026-12-01 13:20 UTC](data/en/new-articles-2026-12-01T13-20-35Z.csv) | 27 |
+| Japanese | `ja` | [2026-12-01 13:20 UTC](data/ja/new-articles-2026-12-01T13-20-35Z.csv) | 10 |
+| Chinese | `zh` | [2026-12-01 13:20 UTC](data/zh/new-articles-2026-12-01T13-20-35Z.csv) | 12 |
+| French | `fr` | [2026-12-01 13:20 UTC](data/fr/new-articles-2026-12-01T13-20-35Z.csv) | 8 |
+| German | `de` | [2026-12-01 13:20 UTC](data/de/new-articles-2026-12-01T13-20-35Z.csv) | 15 |
+| Russian | `ru` | [2026-12-01 13:20 UTC](data/ru/new-articles-2026-12-01T13-20-35Z.csv) | 17 |
+| Spanish | `es` | [2026-12-01 13:20 UTC](data/es/new-articles-2026-12-01T13-20-35Z.csv) | 7 |
+| Italian | `it` | [2026-12-01 13:20 UTC](data/it/new-articles-2026-12-01T13-20-35Z.csv) | 6 |
+| Portuguese | `pt` | [2026-12-01 13:20 UTC](data/pt/new-articles-2026-12-01T13-20-35Z.csv) | 6 |
+| Polish | `pl` | [2026-12-01 13:20 UTC](data/pl/new-articles-2026-12-01T13-20-35Z.csv) | 8 |
+| Arabic | `ar` | [2026-12-01 13:20 UTC](data/ar/new-articles-2026-12-01T13-20-35Z.csv) | 2 |
+| Persian | `fa` | [2026-12-01 13:20 UTC](data/fa/new-articles-2026-12-01T13-20-35Z.csv) | 6 |
+| Turkish | `tr` | [2026-12-01 13:20 UTC](data/tr/new-articles-2026-12-01T13-20-35Z.csv) | 4 |
+| Hebrew | `he` | [2026-12-01 13:20 UTC](data/he/new-articles-2026-12-01T13-20-35Z.csv) | 8 |
+| Swedish | `sv` | [2026-12-01 13:20 UTC](data/sv/new-articles-2026-12-01T13-20-35Z.csv) | 6 |
+| Dutch | `nl` | [2026-12-01 13:20 UTC](data/nl/new-articles-2026-12-01T13-20-35Z.csv) | 12 |
+| Korean | `ko` | [2026-12-01 13:20 UTC](data/ko/new-articles-2026-12-01T13-20-35Z.csv) | 5 |
+| Indonesian | `id` | [2026-12-01 13:20 UTC](data/id/new-articles-2026-12-01T13-20-35Z.csv) | 7 |
+| Ukrainian | `uk` | [2026-12-01 13:20 UTC](data/uk/new-articles-2026-12-01T13-20-35Z.csv) | 5 |
 | Vietnamese | `vi` | [2026-12-01 12:21 UTC](data/vi/new-articles-2026-12-01T12-21-56Z.csv) | 4 |
 
-## English (en) — 2026-12-01 12:21 UTC
+## English (en) — 2026-12-01 13:20 UTC
 
-New articles created between 2026-12-01 11:20 UTC and 2026-12-01 12:21 UTC.
+New articles created between 2026-12-01 12:21 UTC and 2026-12-01 13:20 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-01T12-21-56Z.csv)
+[Full CSV](data/en/new-articles-2026-12-01T13-20-35Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-01 11:20:40 | [2026 South Africa Sevens](https://en.wikipedia.org/wiki/2026_South_Africa_Sevens) | [StefanCoetzee5739](https://en.wikipedia.org/wiki/User:StefanCoetzee5739) | 12,511 |
-| 2026-12-01 11:21:07 | [Thakurmunda Gram Panchayat](https://en.wikipedia.org/wiki/Thakurmunda_Gram_Panchayat) | [Jyoti.mohanta31](https://en.wikipedia.org/wiki/User:Jyoti.mohanta31) | 6,550 |
-| 2026-12-01 11:26:22 | [Delimitation in India](https://en.wikipedia.org/wiki/Delimitation_in_India) | [Anand2202](https://en.wikipedia.org/wiki/User:Anand2202) | 35,750 |
-| 2026-12-01 11:26:54 | [Chal Baaz (1958 film)](https://en.wikipedia.org/wiki/Chal_Baaz_%281958_film%29) | [LivingLife1976](https://en.wikipedia.org/wiki/User:LivingLife1976) | 1,338 |
-| 2026-12-01 11:27:11 | [Levis Prince Asanji](https://en.wikipedia.org/wiki/Levis_Prince_Asanji) | [MiaSanMiaRossoneri](https://en.wikipedia.org/wiki/User:MiaSanMiaRossoneri) | 3,984 |
-| 2026-12-01 11:27:18 | [Anisoplia abdita](https://en.wikipedia.org/wiki/Anisoplia_abdita) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,941 |
-| 2026-12-01 11:36:28 | [GTRK Sakha](https://en.wikipedia.org/wiki/GTRK_Sakha) | [RandomMe98](https://en.wikipedia.org/wiki/User:RandomMe98) | 3,885 |
-| 2026-12-01 11:38:47 | [Shinichi Atobe](https://en.wikipedia.org/wiki/Shinichi_Atobe) | [フランベ](https://en.wikipedia.org/wiki/User:%E3%83%95%E3%83%A9%E3%83%B3%E3%83%99) | 12,088 |
-| 2026-12-01 11:42:14 | [Violence against women in the United Kingdom](https://en.wikipedia.org/wiki/Violence_against_women_in_the_United_Kingdom) | [Ipigott](https://en.wikipedia.org/wiki/User:Ipigott) | 2,303 |
-| 2026-12-01 11:43:14 | [Restio festuciformis](https://en.wikipedia.org/wiki/Restio_festuciformis) | [Abductive](https://en.wikipedia.org/wiki/User:Abductive) | 2,349 |
-| 2026-12-01 11:48:47 | [Annelie Paurová Herz](https://en.wikipedia.org/wiki/Annelie_Paurov%C3%A1_Herz) | [Hejkal 11](https://en.wikipedia.org/wiki/User:Hejkal_11) | 7,123 |
-| 2026-12-01 11:56:49 | [Ultimate Party 2026](https://en.wikipedia.org/wiki/Ultimate_Party_2026) | [JeyReydar97](https://en.wikipedia.org/wiki/User:JeyReydar97) | 9,200 |
-| 2026-12-01 12:01:16 | [Liberty Clark](https://en.wikipedia.org/wiki/Liberty_Clark) | [DetroitFan7](https://en.wikipedia.org/wiki/User:DetroitFan7) | 6,398 |
-| 2026-12-01 12:05:59 | [Odisha Model Tribal Education Society](https://en.wikipedia.org/wiki/Odisha_Model_Tribal_Education_Society) | [Jyoti.mohanta31](https://en.wikipedia.org/wiki/User:Jyoti.mohanta31) | 16,211 |
-| 2026-12-01 12:08:28 | [Mama, I'm A Big Girl Now!](https://en.wikipedia.org/wiki/Mama%2C_I%27m_A_Big_Girl_Now%21) | [Pineapples4char](https://en.wikipedia.org/wiki/User:Pineapples4char) | 13,036 |
-| 2026-12-01 12:18:10 | [Lets Go Bananas!](https://en.wikipedia.org/wiki/Lets_Go_Bananas%21) | [Manana456](https://en.wikipedia.org/wiki/User:Manana456) | 2,574 |
-| 2026-12-01 12:18:59 | [The Cadet School (Ireland)](https://en.wikipedia.org/wiki/The_Cadet_School_%28Ireland%29) | [Jaguar1942](https://en.wikipedia.org/wiki/User:Jaguar1942) | 41,649 |
+| 2026-12-01 12:25:02 | [Dun Caan](https://en.wikipedia.org/wiki/Dun_Caan) | [Quince&Medlar](https://en.wikipedia.org/wiki/User:Quince%26Medlar) | 1,642 |
+| 2026-12-01 12:25:49 | [Věra Kirchnerová](https://en.wikipedia.org/wiki/V%C4%9Bra_Kirchnerov%C3%A1) | [Hejkal 11](https://en.wikipedia.org/wiki/User:Hejkal_11) | 7,706 |
+| 2026-12-01 12:31:45 | [DDT Be Ambitious 2026](https://en.wikipedia.org/wiki/DDT_Be_Ambitious_2026) | [JeyReydar97](https://en.wikipedia.org/wiki/User:JeyReydar97) | 6,581 |
+| 2026-12-01 12:39:50 | [Kavi Kalidas](https://en.wikipedia.org/wiki/Kavi_Kalidas) | [LivingLife1976](https://en.wikipedia.org/wiki/User:LivingLife1976) | 1,854 |
+| 2026-12-01 12:50:28 | [Third-party and independent candidates for the 2028 United States presidential election](https://en.wikipedia.org/wiki/Third-party_and_independent_candidates_for_the_2028_United_States_presidential_election) | [Atomus23](https://en.wikipedia.org/wiki/User:Atomus23) | 19,650 |
+| 2026-12-01 12:54:49 | [The Haunting of Barney Palmer](https://en.wikipedia.org/wiki/The_Haunting_of_Barney_Palmer) | [Duffbeerforme](https://en.wikipedia.org/wiki/User:Duffbeerforme) | 3,848 |
+| 2026-12-01 12:55:27 | [Balıklı Armenian Cemetery](https://en.wikipedia.org/wiki/Bal%C4%B1kl%C4%B1_Armenian_Cemetery) | [Evangelidis](https://en.wikipedia.org/wiki/User:Evangelidis) | 4,023 |
+| 2026-12-01 12:56:52 | [The Weight of Elephants](https://en.wikipedia.org/wiki/The_Weight_of_Elephants) | [Duffbeerforme](https://en.wikipedia.org/wiki/User:Duffbeerforme) | 5,389 |
+| 2026-12-01 12:57:25 | [Camille Spink](https://en.wikipedia.org/wiki/Camille_Spink) | [DetroitFan7](https://en.wikipedia.org/wiki/User:DetroitFan7) | 5,920 |
+| 2026-12-01 12:57:39 | [Malcolm Boyd (musicologist)](https://en.wikipedia.org/wiki/Malcolm_Boyd_%28musicologist%29) | [Sfjohna](https://en.wikipedia.org/wiki/User:Sfjohna) | 3,267 |
+| 2026-12-01 12:58:36 | [Erdeneburen Hydropower Plant](https://en.wikipedia.org/wiki/Erdeneburen_Hydropower_Plant) | [Chongkian](https://en.wikipedia.org/wiki/User:Chongkian) | 4,548 |
+| 2026-12-01 12:58:46 | [Fantail (film)](https://en.wikipedia.org/wiki/Fantail_%28film%29) | [Duffbeerforme](https://en.wikipedia.org/wiki/User:Duffbeerforme) | 4,494 |
+| 2026-12-01 12:59:12 | [Barleeia qilu](https://en.wikipedia.org/wiki/Barleeia_qilu) | [JoJan](https://en.wikipedia.org/wiki/User:JoJan) | 1,202 |
+| 2026-12-01 12:59:41 | [Murder of Kristian Josip Periš](https://en.wikipedia.org/wiki/Murder_of_Kristian_Josip_Peri%C5%A1) | [SoupePrimordiale](https://en.wikipedia.org/wiki/User:SoupePrimordiale) | 11,036 |
+| 2026-12-01 13:02:55 | [Order theory/temp](https://en.wikipedia.org/wiki/Order_theory/temp) | [Graham87](https://en.wikipedia.org/wiki/User:Graham87) | 26 |
+| 2026-12-01 13:06:45 | [The Red House (2012 film)](https://en.wikipedia.org/wiki/The_Red_House_%282012_film%29) | [Duffbeerforme](https://en.wikipedia.org/wiki/User:Duffbeerforme) | 5,050 |
+| 2026-12-01 13:09:34 | [Netherwood](https://en.wikipedia.org/wiki/Netherwood) | [Duffbeerforme](https://en.wikipedia.org/wiki/User:Duffbeerforme) | 4,587 |
+| 2026-12-01 13:09:53 | [Vagif Shikhaliyev](https://en.wikipedia.org/wiki/Vagif_Shikhaliyev) | [Skaterlight2013](https://en.wikipedia.org/wiki/User:Skaterlight2013) | 5,931 |
+| 2026-12-01 13:11:03 | [Am I Nima](https://en.wikipedia.org/wiki/Am_I_Nima) | [Celtoi](https://en.wikipedia.org/wiki/User:Celtoi) | 5,204 |
+| 2026-12-01 13:11:25 | [Owen Black](https://en.wikipedia.org/wiki/Owen_Black) | [Duffbeerforme](https://en.wikipedia.org/wiki/User:Duffbeerforme) | 4,014 |
+| 2026-12-01 13:11:34 | [Balıklı Greek Orthodox Cemetery](https://en.wikipedia.org/wiki/Bal%C4%B1kl%C4%B1_Greek_Orthodox_Cemetery) | [Evangelidis](https://en.wikipedia.org/wiki/User:Evangelidis) | 5,149 |
+| 2026-12-01 13:13:22 | [Will Hall (actor)](https://en.wikipedia.org/wiki/Will_Hall_%28actor%29) | [Duffbeerforme](https://en.wikipedia.org/wiki/User:Duffbeerforme) | 3,953 |
+| 2026-12-01 13:13:48 | [Angelo and Deemon: One Hell of a Quest](https://en.wikipedia.org/wiki/Angelo_and_Deemon%3A_One_Hell_of_a_Quest) | [NoJoker](https://en.wikipedia.org/wiki/User:NoJoker) | 16,371 |
+| 2026-12-01 13:14:02 | [Williamstown in the 2026 Victorian state election](https://en.wikipedia.org/wiki/Williamstown_in_the_2026_Victorian_state_election) | [Totallynotarandomalt69](https://en.wikipedia.org/wiki/User:Totallynotarandomalt69) | 34,964 |
+| 2026-12-01 13:14:25 | [Coherent All-Sky Monitor](https://en.wikipedia.org/wiki/Coherent_All-Sky_Monitor) | [Tony kang peppy](https://en.wikipedia.org/wiki/User:Tony_kang_peppy) | 727 |
+| 2026-12-01 13:15:09 | [2022 WPT Alicante Open](https://en.wikipedia.org/wiki/2022_WPT_Alicante_Open) | [ForçaSLB](https://en.wikipedia.org/wiki/User:For%C3%A7aSLB) | 42,858 |
+| 2026-12-01 13:20:03 | [The Abbotsford Bar and Restaurant](https://en.wikipedia.org/wiki/The_Abbotsford_Bar_and_Restaurant) | [Mmberney](https://en.wikipedia.org/wiki/User:Mmberney) | 7,076 |
