@@ -13,78 +13,66 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-01 16:23 UTC](data/en/new-articles-2026-12-01T16-23-49Z.csv) | 46 |
-| Japanese | `ja` | [2026-12-01 16:23 UTC](data/ja/new-articles-2026-12-01T16-23-49Z.csv) | 6 |
-| Chinese | `zh` | [2026-12-01 16:23 UTC](data/zh/new-articles-2026-12-01T16-23-49Z.csv) | 15 |
-| French | `fr` | [2026-12-01 16:23 UTC](data/fr/new-articles-2026-12-01T16-23-49Z.csv) | 18 |
-| German | `de` | [2026-12-01 16:23 UTC](data/de/new-articles-2026-12-01T16-23-49Z.csv) | 10 |
-| Russian | `ru` | [2026-12-01 16:23 UTC](data/ru/new-articles-2026-12-01T16-23-49Z.csv) | 27 |
-| Spanish | `es` | [2026-12-01 16:23 UTC](data/es/new-articles-2026-12-01T16-23-49Z.csv) | 11 |
-| Italian | `it` | [2026-12-01 16:23 UTC](data/it/new-articles-2026-12-01T16-23-49Z.csv) | 6 |
-| Portuguese | `pt` | [2026-12-01 16:23 UTC](data/pt/new-articles-2026-12-01T16-23-49Z.csv) | 8 |
-| Polish | `pl` | [2026-12-01 16:23 UTC](data/pl/new-articles-2026-12-01T16-23-49Z.csv) | 2 |
-| Arabic | `ar` | [2026-12-01 16:23 UTC](data/ar/new-articles-2026-12-01T16-23-49Z.csv) | 10 |
-| Persian | `fa` | [2026-12-01 16:23 UTC](data/fa/new-articles-2026-12-01T16-23-49Z.csv) | 14 |
-| Turkish | `tr` | [2026-12-01 16:23 UTC](data/tr/new-articles-2026-12-01T16-23-49Z.csv) | 4 |
-| Hebrew | `he` | [2026-12-01 16:23 UTC](data/he/new-articles-2026-12-01T16-23-49Z.csv) | 4 |
-| Swedish | `sv` | [2026-12-01 16:23 UTC](data/sv/new-articles-2026-12-01T16-23-49Z.csv) | 6 |
-| Dutch | `nl` | [2026-12-01 16:23 UTC](data/nl/new-articles-2026-12-01T16-23-49Z.csv) | 9 |
-| Korean | `ko` | [2026-12-01 16:23 UTC](data/ko/new-articles-2026-12-01T16-23-49Z.csv) | 1 |
-| Indonesian | `id` | [2026-12-01 16:23 UTC](data/id/new-articles-2026-12-01T16-23-49Z.csv) | 6 |
-| Ukrainian | `uk` | [2026-12-01 16:23 UTC](data/uk/new-articles-2026-12-01T16-23-49Z.csv) | 9 |
-| Vietnamese | `vi` | [2026-12-01 16:23 UTC](data/vi/new-articles-2026-12-01T16-23-49Z.csv) | 3 |
+| English | `en` | [2026-12-01 17:19 UTC](data/en/new-articles-2026-12-01T17-19-05Z.csv) | 34 |
+| Japanese | `ja` | [2026-12-01 17:19 UTC](data/ja/new-articles-2026-12-01T17-19-05Z.csv) | 5 |
+| Chinese | `zh` | [2026-12-01 17:19 UTC](data/zh/new-articles-2026-12-01T17-19-05Z.csv) | 2 |
+| French | `fr` | [2026-12-01 17:19 UTC](data/fr/new-articles-2026-12-01T17-19-05Z.csv) | 8 |
+| German | `de` | [2026-12-01 17:19 UTC](data/de/new-articles-2026-12-01T17-19-05Z.csv) | 12 |
+| Russian | `ru` | [2026-12-01 17:19 UTC](data/ru/new-articles-2026-12-01T17-19-05Z.csv) | 10 |
+| Spanish | `es` | [2026-12-01 17:19 UTC](data/es/new-articles-2026-12-01T17-19-05Z.csv) | 32 |
+| Italian | `it` | [2026-12-01 17:19 UTC](data/it/new-articles-2026-12-01T17-19-05Z.csv) | 7 |
+| Portuguese | `pt` | [2026-12-01 17:19 UTC](data/pt/new-articles-2026-12-01T17-19-05Z.csv) | 46 |
+| Polish | `pl` | [2026-12-01 17:19 UTC](data/pl/new-articles-2026-12-01T17-19-05Z.csv) | 8 |
+| Arabic | `ar` | [2026-12-01 17:19 UTC](data/ar/new-articles-2026-12-01T17-19-05Z.csv) | 13 |
+| Persian | `fa` | [2026-12-01 17:19 UTC](data/fa/new-articles-2026-12-01T17-19-05Z.csv) | 11 |
+| Turkish | `tr` | [2026-12-01 17:19 UTC](data/tr/new-articles-2026-12-01T17-19-05Z.csv) | 1 |
+| Hebrew | `he` | [2026-12-01 17:19 UTC](data/he/new-articles-2026-12-01T17-19-05Z.csv) | 9 |
+| Swedish | `sv` | [2026-12-01 17:19 UTC](data/sv/new-articles-2026-12-01T17-19-05Z.csv) | 5 |
+| Dutch | `nl` | [2026-12-01 17:19 UTC](data/nl/new-articles-2026-12-01T17-19-05Z.csv) | 2 |
+| Korean | `ko` | [2026-12-01 17:19 UTC](data/ko/new-articles-2026-12-01T17-19-05Z.csv) | 2 |
+| Indonesian | `id` | [2026-12-01 17:19 UTC](data/id/new-articles-2026-12-01T17-19-05Z.csv) | 2 |
+| Ukrainian | `uk` | [2026-12-01 17:19 UTC](data/uk/new-articles-2026-12-01T17-19-05Z.csv) | 7 |
+| Vietnamese | `vi` | [2026-12-01 17:19 UTC](data/vi/new-articles-2026-12-01T17-19-05Z.csv) | 2 |
 
-## English (en) — 2026-12-01 16:23 UTC
+## English (en) — 2026-12-01 17:19 UTC
 
-New articles created between 2026-12-01 15:20 UTC and 2026-12-01 16:23 UTC.
+New articles created between 2026-12-01 16:23 UTC and 2026-12-01 17:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-01T16-23-49Z.csv)
+[Full CSV](data/en/new-articles-2026-12-01T17-19-05Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-01 15:22:09 | [Anisoplia enucleator](https://en.wikipedia.org/wiki/Anisoplia_enucleator) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,981 |
-| 2026-12-01 15:23:35 | [Barleeia trifasciata](https://en.wikipedia.org/wiki/Barleeia_trifasciata) | [JoJan](https://en.wikipedia.org/wiki/User:JoJan) | 1,506 |
-| 2026-12-01 15:24:09 | [RER1](https://en.wikipedia.org/wiki/RER1) | [Rkott](https://en.wikipedia.org/wiki/User:Rkott) | 1,003 |
-| 2026-12-01 15:25:50 | [2026 Mauritania migrant boat disaster](https://en.wikipedia.org/wiki/2026_Mauritania_migrant_boat_disaster) | [PeacockSociety](https://en.wikipedia.org/wiki/User:PeacockSociety) | 402 |
-| 2026-12-01 15:28:04 | [Franqui](https://en.wikipedia.org/wiki/Franqui) | [NelsonLee20042020](https://en.wikipedia.org/wiki/User:NelsonLee20042020) | 362 |
-| 2026-12-01 15:29:44 | [Anisoplia farraria](https://en.wikipedia.org/wiki/Anisoplia_farraria) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,371 |
-| 2026-12-01 15:32:19 | [Tetrapentylammonium](https://en.wikipedia.org/wiki/Tetrapentylammonium) | [Oeryc](https://en.wikipedia.org/wiki/User:Oeryc) | 6,992 |
-| 2026-12-01 15:33:01 | [1913 Group](https://en.wikipedia.org/wiki/1913_Group) | [Heroeswithmetaphors](https://en.wikipedia.org/wiki/User:Heroeswithmetaphors) | 181 |
-| 2026-12-01 15:33:13 | [Anisoplia hebes](https://en.wikipedia.org/wiki/Anisoplia_hebes) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,032 |
-| 2026-12-01 15:34:38 | [Luben Boykov](https://en.wikipedia.org/wiki/Luben_Boykov) | [JJonahJackalope](https://en.wikipedia.org/wiki/User:JJonahJackalope) | 24,382 |
-| 2026-12-01 15:36:04 | [Anisoplia noahi](https://en.wikipedia.org/wiki/Anisoplia_noahi) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,876 |
-| 2026-12-01 15:37:09 | [Tonecho Lorenzo](https://en.wikipedia.org/wiki/Tonecho_Lorenzo) | [GianticGiraffe](https://en.wikipedia.org/wiki/User:GianticGiraffe) | 924 |
-| 2026-12-01 15:39:17 | [Ludovico Boccadiferro](https://en.wikipedia.org/wiki/Ludovico_Boccadiferro) | [MerlinsCodex](https://en.wikipedia.org/wiki/User:MerlinsCodex) | 4,016 |
-| 2026-12-01 15:39:53 | [Anisoplia persiana](https://en.wikipedia.org/wiki/Anisoplia_persiana) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,988 |
-| 2026-12-01 15:42:03 | [Rock and ice, or abiotic land zone regions](https://en.wikipedia.org/wiki/Rock_and_ice%2C_or_abiotic_land_zone_regions) | [SadafSaifan](https://en.wikipedia.org/wiki/User:SadafSaifan) | 2,366 |
-| 2026-12-01 15:42:31 | [77th Berlin International Film Festival](https://en.wikipedia.org/wiki/77th_Berlin_International_Film_Festival) | [Martineden83](https://en.wikipedia.org/wiki/User:Martineden83) | 2,592 |
-| 2026-12-01 15:42:52 | [Anisoplia turcomana](https://en.wikipedia.org/wiki/Anisoplia_turcomana) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,940 |
-| 2026-12-01 15:44:14 | [Barleeia viridis](https://en.wikipedia.org/wiki/Barleeia_viridis) | [JoJan](https://en.wikipedia.org/wiki/User:JoJan) | 1,082 |
-| 2026-12-01 15:46:47 | [2026 World Tennis League](https://en.wikipedia.org/wiki/2026_World_Tennis_League) | [BundesBerti](https://en.wikipedia.org/wiki/User:BundesBerti) | 4,077 |
-| 2026-12-01 15:53:46 | [Caroline Castans](https://en.wikipedia.org/wiki/Caroline_Castans) | [Hameltion](https://en.wikipedia.org/wiki/User:Hameltion) | 6,563 |
-| 2026-12-01 15:58:02 | [2013 Westmeath Senior Hurling Championship](https://en.wikipedia.org/wiki/2013_Westmeath_Senior_Hurling_Championship) | [Panto Anto](https://en.wikipedia.org/wiki/User:Panto_Anto) | 3,018 |
-| 2026-12-01 16:00:16 | [Franz Anton Reding](https://en.wikipedia.org/wiki/Franz_Anton_Reding) | [7804j](https://en.wikipedia.org/wiki/User:7804j) | 3,344 |
-| 2026-12-01 16:00:20 | [Laurenz Tanner](https://en.wikipedia.org/wiki/Laurenz_Tanner) | [7804j](https://en.wikipedia.org/wiki/User:7804j) | 3,969 |
-| 2026-12-01 16:00:42 | [Joseph Xaver Schnyder von Wartensee](https://en.wikipedia.org/wiki/Joseph_Xaver_Schnyder_von_Wartensee) | [7804j](https://en.wikipedia.org/wiki/User:7804j) | 3,300 |
-| 2026-12-01 16:00:50 | [Friedrich Alfons Bessler von Wattingen](https://en.wikipedia.org/wiki/Friedrich_Alfons_Bessler_von_Wattingen) | [7804j](https://en.wikipedia.org/wiki/User:7804j) | 3,833 |
-| 2026-12-01 16:00:55 | [Maria Josepha Müller-Brand](https://en.wikipedia.org/wiki/Maria_Josepha_M%C3%BCller-Brand) | [7804j](https://en.wikipedia.org/wiki/User:7804j) | 3,549 |
-| 2026-12-01 16:00:58 | [Franz Maria Josef Leonz Crivelli](https://en.wikipedia.org/wiki/Franz_Maria_Josef_Leonz_Crivelli) | [7804j](https://en.wikipedia.org/wiki/User:7804j) | 3,682 |
-| 2026-12-01 16:01:02 | [Josef Anton Müller](https://en.wikipedia.org/wiki/Josef_Anton_M%C3%BCller) | [7804j](https://en.wikipedia.org/wiki/User:7804j) | 3,647 |
-| 2026-12-01 16:01:24 | [Abraham Friedrich von Wattenwyl](https://en.wikipedia.org/wiki/Abraham_Friedrich_von_Wattenwyl) | [7804j](https://en.wikipedia.org/wiki/User:7804j) | 2,941 |
-| 2026-12-01 16:01:27 | [Abraham von Graffenried](https://en.wikipedia.org/wiki/Abraham_von_Graffenried) | [7804j](https://en.wikipedia.org/wiki/User:7804j) | 4,110 |
-| 2026-12-01 16:01:33 | [Theodore E. Seiler](https://en.wikipedia.org/wiki/Theodore_E._Seiler) | [7804j](https://en.wikipedia.org/wiki/User:7804j) | 2,887 |
-| 2026-12-01 16:01:36 | [Eduard Seiler](https://en.wikipedia.org/wiki/Eduard_Seiler) | [7804j](https://en.wikipedia.org/wiki/User:7804j) | 3,004 |
-| 2026-12-01 16:01:39 | [Hermann Seiler (theologian)](https://en.wikipedia.org/wiki/Hermann_Seiler_%28theologian%29) | [7804j](https://en.wikipedia.org/wiki/User:7804j) | 3,414 |
-| 2026-12-01 16:01:52 | [Marta Urgellés](https://en.wikipedia.org/wiki/Marta_Urgell%C3%A9s) | [Cilidus](https://en.wikipedia.org/wiki/User:Cilidus) | 1,850 |
-| 2026-12-01 16:04:59 | [Henley Music Mafia](https://en.wikipedia.org/wiki/Henley_Music_Mafia) | [MIDI](https://en.wikipedia.org/wiki/User:MIDI) | 8,714 |
-| 2026-12-01 16:06:19 | [2026 World Aquatics Swimming Championships (25 m) – Women's 100 metre freestyle](https://en.wikipedia.org/wiki/2026_World_Aquatics_Swimming_Championships_%2825_m%29_%E2%80%93_Women%27s_100_metre_freestyle) | [Almagestas](https://en.wikipedia.org/wiki/User:Almagestas) | 10,409 |
-| 2026-12-01 16:06:40 | [Her Father's Song](https://en.wikipedia.org/wiki/Her_Father%27s_Song) | [AdobongPogi](https://en.wikipedia.org/wiki/User:AdobongPogi) | 3,713 |
-| 2026-12-01 16:08:45 | [Ian Wisdom](https://en.wikipedia.org/wiki/Ian_Wisdom) | [Unknown Temptation](https://en.wikipedia.org/wiki/User:Unknown_Temptation) | 5,797 |
-| 2026-12-01 16:09:01 | [Running Out: In Search of Water on the High Plains](https://en.wikipedia.org/wiki/Running_Out%3A_In_Search_of_Water_on_the_High_Plains) | [DavidDiscoverer](https://en.wikipedia.org/wiki/User:DavidDiscoverer) | 213 |
-| 2026-12-01 16:15:24 | [The Auld Hoose](https://en.wikipedia.org/wiki/The_Auld_Hoose) | [Mmberney](https://en.wikipedia.org/wiki/User:Mmberney) | 4,429 |
-| 2026-12-01 16:16:36 | [Jequez Ezzard](https://en.wikipedia.org/wiki/Jequez_Ezzard) | [JECWV](https://en.wikipedia.org/wiki/User:JECWV) | 9,102 |
-| 2026-12-01 16:17:01 | [Breathless: The Scientific Race to Defeat a Deadly Virus](https://en.wikipedia.org/wiki/Breathless%3A_The_Scientific_Race_to_Defeat_a_Deadly_Virus) | [DavidDiscoverer](https://en.wikipedia.org/wiki/User:DavidDiscoverer) | 4,606 |
-| 2026-12-01 16:17:40 | [Savagery (film)](https://en.wikipedia.org/wiki/Savagery_%28film%29) | [Martineden83](https://en.wikipedia.org/wiki/User:Martineden83) | 7,649 |
-| 2026-12-01 16:17:49 | [The Man Who Could Move Clouds](https://en.wikipedia.org/wiki/The_Man_Who_Could_Move_Clouds) | [DavidDiscoverer](https://en.wikipedia.org/wiki/User:DavidDiscoverer) | 5,313 |
-| 2026-12-01 16:18:24 | [Covered with Night](https://en.wikipedia.org/wiki/Covered_with_Night) | [DavidDiscoverer](https://en.wikipedia.org/wiki/User:DavidDiscoverer) | 4,778 |
-| 2026-12-01 16:21:31 | [2016–17 Middlesbrough F.C. Ladies season](https://en.wikipedia.org/wiki/2016%E2%80%9317_Middlesbrough_F.C._Ladies_season) | [TallPaul91](https://en.wikipedia.org/wiki/User:TallPaul91) | 21,444 |
+| 2026-12-01 16:23:58 | [2026–27 Illinois State Redbirds men's basketball team](https://en.wikipedia.org/wiki/2026%E2%80%9327_Illinois_State_Redbirds_men%27s_basketball_team) | [RedSox39](https://en.wikipedia.org/wiki/User:RedSox39) | 29,826 |
+| 2026-12-01 16:28:38 | [Abioncillo de Calatañazor](https://en.wikipedia.org/wiki/Abioncillo_de_Calata%C3%B1azor) | [Bupasival](https://en.wikipedia.org/wiki/User:Bupasival) | 11,282 |
+| 2026-12-01 16:28:47 | [WUMD (University of Michigan–Dearborn)](https://en.wikipedia.org/wiki/WUMD_%28University_of_Michigan%E2%80%93Dearborn%29) | [TheWordsmither](https://en.wikipedia.org/wiki/User:TheWordsmither) | 16,834 |
+| 2026-12-01 16:38:27 | [Aristea pusilla](https://en.wikipedia.org/wiki/Aristea_pusilla) | [505noscope](https://en.wikipedia.org/wiki/User:505noscope) | 1,302 |
+| 2026-12-01 16:39:26 | [Peter Krasinski](https://en.wikipedia.org/wiki/Peter_Krasinski) | [Fangorsangel](https://en.wikipedia.org/wiki/User:Fangorsangel) | 5,696 |
+| 2026-12-01 16:39:48 | [Randa (given name)](https://en.wikipedia.org/wiki/Randa_%28given_name%29) | [IvanScrooge98](https://en.wikipedia.org/wiki/User:IvanScrooge98) | 1,528 |
+| 2026-12-01 16:42:09 | [André Felipe Barreto-Lima](https://en.wikipedia.org/wiki/Andr%C3%A9_Felipe_Barreto-Lima) | [UtherSRG](https://en.wikipedia.org/wiki/User:UtherSRG) | 88 |
+| 2026-12-01 16:42:10 | [Pedro Tourinho Dantas](https://en.wikipedia.org/wiki/Pedro_Tourinho_Dantas) | [UtherSRG](https://en.wikipedia.org/wiki/User:UtherSRG) | 88 |
+| 2026-12-01 16:42:12 | [Carlos José S. Morais](https://en.wikipedia.org/wiki/Carlos_Jos%C3%A9_S._Morais) | [UtherSRG](https://en.wikipedia.org/wiki/User:UtherSRG) | 88 |
+| 2026-12-01 16:42:14 | [Davi Lima Pantoja](https://en.wikipedia.org/wiki/Davi_Lima_Pantoja) | [UtherSRG](https://en.wikipedia.org/wiki/User:UtherSRG) | 88 |
+| 2026-12-01 16:42:16 | [Arthur de Sena](https://en.wikipedia.org/wiki/Arthur_de_Sena) | [UtherSRG](https://en.wikipedia.org/wiki/User:UtherSRG) | 88 |
+| 2026-12-01 16:42:17 | [Heitor Campos de Sousa](https://en.wikipedia.org/wiki/Heitor_Campos_de_Sousa) | [UtherSRG](https://en.wikipedia.org/wiki/User:UtherSRG) | 88 |
+| 2026-12-01 16:42:19 | [J. Pieter Michels](https://en.wikipedia.org/wiki/J._Pieter_Michels) | [UtherSRG](https://en.wikipedia.org/wiki/User:UtherSRG) | 88 |
+| 2026-12-01 16:44:25 | [Sergi Quintela](https://en.wikipedia.org/wiki/Sergi_Quintela) | [GianticGiraffe](https://en.wikipedia.org/wiki/User:GianticGiraffe) | 1,393 |
+| 2026-12-01 16:46:29 | [Aristea lugens](https://en.wikipedia.org/wiki/Aristea_lugens) | [505noscope](https://en.wikipedia.org/wiki/User:505noscope) | 1,705 |
+| 2026-12-01 16:47:37 | [Luella Meluis](https://en.wikipedia.org/wiki/Luella_Meluis) | [Penny Richards](https://en.wikipedia.org/wiki/User:Penny_Richards) | 8,463 |
+| 2026-12-01 16:52:38 | [Raymond Shea](https://en.wikipedia.org/wiki/Raymond_Shea) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 2,263 |
+| 2026-12-01 16:53:15 | [Your Story (novel)](https://en.wikipedia.org/wiki/Your_Story_%28novel%29) | [Syn73](https://en.wikipedia.org/wiki/User:Syn73) | 10,354 |
+| 2026-12-01 16:56:07 | [Diana Moya](https://en.wikipedia.org/wiki/Diana_Moya) | [Cilidus](https://en.wikipedia.org/wiki/User:Cilidus) | 1,779 |
+| 2026-12-01 16:57:28 | [Aristea racemosa](https://en.wikipedia.org/wiki/Aristea_racemosa) | [505noscope](https://en.wikipedia.org/wiki/User:505noscope) | 1,070 |
+| 2026-12-01 16:59:35 | [List of Akademisk Boldklub international players](https://en.wikipedia.org/wiki/List_of_Akademisk_Boldklub_international_players) | [Grasmusb](https://en.wikipedia.org/wiki/User:Grasmusb) | 23,489 |
+| 2026-12-01 17:01:38 | [Peter Fleming (paediatrician)](https://en.wikipedia.org/wiki/Peter_Fleming_%28paediatrician%29) | [Utusaar5663](https://en.wikipedia.org/wiki/User:Utusaar5663) | 14,327 |
+| 2026-12-01 17:03:54 | [2026 World Aquatics Swimming Championships (25 m) – Men's 100 metre freestyle](https://en.wikipedia.org/wiki/2026_World_Aquatics_Swimming_Championships_%2825_m%29_%E2%80%93_Men%27s_100_metre_freestyle) | [Almagestas](https://en.wikipedia.org/wiki/User:Almagestas) | 12,299 |
+| 2026-12-01 17:04:29 | [Sudanese Muslim Brotherhood](https://en.wikipedia.org/wiki/Sudanese_Muslim_Brotherhood) | [Brown caterpillar12](https://en.wikipedia.org/wiki/User:Brown_caterpillar12) | 16,730 |
+| 2026-12-01 17:07:43 | [Andrea van Langen](https://en.wikipedia.org/wiki/Andrea_van_Langen) | [Knypster](https://en.wikipedia.org/wiki/User:Knypster) | 4,876 |
+| 2026-12-01 17:07:53 | [Nine Lives Kat(Inside No. 9)](https://en.wikipedia.org/wiki/Nine_Lives_Kat%28Inside_No._9%29) | [Rockboy421](https://en.wikipedia.org/wiki/User:Rockboy421) | 9,689 |
+| 2026-12-01 17:08:34 | [Jillian Gregorski](https://en.wikipedia.org/wiki/Jillian_Gregorski) | [Hameltion](https://en.wikipedia.org/wiki/User:Hameltion) | 6,980 |
+| 2026-12-01 17:09:56 | [2026 Chiayi City local election](https://en.wikipedia.org/wiki/2026_Chiayi_City_local_election) | [CptnPhasma](https://en.wikipedia.org/wiki/User:CptnPhasma) | 12,133 |
+| 2026-12-01 17:10:31 | [Aristea ensifolia](https://en.wikipedia.org/wiki/Aristea_ensifolia) | [505noscope](https://en.wikipedia.org/wiki/User:505noscope) | 1,146 |
+| 2026-12-01 17:10:33 | [Crown of Theodelinda](https://en.wikipedia.org/wiki/Crown_of_Theodelinda) | [Tenris094](https://en.wikipedia.org/wiki/User:Tenris094) | 1,540 |
+| 2026-12-01 17:10:56 | [Mayumi Yoshiyama](https://en.wikipedia.org/wiki/Mayumi_Yoshiyama) | [B81161625](https://en.wikipedia.org/wiki/User:B81161625) | 1,491 |
+| 2026-12-01 17:14:09 | [Bob the Builder (disambiguation)](https://en.wikipedia.org/wiki/Bob_the_Builder_%28disambiguation%29) | [Thomasfan1000](https://en.wikipedia.org/wiki/User:Thomasfan1000) | 445 |
+| 2026-12-01 17:14:54 | [Alfred Millenary](https://en.wikipedia.org/wiki/Alfred_Millenary) | [RanulfLampard](https://en.wikipedia.org/wiki/User:RanulfLampard) | 12,220 |
+| 2026-12-01 17:17:13 | [Aristea recisa](https://en.wikipedia.org/wiki/Aristea_recisa) | [505noscope](https://en.wikipedia.org/wiki/User:505noscope) | 1,048 |
