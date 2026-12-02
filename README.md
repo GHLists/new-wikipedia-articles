@@ -13,42 +13,48 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-02 07:21 UTC](data/en/new-articles-2026-12-02T07-21-42Z.csv) | 10 |
-| Japanese | `ja` | [2026-12-02 07:21 UTC](data/ja/new-articles-2026-12-02T07-21-42Z.csv) | 2 |
-| Chinese | `zh` | [2026-12-02 07:21 UTC](data/zh/new-articles-2026-12-02T07-21-42Z.csv) | 23 |
-| French | `fr` | [2026-12-02 07:21 UTC](data/fr/new-articles-2026-12-02T07-21-42Z.csv) | 5 |
-| German | `de` | [2026-12-02 07:21 UTC](data/de/new-articles-2026-12-02T07-21-42Z.csv) | 2 |
-| Russian | `ru` | [2026-12-02 07:21 UTC](data/ru/new-articles-2026-12-02T07-21-42Z.csv) | 8 |
-| Spanish | `es` | [2026-12-02 07:21 UTC](data/es/new-articles-2026-12-02T07-21-42Z.csv) | 3 |
-| Italian | `it` | [2026-12-02 07:21 UTC](data/it/new-articles-2026-12-02T07-21-42Z.csv) | 4 |
+| English | `en` | [2026-12-02 08:20 UTC](data/en/new-articles-2026-12-02T08-20-30Z.csv) | 16 |
+| Japanese | `ja` | [2026-12-02 08:20 UTC](data/ja/new-articles-2026-12-02T08-20-30Z.csv) | 6 |
+| Chinese | `zh` | [2026-12-02 08:20 UTC](data/zh/new-articles-2026-12-02T08-20-30Z.csv) | 37 |
+| French | `fr` | [2026-12-02 08:20 UTC](data/fr/new-articles-2026-12-02T08-20-30Z.csv) | 6 |
+| German | `de` | [2026-12-02 08:20 UTC](data/de/new-articles-2026-12-02T08-20-30Z.csv) | 6 |
+| Russian | `ru` | [2026-12-02 08:20 UTC](data/ru/new-articles-2026-12-02T08-20-30Z.csv) | 8 |
+| Spanish | `es` | [2026-12-02 08:20 UTC](data/es/new-articles-2026-12-02T08-20-30Z.csv) | 8 |
+| Italian | `it` | [2026-12-02 08:20 UTC](data/it/new-articles-2026-12-02T08-20-30Z.csv) | 6 |
 | Portuguese | `pt` | [2026-12-02 06:20 UTC](data/pt/new-articles-2026-12-02T06-20-34Z.csv) | 1 |
-| Polish | `pl` | [2026-12-02 07:21 UTC](data/pl/new-articles-2026-12-02T07-21-42Z.csv) | 1 |
-| Arabic | `ar` | [2026-12-02 07:21 UTC](data/ar/new-articles-2026-12-02T07-21-42Z.csv) | 4 |
-| Persian | `fa` | [2026-12-02 07:21 UTC](data/fa/new-articles-2026-12-02T07-21-42Z.csv) | 2 |
-| Turkish | `tr` | [2026-12-02 07:21 UTC](data/tr/new-articles-2026-12-02T07-21-42Z.csv) | 3 |
-| Hebrew | `he` | [2026-12-02 07:21 UTC](data/he/new-articles-2026-12-02T07-21-42Z.csv) | 7 |
-| Swedish | `sv` | [2026-12-02 07:21 UTC](data/sv/new-articles-2026-12-02T07-21-42Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-02 07:21 UTC](data/nl/new-articles-2026-12-02T07-21-42Z.csv) | 3 |
-| Korean | `ko` | [2026-12-02 07:21 UTC](data/ko/new-articles-2026-12-02T07-21-42Z.csv) | 8 |
-| Indonesian | `id` | [2026-12-02 07:21 UTC](data/id/new-articles-2026-12-02T07-21-42Z.csv) | 4 |
-| Ukrainian | `uk` | [2026-12-02 07:21 UTC](data/uk/new-articles-2026-12-02T07-21-42Z.csv) | 8 |
-| Vietnamese | `vi` | [2026-12-02 06:20 UTC](data/vi/new-articles-2026-12-02T06-20-34Z.csv) | 2 |
+| Polish | `pl` | [2026-12-02 08:20 UTC](data/pl/new-articles-2026-12-02T08-20-30Z.csv) | 2 |
+| Arabic | `ar` | [2026-12-02 08:20 UTC](data/ar/new-articles-2026-12-02T08-20-30Z.csv) | 1 |
+| Persian | `fa` | [2026-12-02 08:20 UTC](data/fa/new-articles-2026-12-02T08-20-30Z.csv) | 2 |
+| Turkish | `tr` | [2026-12-02 08:20 UTC](data/tr/new-articles-2026-12-02T08-20-30Z.csv) | 2 |
+| Hebrew | `he` | [2026-12-02 08:20 UTC](data/he/new-articles-2026-12-02T08-20-30Z.csv) | 1 |
+| Swedish | `sv` | [2026-12-02 08:20 UTC](data/sv/new-articles-2026-12-02T08-20-30Z.csv) | 4 |
+| Dutch | `nl` | [2026-12-02 08:20 UTC](data/nl/new-articles-2026-12-02T08-20-30Z.csv) | 4 |
+| Korean | `ko` | [2026-12-02 08:20 UTC](data/ko/new-articles-2026-12-02T08-20-30Z.csv) | 2 |
+| Indonesian | `id` | [2026-12-02 08:20 UTC](data/id/new-articles-2026-12-02T08-20-30Z.csv) | 7 |
+| Ukrainian | `uk` | [2026-12-02 08:20 UTC](data/uk/new-articles-2026-12-02T08-20-30Z.csv) | 6 |
+| Vietnamese | `vi` | [2026-12-02 08:20 UTC](data/vi/new-articles-2026-12-02T08-20-30Z.csv) | 2 |
 
-## English (en) — 2026-12-02 07:21 UTC
+## English (en) — 2026-12-02 08:20 UTC
 
-New articles created between 2026-12-02 06:20 UTC and 2026-12-02 07:21 UTC.
+New articles created between 2026-12-02 07:21 UTC and 2026-12-02 08:20 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-02T07-21-42Z.csv)
+[Full CSV](data/en/new-articles-2026-12-02T08-20-30Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-02 06:34:30 | [Rahugana Gautama](https://en.wikipedia.org/wiki/Rahugana_Gautama) | [Sntshkumar750](https://en.wikipedia.org/wiki/User:Sntshkumar750) | 1,670 |
-| 2026-12-02 06:35:50 | [Clara Yuhn](https://en.wikipedia.org/wiki/Clara_Yuhn) | [DetroitFan7](https://en.wikipedia.org/wiki/User:DetroitFan7) | 5,457 |
-| 2026-12-02 06:36:13 | [Lia van Vugt](https://en.wikipedia.org/wiki/Lia_van_Vugt) | [Jvhertum](https://en.wikipedia.org/wiki/User:Jvhertum) | 8,001 |
-| 2026-12-02 06:39:15 | [Werner Kalecinski](https://en.wikipedia.org/wiki/Werner_Kalecinski) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 3,843 |
-| 2026-12-02 06:45:02 | [Ao vivo (Eliane Elias album)](https://en.wikipedia.org/wiki/Ao_vivo_%28Eliane_Elias_album%29) | [Lamro](https://en.wikipedia.org/wiki/User:Lamro) | 3,607 |
-| 2026-12-02 06:55:43 | [2015–16 New Zealand Formula Ford Championship](https://en.wikipedia.org/wiki/2015%E2%80%9316_New_Zealand_Formula_Ford_Championship) | [SquirrelIAm](https://en.wikipedia.org/wiki/User:SquirrelIAm) | 23,041 |
-| 2026-12-02 07:00:55 | [Biswanath Kar](https://en.wikipedia.org/wiki/Biswanath_Kar) | [S4yam](https://en.wikipedia.org/wiki/User:S4yam) | 5,508 |
-| 2026-12-02 07:02:39 | [2026 Women's Hockey5s Pan American Cup](https://en.wikipedia.org/wiki/2026_Women%27s_Hockey5s_Pan_American_Cup) | [SaoTanTeeta](https://en.wikipedia.org/wiki/User:SaoTanTeeta) | 1,712 |
-| 2026-12-02 07:08:34 | [Laccaria nobilis](https://en.wikipedia.org/wiki/Laccaria_nobilis) | [TheNatureKid](https://en.wikipedia.org/wiki/User:TheNatureKid) | 3,667 |
-| 2026-12-02 07:15:49 | [2027 English cricket season](https://en.wikipedia.org/wiki/2027_English_cricket_season) | [Sagarsq](https://en.wikipedia.org/wiki/User:Sagarsq) | 1,775 |
+| 2026-12-02 07:24:58 | [COSSAC](https://en.wikipedia.org/wiki/COSSAC) | [Guylaen](https://en.wikipedia.org/wiki/User:Guylaen) | 9,244 |
+| 2026-12-02 07:25:08 | [Bafana (disambiguation)](https://en.wikipedia.org/wiki/Bafana_%28disambiguation%29) | [Axxter99](https://en.wikipedia.org/wiki/User:Axxter99) | 327 |
+| 2026-12-02 07:26:30 | [2026 Women's Premier Hockey League](https://en.wikipedia.org/wiki/2026_Women%27s_Premier_Hockey_League) | [Lachie23](https://en.wikipedia.org/wiki/User:Lachie23) | 10,381 |
+| 2026-12-02 07:29:22 | [2011 in Oregon](https://en.wikipedia.org/wiki/2011_in_Oregon) | [Doomhope](https://en.wikipedia.org/wiki/User:Doomhope) | 1,412 |
+| 2026-12-02 07:29:29 | [Raju Baviskar](https://en.wikipedia.org/wiki/Raju_Baviskar) | [Dharmadhyaksha](https://en.wikipedia.org/wiki/User:Dharmadhyaksha) | 1,794 |
+| 2026-12-02 07:31:24 | [Olipa Gerald](https://en.wikipedia.org/wiki/Olipa_Gerald) | [Cric editor](https://en.wikipedia.org/wiki/User:Cric_editor) | 9,103 |
+| 2026-12-02 07:33:16 | [79th Tank Battalion](https://en.wikipedia.org/wiki/79th_Tank_Battalion) | [Inverise](https://en.wikipedia.org/wiki/User:Inverise) | 6,964 |
+| 2026-12-02 07:37:24 | [Western Ghats Ecologically Sensitive Area](https://en.wikipedia.org/wiki/Western_Ghats_Ecologically_Sensitive_Area) | [Anand2202](https://en.wikipedia.org/wiki/User:Anand2202) | 3,097 |
+| 2026-12-02 07:50:16 | [Arturo Prat Naval Academy](https://en.wikipedia.org/wiki/Arturo_Prat_Naval_Academy) | [Moonraker](https://en.wikipedia.org/wiki/User:Moonraker) | 4,302 |
+| 2026-12-02 07:57:37 | [Laura Fuoco](https://en.wikipedia.org/wiki/Laura_Fuoco) | [DetroitFan7](https://en.wikipedia.org/wiki/User:DetroitFan7) | 4,989 |
+| 2026-12-02 07:58:51 | [Fuoco](https://en.wikipedia.org/wiki/Fuoco) | [DetroitFan7](https://en.wikipedia.org/wiki/User:DetroitFan7) | 191 |
+| 2026-12-02 08:03:07 | [They Have Escaped](https://en.wikipedia.org/wiki/They_Have_Escaped) | [Cavarrone](https://en.wikipedia.org/wiki/User:Cavarrone) | 4,530 |
+| 2026-12-02 08:03:38 | [Jewel (surname)](https://en.wikipedia.org/wiki/Jewel_%28surname%29) | [Charles Matthews](https://en.wikipedia.org/wiki/User:Charles_Matthews) | 461 |
+| 2026-12-02 08:07:36 | [JetsHonorboards](https://en.wikipedia.org/wiki/JetsHonorboards) | [Dickkyboy](https://en.wikipedia.org/wiki/User:Dickkyboy) | 29 |
+| 2026-12-02 08:15:04 | [Honda Alpha](https://en.wikipedia.org/wiki/Honda_Alpha) | [Andra Febrian](https://en.wikipedia.org/wiki/User:Andra_Febrian) | 8,134 |
+| 2026-12-02 08:19:39 | [Anisoplia signata](https://en.wikipedia.org/wiki/Anisoplia_signata) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,360 |
