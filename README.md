@@ -13,50 +13,48 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-02 02:19 UTC](data/en/new-articles-2026-12-02T02-19-03Z.csv) | 18 |
-| Japanese | `ja` | [2026-12-02 02:19 UTC](data/ja/new-articles-2026-12-02T02-19-03Z.csv) | 6 |
-| Chinese | `zh` | [2026-12-02 02:19 UTC](data/zh/new-articles-2026-12-02T02-19-03Z.csv) | 9 |
-| French | `fr` | [2026-12-02 02:19 UTC](data/fr/new-articles-2026-12-02T02-19-03Z.csv) | 2 |
-| German | `de` | [2026-12-02 01:21 UTC](data/de/new-articles-2026-12-02T01-21-48Z.csv) | 6 |
-| Russian | `ru` | [2026-12-02 02:19 UTC](data/ru/new-articles-2026-12-02T02-19-03Z.csv) | 4 |
-| Spanish | `es` | [2026-12-02 02:19 UTC](data/es/new-articles-2026-12-02T02-19-03Z.csv) | 3 |
-| Italian | `it` | [2026-12-02 02:19 UTC](data/it/new-articles-2026-12-02T02-19-03Z.csv) | 3 |
-| Portuguese | `pt` | [2026-12-02 02:19 UTC](data/pt/new-articles-2026-12-02T02-19-03Z.csv) | 36 |
-| Polish | `pl` | [2026-12-02 02:19 UTC](data/pl/new-articles-2026-12-02T02-19-03Z.csv) | 1 |
-| Arabic | `ar` | [2026-12-02 02:19 UTC](data/ar/new-articles-2026-12-02T02-19-03Z.csv) | 3 |
-| Persian | `fa` | [2026-12-02 02:19 UTC](data/fa/new-articles-2026-12-02T02-19-03Z.csv) | 1 |
+| English | `en` | [2026-12-02 03:21 UTC](data/en/new-articles-2026-12-02T03-21-04Z.csv) | 16 |
+| Japanese | `ja` | [2026-12-02 03:21 UTC](data/ja/new-articles-2026-12-02T03-21-04Z.csv) | 11 |
+| Chinese | `zh` | [2026-12-02 03:21 UTC](data/zh/new-articles-2026-12-02T03-21-04Z.csv) | 6 |
+| French | `fr` | [2026-12-02 03:21 UTC](data/fr/new-articles-2026-12-02T03-21-04Z.csv) | 1 |
+| German | `de` | [2026-12-02 03:21 UTC](data/de/new-articles-2026-12-02T03-21-04Z.csv) | 2 |
+| Russian | `ru` | [2026-12-02 03:21 UTC](data/ru/new-articles-2026-12-02T03-21-04Z.csv) | 1 |
+| Spanish | `es` | [2026-12-02 03:21 UTC](data/es/new-articles-2026-12-02T03-21-04Z.csv) | 6 |
+| Italian | `it` | [2026-12-02 03:21 UTC](data/it/new-articles-2026-12-02T03-21-04Z.csv) | 4 |
+| Portuguese | `pt` | [2026-12-02 03:21 UTC](data/pt/new-articles-2026-12-02T03-21-04Z.csv) | 17 |
+| Polish | `pl` | [2026-12-02 03:21 UTC](data/pl/new-articles-2026-12-02T03-21-04Z.csv) | 3 |
+| Arabic | `ar` | [2026-12-02 03:21 UTC](data/ar/new-articles-2026-12-02T03-21-04Z.csv) | 2 |
+| Persian | `fa` | [2026-12-02 03:21 UTC](data/fa/new-articles-2026-12-02T03-21-04Z.csv) | 4 |
 | Turkish | `tr` | [2026-12-02 01:21 UTC](data/tr/new-articles-2026-12-02T01-21-48Z.csv) | 2 |
 | Hebrew | `he` | [2026-12-01 23:19 UTC](data/he/new-articles-2026-12-01T23-19-08Z.csv) | 2 |
 | Swedish | `sv` | [2026-12-02 02:19 UTC](data/sv/new-articles-2026-12-02T02-19-03Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-02 02:19 UTC](data/nl/new-articles-2026-12-02T02-19-03Z.csv) | 2 |
-| Korean | `ko` | [2026-12-02 02:19 UTC](data/ko/new-articles-2026-12-02T02-19-03Z.csv) | 6 |
-| Indonesian | `id` | [2026-12-02 02:19 UTC](data/id/new-articles-2026-12-02T02-19-03Z.csv) | 3 |
-| Ukrainian | `uk` | [2026-12-02 01:21 UTC](data/uk/new-articles-2026-12-02T01-21-48Z.csv) | 4 |
-| Vietnamese | `vi` | [2026-12-02 02:19 UTC](data/vi/new-articles-2026-12-02T02-19-03Z.csv) | 3 |
+| Dutch | `nl` | [2026-12-02 03:21 UTC](data/nl/new-articles-2026-12-02T03-21-04Z.csv) | 2 |
+| Korean | `ko` | [2026-12-02 03:21 UTC](data/ko/new-articles-2026-12-02T03-21-04Z.csv) | 13 |
+| Indonesian | `id` | [2026-12-02 03:21 UTC](data/id/new-articles-2026-12-02T03-21-04Z.csv) | 5 |
+| Ukrainian | `uk` | [2026-12-02 03:21 UTC](data/uk/new-articles-2026-12-02T03-21-04Z.csv) | 2 |
+| Vietnamese | `vi` | [2026-12-02 03:21 UTC](data/vi/new-articles-2026-12-02T03-21-04Z.csv) | 1 |
 
-## English (en) — 2026-12-02 02:19 UTC
+## English (en) — 2026-12-02 03:21 UTC
 
-New articles created between 2026-12-02 01:21 UTC and 2026-12-02 02:19 UTC.
+New articles created between 2026-12-02 02:19 UTC and 2026-12-02 03:21 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-02T02-19-03Z.csv)
+[Full CSV](data/en/new-articles-2026-12-02T03-21-04Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-02 01:30:11 | [1928 Cheney Normal Savages football team](https://en.wikipedia.org/wiki/1928_Cheney_Normal_Savages_football_team) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 5,554 |
-| 2026-12-02 01:32:22 | [UpShot Tampa](https://en.wikipedia.org/wiki/UpShot_Tampa) | [Bread1940](https://en.wikipedia.org/wiki/User:Bread1940) | 1,637 |
-| 2026-12-02 01:32:48 | [Renée Hirschon](https://en.wikipedia.org/wiki/Ren%C3%A9e_Hirschon) | [Tiorote](https://en.wikipedia.org/wiki/User:Tiorote) | 6,502 |
-| 2026-12-02 01:36:42 | [Siege of Cáceres (1227)](https://en.wikipedia.org/wiki/Siege_of_C%C3%A1ceres_%281227%29) | [Srnec](https://en.wikipedia.org/wiki/User:Srnec) | 8,189 |
-| 2026-12-02 01:45:19 | [Capture of Emilio Aguinaldo](https://en.wikipedia.org/wiki/Capture_of_Emilio_Aguinaldo) | [FilBox101](https://en.wikipedia.org/wiki/User:FilBox101) | 8,236 |
-| 2026-12-02 01:46:24 | [Brad Ranson](https://en.wikipedia.org/wiki/Brad_Ranson) | [Nws5683](https://en.wikipedia.org/wiki/User:Nws5683) | 6,597 |
-| 2026-12-02 01:48:14 | [Bustan al-Khas](https://en.wikipedia.org/wiki/Bustan_al-Khas) | [Ayham4002](https://en.wikipedia.org/wiki/User:Ayham4002) | 3,422 |
-| 2026-12-02 01:54:52 | [2026 Open de Limoges](https://en.wikipedia.org/wiki/2026_Open_de_Limoges) | [Yimingbao](https://en.wikipedia.org/wiki/User:Yimingbao) | 2,923 |
-| 2026-12-02 01:55:19 | [Nanjing Museum Administration](https://en.wikipedia.org/wiki/Nanjing_Museum_Administration) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 4,880 |
-| 2026-12-02 01:58:05 | [Malik Odeyinka](https://en.wikipedia.org/wiki/Malik_Odeyinka) | [Elopez76](https://en.wikipedia.org/wiki/User:Elopez76) | 7,776 |
-| 2026-12-02 02:00:56 | [Randall England](https://en.wikipedia.org/wiki/Randall_England) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 3,316 |
-| 2026-12-02 02:01:49 | [Yoshioka (crater)](https://en.wikipedia.org/wiki/Yoshioka_%28crater%29) | [Vitorperrut555](https://en.wikipedia.org/wiki/User:Vitorperrut555) | 1,174 |
-| 2026-12-02 02:05:55 | [Trabea (comic poet)](https://en.wikipedia.org/wiki/Trabea_%28comic_poet%29) | [Graearms](https://en.wikipedia.org/wiki/User:Graearms) | 1,325 |
-| 2026-12-02 02:06:29 | [Maserati Ghibli (AM115)](https://en.wikipedia.org/wiki/Maserati_Ghibli_%28AM115%29) | [Jonas1015119](https://en.wikipedia.org/wiki/User:Jonas1015119) | 7,438 |
-| 2026-12-02 02:08:16 | [1929 Cheney Normal Savages football team](https://en.wikipedia.org/wiki/1929_Cheney_Normal_Savages_football_team) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 5,536 |
-| 2026-12-02 02:12:40 | [76th Battalion](https://en.wikipedia.org/wiki/76th_Battalion) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 442 |
-| 2026-12-02 02:14:58 | [Pingxi Sky Lantern Festival](https://en.wikipedia.org/wiki/Pingxi_Sky_Lantern_Festival) | [Heeheemalu](https://en.wikipedia.org/wiki/User:Heeheemalu) | 5,119 |
-| 2026-12-02 02:15:40 | [Maserati Ghibli (AM336)](https://en.wikipedia.org/wiki/Maserati_Ghibli_%28AM336%29) | [Jonas1015119](https://en.wikipedia.org/wiki/User:Jonas1015119) | 13,874 |
+| 2026-12-02 02:23:17 | [77th Battalion](https://en.wikipedia.org/wiki/77th_Battalion) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 348 |
+| 2026-12-02 02:26:50 | [78th Battalion](https://en.wikipedia.org/wiki/78th_Battalion) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 391 |
+| 2026-12-02 02:28:02 | [Verdict Not Guilty](https://en.wikipedia.org/wiki/Verdict_Not_Guilty) | [Jay Jokerr](https://en.wikipedia.org/wiki/User:Jay_Jokerr) | 3,262 |
+| 2026-12-02 02:31:08 | [James J. Lingane](https://en.wikipedia.org/wiki/James_J._Lingane) | [Sora Fujita](https://en.wikipedia.org/wiki/User:Sora_Fujita) | 3,456 |
+| 2026-12-02 02:37:05 | [80th Battalion](https://en.wikipedia.org/wiki/80th_Battalion) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 408 |
+| 2026-12-02 02:45:47 | [81st Battalion](https://en.wikipedia.org/wiki/81st_Battalion) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 397 |
+| 2026-12-02 02:48:45 | [Abd El-Karim Masri](https://en.wikipedia.org/wiki/Abd_El-Karim_Masri) | [David O. Johnson](https://en.wikipedia.org/wiki/User:David_O._Johnson) | 1,753 |
+| 2026-12-02 02:49:03 | [2027 Metro Conference men's basketball tournament](https://en.wikipedia.org/wiki/2027_Metro_Conference_men%27s_basketball_tournament) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 6,121 |
+| 2026-12-02 02:58:45 | [82nd Battalion](https://en.wikipedia.org/wiki/82nd_Battalion) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 616 |
+| 2026-12-02 02:59:32 | [2027 Southland Conference men's basketball tournament](https://en.wikipedia.org/wiki/2027_Southland_Conference_men%27s_basketball_tournament) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 6,276 |
+| 2026-12-02 03:07:17 | [2027 Sun Belt Conference men's basketball tournament](https://en.wikipedia.org/wiki/2027_Sun_Belt_Conference_men%27s_basketball_tournament) | [BullDawg2021](https://en.wikipedia.org/wiki/User:BullDawg2021) | 6,756 |
+| 2026-12-02 03:10:22 | [K2 Space](https://en.wikipedia.org/wiki/K2_Space) | [RabidTuberculosis](https://en.wikipedia.org/wiki/User:RabidTuberculosis) | 17,040 |
+| 2026-12-02 03:12:33 | [Lasioglossum victoriae](https://en.wikipedia.org/wiki/Lasioglossum_victoriae) | [Maias](https://en.wikipedia.org/wiki/User:Maias) | 2,379 |
+| 2026-12-02 03:12:34 | [Prognostic and diagnostic equations](https://en.wikipedia.org/wiki/Prognostic_and_diagnostic_equations) | [LaminarHurricane](https://en.wikipedia.org/wiki/User:LaminarHurricane) | 3,665 |
+| 2026-12-02 03:14:29 | [2027 Southern Conference men's basketball tournament](https://en.wikipedia.org/wiki/2027_Southern_Conference_men%27s_basketball_tournament) | [BullDawg2021](https://en.wikipedia.org/wiki/User:BullDawg2021) | 4,969 |
+| 2026-12-02 03:17:54 | [184th Battalion](https://en.wikipedia.org/wiki/184th_Battalion) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 441 |
