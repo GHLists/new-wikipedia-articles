@@ -13,63 +13,56 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-02 18:20 UTC](data/en/new-articles-2026-12-02T18-20-36Z.csv) | 31 |
-| Japanese | `ja` | [2026-12-02 18:20 UTC](data/ja/new-articles-2026-12-02T18-20-36Z.csv) | 5 |
-| Chinese | `zh` | [2026-12-02 18:20 UTC](data/zh/new-articles-2026-12-02T18-20-36Z.csv) | 5 |
-| French | `fr` | [2026-12-02 18:20 UTC](data/fr/new-articles-2026-12-02T18-20-36Z.csv) | 9 |
-| German | `de` | [2026-12-02 18:20 UTC](data/de/new-articles-2026-12-02T18-20-36Z.csv) | 11 |
-| Russian | `ru` | [2026-12-02 18:20 UTC](data/ru/new-articles-2026-12-02T18-20-36Z.csv) | 26 |
-| Spanish | `es` | [2026-12-02 18:20 UTC](data/es/new-articles-2026-12-02T18-20-36Z.csv) | 14 |
-| Italian | `it` | [2026-12-02 18:20 UTC](data/it/new-articles-2026-12-02T18-20-36Z.csv) | 10 |
-| Portuguese | `pt` | [2026-12-02 18:20 UTC](data/pt/new-articles-2026-12-02T18-20-36Z.csv) | 10 |
-| Polish | `pl` | [2026-12-02 18:20 UTC](data/pl/new-articles-2026-12-02T18-20-36Z.csv) | 5 |
-| Arabic | `ar` | [2026-12-02 18:20 UTC](data/ar/new-articles-2026-12-02T18-20-36Z.csv) | 13 |
-| Persian | `fa` | [2026-12-02 18:20 UTC](data/fa/new-articles-2026-12-02T18-20-36Z.csv) | 295 |
-| Turkish | `tr` | [2026-12-02 18:20 UTC](data/tr/new-articles-2026-12-02T18-20-36Z.csv) | 11 |
-| Hebrew | `he` | [2026-12-02 18:20 UTC](data/he/new-articles-2026-12-02T18-20-36Z.csv) | 4 |
-| Swedish | `sv` | [2026-12-02 18:20 UTC](data/sv/new-articles-2026-12-02T18-20-36Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-02 18:20 UTC](data/nl/new-articles-2026-12-02T18-20-36Z.csv) | 7 |
+| English | `en` | [2026-12-02 19:19 UTC](data/en/new-articles-2026-12-02T19-19-00Z.csv) | 24 |
+| Japanese | `ja` | [2026-12-02 19:19 UTC](data/ja/new-articles-2026-12-02T19-19-00Z.csv) | 2 |
+| Chinese | `zh` | [2026-12-02 19:19 UTC](data/zh/new-articles-2026-12-02T19-19-00Z.csv) | 4 |
+| French | `fr` | [2026-12-02 19:19 UTC](data/fr/new-articles-2026-12-02T19-19-00Z.csv) | 8 |
+| German | `de` | [2026-12-02 19:19 UTC](data/de/new-articles-2026-12-02T19-19-00Z.csv) | 15 |
+| Russian | `ru` | [2026-12-02 19:19 UTC](data/ru/new-articles-2026-12-02T19-19-00Z.csv) | 8 |
+| Spanish | `es` | [2026-12-02 19:19 UTC](data/es/new-articles-2026-12-02T19-19-00Z.csv) | 11 |
+| Italian | `it` | [2026-12-02 19:19 UTC](data/it/new-articles-2026-12-02T19-19-00Z.csv) | 6 |
+| Portuguese | `pt` | [2026-12-02 19:19 UTC](data/pt/new-articles-2026-12-02T19-19-00Z.csv) | 12 |
+| Polish | `pl` | [2026-12-02 19:19 UTC](data/pl/new-articles-2026-12-02T19-19-00Z.csv) | 8 |
+| Arabic | `ar` | [2026-12-02 19:19 UTC](data/ar/new-articles-2026-12-02T19-19-00Z.csv) | 5 |
+| Persian | `fa` | [2026-12-02 19:19 UTC](data/fa/new-articles-2026-12-02T19-19-00Z.csv) | 285 |
+| Turkish | `tr` | [2026-12-02 19:19 UTC](data/tr/new-articles-2026-12-02T19-19-00Z.csv) | 6 |
+| Hebrew | `he` | [2026-12-02 19:19 UTC](data/he/new-articles-2026-12-02T19-19-00Z.csv) | 3 |
+| Swedish | `sv` | [2026-12-02 19:19 UTC](data/sv/new-articles-2026-12-02T19-19-00Z.csv) | 3 |
+| Dutch | `nl` | [2026-12-02 19:19 UTC](data/nl/new-articles-2026-12-02T19-19-00Z.csv) | 2 |
 | Korean | `ko` | [2026-12-02 17:20 UTC](data/ko/new-articles-2026-12-02T17-20-33Z.csv) | 1 |
 | Indonesian | `id` | [2026-12-02 16:19 UTC](data/id/new-articles-2026-12-02T16-19-03Z.csv) | 3 |
-| Ukrainian | `uk` | [2026-12-02 18:20 UTC](data/uk/new-articles-2026-12-02T18-20-36Z.csv) | 35 |
+| Ukrainian | `uk` | [2026-12-02 19:19 UTC](data/uk/new-articles-2026-12-02T19-19-00Z.csv) | 13 |
 | Vietnamese | `vi` | [2026-12-02 17:20 UTC](data/vi/new-articles-2026-12-02T17-20-33Z.csv) | 5 |
 
-## English (en) — 2026-12-02 18:20 UTC
+## English (en) — 2026-12-02 19:19 UTC
 
-New articles created between 2026-12-02 17:20 UTC and 2026-12-02 18:20 UTC.
+New articles created between 2026-12-02 18:20 UTC and 2026-12-02 19:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-02T18-20-36Z.csv)
+[Full CSV](data/en/new-articles-2026-12-02T19-19-00Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-02 17:29:26 | [2026–27 UNC Greensboro Spartans men's basketball team](https://en.wikipedia.org/wiki/2026%E2%80%9327_UNC_Greensboro_Spartans_men%27s_basketball_team) | [RedSox39](https://en.wikipedia.org/wiki/User:RedSox39) | 28,172 |
-| 2026-12-02 17:29:33 | [The Unexplainable Disappearance of Mars Patel (podcast)](https://en.wikipedia.org/wiki/The_Unexplainable_Disappearance_of_Mars_Patel_%28podcast%29) | [Dch34scioly](https://en.wikipedia.org/wiki/User:Dch34scioly) | 794 |
-| 2026-12-02 17:30:33 | [Listed buildings in Rufforth with Knapton](https://en.wikipedia.org/wiki/Listed_buildings_in_Rufforth_with_Knapton) | [Peter I. Vardy](https://en.wikipedia.org/wiki/User:Peter_I._Vardy) | 6,807 |
-| 2026-12-02 17:33:27 | [SpeakLeash](https://en.wikipedia.org/wiki/SpeakLeash) | [Karmelki90](https://en.wikipedia.org/wiki/User:Karmelki90) | 2,895 |
-| 2026-12-02 17:37:55 | [Sherman Township, Washington County, Kansas](https://en.wikipedia.org/wiki/Sherman_Township%2C_Washington_County%2C_Kansas) | [Mtcat101](https://en.wikipedia.org/wiki/User:Mtcat101) | 5,966 |
-| 2026-12-02 17:37:57 | [Chand (1944 film)](https://en.wikipedia.org/wiki/Chand_%281944_film%29) | [LivingLife1976](https://en.wikipedia.org/wiki/User:LivingLife1976) | 1,199 |
-| 2026-12-02 17:37:59 | [Panotrogus](https://en.wikipedia.org/wiki/Panotrogus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,504 |
-| 2026-12-02 17:39:36 | [Kalidindi Ramachandra Raju](https://en.wikipedia.org/wiki/Kalidindi_Ramachandra_Raju) | [Davidindia](https://en.wikipedia.org/wiki/User:Davidindia) | 2,486 |
-| 2026-12-02 17:40:00 | [Federation of Ukrainian Student Organizations of America](https://en.wikipedia.org/wiki/Federation_of_Ukrainian_Student_Organizations_of_America) | [QuaintCable](https://en.wikipedia.org/wiki/User:QuaintCable) | 28,683 |
-| 2026-12-02 17:41:30 | [Borja Cabezón](https://en.wikipedia.org/wiki/Borja_Cabez%C3%B3n) | [Cilidus](https://en.wikipedia.org/wiki/User:Cilidus) | 2,121 |
-| 2026-12-02 17:42:44 | [Panotrogus afghanus](https://en.wikipedia.org/wiki/Panotrogus_afghanus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,938 |
-| 2026-12-02 17:46:28 | [Adoretus machatschkei](https://en.wikipedia.org/wiki/Adoretus_machatschkei) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,914 |
-| 2026-12-02 17:47:09 | [Satshatemnus](https://en.wikipedia.org/wiki/Satshatemnus) | [Hellckan](https://en.wikipedia.org/wiki/User:Hellckan) | 3,520 |
-| 2026-12-02 17:51:37 | [Euonthophagus loeffleri](https://en.wikipedia.org/wiki/Euonthophagus_loeffleri) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,079 |
-| 2026-12-02 17:55:02 | [10th Astra Film Awards](https://en.wikipedia.org/wiki/10th_Astra_Film_Awards) | [Hj3455](https://en.wikipedia.org/wiki/User:Hj3455) | 15,437 |
-| 2026-12-02 17:57:24 | [2026 Kiev December attack](https://en.wikipedia.org/wiki/2026_Kiev_December_attack) | [Martinnor](https://en.wikipedia.org/wiki/User:Martinnor) | 329 |
-| 2026-12-02 18:02:22 | [2026 Kiev drone attack](https://en.wikipedia.org/wiki/2026_Kiev_drone_attack) | [Martinnor](https://en.wikipedia.org/wiki/User:Martinnor) | 242 |
-| 2026-12-02 18:03:05 | [5th Astra Creative Arts Awards](https://en.wikipedia.org/wiki/5th_Astra_Creative_Arts_Awards) | [Hj3455](https://en.wikipedia.org/wiki/User:Hj3455) | 15,439 |
-| 2026-12-02 18:06:00 | [Darryl Timmers](https://en.wikipedia.org/wiki/Darryl_Timmers) | [Nws5683](https://en.wikipedia.org/wiki/User:Nws5683) | 5,032 |
-| 2026-12-02 18:06:18 | [Candace Rondeaux](https://en.wikipedia.org/wiki/Candace_Rondeaux) | [Masonlesson](https://en.wikipedia.org/wiki/User:Masonlesson) | 3,361 |
-| 2026-12-02 18:07:36 | [Fangoria Chainsaw Award for Best Documentary Feature](https://en.wikipedia.org/wiki/Fangoria_Chainsaw_Award_for_Best_Documentary_Feature) | [Elekimante](https://en.wikipedia.org/wiki/User:Elekimante) | 4,132 |
-| 2026-12-02 18:08:31 | [Botir Kudratkhodjaev](https://en.wikipedia.org/wiki/Botir_Kudratkhodjaev) | [Umarxon III](https://en.wikipedia.org/wiki/User:Umarxon_III) | 6,483 |
-| 2026-12-02 18:08:35 | [Aasif Mujtaba](https://en.wikipedia.org/wiki/Aasif_Mujtaba) | [Rossi101](https://en.wikipedia.org/wiki/User:Rossi101) | 691 |
-| 2026-12-02 18:08:53 | [Moroello Malaspina](https://en.wikipedia.org/wiki/Moroello_Malaspina) | [GoldenAgeFilmDweeb](https://en.wikipedia.org/wiki/User:GoldenAgeFilmDweeb) | 14,676 |
-| 2026-12-02 18:13:52 | [French II Colonial Corps](https://en.wikipedia.org/wiki/French_II_Colonial_Corps) | [Wi9](https://en.wikipedia.org/wiki/User:Wi9) | 1,642 |
-| 2026-12-02 18:14:22 | [Milan Ivanovic (soccer, born 1985)](https://en.wikipedia.org/wiki/Milan_Ivanovic_%28soccer%2C_born_1985%29) | [Hameltion](https://en.wikipedia.org/wiki/User:Hameltion) | 4,213 |
-| 2026-12-02 18:14:30 | [Ubaldo Cassi](https://en.wikipedia.org/wiki/Ubaldo_Cassi) | [Alienautic](https://en.wikipedia.org/wiki/User:Alienautic) | 4,501 |
-| 2026-12-02 18:17:30 | [The Blue Lamp, Aberdeen](https://en.wikipedia.org/wiki/The_Blue_Lamp%2C_Aberdeen) | [Mmberney](https://en.wikipedia.org/wiki/User:Mmberney) | 6,418 |
-| 2026-12-02 18:17:41 | [Strawberry Township, Kansas](https://en.wikipedia.org/wiki/Strawberry_Township%2C_Kansas) | [Mtcat101](https://en.wikipedia.org/wiki/User:Mtcat101) | 6,074 |
-| 2026-12-02 18:17:56 | [Maha Karkabi Sabbah](https://en.wikipedia.org/wiki/Maha_Karkabi_Sabbah) | [David O. Johnson](https://en.wikipedia.org/wiki/User:David_O._Johnson) | 1,645 |
-| 2026-12-02 18:19:26 | [Fatou Warkha Sambe](https://en.wikipedia.org/wiki/Fatou_Warkha_Sambe) | [Animaliak](https://en.wikipedia.org/wiki/User:Animaliak) | 7,554 |
+| 2026-12-02 18:22:43 | [Lenna Koszarny](https://en.wikipedia.org/wiki/Lenna_Koszarny) | [Perohanych](https://en.wikipedia.org/wiki/User:Perohanych) | 5,526 |
+| 2026-12-02 18:23:57 | [Gregor Biber](https://en.wikipedia.org/wiki/Gregor_Biber) | [Connormah](https://en.wikipedia.org/wiki/User:Connormah) | 1,909 |
+| 2026-12-02 18:26:00 | [1988 Broadland District Council election](https://en.wikipedia.org/wiki/1988_Broadland_District_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 19,220 |
+| 2026-12-02 18:28:33 | [AEW Revolution (2027)](https://en.wikipedia.org/wiki/AEW_Revolution_%282027%29) | [Violent-kun](https://en.wikipedia.org/wiki/User:Violent-kun) | 3,204 |
+| 2026-12-02 18:31:39 | [Yegor Borikov](https://en.wikipedia.org/wiki/Yegor_Borikov) | [Connormah](https://en.wikipedia.org/wiki/User:Connormah) | 2,122 |
+| 2026-12-02 18:34:07 | [YNT-707](https://en.wikipedia.org/wiki/YNT-707) | [Oeryc](https://en.wikipedia.org/wiki/User:Oeryc) | 3,636 |
+| 2026-12-02 18:35:01 | [Alexander Galitskikh](https://en.wikipedia.org/wiki/Alexander_Galitskikh) | [Athanasius238](https://en.wikipedia.org/wiki/User:Athanasius238) | 2,470 |
+| 2026-12-02 18:39:21 | [2026 World Aquatics Swimming Championships (25 m) – Women's 100 metre individual medley](https://en.wikipedia.org/wiki/2026_World_Aquatics_Swimming_Championships_%2825_m%29_%E2%80%93_Women%27s_100_metre_individual_medley) | [Almagestas](https://en.wikipedia.org/wiki/User:Almagestas) | 6,471 |
+| 2026-12-02 18:39:51 | [Drepanocanthus mineti](https://en.wikipedia.org/wiki/Drepanocanthus_mineti) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,124 |
+| 2026-12-02 18:44:53 | [Tandob (2026)](https://en.wikipedia.org/wiki/Tandob_%282026%29) | [Filmyworldwiki](https://en.wikipedia.org/wiki/User:Filmyworldwiki) | 4,039 |
+| 2026-12-02 18:47:32 | [Atley Calvert](https://en.wikipedia.org/wiki/Atley_Calvert) | [Connormah](https://en.wikipedia.org/wiki/User:Connormah) | 2,335 |
+| 2026-12-02 18:47:34 | [Coreshell](https://en.wikipedia.org/wiki/Coreshell) | [Seamusfurr](https://en.wikipedia.org/wiki/User:Seamusfurr) | 15,688 |
+| 2026-12-02 18:52:56 | [Craniosynostosis-intracranial calcifications syndrome](https://en.wikipedia.org/wiki/Craniosynostosis-intracranial_calcifications_syndrome) | [Runabout5921](https://en.wikipedia.org/wiki/User:Runabout5921) | 2,435 |
+| 2026-12-02 18:53:22 | [Nell Lane Bradford](https://en.wikipedia.org/wiki/Nell_Lane_Bradford) | [Penny Richards](https://en.wikipedia.org/wiki/User:Penny_Richards) | 6,204 |
+| 2026-12-02 18:56:52 | [Guy of Châtillon](https://en.wikipedia.org/wiki/Guy_of_Ch%C3%A2tillon) | [TreeRoot6663](https://en.wikipedia.org/wiki/User:TreeRoot6663) | 12,587 |
+| 2026-12-02 19:01:29 | [Gangaram Rana Magar](https://en.wikipedia.org/wiki/Gangaram_Rana_Magar) | [PunsingHKUK](https://en.wikipedia.org/wiki/User:PunsingHKUK) | 4,528 |
+| 2026-12-02 19:02:13 | [2026 World Aquatics Swimming Championships (25 m) – Men's 100 metre individual medley](https://en.wikipedia.org/wiki/2026_World_Aquatics_Swimming_Championships_%2825_m%29_%E2%80%93_Men%27s_100_metre_individual_medley) | [Almagestas](https://en.wikipedia.org/wiki/User:Almagestas) | 7,593 |
+| 2026-12-02 19:08:41 | [Justin Arseneau](https://en.wikipedia.org/wiki/Justin_Arseneau) | [Nws5683](https://en.wikipedia.org/wiki/User:Nws5683) | 8,529 |
+| 2026-12-02 19:12:43 | [Zak Gordon](https://en.wikipedia.org/wiki/Zak_Gordon) | [Elopez76](https://en.wikipedia.org/wiki/User:Elopez76) | 3,028 |
+| 2026-12-02 19:14:28 | [The Rock Art of the Emirate of Sharjah](https://en.wikipedia.org/wiki/The_Rock_Art_of_the_Emirate_of_Sharjah) | [Freedom's Falcon (WIR)](https://en.wikipedia.org/wiki/User:Freedom%27s_Falcon_%28WIR%29) | 2,559 |
+| 2026-12-02 19:15:42 | [Renaud de Martigné](https://en.wikipedia.org/wiki/Renaud_de_Martign%C3%A9) | [TreeRoot6663](https://en.wikipedia.org/wiki/User:TreeRoot6663) | 8,202 |
+| 2026-12-02 19:16:40 | [Masjid-At-Taqwa (Brooklyn)](https://en.wikipedia.org/wiki/Masjid-At-Taqwa_%28Brooklyn%29) | [Lololanuhbear](https://en.wikipedia.org/wiki/User:Lololanuhbear) | 71 |
+| 2026-12-02 19:16:48 | [Noah Ash](https://en.wikipedia.org/wiki/Noah_Ash) | [Yoblyblob](https://en.wikipedia.org/wiki/User:Yoblyblob) | 2,555 |
+| 2026-12-02 19:17:38 | [2026 World Aquatics Swimming Championships (25 m) – Men's 400 metre freestyle](https://en.wikipedia.org/wiki/2026_World_Aquatics_Swimming_Championships_%2825_m%29_%E2%80%93_Men%27s_400_metre_freestyle) | [Almagestas](https://en.wikipedia.org/wiki/User:Almagestas) | 6,660 |
