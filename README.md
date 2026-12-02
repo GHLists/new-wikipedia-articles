@@ -13,60 +13,60 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-02 14:20 UTC](data/en/new-articles-2026-12-02T14-20-34Z.csv) | 28 |
-| Japanese | `ja` | [2026-12-02 14:20 UTC](data/ja/new-articles-2026-12-02T14-20-34Z.csv) | 14 |
-| Chinese | `zh` | [2026-12-02 14:20 UTC](data/zh/new-articles-2026-12-02T14-20-34Z.csv) | 8 |
-| French | `fr` | [2026-12-02 14:20 UTC](data/fr/new-articles-2026-12-02T14-20-34Z.csv) | 12 |
-| German | `de` | [2026-12-02 14:20 UTC](data/de/new-articles-2026-12-02T14-20-34Z.csv) | 10 |
-| Russian | `ru` | [2026-12-02 14:20 UTC](data/ru/new-articles-2026-12-02T14-20-34Z.csv) | 12 |
-| Spanish | `es` | [2026-12-02 14:20 UTC](data/es/new-articles-2026-12-02T14-20-34Z.csv) | 10 |
-| Italian | `it` | [2026-12-02 14:20 UTC](data/it/new-articles-2026-12-02T14-20-34Z.csv) | 11 |
-| Portuguese | `pt` | [2026-12-02 14:20 UTC](data/pt/new-articles-2026-12-02T14-20-34Z.csv) | 18 |
-| Polish | `pl` | [2026-12-02 14:20 UTC](data/pl/new-articles-2026-12-02T14-20-34Z.csv) | 5 |
-| Arabic | `ar` | [2026-12-02 14:20 UTC](data/ar/new-articles-2026-12-02T14-20-34Z.csv) | 3 |
-| Persian | `fa` | [2026-12-02 14:20 UTC](data/fa/new-articles-2026-12-02T14-20-34Z.csv) | 7 |
+| English | `en` | [2026-12-02 15:22 UTC](data/en/new-articles-2026-12-02T15-22-16Z.csv) | 28 |
+| Japanese | `ja` | [2026-12-02 15:22 UTC](data/ja/new-articles-2026-12-02T15-22-16Z.csv) | 7 |
+| Chinese | `zh` | [2026-12-02 15:22 UTC](data/zh/new-articles-2026-12-02T15-22-16Z.csv) | 7 |
+| French | `fr` | [2026-12-02 15:22 UTC](data/fr/new-articles-2026-12-02T15-22-16Z.csv) | 9 |
+| German | `de` | [2026-12-02 15:22 UTC](data/de/new-articles-2026-12-02T15-22-16Z.csv) | 14 |
+| Russian | `ru` | [2026-12-02 15:22 UTC](data/ru/new-articles-2026-12-02T15-22-16Z.csv) | 16 |
+| Spanish | `es` | [2026-12-02 15:22 UTC](data/es/new-articles-2026-12-02T15-22-16Z.csv) | 24 |
+| Italian | `it` | [2026-12-02 15:22 UTC](data/it/new-articles-2026-12-02T15-22-16Z.csv) | 9 |
+| Portuguese | `pt` | [2026-12-02 15:22 UTC](data/pt/new-articles-2026-12-02T15-22-16Z.csv) | 13 |
+| Polish | `pl` | [2026-12-02 15:22 UTC](data/pl/new-articles-2026-12-02T15-22-16Z.csv) | 3 |
+| Arabic | `ar` | [2026-12-02 15:22 UTC](data/ar/new-articles-2026-12-02T15-22-16Z.csv) | 4 |
+| Persian | `fa` | [2026-12-02 15:22 UTC](data/fa/new-articles-2026-12-02T15-22-16Z.csv) | 5 |
 | Turkish | `tr` | [2026-12-02 14:20 UTC](data/tr/new-articles-2026-12-02T14-20-34Z.csv) | 2 |
-| Hebrew | `he` | [2026-12-02 14:20 UTC](data/he/new-articles-2026-12-02T14-20-34Z.csv) | 4 |
-| Swedish | `sv` | [2026-12-02 14:20 UTC](data/sv/new-articles-2026-12-02T14-20-34Z.csv) | 5 |
-| Dutch | `nl` | [2026-12-02 14:20 UTC](data/nl/new-articles-2026-12-02T14-20-34Z.csv) | 4 |
-| Korean | `ko` | [2026-12-02 14:20 UTC](data/ko/new-articles-2026-12-02T14-20-34Z.csv) | 7 |
-| Indonesian | `id` | [2026-12-02 14:20 UTC](data/id/new-articles-2026-12-02T14-20-34Z.csv) | 7 |
-| Ukrainian | `uk` | [2026-12-02 14:20 UTC](data/uk/new-articles-2026-12-02T14-20-34Z.csv) | 23 |
-| Vietnamese | `vi` | [2026-12-02 14:20 UTC](data/vi/new-articles-2026-12-02T14-20-34Z.csv) | 3 |
+| Hebrew | `he` | [2026-12-02 15:22 UTC](data/he/new-articles-2026-12-02T15-22-16Z.csv) | 2 |
+| Swedish | `sv` | [2026-12-02 15:22 UTC](data/sv/new-articles-2026-12-02T15-22-16Z.csv) | 3 |
+| Dutch | `nl` | [2026-12-02 15:22 UTC](data/nl/new-articles-2026-12-02T15-22-16Z.csv) | 4 |
+| Korean | `ko` | [2026-12-02 15:22 UTC](data/ko/new-articles-2026-12-02T15-22-16Z.csv) | 1 |
+| Indonesian | `id` | [2026-12-02 15:22 UTC](data/id/new-articles-2026-12-02T15-22-16Z.csv) | 5 |
+| Ukrainian | `uk` | [2026-12-02 15:22 UTC](data/uk/new-articles-2026-12-02T15-22-16Z.csv) | 12 |
+| Vietnamese | `vi` | [2026-12-02 15:22 UTC](data/vi/new-articles-2026-12-02T15-22-16Z.csv) | 2 |
 
-## English (en) — 2026-12-02 14:20 UTC
+## English (en) — 2026-12-02 15:22 UTC
 
-New articles created between 2026-12-02 13:19 UTC and 2026-12-02 14:20 UTC.
+New articles created between 2026-12-02 14:20 UTC and 2026-12-02 15:22 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-02T14-20-34Z.csv)
+[Full CSV](data/en/new-articles-2026-12-02T15-22-16Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-02 13:20:11 | [List of music review websites](https://en.wikipedia.org/wiki/List_of_music_review_websites) | [BD2412](https://en.wikipedia.org/wiki/User:BD2412) | 20,041 |
-| 2026-12-02 13:20:14 | [Adam Chaney](https://en.wikipedia.org/wiki/Adam_Chaney) | [DetroitFan7](https://en.wikipedia.org/wiki/User:DetroitFan7) | 9,735 |
-| 2026-12-02 13:25:16 | [Geethasri Nammi](https://en.wikipedia.org/wiki/Geethasri_Nammi) | [SaoTanTeeta](https://en.wikipedia.org/wiki/User:SaoTanTeeta) | 2,416 |
-| 2026-12-02 13:27:07 | [Omnipotence in Islam](https://en.wikipedia.org/wiki/Omnipotence_in_Islam) | [Tuncker](https://en.wikipedia.org/wiki/User:Tuncker) | 5,719 |
-| 2026-12-02 13:32:18 | [Treble (handball)](https://en.wikipedia.org/wiki/Treble_%28handball%29) | [SerratedSaw](https://en.wikipedia.org/wiki/User:SerratedSaw) | 21,083 |
-| 2026-12-02 13:32:26 | [Migoloshchi](https://en.wikipedia.org/wiki/Migoloshchi) | [Viačieslav](https://en.wikipedia.org/wiki/User:Via%C4%8Dieslav) | 2,766 |
-| 2026-12-02 13:34:58 | [132nd (Home Counties) Field Ambulance, Royal Army Medical Corps](https://en.wikipedia.org/wiki/132nd_%28Home_Counties%29_Field_Ambulance%2C_Royal_Army_Medical_Corps) | [Markstaples123](https://en.wikipedia.org/wiki/User:Markstaples123) | 325 |
-| 2026-12-02 13:38:20 | [Anselmo Peñas](https://en.wikipedia.org/wiki/Anselmo_Pe%C3%B1as) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 113 |
-| 2026-12-02 13:41:09 | [Frédérik Ladouceur](https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9rik_Ladouceur) | [Nws5683](https://en.wikipedia.org/wiki/User:Nws5683) | 5,634 |
-| 2026-12-02 13:42:28 | [Uday Bhanu Chib](https://en.wikipedia.org/wiki/Uday_Bhanu_Chib) | [JTF2020](https://en.wikipedia.org/wiki/User:JTF2020) | 5,991 |
-| 2026-12-02 13:42:44 | [2027 Women's T20 World Cup Europe Qualifier](https://en.wikipedia.org/wiki/2027_Women%27s_T20_World_Cup_Europe_Qualifier) | [Cric editor](https://en.wikipedia.org/wiki/User:Cric_editor) | 3,676 |
-| 2026-12-02 13:42:50 | [Phạm Khánh Phong Lan](https://en.wikipedia.org/wiki/Ph%E1%BA%A1m_Kh%C3%A1nh_Phong_Lan) | [Vietic2](https://en.wikipedia.org/wiki/User:Vietic2) | 2,240 |
-| 2026-12-02 13:43:43 | [Harry Styles. One Night In Manchester](https://en.wikipedia.org/wiki/Harry_Styles._One_Night_In_Manchester) | [Kitkateey](https://en.wikipedia.org/wiki/User:Kitkateey) | 7,758 |
-| 2026-12-02 13:44:19 | [Alnix Linux](https://en.wikipedia.org/wiki/Alnix_Linux) | [SmoothCoder9981](https://en.wikipedia.org/wiki/User:SmoothCoder9981) | 810 |
-| 2026-12-02 13:48:17 | [10th Utena City Council](https://en.wikipedia.org/wiki/10th_Utena_City_Council) | [Evaldas Dilys 1](https://en.wikipedia.org/wiki/User:Evaldas_Dilys_1) | 203 |
-| 2026-12-02 13:52:38 | [Soundtrack (radio series)](https://en.wikipedia.org/wiki/Soundtrack_%28radio_series%29) | [Out Of Thin Air](https://en.wikipedia.org/wiki/User:Out_Of_Thin_Air) | 6,184 |
-| 2026-12-02 13:54:13 | [Moorat, Talagang](https://en.wikipedia.org/wiki/Moorat%2C_Talagang) | [Abdullahmalikokl](https://en.wikipedia.org/wiki/User:Abdullahmalikokl) | 2,355 |
-| 2026-12-02 13:55:46 | [Longjaw galaxias](https://en.wikipedia.org/wiki/Longjaw_galaxias) | [1isall](https://en.wikipedia.org/wiki/User:1isall) | 117 |
-| 2026-12-02 13:56:11 | [Harry Styles: Apple Music Live](https://en.wikipedia.org/wiki/Harry_Styles%3A_Apple_Music_Live) | [Kitkateey](https://en.wikipedia.org/wiki/User:Kitkateey) | 7,448 |
-| 2026-12-02 13:56:35 | [Calocolobopterus principalis](https://en.wikipedia.org/wiki/Calocolobopterus_principalis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,315 |
-| 2026-12-02 14:01:18 | [Blackburneus vojnitsi](https://en.wikipedia.org/wiki/Blackburneus_vojnitsi) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,103 |
-| 2026-12-02 14:02:12 | [Oihana Etxebarrieta](https://en.wikipedia.org/wiki/Oihana_Etxebarrieta) | [Obi2canibe](https://en.wikipedia.org/wiki/User:Obi2canibe) | 8,253 |
-| 2026-12-02 14:02:58 | [Harry Styles: Behind the Album](https://en.wikipedia.org/wiki/Harry_Styles%3A_Behind_the_Album) | [Kitkateey](https://en.wikipedia.org/wiki/User:Kitkateey) | 5,878 |
-| 2026-12-02 14:03:22 | [Cafe La Fortuna](https://en.wikipedia.org/wiki/Cafe_La_Fortuna) | [No Swan So Fine](https://en.wikipedia.org/wiki/User:No_Swan_So_Fine) | 4,454 |
-| 2026-12-02 14:05:06 | [Blackburneus telekii](https://en.wikipedia.org/wiki/Blackburneus_telekii) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,073 |
-| 2026-12-02 14:09:52 | [Omnipotence in Judaism](https://en.wikipedia.org/wiki/Omnipotence_in_Judaism) | [Tuncker](https://en.wikipedia.org/wiki/User:Tuncker) | 6,304 |
-| 2026-12-02 14:11:02 | [Calocolobopterus magnicornis](https://en.wikipedia.org/wiki/Calocolobopterus_magnicornis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,126 |
-| 2026-12-02 14:15:00 | [Pharaphodius levithorax](https://en.wikipedia.org/wiki/Pharaphodius_levithorax) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,037 |
+| 2026-12-02 14:20:49 | [Trichaphodius okeani](https://en.wikipedia.org/wiki/Trichaphodius_okeani) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,194 |
+| 2026-12-02 14:27:11 | [Simone Stefanì](https://en.wikipedia.org/wiki/Simone_Stefan%C3%AC) | [DetroitFan7](https://en.wikipedia.org/wiki/User:DetroitFan7) | 7,579 |
+| 2026-12-02 14:27:56 | [Deltochilum lindemannae](https://en.wikipedia.org/wiki/Deltochilum_lindemannae) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,933 |
+| 2026-12-02 14:28:11 | [1987 Broadland District Council election](https://en.wikipedia.org/wiki/1987_Broadland_District_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 20,871 |
+| 2026-12-02 14:32:00 | [Rebecca Dinerstein](https://en.wikipedia.org/wiki/Rebecca_Dinerstein) | [Sulav567](https://en.wikipedia.org/wiki/User:Sulav567) | 5,911 |
+| 2026-12-02 14:32:41 | [Aristea cistiflora](https://en.wikipedia.org/wiki/Aristea_cistiflora) | [505noscope](https://en.wikipedia.org/wiki/User:505noscope) | 1,300 |
+| 2026-12-02 14:33:58 | [Onthophagus incantatus](https://en.wikipedia.org/wiki/Onthophagus_incantatus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,075 |
+| 2026-12-02 14:37:54 | [State Highway 78 (Bihar)](https://en.wikipedia.org/wiki/State_Highway_78_%28Bihar%29) | [Ivecos](https://en.wikipedia.org/wiki/User:Ivecos) | 4,682 |
+| 2026-12-02 14:38:45 | [Mark Obozov](https://en.wikipedia.org/wiki/Mark_Obozov) | [Skepsiz](https://en.wikipedia.org/wiki/User:Skepsiz) | 11,312 |
+| 2026-12-02 14:39:06 | [Onthophagus otjivarongus](https://en.wikipedia.org/wiki/Onthophagus_otjivarongus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,872 |
+| 2026-12-02 14:41:52 | [Aristea anceps](https://en.wikipedia.org/wiki/Aristea_anceps) | [505noscope](https://en.wikipedia.org/wiki/User:505noscope) | 1,077 |
+| 2026-12-02 14:48:48 | [Listed buldings in Osbaldwick](https://en.wikipedia.org/wiki/Listed_buldings_in_Osbaldwick) | [Peter I. Vardy](https://en.wikipedia.org/wiki/User:Peter_I._Vardy) | 5,169 |
+| 2026-12-02 14:50:24 | [Aristea glauca](https://en.wikipedia.org/wiki/Aristea_glauca) | [505noscope](https://en.wikipedia.org/wiki/User:505noscope) | 1,168 |
+| 2026-12-02 14:55:36 | [Trichaphodius meruanus](https://en.wikipedia.org/wiki/Trichaphodius_meruanus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,142 |
+| 2026-12-02 14:56:55 | [Aristea latifolia](https://en.wikipedia.org/wiki/Aristea_latifolia) | [505noscope](https://en.wikipedia.org/wiki/User:505noscope) | 1,065 |
+| 2026-12-02 14:57:54 | [List of terrestrial ecoregions (One Earth)](https://en.wikipedia.org/wiki/List_of_terrestrial_ecoregions_%28One_Earth%29) | [SadafSaifan](https://en.wikipedia.org/wiki/User:SadafSaifan) | 326 |
+| 2026-12-02 15:02:10 | [Adam's Fire (2026 film)](https://en.wikipedia.org/wiki/Adam%27s_Fire_%282026_film%29) | [JECWV](https://en.wikipedia.org/wiki/User:JECWV) | 6,202 |
+| 2026-12-02 15:04:09 | [42nd Independent Spirit Awards](https://en.wikipedia.org/wiki/42nd_Independent_Spirit_Awards) | [JuliánLeiva66](https://en.wikipedia.org/wiki/User:Juli%C3%A1nLeiva66) | 6,534 |
+| 2026-12-02 15:05:39 | [Gallo rojo, gallo negro](https://en.wikipedia.org/wiki/Gallo_rojo%2C_gallo_negro) | [JulenBengoitia](https://en.wikipedia.org/wiki/User:JulenBengoitia) | 8,174 |
+| 2026-12-02 15:06:46 | [Richard Abdulkader](https://en.wikipedia.org/wiki/Richard_Abdulkader) | [Moral edits](https://en.wikipedia.org/wiki/User:Moral_edits) | 4,386 |
+| 2026-12-02 15:07:50 | [Aristea galpinii](https://en.wikipedia.org/wiki/Aristea_galpinii) | [505noscope](https://en.wikipedia.org/wiki/User:505noscope) | 1,068 |
+| 2026-12-02 15:09:14 | [The Penitent's Return](https://en.wikipedia.org/wiki/The_Penitent%27s_Return) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 2,239 |
+| 2026-12-02 15:11:15 | [Kaiji (TV series)](https://en.wikipedia.org/wiki/Kaiji_%28TV_series%29) | [Xexerss](https://en.wikipedia.org/wiki/User:Xexerss) | 41,606 |
+| 2026-12-02 15:15:11 | [Wise Owl (Inside No. 9)](https://en.wikipedia.org/wiki/Wise_Owl_%28Inside_No._9%29) | [Rockboy421](https://en.wikipedia.org/wiki/User:Rockboy421) | 12,513 |
+| 2026-12-02 15:17:11 | [Fangoria Chainsaw Award for Best Kill](https://en.wikipedia.org/wiki/Fangoria_Chainsaw_Award_for_Best_Kill) | [Elekimante](https://en.wikipedia.org/wiki/User:Elekimante) | 3,768 |
+| 2026-12-02 15:17:55 | [Aristea angolensis](https://en.wikipedia.org/wiki/Aristea_angolensis) | [505noscope](https://en.wikipedia.org/wiki/User:505noscope) | 1,149 |
+| 2026-12-02 15:18:18 | [Labarrus kasyi](https://en.wikipedia.org/wiki/Labarrus_kasyi) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,031 |
+| 2026-12-02 15:20:59 | [Cherry Medal](https://en.wikipedia.org/wiki/Cherry_Medal) | [Pickersgill-Cunliffe](https://en.wikipedia.org/wiki/User:Pickersgill-Cunliffe) | 12,115 |
