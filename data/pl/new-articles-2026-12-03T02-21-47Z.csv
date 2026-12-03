@@ -1,0 +1,4 @@
+created_at,article,pageid,user,bytes,comment,project
+2026-12-03T01:59:31Z,Biren_BR100,6209484,Ahnat,13474,"Utworzenie artykułu na podstawie [https://hc34.hotchips.org/assets/program/conference/day1/GPU%20HPC/HC2022.BirenTech.MikeHong.LingjieXu.v01.pdf Hot Chips 34], [https://doi.org/10.25209/2079-3316-202…",pl.wikipedia.org
+2026-12-03T02:07:31Z,WebNN,6209490,Ahnat,7368,Utworzenie artykułu o WebNN – interfejsie [[World Wide Web Consortium|W3C]] do uruchamiania modeli sieci neuronowych w aplikacjach internetowych,pl.wikipedia.org
+2026-12-03T02:11:02Z,WebGPU,6209492,Ahnat,9685,"Utworzenie artykułu o WebGPU – historia standaryzacji [[World Wide Web Consortium|W3C]], charakterystyka techniczna i implementacje",pl.wikipedia.org
