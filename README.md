@@ -13,62 +13,54 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-03 20:21 UTC](data/en/new-articles-2026-12-03T20-21-49Z.csv) | 30 |
-| Japanese | `ja` | [2026-12-03 19:20 UTC](data/ja/new-articles-2026-12-03T19-20-51Z.csv) | 4 |
-| Chinese | `zh` | [2026-12-03 20:21 UTC](data/zh/new-articles-2026-12-03T20-21-49Z.csv) | 1 |
-| French | `fr` | [2026-12-03 20:21 UTC](data/fr/new-articles-2026-12-03T20-21-49Z.csv) | 12 |
-| German | `de` | [2026-12-03 20:21 UTC](data/de/new-articles-2026-12-03T20-21-49Z.csv) | 18 |
-| Russian | `ru` | [2026-12-03 20:21 UTC](data/ru/new-articles-2026-12-03T20-21-49Z.csv) | 6 |
-| Spanish | `es` | [2026-12-03 20:21 UTC](data/es/new-articles-2026-12-03T20-21-49Z.csv) | 17 |
-| Italian | `it` | [2026-12-03 20:21 UTC](data/it/new-articles-2026-12-03T20-21-49Z.csv) | 7 |
-| Portuguese | `pt` | [2026-12-03 20:21 UTC](data/pt/new-articles-2026-12-03T20-21-49Z.csv) | 9 |
-| Polish | `pl` | [2026-12-03 20:21 UTC](data/pl/new-articles-2026-12-03T20-21-49Z.csv) | 6 |
-| Arabic | `ar` | [2026-12-03 20:21 UTC](data/ar/new-articles-2026-12-03T20-21-49Z.csv) | 12 |
-| Persian | `fa` | [2026-12-03 20:21 UTC](data/fa/new-articles-2026-12-03T20-21-49Z.csv) | 7 |
-| Turkish | `tr` | [2026-12-03 20:21 UTC](data/tr/new-articles-2026-12-03T20-21-49Z.csv) | 6 |
-| Hebrew | `he` | [2026-12-03 20:21 UTC](data/he/new-articles-2026-12-03T20-21-49Z.csv) | 6 |
-| Swedish | `sv` | [2026-12-03 20:21 UTC](data/sv/new-articles-2026-12-03T20-21-49Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-03 20:21 UTC](data/nl/new-articles-2026-12-03T20-21-49Z.csv) | 6 |
+| English | `en` | [2026-12-03 21:19 UTC](data/en/new-articles-2026-12-03T21-19-31Z.csv) | 22 |
+| Japanese | `ja` | [2026-12-03 21:19 UTC](data/ja/new-articles-2026-12-03T21-19-31Z.csv) | 4 |
+| Chinese | `zh` | [2026-12-03 21:19 UTC](data/zh/new-articles-2026-12-03T21-19-31Z.csv) | 2 |
+| French | `fr` | [2026-12-03 21:19 UTC](data/fr/new-articles-2026-12-03T21-19-31Z.csv) | 7 |
+| German | `de` | [2026-12-03 21:19 UTC](data/de/new-articles-2026-12-03T21-19-31Z.csv) | 2 |
+| Russian | `ru` | [2026-12-03 21:19 UTC](data/ru/new-articles-2026-12-03T21-19-31Z.csv) | 4 |
+| Spanish | `es` | [2026-12-03 21:19 UTC](data/es/new-articles-2026-12-03T21-19-31Z.csv) | 9 |
+| Italian | `it` | [2026-12-03 21:19 UTC](data/it/new-articles-2026-12-03T21-19-31Z.csv) | 10 |
+| Portuguese | `pt` | [2026-12-03 21:19 UTC](data/pt/new-articles-2026-12-03T21-19-31Z.csv) | 7 |
+| Polish | `pl` | [2026-12-03 21:19 UTC](data/pl/new-articles-2026-12-03T21-19-31Z.csv) | 10 |
+| Arabic | `ar` | [2026-12-03 21:19 UTC](data/ar/new-articles-2026-12-03T21-19-31Z.csv) | 5 |
+| Persian | `fa` | [2026-12-03 21:19 UTC](data/fa/new-articles-2026-12-03T21-19-31Z.csv) | 7 |
+| Turkish | `tr` | [2026-12-03 21:19 UTC](data/tr/new-articles-2026-12-03T21-19-31Z.csv) | 13 |
+| Hebrew | `he` | [2026-12-03 21:19 UTC](data/he/new-articles-2026-12-03T21-19-31Z.csv) | 4 |
+| Swedish | `sv` | [2026-12-03 21:19 UTC](data/sv/new-articles-2026-12-03T21-19-31Z.csv) | 3 |
+| Dutch | `nl` | [2026-12-03 21:19 UTC](data/nl/new-articles-2026-12-03T21-19-31Z.csv) | 5 |
 | Korean | `ko` | [2026-12-03 20:21 UTC](data/ko/new-articles-2026-12-03T20-21-49Z.csv) | 1 |
 | Indonesian | `id` | [2026-12-03 18:19 UTC](data/id/new-articles-2026-12-03T18-19-22Z.csv) | 3 |
-| Ukrainian | `uk` | [2026-12-03 20:21 UTC](data/uk/new-articles-2026-12-03T20-21-49Z.csv) | 8 |
+| Ukrainian | `uk` | [2026-12-03 21:19 UTC](data/uk/new-articles-2026-12-03T21-19-31Z.csv) | 3 |
 | Vietnamese | `vi` | [2026-12-03 19:20 UTC](data/vi/new-articles-2026-12-03T19-20-51Z.csv) | 1 |
 
-## English (en) — 2026-12-03 20:21 UTC
+## English (en) — 2026-12-03 21:19 UTC
 
-New articles created between 2026-12-03 19:20 UTC and 2026-12-03 20:21 UTC.
+New articles created between 2026-12-03 20:21 UTC and 2026-12-03 21:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-03T20-21-49Z.csv)
+[Full CSV](data/en/new-articles-2026-12-03T21-19-31Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-03 19:24:12 | [2027 Liga 1 (Peru)](https://en.wikipedia.org/wiki/2027_Liga_1_%28Peru%29) | [Ericbaudouin](https://en.wikipedia.org/wiki/User:Ericbaudouin) | 8,123 |
-| 2026-12-03 19:30:09 | [2026 World Aquatics Swimming Championships (25 m) – Men's 100 metre butterfly](https://en.wikipedia.org/wiki/2026_World_Aquatics_Swimming_Championships_%2825_m%29_%E2%80%93_Men%27s_100_metre_butterfly) | [Almagestas](https://en.wikipedia.org/wiki/User:Almagestas) | 8,368 |
-| 2026-12-03 19:33:18 | [Saxony Day](https://en.wikipedia.org/wiki/Saxony_Day) | [Toohak113](https://en.wikipedia.org/wiki/User:Toohak113) | 7,619 |
-| 2026-12-03 19:33:48 | [L'Obéissante](https://en.wikipedia.org/wiki/L%27Ob%C3%A9issante) | [LouiesWorkshop](https://en.wikipedia.org/wiki/User:LouiesWorkshop) | 5,610 |
-| 2026-12-03 19:35:30 | [Malcolm Strachan (racing driver)](https://en.wikipedia.org/wiki/Malcolm_Strachan_%28racing_driver%29) | [Nws5683](https://en.wikipedia.org/wiki/User:Nws5683) | 7,585 |
-| 2026-12-03 19:37:56 | [Grayson Stone](https://en.wikipedia.org/wiki/Grayson_Stone) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 1,959 |
-| 2026-12-03 19:38:43 | [Football at the 1928 Summer Olympics football – final](https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_football_%E2%80%93_final) | [Fma12](https://en.wikipedia.org/wiki/User:Fma12) | 31,365 |
-| 2026-12-03 19:39:13 | [2027 Erovnuli Liga](https://en.wikipedia.org/wiki/2027_Erovnuli_Liga) | [SandroChess](https://en.wikipedia.org/wiki/User:SandroChess) | 6,939 |
-| 2026-12-03 19:47:53 | [Rock and ice, or abiotic land zone regions](https://en.wikipedia.org/wiki/Rock_and_ice%2C_or_abiotic_land_zone_regions) | [SadafSaifan](https://en.wikipedia.org/wiki/User:SadafSaifan) | 2,460 |
-| 2026-12-03 19:47:56 | [2026 World Aquatics Swimming Championships (25 m) – Women's 1500 metre freestyle](https://en.wikipedia.org/wiki/2026_World_Aquatics_Swimming_Championships_%2825_m%29_%E2%80%93_Women%27s_1500_metre_freestyle) | [Almagestas](https://en.wikipedia.org/wiki/User:Almagestas) | 4,364 |
-| 2026-12-03 19:48:55 | [Trail City, Florida](https://en.wikipedia.org/wiki/Trail_City%2C_Florida) | [Runabout5921](https://en.wikipedia.org/wiki/User:Runabout5921) | 1,485 |
-| 2026-12-03 19:49:06 | [Kevin Marsh (politician)](https://en.wikipedia.org/wiki/Kevin_Marsh_%28politician%29) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 1,626 |
-| 2026-12-03 19:49:12 | [Mergen Formation](https://en.wikipedia.org/wiki/Mergen_Formation) | [Stromatherium](https://en.wikipedia.org/wiki/User:Stromatherium) | 3,812 |
-| 2026-12-03 19:50:01 | [Drakensberg (House of Assembly of South Africa constituency)](https://en.wikipedia.org/wiki/Drakensberg_%28House_of_Assembly_of_South_Africa_constituency%29) | [VernalUT](https://en.wikipedia.org/wiki/User:VernalUT) | 2,875 |
-| 2026-12-03 19:51:49 | [Fiat 2](https://en.wikipedia.org/wiki/Fiat_2) | [RabidTuberculosis](https://en.wikipedia.org/wiki/User:RabidTuberculosis) | 4,212 |
-| 2026-12-03 19:53:56 | [Musiała](https://en.wikipedia.org/wiki/Musia%C5%82a) | [Altenmann](https://en.wikipedia.org/wiki/User:Altenmann) | 973 |
-| 2026-12-03 19:56:18 | [Blaise N'Djehoya](https://en.wikipedia.org/wiki/Blaise_N%27Djehoya) | [Jmanlucas](https://en.wikipedia.org/wiki/User:Jmanlucas) | 3,508 |
-| 2026-12-03 19:58:18 | [Andriy Bandera (Junior)](https://en.wikipedia.org/wiki/Andriy_Bandera_%28Junior%29) | [Замішанець](https://en.wikipedia.org/wiki/User:%D0%97%D0%B0%D0%BC%D1%96%D1%88%D0%B0%D0%BD%D0%B5%D1%86%D1%8C) | 4,941 |
-| 2026-12-03 20:00:45 | [Jae Etchart](https://en.wikipedia.org/wiki/Jae_Etchart) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 2,094 |
-| 2026-12-03 20:01:07 | [Trail Center, Florida](https://en.wikipedia.org/wiki/Trail_Center%2C_Florida) | [Runabout5921](https://en.wikipedia.org/wiki/User:Runabout5921) | 1,529 |
-| 2026-12-03 20:02:37 | [2026 World Aquatics Swimming Championships (25 m) – Men's 4 × 200 metre freestyle relay](https://en.wikipedia.org/wiki/2026_World_Aquatics_Swimming_Championships_%2825_m%29_%E2%80%93_Men%27s_4_%C3%97_200_metre_freestyle_relay) | [Almagestas](https://en.wikipedia.org/wiki/User:Almagestas) | 3,802 |
-| 2026-12-03 20:07:36 | [Shattered (Blanca album)](https://en.wikipedia.org/wiki/Shattered_%28Blanca_album%29) | [Loveclubxo](https://en.wikipedia.org/wiki/User:Loveclubxo) | 9,479 |
-| 2026-12-03 20:08:41 | [1977 Westmeath Senior Hurling Championship](https://en.wikipedia.org/wiki/1977_Westmeath_Senior_Hurling_Championship) | [Panto Anto](https://en.wikipedia.org/wiki/User:Panto_Anto) | 3,242 |
-| 2026-12-03 20:09:16 | [Musialik](https://en.wikipedia.org/wiki/Musialik) | [Altenmann](https://en.wikipedia.org/wiki/User:Altenmann) | 1,003 |
-| 2026-12-03 20:09:49 | [2026 World Aquatics Swimming Championships (25 m) – Mixed 4 × 50 metre freestyle relay](https://en.wikipedia.org/wiki/2026_World_Aquatics_Swimming_Championships_%2825_m%29_%E2%80%93_Mixed_4_%C3%97_50_metre_freestyle_relay) | [Almagestas](https://en.wikipedia.org/wiki/User:Almagestas) | 4,520 |
-| 2026-12-03 20:10:15 | [Eshowe (House of Assembly of South Africa constituency)](https://en.wikipedia.org/wiki/Eshowe_%28House_of_Assembly_of_South_Africa_constituency%29) | [VernalUT](https://en.wikipedia.org/wiki/User:VernalUT) | 2,554 |
-| 2026-12-03 20:11:29 | [List of Intangible Cultural Heritage elements in Argentina](https://en.wikipedia.org/wiki/List_of_Intangible_Cultural_Heritage_elements_in_Argentina) | [Ferclopedio](https://en.wikipedia.org/wiki/User:Ferclopedio) | 4,289 |
-| 2026-12-03 20:13:11 | [2027 South Carolina Gamecocks football team](https://en.wikipedia.org/wiki/2027_South_Carolina_Gamecocks_football_team) | [B.holm2093](https://en.wikipedia.org/wiki/User:B.holm2093) | 11,187 |
-| 2026-12-03 20:15:17 | [Tunis Air Corps (Germany)](https://en.wikipedia.org/wiki/Tunis_Air_Corps_%28Germany%29) | [Soileal](https://en.wikipedia.org/wiki/User:Soileal) | 3,923 |
-| 2026-12-03 20:15:43 | [Etchart](https://en.wikipedia.org/wiki/Etchart) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 284 |
+| 2026-12-03 20:26:25 | [Oleksandr Melnyk (musician)](https://en.wikipedia.org/wiki/Oleksandr_Melnyk_%28musician%29) | [Skoropadsky](https://en.wikipedia.org/wiki/User:Skoropadsky) | 3,158 |
+| 2026-12-03 20:28:12 | [Steven Lagos](https://en.wikipedia.org/wiki/Steven_Lagos) | [Knile](https://en.wikipedia.org/wiki/User:Knile) | 14,010 |
+| 2026-12-03 20:28:24 | [Diabene Senior High Technical School](https://en.wikipedia.org/wiki/Diabene_Senior_High_Technical_School) | [DaSupremo](https://en.wikipedia.org/wiki/User:DaSupremo) | 3,768 |
+| 2026-12-03 20:29:00 | [Anita Janis](https://en.wikipedia.org/wiki/Anita_Janis) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 2,775 |
+| 2026-12-03 20:31:24 | [Zdražila](https://en.wikipedia.org/wiki/Zdra%C5%BEila) | [Altenmann](https://en.wikipedia.org/wiki/User:Altenmann) | 331 |
+| 2026-12-03 20:32:31 | [2027 Drift Masters season](https://en.wikipedia.org/wiki/2027_Drift_Masters_season) | [FIN-AutoBiography](https://en.wikipedia.org/wiki/User:FIN-AutoBiography) | 4,060 |
+| 2026-12-03 20:47:48 | [Ghana Fact](https://en.wikipedia.org/wiki/Ghana_Fact) | [Owula kpakpo](https://en.wikipedia.org/wiki/User:Owula_kpakpo) | 6,497 |
+| 2026-12-03 20:48:23 | [Lucía Rodríguez (badminton)](https://en.wikipedia.org/wiki/Luc%C3%ADa_Rodr%C3%ADguez_%28badminton%29) | [Zglph](https://en.wikipedia.org/wiki/User:Zglph) | 9,253 |
+| 2026-12-03 20:51:55 | [Sayuri Herrera](https://en.wikipedia.org/wiki/Sayuri_Herrera) | [Animaliak](https://en.wikipedia.org/wiki/User:Animaliak) | 10,885 |
+| 2026-12-03 20:54:28 | [Restio paniculatus](https://en.wikipedia.org/wiki/Restio_paniculatus) | [Abductive](https://en.wikipedia.org/wiki/User:Abductive) | 2,003 |
+| 2026-12-03 20:57:35 | [Carmela Chiacchio](https://en.wikipedia.org/wiki/Carmela_Chiacchio) | [Paluno1](https://en.wikipedia.org/wiki/User:Paluno1) | 3,666 |
+| 2026-12-03 20:57:46 | [1936–37 American Basketball League season](https://en.wikipedia.org/wiki/1936%E2%80%9337_American_Basketball_League_season) | [QBKennedy](https://en.wikipedia.org/wiki/User:QBKennedy) | 21,972 |
+| 2026-12-03 20:57:47 | [Ryan Theis](https://en.wikipedia.org/wiki/Ryan_Theis) | [Smuckers](https://en.wikipedia.org/wiki/User:Smuckers) | 10,733 |
+| 2026-12-03 20:57:57 | [DunstanGuba](https://en.wikipedia.org/wiki/DunstanGuba) | [MilanoHimself](https://en.wikipedia.org/wiki/User:MilanoHimself) | 2,037 |
+| 2026-12-03 21:00:21 | [Ships of the French Arm](https://en.wikipedia.org/wiki/Ships_of_the_French_Arm) | [BOZ](https://en.wikipedia.org/wiki/User:BOZ) | 1,114 |
+| 2026-12-03 21:00:47 | [Daniel Krawczyk](https://en.wikipedia.org/wiki/Daniel_Krawczyk) | [Jmanlucas](https://en.wikipedia.org/wiki/User:Jmanlucas) | 4,230 |
+| 2026-12-03 21:09:05 | [Somad Eaddy](https://en.wikipedia.org/wiki/Somad_Eaddy) | [BeanieFan11](https://en.wikipedia.org/wiki/User:BeanieFan11) | 361 |
+| 2026-12-03 21:11:32 | [1937–38 American Basketball League season](https://en.wikipedia.org/wiki/1937%E2%80%9338_American_Basketball_League_season) | [QBKennedy](https://en.wikipedia.org/wiki/User:QBKennedy) | 20,531 |
+| 2026-12-03 21:15:59 | [Think Again (Hal Wazy song)](https://en.wikipedia.org/wiki/Think_Again_%28Hal_Wazy_song%29) | [Torn2shredz](https://en.wikipedia.org/wiki/User:Torn2shredz) | 295 |
+| 2026-12-03 21:17:08 | [Tom Barber (novels)](https://en.wikipedia.org/wiki/Tom_Barber_%28novels%29) | [V. S. Video](https://en.wikipedia.org/wiki/User:V._S._Video) | 2,601 |
+| 2026-12-03 21:18:09 | [Mythic Greece: The Age of Heroes](https://en.wikipedia.org/wiki/Mythic_Greece%3A_The_Age_of_Heroes) | [BOZ](https://en.wikipedia.org/wiki/User:BOZ) | 1,734 |
+| 2026-12-03 21:19:03 | [305th Battalion](https://en.wikipedia.org/wiki/305th_Battalion) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 336 |
