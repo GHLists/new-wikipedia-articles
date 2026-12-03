@@ -13,54 +13,56 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-03 21:19 UTC](data/en/new-articles-2026-12-03T21-19-31Z.csv) | 22 |
-| Japanese | `ja` | [2026-12-03 21:19 UTC](data/ja/new-articles-2026-12-03T21-19-31Z.csv) | 4 |
-| Chinese | `zh` | [2026-12-03 21:19 UTC](data/zh/new-articles-2026-12-03T21-19-31Z.csv) | 2 |
-| French | `fr` | [2026-12-03 21:19 UTC](data/fr/new-articles-2026-12-03T21-19-31Z.csv) | 7 |
-| German | `de` | [2026-12-03 21:19 UTC](data/de/new-articles-2026-12-03T21-19-31Z.csv) | 2 |
-| Russian | `ru` | [2026-12-03 21:19 UTC](data/ru/new-articles-2026-12-03T21-19-31Z.csv) | 4 |
-| Spanish | `es` | [2026-12-03 21:19 UTC](data/es/new-articles-2026-12-03T21-19-31Z.csv) | 9 |
-| Italian | `it` | [2026-12-03 21:19 UTC](data/it/new-articles-2026-12-03T21-19-31Z.csv) | 10 |
-| Portuguese | `pt` | [2026-12-03 21:19 UTC](data/pt/new-articles-2026-12-03T21-19-31Z.csv) | 7 |
-| Polish | `pl` | [2026-12-03 21:19 UTC](data/pl/new-articles-2026-12-03T21-19-31Z.csv) | 10 |
-| Arabic | `ar` | [2026-12-03 21:19 UTC](data/ar/new-articles-2026-12-03T21-19-31Z.csv) | 5 |
-| Persian | `fa` | [2026-12-03 21:19 UTC](data/fa/new-articles-2026-12-03T21-19-31Z.csv) | 7 |
-| Turkish | `tr` | [2026-12-03 21:19 UTC](data/tr/new-articles-2026-12-03T21-19-31Z.csv) | 13 |
-| Hebrew | `he` | [2026-12-03 21:19 UTC](data/he/new-articles-2026-12-03T21-19-31Z.csv) | 4 |
+| English | `en` | [2026-12-03 22:19 UTC](data/en/new-articles-2026-12-03T22-19-04Z.csv) | 24 |
+| Japanese | `ja` | [2026-12-03 22:19 UTC](data/ja/new-articles-2026-12-03T22-19-04Z.csv) | 4 |
+| Chinese | `zh` | [2026-12-03 22:19 UTC](data/zh/new-articles-2026-12-03T22-19-04Z.csv) | 6 |
+| French | `fr` | [2026-12-03 22:19 UTC](data/fr/new-articles-2026-12-03T22-19-04Z.csv) | 11 |
+| German | `de` | [2026-12-03 22:19 UTC](data/de/new-articles-2026-12-03T22-19-04Z.csv) | 8 |
+| Russian | `ru` | [2026-12-03 22:19 UTC](data/ru/new-articles-2026-12-03T22-19-04Z.csv) | 6 |
+| Spanish | `es` | [2026-12-03 22:19 UTC](data/es/new-articles-2026-12-03T22-19-04Z.csv) | 15 |
+| Italian | `it` | [2026-12-03 22:19 UTC](data/it/new-articles-2026-12-03T22-19-04Z.csv) | 14 |
+| Portuguese | `pt` | [2026-12-03 22:19 UTC](data/pt/new-articles-2026-12-03T22-19-04Z.csv) | 13 |
+| Polish | `pl` | [2026-12-03 22:19 UTC](data/pl/new-articles-2026-12-03T22-19-04Z.csv) | 7 |
+| Arabic | `ar` | [2026-12-03 22:19 UTC](data/ar/new-articles-2026-12-03T22-19-04Z.csv) | 6 |
+| Persian | `fa` | [2026-12-03 22:19 UTC](data/fa/new-articles-2026-12-03T22-19-04Z.csv) | 5 |
+| Turkish | `tr` | [2026-12-03 22:19 UTC](data/tr/new-articles-2026-12-03T22-19-04Z.csv) | 8 |
+| Hebrew | `he` | [2026-12-03 22:19 UTC](data/he/new-articles-2026-12-03T22-19-04Z.csv) | 3 |
 | Swedish | `sv` | [2026-12-03 21:19 UTC](data/sv/new-articles-2026-12-03T21-19-31Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-03 21:19 UTC](data/nl/new-articles-2026-12-03T21-19-31Z.csv) | 5 |
+| Dutch | `nl` | [2026-12-03 22:19 UTC](data/nl/new-articles-2026-12-03T22-19-04Z.csv) | 2 |
 | Korean | `ko` | [2026-12-03 20:21 UTC](data/ko/new-articles-2026-12-03T20-21-49Z.csv) | 1 |
 | Indonesian | `id` | [2026-12-03 18:19 UTC](data/id/new-articles-2026-12-03T18-19-22Z.csv) | 3 |
-| Ukrainian | `uk` | [2026-12-03 21:19 UTC](data/uk/new-articles-2026-12-03T21-19-31Z.csv) | 3 |
-| Vietnamese | `vi` | [2026-12-03 19:20 UTC](data/vi/new-articles-2026-12-03T19-20-51Z.csv) | 1 |
+| Ukrainian | `uk` | [2026-12-03 22:19 UTC](data/uk/new-articles-2026-12-03T22-19-04Z.csv) | 6 |
+| Vietnamese | `vi` | [2026-12-03 22:19 UTC](data/vi/new-articles-2026-12-03T22-19-04Z.csv) | 1 |
 
-## English (en) — 2026-12-03 21:19 UTC
+## English (en) — 2026-12-03 22:19 UTC
 
-New articles created between 2026-12-03 20:21 UTC and 2026-12-03 21:19 UTC.
+New articles created between 2026-12-03 21:19 UTC and 2026-12-03 22:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-03T21-19-31Z.csv)
+[Full CSV](data/en/new-articles-2026-12-03T22-19-04Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-03 20:26:25 | [Oleksandr Melnyk (musician)](https://en.wikipedia.org/wiki/Oleksandr_Melnyk_%28musician%29) | [Skoropadsky](https://en.wikipedia.org/wiki/User:Skoropadsky) | 3,158 |
-| 2026-12-03 20:28:12 | [Steven Lagos](https://en.wikipedia.org/wiki/Steven_Lagos) | [Knile](https://en.wikipedia.org/wiki/User:Knile) | 14,010 |
-| 2026-12-03 20:28:24 | [Diabene Senior High Technical School](https://en.wikipedia.org/wiki/Diabene_Senior_High_Technical_School) | [DaSupremo](https://en.wikipedia.org/wiki/User:DaSupremo) | 3,768 |
-| 2026-12-03 20:29:00 | [Anita Janis](https://en.wikipedia.org/wiki/Anita_Janis) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 2,775 |
-| 2026-12-03 20:31:24 | [Zdražila](https://en.wikipedia.org/wiki/Zdra%C5%BEila) | [Altenmann](https://en.wikipedia.org/wiki/User:Altenmann) | 331 |
-| 2026-12-03 20:32:31 | [2027 Drift Masters season](https://en.wikipedia.org/wiki/2027_Drift_Masters_season) | [FIN-AutoBiography](https://en.wikipedia.org/wiki/User:FIN-AutoBiography) | 4,060 |
-| 2026-12-03 20:47:48 | [Ghana Fact](https://en.wikipedia.org/wiki/Ghana_Fact) | [Owula kpakpo](https://en.wikipedia.org/wiki/User:Owula_kpakpo) | 6,497 |
-| 2026-12-03 20:48:23 | [Lucía Rodríguez (badminton)](https://en.wikipedia.org/wiki/Luc%C3%ADa_Rodr%C3%ADguez_%28badminton%29) | [Zglph](https://en.wikipedia.org/wiki/User:Zglph) | 9,253 |
-| 2026-12-03 20:51:55 | [Sayuri Herrera](https://en.wikipedia.org/wiki/Sayuri_Herrera) | [Animaliak](https://en.wikipedia.org/wiki/User:Animaliak) | 10,885 |
-| 2026-12-03 20:54:28 | [Restio paniculatus](https://en.wikipedia.org/wiki/Restio_paniculatus) | [Abductive](https://en.wikipedia.org/wiki/User:Abductive) | 2,003 |
-| 2026-12-03 20:57:35 | [Carmela Chiacchio](https://en.wikipedia.org/wiki/Carmela_Chiacchio) | [Paluno1](https://en.wikipedia.org/wiki/User:Paluno1) | 3,666 |
-| 2026-12-03 20:57:46 | [1936–37 American Basketball League season](https://en.wikipedia.org/wiki/1936%E2%80%9337_American_Basketball_League_season) | [QBKennedy](https://en.wikipedia.org/wiki/User:QBKennedy) | 21,972 |
-| 2026-12-03 20:57:47 | [Ryan Theis](https://en.wikipedia.org/wiki/Ryan_Theis) | [Smuckers](https://en.wikipedia.org/wiki/User:Smuckers) | 10,733 |
-| 2026-12-03 20:57:57 | [DunstanGuba](https://en.wikipedia.org/wiki/DunstanGuba) | [MilanoHimself](https://en.wikipedia.org/wiki/User:MilanoHimself) | 2,037 |
-| 2026-12-03 21:00:21 | [Ships of the French Arm](https://en.wikipedia.org/wiki/Ships_of_the_French_Arm) | [BOZ](https://en.wikipedia.org/wiki/User:BOZ) | 1,114 |
-| 2026-12-03 21:00:47 | [Daniel Krawczyk](https://en.wikipedia.org/wiki/Daniel_Krawczyk) | [Jmanlucas](https://en.wikipedia.org/wiki/User:Jmanlucas) | 4,230 |
-| 2026-12-03 21:09:05 | [Somad Eaddy](https://en.wikipedia.org/wiki/Somad_Eaddy) | [BeanieFan11](https://en.wikipedia.org/wiki/User:BeanieFan11) | 361 |
-| 2026-12-03 21:11:32 | [1937–38 American Basketball League season](https://en.wikipedia.org/wiki/1937%E2%80%9338_American_Basketball_League_season) | [QBKennedy](https://en.wikipedia.org/wiki/User:QBKennedy) | 20,531 |
-| 2026-12-03 21:15:59 | [Think Again (Hal Wazy song)](https://en.wikipedia.org/wiki/Think_Again_%28Hal_Wazy_song%29) | [Torn2shredz](https://en.wikipedia.org/wiki/User:Torn2shredz) | 295 |
-| 2026-12-03 21:17:08 | [Tom Barber (novels)](https://en.wikipedia.org/wiki/Tom_Barber_%28novels%29) | [V. S. Video](https://en.wikipedia.org/wiki/User:V._S._Video) | 2,601 |
-| 2026-12-03 21:18:09 | [Mythic Greece: The Age of Heroes](https://en.wikipedia.org/wiki/Mythic_Greece%3A_The_Age_of_Heroes) | [BOZ](https://en.wikipedia.org/wiki/User:BOZ) | 1,734 |
-| 2026-12-03 21:19:03 | [305th Battalion](https://en.wikipedia.org/wiki/305th_Battalion) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 336 |
+| 2026-12-03 21:23:49 | [Timeline of the Salvadoran military intervention in Haiti](https://en.wikipedia.org/wiki/Timeline_of_the_Salvadoran_military_intervention_in_Haiti) | [F18Pilot](https://en.wikipedia.org/wiki/User:F18Pilot) | 284 |
+| 2026-12-03 21:24:24 | [308th Battalion](https://en.wikipedia.org/wiki/308th_Battalion) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 377 |
+| 2026-12-03 21:27:28 | [309th Battalion](https://en.wikipedia.org/wiki/309th_Battalion) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 273 |
+| 2026-12-03 21:28:13 | [Battle of the Halji](https://en.wikipedia.org/wiki/Battle_of_the_Halji) | [BOZ](https://en.wikipedia.org/wiki/User:BOZ) | 610 |
+| 2026-12-03 21:30:20 | [310th Battalion](https://en.wikipedia.org/wiki/310th_Battalion) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 273 |
+| 2026-12-03 21:36:03 | [Thopla](https://en.wikipedia.org/wiki/Thopla) | [Theyamabuddha](https://en.wikipedia.org/wiki/User:Theyamabuddha) | 3,973 |
+| 2026-12-03 21:37:30 | [Humdinger Studios](https://en.wikipedia.org/wiki/Humdinger_Studios) | [Neegzistuoja](https://en.wikipedia.org/wiki/User:Neegzistuoja) | 19,418 |
+| 2026-12-03 21:38:15 | [The Abduction of Good King Despot](https://en.wikipedia.org/wiki/The_Abduction_of_Good_King_Despot) | [BOZ](https://en.wikipedia.org/wiki/User:BOZ) | 1,081 |
+| 2026-12-03 21:40:04 | [Oralee (name)](https://en.wikipedia.org/wiki/Oralee_%28name%29) | [Penny Richards](https://en.wikipedia.org/wiki/User:Penny_Richards) | 622 |
+| 2026-12-03 21:40:32 | [Ron Foster (American football)](https://en.wikipedia.org/wiki/Ron_Foster_%28American_football%29) | [Russo-winner1234](https://en.wikipedia.org/wiki/User:Russo-winner1234) | 2,247 |
+| 2026-12-03 21:40:55 | [Mike Arlen](https://en.wikipedia.org/wiki/Mike_Arlen) | [Bonnny11](https://en.wikipedia.org/wiki/User:Bonnny11) | 33,385 |
+| 2026-12-03 21:41:43 | [312th Battalion](https://en.wikipedia.org/wiki/312th_Battalion) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 270 |
+| 2026-12-03 21:45:14 | [314th Battalion](https://en.wikipedia.org/wiki/314th_Battalion) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 308 |
+| 2026-12-03 21:47:41 | [David Rees (Baptist minister)](https://en.wikipedia.org/wiki/David_Rees_%28Baptist_minister%29) | [Kimbarrett92](https://en.wikipedia.org/wiki/User:Kimbarrett92) | 1,900 |
+| 2026-12-03 21:48:35 | [Seymour Centre, London](https://en.wikipedia.org/wiki/Seymour_Centre%2C_London) | [RanulfLampard](https://en.wikipedia.org/wiki/User:RanulfLampard) | 3,331 |
+| 2026-12-03 21:48:55 | [The Convert (New Infinities Productions)](https://en.wikipedia.org/wiki/The_Convert_%28New_Infinities_Productions%29) | [BOZ](https://en.wikipedia.org/wiki/User:BOZ) | 1,988 |
+| 2026-12-03 21:50:00 | [ABC Cinema, Bournemouth](https://en.wikipedia.org/wiki/ABC_Cinema%2C_Bournemouth) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 7,496 |
+| 2026-12-03 21:50:54 | [Aria taurica](https://en.wikipedia.org/wiki/Aria_taurica) | [Conan Wolff](https://en.wikipedia.org/wiki/User:Conan_Wolff) | 8,191 |
+| 2026-12-03 21:52:58 | [List of Intangible Cultural Heritage elements in Chile](https://en.wikipedia.org/wiki/List_of_Intangible_Cultural_Heritage_elements_in_Chile) | [Ferclopedio](https://en.wikipedia.org/wiki/User:Ferclopedio) | 4,866 |
+| 2026-12-03 21:54:18 | [David Fournier](https://en.wikipedia.org/wiki/David_Fournier) | [ARandomShyGuy](https://en.wikipedia.org/wiki/User:ARandomShyGuy) | 2,546 |
+| 2026-12-03 22:00:44 | [Darryl Goodlow](https://en.wikipedia.org/wiki/Darryl_Goodlow) | [Russo-winner1234](https://en.wikipedia.org/wiki/User:Russo-winner1234) | 2,638 |
+| 2026-12-03 22:07:27 | [Frederick and Maryanna Manfred House](https://en.wikipedia.org/wiki/Frederick_and_Maryanna_Manfred_House) | [McGhiever](https://en.wikipedia.org/wiki/User:McGhiever) | 3,988 |
+| 2026-12-03 22:12:39 | [Penstemon carnosus](https://en.wikipedia.org/wiki/Penstemon_carnosus) | [MtBotany](https://en.wikipedia.org/wiki/User:MtBotany) | 6,645 |
+| 2026-12-03 22:16:06 | [Letícia Villar](https://en.wikipedia.org/wiki/Let%C3%ADcia_Villar) | [Unknown Temptation](https://en.wikipedia.org/wiki/User:Unknown_Temptation) | 4,858 |
