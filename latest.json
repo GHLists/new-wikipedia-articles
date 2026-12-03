@@ -1,46 +1,46 @@
 {
   "languages": {
     "ar": {
-      "count": 3,
-      "from": "2026-12-03T17:18:58Z",
-      "path": "data/ar/new-articles-2026-12-03T18-19-22Z.csv",
-      "to": "2026-12-03T18:19:22Z"
+      "count": 4,
+      "from": "2026-12-03T18:19:22Z",
+      "path": "data/ar/new-articles-2026-12-03T19-20-51Z.csv",
+      "to": "2026-12-03T19:20:51Z"
     },
     "de": {
-      "count": 18,
-      "from": "2026-12-03T17:18:58Z",
-      "path": "data/de/new-articles-2026-12-03T18-19-22Z.csv",
-      "to": "2026-12-03T18:19:22Z"
+      "count": 13,
+      "from": "2026-12-03T18:19:22Z",
+      "path": "data/de/new-articles-2026-12-03T19-20-51Z.csv",
+      "to": "2026-12-03T19:20:51Z"
     },
     "en": {
-      "count": 26,
-      "from": "2026-12-03T17:18:58Z",
-      "path": "data/en/new-articles-2026-12-03T18-19-22Z.csv",
-      "to": "2026-12-03T18:19:22Z"
+      "count": 30,
+      "from": "2026-12-03T18:19:22Z",
+      "path": "data/en/new-articles-2026-12-03T19-20-51Z.csv",
+      "to": "2026-12-03T19:20:51Z"
     },
     "es": {
-      "count": 30,
-      "from": "2026-12-03T17:18:58Z",
-      "path": "data/es/new-articles-2026-12-03T18-19-22Z.csv",
-      "to": "2026-12-03T18:19:22Z"
+      "count": 12,
+      "from": "2026-12-03T18:19:22Z",
+      "path": "data/es/new-articles-2026-12-03T19-20-51Z.csv",
+      "to": "2026-12-03T19:20:51Z"
     },
     "fa": {
-      "count": 16,
-      "from": "2026-12-03T17:18:58Z",
-      "path": "data/fa/new-articles-2026-12-03T18-19-22Z.csv",
-      "to": "2026-12-03T18:19:22Z"
+      "count": 14,
+      "from": "2026-12-03T18:19:22Z",
+      "path": "data/fa/new-articles-2026-12-03T19-20-51Z.csv",
+      "to": "2026-12-03T19:20:51Z"
     },
     "fr": {
-      "count": 9,
-      "from": "2026-12-03T17:18:58Z",
-      "path": "data/fr/new-articles-2026-12-03T18-19-22Z.csv",
-      "to": "2026-12-03T18:19:22Z"
+      "count": 6,
+      "from": "2026-12-03T18:19:22Z",
+      "path": "data/fr/new-articles-2026-12-03T19-20-51Z.csv",
+      "to": "2026-12-03T19:20:51Z"
     },
     "he": {
-      "count": 10,
-      "from": "2026-12-03T17:18:58Z",
-      "path": "data/he/new-articles-2026-12-03T18-19-22Z.csv",
-      "to": "2026-12-03T18:19:22Z"
+      "count": 2,
+      "from": "2026-12-03T18:19:22Z",
+      "path": "data/he/new-articles-2026-12-03T19-20-51Z.csv",
+      "to": "2026-12-03T19:20:51Z"
     },
     "id": {
       "count": 3,
@@ -49,76 +49,76 @@
       "to": "2026-12-03T18:19:22Z"
     },
     "it": {
-      "count": 12,
-      "from": "2026-12-03T17:18:58Z",
-      "path": "data/it/new-articles-2026-12-03T18-19-22Z.csv",
-      "to": "2026-12-03T18:19:22Z"
+      "count": 10,
+      "from": "2026-12-03T18:19:22Z",
+      "path": "data/it/new-articles-2026-12-03T19-20-51Z.csv",
+      "to": "2026-12-03T19:20:51Z"
     },
     "ja": {
-      "count": 6,
-      "from": "2026-12-03T17:18:58Z",
-      "path": "data/ja/new-articles-2026-12-03T18-19-22Z.csv",
-      "to": "2026-12-03T18:19:22Z"
+      "count": 4,
+      "from": "2026-12-03T18:19:22Z",
+      "path": "data/ja/new-articles-2026-12-03T19-20-51Z.csv",
+      "to": "2026-12-03T19:20:51Z"
     },
     "ko": {
-      "count": 3,
-      "from": "2026-12-03T16:22:20Z",
-      "path": "data/ko/new-articles-2026-12-03T17-18-58Z.csv",
-      "to": "2026-12-03T17:18:58Z"
+      "count": 1,
+      "from": "2026-12-03T17:18:58Z",
+      "path": "data/ko/new-articles-2026-12-03T19-20-51Z.csv",
+      "to": "2026-12-03T19:20:51Z"
     },
     "nl": {
       "count": 8,
-      "from": "2026-12-03T17:18:58Z",
-      "path": "data/nl/new-articles-2026-12-03T18-19-22Z.csv",
-      "to": "2026-12-03T18:19:22Z"
+      "from": "2026-12-03T18:19:22Z",
+      "path": "data/nl/new-articles-2026-12-03T19-20-51Z.csv",
+      "to": "2026-12-03T19:20:51Z"
     },
     "pl": {
-      "count": 4,
-      "from": "2026-12-03T17:18:58Z",
-      "path": "data/pl/new-articles-2026-12-03T18-19-22Z.csv",
-      "to": "2026-12-03T18:19:22Z"
+      "count": 6,
+      "from": "2026-12-03T18:19:22Z",
+      "path": "data/pl/new-articles-2026-12-03T19-20-51Z.csv",
+      "to": "2026-12-03T19:20:51Z"
     },
     "pt": {
-      "count": 18,
-      "from": "2026-12-03T17:18:58Z",
-      "path": "data/pt/new-articles-2026-12-03T18-19-22Z.csv",
-      "to": "2026-12-03T18:19:22Z"
+      "count": 10,
+      "from": "2026-12-03T18:19:22Z",
+      "path": "data/pt/new-articles-2026-12-03T19-20-51Z.csv",
+      "to": "2026-12-03T19:20:51Z"
     },
     "ru": {
-      "count": 5,
-      "from": "2026-12-03T17:18:58Z",
-      "path": "data/ru/new-articles-2026-12-03T18-19-22Z.csv",
-      "to": "2026-12-03T18:19:22Z"
+      "count": 6,
+      "from": "2026-12-03T18:19:22Z",
+      "path": "data/ru/new-articles-2026-12-03T19-20-51Z.csv",
+      "to": "2026-12-03T19:20:51Z"
     },
     "sv": {
-      "count": 11,
-      "from": "2026-12-03T17:18:58Z",
-      "path": "data/sv/new-articles-2026-12-03T18-19-22Z.csv",
-      "to": "2026-12-03T18:19:22Z"
+      "count": 5,
+      "from": "2026-12-03T18:19:22Z",
+      "path": "data/sv/new-articles-2026-12-03T19-20-51Z.csv",
+      "to": "2026-12-03T19:20:51Z"
     },
     "tr": {
-      "count": 4,
-      "from": "2026-12-03T17:18:58Z",
-      "path": "data/tr/new-articles-2026-12-03T18-19-22Z.csv",
-      "to": "2026-12-03T18:19:22Z"
+      "count": 1,
+      "from": "2026-12-03T18:19:22Z",
+      "path": "data/tr/new-articles-2026-12-03T19-20-51Z.csv",
+      "to": "2026-12-03T19:20:51Z"
     },
     "uk": {
-      "count": 19,
-      "from": "2026-12-03T17:18:58Z",
-      "path": "data/uk/new-articles-2026-12-03T18-19-22Z.csv",
-      "to": "2026-12-03T18:19:22Z"
+      "count": 12,
+      "from": "2026-12-03T18:19:22Z",
+      "path": "data/uk/new-articles-2026-12-03T19-20-51Z.csv",
+      "to": "2026-12-03T19:20:51Z"
     },
     "vi": {
       "count": 1,
-      "from": "2026-12-03T17:18:58Z",
-      "path": "data/vi/new-articles-2026-12-03T18-19-22Z.csv",
-      "to": "2026-12-03T18:19:22Z"
+      "from": "2026-12-03T18:19:22Z",
+      "path": "data/vi/new-articles-2026-12-03T19-20-51Z.csv",
+      "to": "2026-12-03T19:20:51Z"
     },
     "zh": {
       "count": 3,
-      "from": "2026-12-03T17:18:58Z",
-      "path": "data/zh/new-articles-2026-12-03T18-19-22Z.csv",
-      "to": "2026-12-03T18:19:22Z"
+      "from": "2026-12-03T18:19:22Z",
+      "path": "data/zh/new-articles-2026-12-03T19-20-51Z.csv",
+      "to": "2026-12-03T19:20:51Z"
     }
   }
 }
