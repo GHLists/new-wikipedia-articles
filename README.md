@@ -13,53 +13,46 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-04 02:23 UTC](data/en/new-articles-2026-12-04T02-23-03Z.csv) | 21 |
-| Japanese | `ja` | [2026-12-04 02:23 UTC](data/ja/new-articles-2026-12-04T02-23-03Z.csv) | 9 |
-| Chinese | `zh` | [2026-12-04 02:23 UTC](data/zh/new-articles-2026-12-04T02-23-03Z.csv) | 6 |
-| French | `fr` | [2026-12-04 02:23 UTC](data/fr/new-articles-2026-12-04T02-23-03Z.csv) | 5 |
-| German | `de` | [2026-12-04 02:23 UTC](data/de/new-articles-2026-12-04T02-23-03Z.csv) | 4 |
-| Russian | `ru` | [2026-12-04 02:23 UTC](data/ru/new-articles-2026-12-04T02-23-03Z.csv) | 3 |
-| Spanish | `es` | [2026-12-04 02:23 UTC](data/es/new-articles-2026-12-04T02-23-03Z.csv) | 14 |
-| Italian | `it` | [2026-12-04 02:23 UTC](data/it/new-articles-2026-12-04T02-23-03Z.csv) | 3 |
-| Portuguese | `pt` | [2026-12-04 02:23 UTC](data/pt/new-articles-2026-12-04T02-23-03Z.csv) | 18 |
-| Polish | `pl` | [2026-12-04 01:19 UTC](data/pl/new-articles-2026-12-04T01-19-57Z.csv) | 3 |
-| Arabic | `ar` | [2026-12-04 02:23 UTC](data/ar/new-articles-2026-12-04T02-23-03Z.csv) | 2 |
+| English | `en` | [2026-12-04 03:20 UTC](data/en/new-articles-2026-12-04T03-20-30Z.csv) | 14 |
+| Japanese | `ja` | [2026-12-04 03:20 UTC](data/ja/new-articles-2026-12-04T03-20-30Z.csv) | 6 |
+| Chinese | `zh` | [2026-12-04 03:20 UTC](data/zh/new-articles-2026-12-04T03-20-30Z.csv) | 5 |
+| French | `fr` | [2026-12-04 03:20 UTC](data/fr/new-articles-2026-12-04T03-20-30Z.csv) | 3 |
+| German | `de` | [2026-12-04 03:20 UTC](data/de/new-articles-2026-12-04T03-20-30Z.csv) | 1 |
+| Russian | `ru` | [2026-12-04 03:20 UTC](data/ru/new-articles-2026-12-04T03-20-30Z.csv) | 4 |
+| Spanish | `es` | [2026-12-04 03:20 UTC](data/es/new-articles-2026-12-04T03-20-30Z.csv) | 8 |
+| Italian | `it` | [2026-12-04 03:20 UTC](data/it/new-articles-2026-12-04T03-20-30Z.csv) | 6 |
+| Portuguese | `pt` | [2026-12-04 03:20 UTC](data/pt/new-articles-2026-12-04T03-20-30Z.csv) | 1 |
+| Polish | `pl` | [2026-12-04 03:20 UTC](data/pl/new-articles-2026-12-04T03-20-30Z.csv) | 1 |
+| Arabic | `ar` | [2026-12-04 03:20 UTC](data/ar/new-articles-2026-12-04T03-20-30Z.csv) | 3 |
 | Persian | `fa` | [2026-12-04 02:23 UTC](data/fa/new-articles-2026-12-04T02-23-03Z.csv) | 1 |
 | Turkish | `tr` | [2026-12-04 00:18 UTC](data/tr/new-articles-2026-12-04T00-18-36Z.csv) | 1 |
 | Hebrew | `he` | [2026-12-03 23:22 UTC](data/he/new-articles-2026-12-03T23-22-29Z.csv) | 2 |
-| Swedish | `sv` | [2026-12-04 02:23 UTC](data/sv/new-articles-2026-12-04T02-23-03Z.csv) | 13 |
-| Dutch | `nl` | [2026-12-04 02:23 UTC](data/nl/new-articles-2026-12-04T02-23-03Z.csv) | 1 |
-| Korean | `ko` | [2026-12-04 02:23 UTC](data/ko/new-articles-2026-12-04T02-23-03Z.csv) | 12 |
-| Indonesian | `id` | [2026-12-04 02:23 UTC](data/id/new-articles-2026-12-04T02-23-03Z.csv) | 4 |
+| Swedish | `sv` | [2026-12-04 03:20 UTC](data/sv/new-articles-2026-12-04T03-20-30Z.csv) | 1 |
+| Dutch | `nl` | [2026-12-04 03:20 UTC](data/nl/new-articles-2026-12-04T03-20-30Z.csv) | 1 |
+| Korean | `ko` | [2026-12-04 03:20 UTC](data/ko/new-articles-2026-12-04T03-20-30Z.csv) | 2 |
+| Indonesian | `id` | [2026-12-04 03:20 UTC](data/id/new-articles-2026-12-04T03-20-30Z.csv) | 4 |
 | Ukrainian | `uk` | [2026-12-04 02:23 UTC](data/uk/new-articles-2026-12-04T02-23-03Z.csv) | 1 |
-| Vietnamese | `vi` | [2026-12-04 01:19 UTC](data/vi/new-articles-2026-12-04T01-19-57Z.csv) | 2 |
+| Vietnamese | `vi` | [2026-12-04 03:20 UTC](data/vi/new-articles-2026-12-04T03-20-30Z.csv) | 1 |
 
-## English (en) — 2026-12-04 02:23 UTC
+## English (en) — 2026-12-04 03:20 UTC
 
-New articles created between 2026-12-04 01:19 UTC and 2026-12-04 02:23 UTC.
+New articles created between 2026-12-04 02:23 UTC and 2026-12-04 03:20 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-04T02-23-03Z.csv)
+[Full CSV](data/en/new-articles-2026-12-04T03-20-30Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-04 01:22:49 | [Six Dynasties Museum](https://en.wikipedia.org/wiki/Six_Dynasties_Museum) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 6,328 |
-| 2026-12-04 01:23:26 | [Gameela](https://en.wikipedia.org/wiki/Gameela) | [Altenmann](https://en.wikipedia.org/wiki/User:Altenmann) | 224 |
-| 2026-12-04 01:23:51 | [129th Battalion](https://en.wikipedia.org/wiki/129th_Battalion) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 459 |
-| 2026-12-04 01:28:06 | [2026–27 Florida Atlantic Owls men's basketball team](https://en.wikipedia.org/wiki/2026%E2%80%9327_Florida_Atlantic_Owls_men%27s_basketball_team) | [RedSox39](https://en.wikipedia.org/wiki/User:RedSox39) | 28,239 |
-| 2026-12-04 01:36:04 | [London Street Games](https://en.wikipedia.org/wiki/London_Street_Games) | [V. S. Video](https://en.wikipedia.org/wiki/User:V._S._Video) | 2,357 |
-| 2026-12-04 01:36:54 | [Kasimlarceltites](https://en.wikipedia.org/wiki/Kasimlarceltites) | [Slate Weasel (Ed)](https://en.wikipedia.org/wiki/User:Slate_Weasel_%28Ed%29) | 19,983 |
-| 2026-12-04 01:41:25 | [Sullivan Schlimgen](https://en.wikipedia.org/wiki/Sullivan_Schlimgen) | [Butters.From.SouthPark](https://en.wikipedia.org/wiki/User:Butters.From.SouthPark) | 807 |
-| 2026-12-04 01:41:50 | [Approaching Zero](https://en.wikipedia.org/wiki/Approaching_Zero) | [Okkirae.temp](https://en.wikipedia.org/wiki/User:Okkirae.temp) | 1,233 |
-| 2026-12-04 01:45:43 | [Ling Zi (film director)](https://en.wikipedia.org/wiki/Ling_Zi_%28film_director%29) | [Toadboy123](https://en.wikipedia.org/wiki/User:Toadboy123) | 9,021 |
-| 2026-12-04 01:53:59 | [Jeff Lapcevich](https://en.wikipedia.org/wiki/Jeff_Lapcevich) | [Nws5683](https://en.wikipedia.org/wiki/User:Nws5683) | 22,157 |
-| 2026-12-04 01:59:09 | [1979 Youngstown State Penguins football team](https://en.wikipedia.org/wiki/1979_Youngstown_State_Penguins_football_team) | [Patriarca12](https://en.wikipedia.org/wiki/User:Patriarca12) | 9,839 |
-| 2026-12-04 02:04:24 | [White Rabbit (restaurant)](https://en.wikipedia.org/wiki/White_Rabbit_%28restaurant%29) | [Nckdrmn](https://en.wikipedia.org/wiki/User:Nckdrmn) | 2,877 |
-| 2026-12-04 02:05:17 | [Noémie Potier](https://en.wikipedia.org/wiki/No%C3%A9mie_Potier) | [Das osmnezz](https://en.wikipedia.org/wiki/User:Das_osmnezz) | 5,357 |
-| 2026-12-04 02:05:52 | [Reşit](https://en.wikipedia.org/wiki/Re%C5%9Fit) | [Duckmather](https://en.wikipedia.org/wiki/User:Duckmather) | 569 |
-| 2026-12-04 02:12:18 | [Memorial Hall of Li Xiangjun](https://en.wikipedia.org/wiki/Memorial_Hall_of_Li_Xiangjun) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 3,850 |
-| 2026-12-04 02:13:46 | [Chhin Vennin](https://en.wikipedia.org/wiki/Chhin_Vennin) | [Camboeditor](https://en.wikipedia.org/wiki/User:Camboeditor) | 3,685 |
-| 2026-12-04 02:14:32 | [2027 TBL season](https://en.wikipedia.org/wiki/2027_TBL_season) | [Baseballfan1948](https://en.wikipedia.org/wiki/User:Baseballfan1948) | 2,572 |
-| 2026-12-04 02:14:55 | [1932 Cheney Normal Savages football team](https://en.wikipedia.org/wiki/1932_Cheney_Normal_Savages_football_team) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 6,423 |
-| 2026-12-04 02:16:32 | [Sir Cumming](https://en.wikipedia.org/wiki/Sir_Cumming) | [Guylaen](https://en.wikipedia.org/wiki/User:Guylaen) | 991 |
-| 2026-12-04 02:18:39 | [Rachel Holliday Smith](https://en.wikipedia.org/wiki/Rachel_Holliday_Smith) | [Jakwaka](https://en.wikipedia.org/wiki/User:Jakwaka) | 1,321 |
-| 2026-12-04 02:18:47 | [Teresa Astolfi](https://en.wikipedia.org/wiki/Teresa_Astolfi) | [Cilidus](https://en.wikipedia.org/wiki/User:Cilidus) | 1,720 |
+| 2026-12-04 02:24:46 | [Michel Bonnus](https://en.wikipedia.org/wiki/Michel_Bonnus) | [Jmanlucas](https://en.wikipedia.org/wiki/User:Jmanlucas) | 12,283 |
+| 2026-12-04 02:28:51 | [USCGC William Chadwick](https://en.wikipedia.org/wiki/USCGC_William_Chadwick) | [Zackmann08](https://en.wikipedia.org/wiki/User:Zackmann08) | 5,992 |
+| 2026-12-04 02:38:15 | [1979 South Dakota State Jackrabbits football team](https://en.wikipedia.org/wiki/1979_South_Dakota_State_Jackrabbits_football_team) | [Patriarca12](https://en.wikipedia.org/wiki/User:Patriarca12) | 8,704 |
+| 2026-12-04 02:42:15 | [Antione Jackson](https://en.wikipedia.org/wiki/Antione_Jackson) | [Butters.From.SouthPark](https://en.wikipedia.org/wiki/User:Butters.From.SouthPark) | 2,996 |
+| 2026-12-04 02:46:05 | [1933 Cheney Normal Savages football team](https://en.wikipedia.org/wiki/1933_Cheney_Normal_Savages_football_team) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 6,441 |
+| 2026-12-04 02:52:12 | [Bennett-Richardson House](https://en.wikipedia.org/wiki/Bennett-Richardson_House) | [Laykecole](https://en.wikipedia.org/wiki/User:Laykecole) | 3,770 |
+| 2026-12-04 02:54:09 | [Albert Park Primary School](https://en.wikipedia.org/wiki/Albert_Park_Primary_School) | [Rangasyd](https://en.wikipedia.org/wiki/User:Rangasyd) | 11,326 |
+| 2026-12-04 02:54:52 | [Hello, My Wonderful](https://en.wikipedia.org/wiki/Hello%2C_My_Wonderful) | [Artemis Andromeda](https://en.wikipedia.org/wiki/User:Artemis_Andromeda) | 5,436 |
+| 2026-12-04 02:54:59 | [Inés Vera](https://en.wikipedia.org/wiki/In%C3%A9s_Vera) | [Cilidus](https://en.wikipedia.org/wiki/User:Cilidus) | 1,786 |
+| 2026-12-04 02:55:21 | [Saltwater, New South Wales](https://en.wikipedia.org/wiki/Saltwater%2C_New_South_Wales) | [Schestos](https://en.wikipedia.org/wiki/User:Schestos) | 1,715 |
+| 2026-12-04 02:59:17 | [Josh Derry](https://en.wikipedia.org/wiki/Josh_Derry) | [Yankees10](https://en.wikipedia.org/wiki/User:Yankees10) | 68 |
+| 2026-12-04 03:02:23 | [Ice Rink Sendai](https://en.wikipedia.org/wiki/Ice_Rink_Sendai) | [Yzjenn](https://en.wikipedia.org/wiki/User:Yzjenn) | 9,646 |
+| 2026-12-04 03:09:14 | [Vietnam women's national under-23 football team](https://en.wikipedia.org/wiki/Vietnam_women%27s_national_under-23_football_team) | [Tống Thành Hưng](https://en.wikipedia.org/wiki/User:T%E1%BB%91ng_Th%C3%A0nh_H%C6%B0ng) | 11,149 |
+| 2026-12-04 03:10:58 | [Raoulia subsericea](https://en.wikipedia.org/wiki/Raoulia_subsericea) | [Alexeyevitch](https://en.wikipedia.org/wiki/User:Alexeyevitch) | 7,086 |
