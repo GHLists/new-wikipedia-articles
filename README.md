@@ -13,49 +13,50 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-04 21:18 UTC](data/en/new-articles-2026-12-04T21-18-35Z.csv) | 17 |
-| Japanese | `ja` | [2026-12-04 21:18 UTC](data/ja/new-articles-2026-12-04T21-18-35Z.csv) | 5 |
-| Chinese | `zh` | [2026-12-04 21:18 UTC](data/zh/new-articles-2026-12-04T21-18-35Z.csv) | 2 |
-| French | `fr` | [2026-12-04 21:18 UTC](data/fr/new-articles-2026-12-04T21-18-35Z.csv) | 12 |
-| German | `de` | [2026-12-04 21:18 UTC](data/de/new-articles-2026-12-04T21-18-35Z.csv) | 15 |
-| Russian | `ru` | [2026-12-04 21:18 UTC](data/ru/new-articles-2026-12-04T21-18-35Z.csv) | 10 |
-| Spanish | `es` | [2026-12-04 21:18 UTC](data/es/new-articles-2026-12-04T21-18-35Z.csv) | 7 |
-| Italian | `it` | [2026-12-04 21:18 UTC](data/it/new-articles-2026-12-04T21-18-35Z.csv) | 6 |
-| Portuguese | `pt` | [2026-12-04 21:18 UTC](data/pt/new-articles-2026-12-04T21-18-35Z.csv) | 8 |
-| Polish | `pl` | [2026-12-04 21:18 UTC](data/pl/new-articles-2026-12-04T21-18-35Z.csv) | 3 |
-| Arabic | `ar` | [2026-12-04 21:18 UTC](data/ar/new-articles-2026-12-04T21-18-35Z.csv) | 3 |
-| Persian | `fa` | [2026-12-04 21:18 UTC](data/fa/new-articles-2026-12-04T21-18-35Z.csv) | 3 |
-| Turkish | `tr` | [2026-12-04 21:18 UTC](data/tr/new-articles-2026-12-04T21-18-35Z.csv) | 6 |
-| Hebrew | `he` | [2026-12-04 21:18 UTC](data/he/new-articles-2026-12-04T21-18-35Z.csv) | 4 |
-| Swedish | `sv` | [2026-12-04 21:18 UTC](data/sv/new-articles-2026-12-04T21-18-35Z.csv) | 8 |
-| Dutch | `nl` | [2026-12-04 21:18 UTC](data/nl/new-articles-2026-12-04T21-18-35Z.csv) | 5 |
-| Korean | `ko` | [2026-12-04 21:18 UTC](data/ko/new-articles-2026-12-04T21-18-35Z.csv) | 1 |
+| English | `en` | [2026-12-04 22:23 UTC](data/en/new-articles-2026-12-04T22-23-07Z.csv) | 18 |
+| Japanese | `ja` | [2026-12-04 22:23 UTC](data/ja/new-articles-2026-12-04T22-23-07Z.csv) | 4 |
+| Chinese | `zh` | [2026-12-04 22:23 UTC](data/zh/new-articles-2026-12-04T22-23-07Z.csv) | 2 |
+| French | `fr` | [2026-12-04 22:23 UTC](data/fr/new-articles-2026-12-04T22-23-07Z.csv) | 15 |
+| German | `de` | [2026-12-04 22:23 UTC](data/de/new-articles-2026-12-04T22-23-07Z.csv) | 11 |
+| Russian | `ru` | [2026-12-04 22:23 UTC](data/ru/new-articles-2026-12-04T22-23-07Z.csv) | 6 |
+| Spanish | `es` | [2026-12-04 22:23 UTC](data/es/new-articles-2026-12-04T22-23-07Z.csv) | 8 |
+| Italian | `it` | [2026-12-04 22:23 UTC](data/it/new-articles-2026-12-04T22-23-07Z.csv) | 7 |
+| Portuguese | `pt` | [2026-12-04 22:23 UTC](data/pt/new-articles-2026-12-04T22-23-07Z.csv) | 11 |
+| Polish | `pl` | [2026-12-04 22:23 UTC](data/pl/new-articles-2026-12-04T22-23-07Z.csv) | 11 |
+| Arabic | `ar` | [2026-12-04 22:23 UTC](data/ar/new-articles-2026-12-04T22-23-07Z.csv) | 8 |
+| Persian | `fa` | [2026-12-04 22:23 UTC](data/fa/new-articles-2026-12-04T22-23-07Z.csv) | 3 |
+| Turkish | `tr` | [2026-12-04 22:23 UTC](data/tr/new-articles-2026-12-04T22-23-07Z.csv) | 11 |
+| Hebrew | `he` | [2026-12-04 22:23 UTC](data/he/new-articles-2026-12-04T22-23-07Z.csv) | 4 |
+| Swedish | `sv` | [2026-12-04 22:23 UTC](data/sv/new-articles-2026-12-04T22-23-07Z.csv) | 6 |
+| Dutch | `nl` | [2026-12-04 22:23 UTC](data/nl/new-articles-2026-12-04T22-23-07Z.csv) | 17 |
+| Korean | `ko` | [2026-12-04 22:23 UTC](data/ko/new-articles-2026-12-04T22-23-07Z.csv) | 1 |
 | Indonesian | `id` | [2026-12-04 19:19 UTC](data/id/new-articles-2026-12-04T19-19-13Z.csv) | 1 |
-| Ukrainian | `uk` | [2026-12-04 21:18 UTC](data/uk/new-articles-2026-12-04T21-18-35Z.csv) | 7 |
+| Ukrainian | `uk` | [2026-12-04 22:23 UTC](data/uk/new-articles-2026-12-04T22-23-07Z.csv) | 6 |
 | Vietnamese | `vi` | [2026-12-04 17:23 UTC](data/vi/new-articles-2026-12-04T17-23-04Z.csv) | 1 |
 
-## English (en) — 2026-12-04 21:18 UTC
+## English (en) — 2026-12-04 22:23 UTC
 
-New articles created between 2026-12-04 20:21 UTC and 2026-12-04 21:18 UTC.
+New articles created between 2026-12-04 21:18 UTC and 2026-12-04 22:23 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-04T21-18-35Z.csv)
+[Full CSV](data/en/new-articles-2026-12-04T22-23-07Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-04 20:21:20 | [Armand D. Talbot](https://en.wikipedia.org/wiki/Armand_D._Talbot) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 2,399 |
-| 2026-12-04 20:26:23 | [Fortunite](https://en.wikipedia.org/wiki/Fortunite) | [LIrala](https://en.wikipedia.org/wiki/User:LIrala) | 22 |
-| 2026-12-04 20:32:35 | [2026 World Aquatics Swimming Championships (25 m) – Men's 50 metre freestyle](https://en.wikipedia.org/wiki/2026_World_Aquatics_Swimming_Championships_%2825_m%29_%E2%80%93_Men%27s_50_metre_freestyle) | [Almagestas](https://en.wikipedia.org/wiki/User:Almagestas) | 13,140 |
-| 2026-12-04 20:32:42 | [2026 Monastir Open III](https://en.wikipedia.org/wiki/2026_Monastir_Open_III) | [Adamtt9](https://en.wikipedia.org/wiki/User:Adamtt9) | 2,112 |
-| 2026-12-04 20:32:49 | [Yale (crater)](https://en.wikipedia.org/wiki/Yale_%28crater%29) | [Vitorperrut555](https://en.wikipedia.org/wiki/User:Vitorperrut555) | 1,358 |
-| 2026-12-04 20:32:49 | [J.A. Bernstein](https://en.wikipedia.org/wiki/J.A._Bernstein) | [Jim.lindstrom](https://en.wikipedia.org/wiki/User:Jim.lindstrom) | 712 |
-| 2026-12-04 20:37:56 | [2022 WPT Danish Open](https://en.wikipedia.org/wiki/2022_WPT_Danish_Open) | [ForçaSLB](https://en.wikipedia.org/wiki/User:For%C3%A7aSLB) | 42,029 |
-| 2026-12-04 20:39:28 | [2026 Monastir Open III – Singles](https://en.wikipedia.org/wiki/2026_Monastir_Open_III_%E2%80%93_Singles) | [Adamtt9](https://en.wikipedia.org/wiki/User:Adamtt9) | 6,884 |
-| 2026-12-04 20:41:14 | [Ricky Ross (basketball)](https://en.wikipedia.org/wiki/Ricky_Ross_%28basketball%29) | [TDinKS](https://en.wikipedia.org/wiki/User:TDinKS) | 10,972 |
-| 2026-12-04 20:41:53 | [2026 Monastir Open III – Doubles](https://en.wikipedia.org/wiki/2026_Monastir_Open_III_%E2%80%93_Doubles) | [Adamtt9](https://en.wikipedia.org/wiki/User:Adamtt9) | 4,060 |
-| 2026-12-04 20:43:13 | [Pachydillo](https://en.wikipedia.org/wiki/Pachydillo) | [MarrissaM](https://en.wikipedia.org/wiki/User:MarrissaM) | 1,702 |
-| 2026-12-04 20:48:33 | [2026 Nonthaburi Challenger III](https://en.wikipedia.org/wiki/2026_Nonthaburi_Challenger_III) | [Adamtt9](https://en.wikipedia.org/wiki/User:Adamtt9) | 2,113 |
-| 2026-12-04 20:52:45 | [2026 Nonthaburi Challenger III – Singles](https://en.wikipedia.org/wiki/2026_Nonthaburi_Challenger_III_%E2%80%93_Singles) | [Adamtt9](https://en.wikipedia.org/wiki/User:Adamtt9) | 6,931 |
-| 2026-12-04 20:54:53 | [2026 Nonthaburi Challenger III – Doubles](https://en.wikipedia.org/wiki/2026_Nonthaburi_Challenger_III_%E2%80%93_Doubles) | [Adamtt9](https://en.wikipedia.org/wiki/User:Adamtt9) | 4,139 |
-| 2026-12-04 20:55:32 | [2026 World Aquatics Swimming Championships (25 m) – Women's 50 metre freestyle](https://en.wikipedia.org/wiki/2026_World_Aquatics_Swimming_Championships_%2825_m%29_%E2%80%93_Women%27s_50_metre_freestyle) | [Almagestas](https://en.wikipedia.org/wiki/User:Almagestas) | 11,968 |
-| 2026-12-04 21:06:35 | [Holbrook, Iowa](https://en.wikipedia.org/wiki/Holbrook%2C_Iowa) | [WXchaser](https://en.wikipedia.org/wiki/User:WXchaser) | 268 |
-| 2026-12-04 21:14:51 | [Aria tergestina](https://en.wikipedia.org/wiki/Aria_tergestina) | [Conan Wolff](https://en.wikipedia.org/wiki/User:Conan_Wolff) | 5,117 |
+| 2026-12-04 21:22:58 | [EK Strategic Communications Center](https://en.wikipedia.org/wiki/EK_Strategic_Communications_Center) | [Snugglesbuttercup](https://en.wikipedia.org/wiki/User:Snugglesbuttercup) | 12,747 |
+| 2026-12-04 21:24:41 | [Daddy's War](https://en.wikipedia.org/wiki/Daddy%27s_War) | [Asqueladd](https://en.wikipedia.org/wiki/User:Asqueladd) | 5,545 |
+| 2026-12-04 21:26:26 | [Rebecca Lester(accounting scholar)](https://en.wikipedia.org/wiki/Rebecca_Lester%28accounting_scholar%29) | [Jlamro](https://en.wikipedia.org/wiki/User:Jlamro) | 6,435 |
+| 2026-12-04 21:26:35 | [Steve Wicklund](https://en.wikipedia.org/wiki/Steve_Wicklund) | [Talthiel](https://en.wikipedia.org/wiki/User:Talthiel) | 548 |
+| 2026-12-04 21:33:59 | [Abby Smith Rumsey](https://en.wikipedia.org/wiki/Abby_Smith_Rumsey) | [Mianvar1](https://en.wikipedia.org/wiki/User:Mianvar1) | 11,376 |
+| 2026-12-04 21:35:35 | [Allen Gavilanes](https://en.wikipedia.org/wiki/Allen_Gavilanes) | [MAINEiac4434](https://en.wikipedia.org/wiki/User:MAINEiac4434) | 8,106 |
+| 2026-12-04 21:37:28 | [Valerie Smetková](https://en.wikipedia.org/wiki/Valerie_Smetkov%C3%A1) | [AvocadoPilea](https://en.wikipedia.org/wiki/User:AvocadoPilea) | 2,943 |
+| 2026-12-04 21:38:22 | [Rare lands](https://en.wikipedia.org/wiki/Rare_lands) | [LIrala](https://en.wikipedia.org/wiki/User:LIrala) | 32 |
+| 2026-12-04 21:39:54 | [2026–27 IU Indy Jaguars men's basketball team](https://en.wikipedia.org/wiki/2026%E2%80%9327_IU_Indy_Jaguars_men%27s_basketball_team) | [RedSox39](https://en.wikipedia.org/wiki/User:RedSox39) | 26,645 |
+| 2026-12-04 21:44:30 | [Vice-Chancellor of the University of Southampton](https://en.wikipedia.org/wiki/Vice-Chancellor_of_the_University_of_Southampton) | [Folkezoft](https://en.wikipedia.org/wiki/User:Folkezoft) | 2,442 |
+| 2026-12-04 21:44:57 | [Cyclo(His-Pro)](https://en.wikipedia.org/wiki/Cyclo%28His-Pro%29) | [Meodipt](https://en.wikipedia.org/wiki/User:Meodipt) | 2,471 |
+| 2026-12-04 21:45:58 | [Chimney Rock Mountain](https://en.wikipedia.org/wiki/Chimney_Rock_Mountain) | [Sarahj2107](https://en.wikipedia.org/wiki/User:Sarahj2107) | 11,631 |
+| 2026-12-04 21:54:29 | [Team Lotus (disambiguation)](https://en.wikipedia.org/wiki/Team_Lotus_%28disambiguation%29) | [Discospinster](https://en.wikipedia.org/wiki/User:Discospinster) | 390 |
+| 2026-12-04 22:00:41 | [Lydiard, Freshbrook and Toothill](https://en.wikipedia.org/wiki/Lydiard%2C_Freshbrook_and_Toothill) | [JonathanFiddlesticks](https://en.wikipedia.org/wiki/User:JonathanFiddlesticks) | 5,862 |
+| 2026-12-04 22:19:37 | [2026 Corcovado Tennis Open](https://en.wikipedia.org/wiki/2026_Corcovado_Tennis_Open) | [Adamtt9](https://en.wikipedia.org/wiki/User:Adamtt9) | 1,965 |
+| 2026-12-04 22:20:37 | [Supreme Soviet of the Checheno-Ingush Autonomous Soviet Socialist Republic](https://en.wikipedia.org/wiki/Supreme_Soviet_of_the_Checheno-Ingush_Autonomous_Soviet_Socialist_Republic) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 6,500 |
+| 2026-12-04 22:21:55 | [2014–15 FC Emmen season](https://en.wikipedia.org/wiki/2014%E2%80%9315_FC_Emmen_season) | [Magawla61](https://en.wikipedia.org/wiki/User:Magawla61) | 2,923 |
+| 2026-12-04 22:23:00 | [2026 Corcovado Tennis Open – Singles](https://en.wikipedia.org/wiki/2026_Corcovado_Tennis_Open_%E2%80%93_Singles) | [Adamtt9](https://en.wikipedia.org/wiki/User:Adamtt9) | 6,955 |
