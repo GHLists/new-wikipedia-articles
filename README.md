@@ -13,48 +13,45 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-04 06:18 UTC](data/en/new-articles-2026-12-04T06-18-55Z.csv) | 16 |
-| Japanese | `ja` | [2026-12-04 06:18 UTC](data/ja/new-articles-2026-12-04T06-18-55Z.csv) | 4 |
-| Chinese | `zh` | [2026-12-04 06:18 UTC](data/zh/new-articles-2026-12-04T06-18-55Z.csv) | 4 |
-| French | `fr` | [2026-12-04 06:18 UTC](data/fr/new-articles-2026-12-04T06-18-55Z.csv) | 2 |
-| German | `de` | [2026-12-04 06:18 UTC](data/de/new-articles-2026-12-04T06-18-55Z.csv) | 3 |
-| Russian | `ru` | [2026-12-04 06:18 UTC](data/ru/new-articles-2026-12-04T06-18-55Z.csv) | 5 |
-| Spanish | `es` | [2026-12-04 06:18 UTC](data/es/new-articles-2026-12-04T06-18-55Z.csv) | 11 |
-| Italian | `it` | [2026-12-04 06:18 UTC](data/it/new-articles-2026-12-04T06-18-55Z.csv) | 1 |
-| Portuguese | `pt` | [2026-12-04 06:18 UTC](data/pt/new-articles-2026-12-04T06-18-55Z.csv) | 4 |
-| Polish | `pl` | [2026-12-04 06:18 UTC](data/pl/new-articles-2026-12-04T06-18-55Z.csv) | 3 |
-| Arabic | `ar` | [2026-12-04 06:18 UTC](data/ar/new-articles-2026-12-04T06-18-55Z.csv) | 2 |
-| Persian | `fa` | [2026-12-04 02:23 UTC](data/fa/new-articles-2026-12-04T02-23-03Z.csv) | 1 |
-| Turkish | `tr` | [2026-12-04 06:18 UTC](data/tr/new-articles-2026-12-04T06-18-55Z.csv) | 5 |
-| Hebrew | `he` | [2026-12-04 06:18 UTC](data/he/new-articles-2026-12-04T06-18-55Z.csv) | 3 |
-| Swedish | `sv` | [2026-12-04 06:18 UTC](data/sv/new-articles-2026-12-04T06-18-55Z.csv) | 6 |
-| Dutch | `nl` | [2026-12-04 06:18 UTC](data/nl/new-articles-2026-12-04T06-18-55Z.csv) | 2 |
-| Korean | `ko` | [2026-12-04 06:18 UTC](data/ko/new-articles-2026-12-04T06-18-55Z.csv) | 2 |
-| Indonesian | `id` | [2026-12-04 06:18 UTC](data/id/new-articles-2026-12-04T06-18-55Z.csv) | 7 |
-| Ukrainian | `uk` | [2026-12-04 06:18 UTC](data/uk/new-articles-2026-12-04T06-18-55Z.csv) | 2 |
-| Vietnamese | `vi` | [2026-12-04 06:18 UTC](data/vi/new-articles-2026-12-04T06-18-55Z.csv) | 1 |
+| English | `en` | [2026-12-04 07:23 UTC](data/en/new-articles-2026-12-04T07-23-04Z.csv) | 13 |
+| Japanese | `ja` | [2026-12-04 07:23 UTC](data/ja/new-articles-2026-12-04T07-23-04Z.csv) | 5 |
+| Chinese | `zh` | [2026-12-04 07:23 UTC](data/zh/new-articles-2026-12-04T07-23-04Z.csv) | 6 |
+| French | `fr` | [2026-12-04 07:23 UTC](data/fr/new-articles-2026-12-04T07-23-04Z.csv) | 5 |
+| German | `de` | [2026-12-04 07:23 UTC](data/de/new-articles-2026-12-04T07-23-04Z.csv) | 4 |
+| Russian | `ru` | [2026-12-04 07:23 UTC](data/ru/new-articles-2026-12-04T07-23-04Z.csv) | 13 |
+| Spanish | `es` | [2026-12-04 07:23 UTC](data/es/new-articles-2026-12-04T07-23-04Z.csv) | 6 |
+| Italian | `it` | [2026-12-04 07:23 UTC](data/it/new-articles-2026-12-04T07-23-04Z.csv) | 3 |
+| Portuguese | `pt` | [2026-12-04 07:23 UTC](data/pt/new-articles-2026-12-04T07-23-04Z.csv) | 1 |
+| Polish | `pl` | [2026-12-04 07:23 UTC](data/pl/new-articles-2026-12-04T07-23-04Z.csv) | 1 |
+| Arabic | `ar` | [2026-12-04 07:23 UTC](data/ar/new-articles-2026-12-04T07-23-04Z.csv) | 2 |
+| Persian | `fa` | [2026-12-04 07:23 UTC](data/fa/new-articles-2026-12-04T07-23-04Z.csv) | 2 |
+| Turkish | `tr` | [2026-12-04 07:23 UTC](data/tr/new-articles-2026-12-04T07-23-04Z.csv) | 2 |
+| Hebrew | `he` | [2026-12-04 07:23 UTC](data/he/new-articles-2026-12-04T07-23-04Z.csv) | 3 |
+| Swedish | `sv` | [2026-12-04 07:23 UTC](data/sv/new-articles-2026-12-04T07-23-04Z.csv) | 6 |
+| Dutch | `nl` | [2026-12-04 07:23 UTC](data/nl/new-articles-2026-12-04T07-23-04Z.csv) | 1 |
+| Korean | `ko` | [2026-12-04 07:23 UTC](data/ko/new-articles-2026-12-04T07-23-04Z.csv) | 4 |
+| Indonesian | `id` | [2026-12-04 07:23 UTC](data/id/new-articles-2026-12-04T07-23-04Z.csv) | 8 |
+| Ukrainian | `uk` | [2026-12-04 07:23 UTC](data/uk/new-articles-2026-12-04T07-23-04Z.csv) | 4 |
+| Vietnamese | `vi` | [2026-12-04 07:23 UTC](data/vi/new-articles-2026-12-04T07-23-04Z.csv) | 2 |
 
-## English (en) — 2026-12-04 06:18 UTC
+## English (en) — 2026-12-04 07:23 UTC
 
-New articles created between 2026-12-04 05:18 UTC and 2026-12-04 06:18 UTC.
+New articles created between 2026-12-04 06:18 UTC and 2026-12-04 07:23 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-04T06-18-55Z.csv)
+[Full CSV](data/en/new-articles-2026-12-04T07-23-04Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-04 05:24:53 | [The Thought-Reading Machine](https://en.wikipedia.org/wiki/The_Thought-Reading_Machine) | [SnowFire](https://en.wikipedia.org/wiki/User:SnowFire) | 10,843 |
-| 2026-12-04 05:38:47 | [When It Rains, It Pours (TV series)](https://en.wikipedia.org/wiki/When_It_Rains%2C_It_Pours_%28TV_series%29) | [Curiosidadetp1](https://en.wikipedia.org/wiki/User:Curiosidadetp1) | 7,673 |
-| 2026-12-04 05:42:33 | [Shaodang](https://en.wikipedia.org/wiki/Shaodang) | [Zangxuangao](https://en.wikipedia.org/wiki/User:Zangxuangao) | 11,170 |
-| 2026-12-04 05:43:27 | [Ashcroft (surname)](https://en.wikipedia.org/wiki/Ashcroft_%28surname%29) | [Charles Matthews](https://en.wikipedia.org/wiki/User:Charles_Matthews) | 1,440 |
-| 2026-12-04 05:44:18 | [Yanshui Beehive Fireworks Festival](https://en.wikipedia.org/wiki/Yanshui_Beehive_Fireworks_Festival) | [Heeheemalu](https://en.wikipedia.org/wiki/User:Heeheemalu) | 9,723 |
-| 2026-12-04 05:47:27 | [Korostyshiv urban hromada](https://en.wikipedia.org/wiki/Korostyshiv_urban_hromada) | [Almanbet Janışev](https://en.wikipedia.org/wiki/User:Almanbet_Jan%C4%B1%C5%9Fev) | 6,918 |
-| 2026-12-04 05:48:54 | [Berinda Tükenmez](https://en.wikipedia.org/wiki/Berinda_T%C3%BCkenmez) | [CeeGee](https://en.wikipedia.org/wiki/User:CeeGee) | 2,520 |
-| 2026-12-04 05:50:00 | [Three Romances, Op. 11 (Clara Schumann)](https://en.wikipedia.org/wiki/Three_Romances%2C_Op._11_%28Clara_Schumann%29) | [AquaHeart3](https://en.wikipedia.org/wiki/User:AquaHeart3) | 1,638 |
-| 2026-12-04 05:56:30 | [White Beauty (horse)](https://en.wikipedia.org/wiki/White_Beauty_%28horse%29) | [Kingonikaburgers](https://en.wikipedia.org/wiki/User:Kingonikaburgers) | 1,024 |
-| 2026-12-04 06:08:38 | [Wintertime (TV series)](https://en.wikipedia.org/wiki/Wintertime_%28TV_series%29) | [Curiosidadetp1](https://en.wikipedia.org/wiki/User:Curiosidadetp1) | 5,659 |
-| 2026-12-04 06:09:20 | [2004–05 New Zealand Formula Ford Championship](https://en.wikipedia.org/wiki/2004%E2%80%9305_New_Zealand_Formula_Ford_Championship) | [SquirrelIAm](https://en.wikipedia.org/wiki/User:SquirrelIAm) | 27,214 |
-| 2026-12-04 06:13:31 | [Alan Beck](https://en.wikipedia.org/wiki/Alan_Beck) | [Birdledew](https://en.wikipedia.org/wiki/User:Birdledew) | 6,328 |
-| 2026-12-04 06:16:13 | [Phantom Falls (Murrindindi Shire)](https://en.wikipedia.org/wiki/Phantom_Falls_%28Murrindindi_Shire%29) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,570 |
-| 2026-12-04 06:16:46 | [Y&Y](https://en.wikipedia.org/wiki/Y%26Y) | [Sollyucko](https://en.wikipedia.org/wiki/User:Sollyucko) | 6,939 |
-| 2026-12-04 06:17:18 | [United States national Baseball5 team](https://en.wikipedia.org/wiki/United_States_national_Baseball5_team) | [Stevencocoboy](https://en.wikipedia.org/wiki/User:Stevencocoboy) | 780 |
-| 2026-12-04 06:18:13 | [Crazy Mary (FM Static song)](https://en.wikipedia.org/wiki/Crazy_Mary_%28FM_Static_song%29) | [AdobongPogi](https://en.wikipedia.org/wiki/User:AdobongPogi) | 5,362 |
+| 2026-12-04 06:19:38 | [Gabby Jones](https://en.wikipedia.org/wiki/Gabby_Jones) | [DetroitFan7](https://en.wikipedia.org/wiki/User:DetroitFan7) | 6,386 |
+| 2026-12-04 06:20:34 | [Maken Liner-0011 Henshin Seyo!](https://en.wikipedia.org/wiki/Maken_Liner-0011_Henshin_Seyo%21) | [Piotrus](https://en.wikipedia.org/wiki/User:Piotrus) | 13,348 |
+| 2026-12-04 06:27:39 | [Kyiv Regiment](https://en.wikipedia.org/wiki/Kyiv_Regiment) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 164 |
+| 2026-12-04 06:31:21 | [Karsten Brodersen](https://en.wikipedia.org/wiki/Karsten_Brodersen) | [Pietaster](https://en.wikipedia.org/wiki/User:Pietaster) | 3,768 |
+| 2026-12-04 06:32:22 | [Tricholomopsis flavissima](https://en.wikipedia.org/wiki/Tricholomopsis_flavissima) | [TheNatureKid](https://en.wikipedia.org/wiki/User:TheNatureKid) | 3,603 |
+| 2026-12-04 06:39:22 | [Vismia guianensis](https://en.wikipedia.org/wiki/Vismia_guianensis) | [Blucuriosity15](https://en.wikipedia.org/wiki/User:Blucuriosity15) | 2,011 |
+| 2026-12-04 06:54:13 | [Dinakar Ramakrishnan](https://en.wikipedia.org/wiki/Dinakar_Ramakrishnan) | [Melchoir](https://en.wikipedia.org/wiki/User:Melchoir) | 2,136 |
+| 2026-12-04 07:01:20 | [List of presidential trips made by Lyndon B. Johnson (1966)](https://en.wikipedia.org/wiki/List_of_presidential_trips_made_by_Lyndon_B._Johnson_%281966%29) | [Reschultzed](https://en.wikipedia.org/wiki/User:Reschultzed) | 17,009 |
+| 2026-12-04 07:02:05 | [Alloniscus balssii](https://en.wikipedia.org/wiki/Alloniscus_balssii) | [Alzariet](https://en.wikipedia.org/wiki/User:Alzariet) | 3,022 |
+| 2026-12-04 07:04:08 | [Frédéric Rose](https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Rose) | [Nurken](https://en.wikipedia.org/wiki/User:Nurken) | 5,075 |
+| 2026-12-04 07:10:27 | [East Mill, Corringham](https://en.wikipedia.org/wiki/East_Mill%2C_Corringham) | [Mjroots](https://en.wikipedia.org/wiki/User:Mjroots) | 2,884 |
+| 2026-12-04 07:17:44 | [Operophtera occidentalis](https://en.wikipedia.org/wiki/Operophtera_occidentalis) | [India indie](https://en.wikipedia.org/wiki/User:India_indie) | 3,208 |
+| 2026-12-04 07:21:53 | [FLY91](https://en.wikipedia.org/wiki/FLY91) | [Dipalay Dey](https://en.wikipedia.org/wiki/User:Dipalay_Dey) | 7,845 |
