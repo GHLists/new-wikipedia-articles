@@ -13,48 +13,49 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-05 14:20 UTC](data/en/new-articles-2026-12-05T14-20-39Z.csv) | 16 |
-| Japanese | `ja` | [2026-12-05 14:20 UTC](data/ja/new-articles-2026-12-05T14-20-39Z.csv) | 5 |
-| Chinese | `zh` | [2026-12-05 14:20 UTC](data/zh/new-articles-2026-12-05T14-20-39Z.csv) | 8 |
-| French | `fr` | [2026-12-05 14:20 UTC](data/fr/new-articles-2026-12-05T14-20-39Z.csv) | 11 |
-| German | `de` | [2026-12-05 14:20 UTC](data/de/new-articles-2026-12-05T14-20-39Z.csv) | 20 |
-| Russian | `ru` | [2026-12-05 14:20 UTC](data/ru/new-articles-2026-12-05T14-20-39Z.csv) | 14 |
-| Spanish | `es` | [2026-12-05 14:20 UTC](data/es/new-articles-2026-12-05T14-20-39Z.csv) | 21 |
-| Italian | `it` | [2026-12-05 14:20 UTC](data/it/new-articles-2026-12-05T14-20-39Z.csv) | 15 |
-| Portuguese | `pt` | [2026-12-05 14:20 UTC](data/pt/new-articles-2026-12-05T14-20-39Z.csv) | 5 |
-| Polish | `pl` | [2026-12-05 14:20 UTC](data/pl/new-articles-2026-12-05T14-20-39Z.csv) | 10 |
-| Arabic | `ar` | [2026-12-05 14:20 UTC](data/ar/new-articles-2026-12-05T14-20-39Z.csv) | 9 |
-| Persian | `fa` | [2026-12-05 14:20 UTC](data/fa/new-articles-2026-12-05T14-20-39Z.csv) | 14 |
-| Turkish | `tr` | [2026-12-05 14:20 UTC](data/tr/new-articles-2026-12-05T14-20-39Z.csv) | 4 |
-| Hebrew | `he` | [2026-12-05 14:20 UTC](data/he/new-articles-2026-12-05T14-20-39Z.csv) | 2 |
-| Swedish | `sv` | [2026-12-05 13:21 UTC](data/sv/new-articles-2026-12-05T13-21-14Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-05 14:20 UTC](data/nl/new-articles-2026-12-05T14-20-39Z.csv) | 10 |
+| English | `en` | [2026-12-05 15:22 UTC](data/en/new-articles-2026-12-05T15-22-00Z.csv) | 17 |
+| Japanese | `ja` | [2026-12-05 15:22 UTC](data/ja/new-articles-2026-12-05T15-22-00Z.csv) | 10 |
+| Chinese | `zh` | [2026-12-05 15:22 UTC](data/zh/new-articles-2026-12-05T15-22-00Z.csv) | 12 |
+| French | `fr` | [2026-12-05 15:22 UTC](data/fr/new-articles-2026-12-05T15-22-00Z.csv) | 15 |
+| German | `de` | [2026-12-05 15:22 UTC](data/de/new-articles-2026-12-05T15-22-00Z.csv) | 19 |
+| Russian | `ru` | [2026-12-05 15:22 UTC](data/ru/new-articles-2026-12-05T15-22-00Z.csv) | 10 |
+| Spanish | `es` | [2026-12-05 15:22 UTC](data/es/new-articles-2026-12-05T15-22-00Z.csv) | 43 |
+| Italian | `it` | [2026-12-05 15:22 UTC](data/it/new-articles-2026-12-05T15-22-00Z.csv) | 6 |
+| Portuguese | `pt` | [2026-12-05 15:22 UTC](data/pt/new-articles-2026-12-05T15-22-00Z.csv) | 6 |
+| Polish | `pl` | [2026-12-05 15:22 UTC](data/pl/new-articles-2026-12-05T15-22-00Z.csv) | 12 |
+| Arabic | `ar` | [2026-12-05 15:22 UTC](data/ar/new-articles-2026-12-05T15-22-00Z.csv) | 11 |
+| Persian | `fa` | [2026-12-05 15:22 UTC](data/fa/new-articles-2026-12-05T15-22-00Z.csv) | 7 |
+| Turkish | `tr` | [2026-12-05 15:22 UTC](data/tr/new-articles-2026-12-05T15-22-00Z.csv) | 7 |
+| Hebrew | `he` | [2026-12-05 15:22 UTC](data/he/new-articles-2026-12-05T15-22-00Z.csv) | 5 |
+| Swedish | `sv` | [2026-12-05 15:22 UTC](data/sv/new-articles-2026-12-05T15-22-00Z.csv) | 3 |
+| Dutch | `nl` | [2026-12-05 15:22 UTC](data/nl/new-articles-2026-12-05T15-22-00Z.csv) | 8 |
 | Korean | `ko` | [2026-12-05 14:20 UTC](data/ko/new-articles-2026-12-05T14-20-39Z.csv) | 1 |
-| Indonesian | `id` | [2026-12-05 14:20 UTC](data/id/new-articles-2026-12-05T14-20-39Z.csv) | 8 |
-| Ukrainian | `uk` | [2026-12-05 14:20 UTC](data/uk/new-articles-2026-12-05T14-20-39Z.csv) | 6 |
-| Vietnamese | `vi` | [2026-12-05 13:21 UTC](data/vi/new-articles-2026-12-05T13-21-14Z.csv) | 1 |
+| Indonesian | `id` | [2026-12-05 15:22 UTC](data/id/new-articles-2026-12-05T15-22-00Z.csv) | 15 |
+| Ukrainian | `uk` | [2026-12-05 15:22 UTC](data/uk/new-articles-2026-12-05T15-22-00Z.csv) | 16 |
+| Vietnamese | `vi` | [2026-12-05 15:22 UTC](data/vi/new-articles-2026-12-05T15-22-00Z.csv) | 2 |
 
-## English (en) — 2026-12-05 14:20 UTC
+## English (en) — 2026-12-05 15:22 UTC
 
-New articles created between 2026-12-05 13:21 UTC and 2026-12-05 14:20 UTC.
+New articles created between 2026-12-05 14:20 UTC and 2026-12-05 15:22 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-05T14-20-39Z.csv)
+[Full CSV](data/en/new-articles-2026-12-05T15-22-00Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-05 13:25:41 | [Regional processing and distribution center](https://en.wikipedia.org/wiki/Regional_processing_and_distribution_center) | [Cp326A](https://en.wikipedia.org/wiki/User:Cp326A) | 1,594 |
-| 2026-12-05 13:25:52 | [Amita Tata Young (album)](https://en.wikipedia.org/wiki/Amita_Tata_Young_%28album%29) | [Confessionsbabe](https://en.wikipedia.org/wiki/User:Confessionsbabe) | 5,319 |
-| 2026-12-05 13:26:41 | [Tolmount](https://en.wikipedia.org/wiki/Tolmount) | [Huumas](https://en.wikipedia.org/wiki/User:Huumas) | 2,175 |
-| 2026-12-05 13:29:21 | [Yemen at the Arab Games](https://en.wikipedia.org/wiki/Yemen_at_the_Arab_Games) | [Elly mino2](https://en.wikipedia.org/wiki/User:Elly_mino2) | 5,496 |
-| 2026-12-05 13:34:21 | [Mongolian National Audit Office](https://en.wikipedia.org/wiki/Mongolian_National_Audit_Office) | [Chongkian](https://en.wikipedia.org/wiki/User:Chongkian) | 3,523 |
-| 2026-12-05 13:35:16 | [Can't Help Myself (2 Brothers on the 4th Floor song)](https://en.wikipedia.org/wiki/Can%27t_Help_Myself_%282_Brothers_on_the_4th_Floor_song%29) | [Wherelovelives](https://en.wikipedia.org/wiki/User:Wherelovelives) | 3,194 |
-| 2026-12-05 13:49:23 | [Stanley Yesukiewicz](https://en.wikipedia.org/wiki/Stanley_Yesukiewicz) | [Birdlab](https://en.wikipedia.org/wiki/User:Birdlab) | 4,588 |
-| 2026-12-05 13:56:04 | [1980 South Dakota State Jackrabbits football team](https://en.wikipedia.org/wiki/1980_South_Dakota_State_Jackrabbits_football_team) | [Patriarca12](https://en.wikipedia.org/wiki/User:Patriarca12) | 7,758 |
-| 2026-12-05 13:59:46 | [Greg Lathan](https://en.wikipedia.org/wiki/Greg_Lathan) | [Russo-winner1234](https://en.wikipedia.org/wiki/User:Russo-winner1234) | 3,657 |
-| 2026-12-05 14:03:51 | [Sudan at the Arab Games](https://en.wikipedia.org/wiki/Sudan_at_the_Arab_Games) | [Elly mino2](https://en.wikipedia.org/wiki/User:Elly_mino2) | 5,820 |
-| 2026-12-05 14:05:38 | [2027 Copa Centro-Oeste](https://en.wikipedia.org/wiki/2027_Copa_Centro-Oeste) | [Rafaelzis](https://en.wikipedia.org/wiki/User:Rafaelzis) | 3,454 |
-| 2026-12-05 14:07:44 | [Eneka Maiz](https://en.wikipedia.org/wiki/Eneka_Maiz) | [Obi2canibe](https://en.wikipedia.org/wiki/User:Obi2canibe) | 8,213 |
-| 2026-12-05 14:10:02 | [Amazing TATA (album)](https://en.wikipedia.org/wiki/Amazing_TATA_%28album%29) | [Confessionsbabe](https://en.wikipedia.org/wiki/User:Confessionsbabe) | 2,344 |
-| 2026-12-05 14:12:58 | [Rhyssemus brevis](https://en.wikipedia.org/wiki/Rhyssemus_brevis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,838 |
-| 2026-12-05 14:14:31 | [Rhyssemus villosus](https://en.wikipedia.org/wiki/Rhyssemus_villosus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,833 |
-| 2026-12-05 14:19:13 | [Ellinar Olegna](https://en.wikipedia.org/wiki/Ellinar_Olegna) | [Ellinar Olegna](https://en.wikipedia.org/wiki/User:Ellinar_Olegna) | 640 |
+| 2026-12-05 14:21:57 | [2027 Formula Pro USA Western Championship](https://en.wikipedia.org/wiki/2027_Formula_Pro_USA_Western_Championship) | [Hmnphl](https://en.wikipedia.org/wiki/User:Hmnphl) | 5,496 |
+| 2026-12-05 14:38:34 | [Taşkent Nature Park](https://en.wikipedia.org/wiki/Ta%C5%9Fkent_Nature_Park) | [Uralunlucayakli](https://en.wikipedia.org/wiki/User:Uralunlucayakli) | 3,405 |
+| 2026-12-05 14:41:37 | [Café Royal, Edinburgh](https://en.wikipedia.org/wiki/Caf%C3%A9_Royal%2C_Edinburgh) | [Mmberney](https://en.wikipedia.org/wiki/User:Mmberney) | 9,106 |
+| 2026-12-05 14:41:46 | [Haihe Dairy](https://en.wikipedia.org/wiki/Haihe_Dairy) | [The Account 2](https://en.wikipedia.org/wiki/User:The_Account_2) | 8,030 |
+| 2026-12-05 14:42:34 | [Tata Young (album)](https://en.wikipedia.org/wiki/Tata_Young_%28album%29) | [Confessionsbabe](https://en.wikipedia.org/wiki/User:Confessionsbabe) | 1,257 |
+| 2026-12-05 14:44:11 | [Bicoscinus](https://en.wikipedia.org/wiki/Bicoscinus) | [Lindianr](https://en.wikipedia.org/wiki/User:Lindianr) | 733 |
+| 2026-12-05 14:44:15 | [Volleyball at the 2028 Summer Olympics – Women's qualification](https://en.wikipedia.org/wiki/Volleyball_at_the_2028_Summer_Olympics_%E2%80%93_Women%27s_qualification) | [0b0bbbb](https://en.wikipedia.org/wiki/User:0b0bbbb) | 1,259 |
+| 2026-12-05 14:54:07 | [Rotimi Alakija (basketball)](https://en.wikipedia.org/wiki/Rotimi_Alakija_%28basketball%29) | [CalDoesIt](https://en.wikipedia.org/wiki/User:CalDoesIt) | 6,451 |
+| 2026-12-05 14:56:33 | [Somalia at the Arab Games](https://en.wikipedia.org/wiki/Somalia_at_the_Arab_Games) | [Elly mino2](https://en.wikipedia.org/wiki/User:Elly_mino2) | 3,907 |
+| 2026-12-05 14:59:38 | [Beeston Library](https://en.wikipedia.org/wiki/Beeston_Library) | [Andrewrabbott](https://en.wikipedia.org/wiki/User:Andrewrabbott) | 5,368 |
+| 2026-12-05 15:01:11 | [Real TT (album)](https://en.wikipedia.org/wiki/Real_TT_%28album%29) | [Confessionsbabe](https://en.wikipedia.org/wiki/User:Confessionsbabe) | 55 |
+| 2026-12-05 15:02:50 | [Halauxifen](https://en.wikipedia.org/wiki/Halauxifen) | [RustyOldShip](https://en.wikipedia.org/wiki/User:RustyOldShip) | 2,819 |
+| 2026-12-05 15:07:44 | [Maricopa County Animal Care and Control](https://en.wikipedia.org/wiki/Maricopa_County_Animal_Care_and_Control) | [WhisperToMe](https://en.wikipedia.org/wiki/User:WhisperToMe) | 2,213 |
+| 2026-12-05 15:09:26 | [Luigi Lehnus](https://en.wikipedia.org/wiki/Luigi_Lehnus) | [The Eternal Wayfarer](https://en.wikipedia.org/wiki/User:The_Eternal_Wayfarer) | 7,156 |
+| 2026-12-05 15:12:50 | [Apple Marina Bay Sands](https://en.wikipedia.org/wiki/Apple_Marina_Bay_Sands) | [Another Believer](https://en.wikipedia.org/wiki/User:Another_Believer) | 4,897 |
+| 2026-12-05 15:19:30 | [Hagenella clathrata](https://en.wikipedia.org/wiki/Hagenella_clathrata) | [Marshy60000](https://en.wikipedia.org/wiki/User:Marshy60000) | 1,157 |
+| 2026-12-05 15:20:20 | [German University of Physical Culture](https://en.wikipedia.org/wiki/German_University_of_Physical_Culture) | [Andreas Wolf 01](https://en.wikipedia.org/wiki/User:Andreas_Wolf_01) | 17,678 |
