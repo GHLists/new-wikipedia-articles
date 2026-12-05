@@ -13,45 +13,51 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-05 00:20 UTC](data/en/new-articles-2026-12-05T00-20-25Z.csv) | 13 |
-| Japanese | `ja` | [2026-12-05 00:20 UTC](data/ja/new-articles-2026-12-05T00-20-25Z.csv) | 11 |
-| Chinese | `zh` | [2026-12-05 00:20 UTC](data/zh/new-articles-2026-12-05T00-20-25Z.csv) | 3 |
-| French | `fr` | [2026-12-05 00:20 UTC](data/fr/new-articles-2026-12-05T00-20-25Z.csv) | 4 |
-| German | `de` | [2026-12-05 00:20 UTC](data/de/new-articles-2026-12-05T00-20-25Z.csv) | 5 |
-| Russian | `ru` | [2026-12-05 00:20 UTC](data/ru/new-articles-2026-12-05T00-20-25Z.csv) | 5 |
-| Spanish | `es` | [2026-12-05 00:20 UTC](data/es/new-articles-2026-12-05T00-20-25Z.csv) | 18 |
-| Italian | `it` | [2026-12-05 00:20 UTC](data/it/new-articles-2026-12-05T00-20-25Z.csv) | 6 |
-| Portuguese | `pt` | [2026-12-05 00:20 UTC](data/pt/new-articles-2026-12-05T00-20-25Z.csv) | 6 |
-| Polish | `pl` | [2026-12-05 00:20 UTC](data/pl/new-articles-2026-12-05T00-20-25Z.csv) | 4 |
-| Arabic | `ar` | [2026-12-05 00:20 UTC](data/ar/new-articles-2026-12-05T00-20-25Z.csv) | 8 |
-| Persian | `fa` | [2026-12-05 00:20 UTC](data/fa/new-articles-2026-12-05T00-20-25Z.csv) | 1 |
-| Turkish | `tr` | [2026-12-05 00:20 UTC](data/tr/new-articles-2026-12-05T00-20-25Z.csv) | 3 |
-| Hebrew | `he` | [2026-12-05 00:20 UTC](data/he/new-articles-2026-12-05T00-20-25Z.csv) | 2 |
-| Swedish | `sv` | [2026-12-05 00:20 UTC](data/sv/new-articles-2026-12-05T00-20-25Z.csv) | 2 |
-| Dutch | `nl` | [2026-12-05 00:20 UTC](data/nl/new-articles-2026-12-05T00-20-25Z.csv) | 1 |
-| Korean | `ko` | [2026-12-05 00:20 UTC](data/ko/new-articles-2026-12-05T00-20-25Z.csv) | 1 |
-| Indonesian | `id` | [2026-12-05 00:20 UTC](data/id/new-articles-2026-12-05T00-20-25Z.csv) | 2 |
-| Ukrainian | `uk` | [2026-12-05 00:20 UTC](data/uk/new-articles-2026-12-05T00-20-25Z.csv) | 9 |
-| Vietnamese | `vi` | [2026-12-04 17:23 UTC](data/vi/new-articles-2026-12-04T17-23-04Z.csv) | 1 |
+| English | `en` | [2026-12-05 01:19 UTC](data/en/new-articles-2026-12-05T01-19-02Z.csv) | 19 |
+| Japanese | `ja` | [2026-12-05 01:19 UTC](data/ja/new-articles-2026-12-05T01-19-02Z.csv) | 13 |
+| Chinese | `zh` | [2026-12-05 01:19 UTC](data/zh/new-articles-2026-12-05T01-19-02Z.csv) | 7 |
+| French | `fr` | [2026-12-05 01:19 UTC](data/fr/new-articles-2026-12-05T01-19-02Z.csv) | 2 |
+| German | `de` | [2026-12-05 01:19 UTC](data/de/new-articles-2026-12-05T01-19-02Z.csv) | 2 |
+| Russian | `ru` | [2026-12-05 01:19 UTC](data/ru/new-articles-2026-12-05T01-19-02Z.csv) | 2 |
+| Spanish | `es` | [2026-12-05 01:19 UTC](data/es/new-articles-2026-12-05T01-19-02Z.csv) | 10 |
+| Italian | `it` | [2026-12-05 01:19 UTC](data/it/new-articles-2026-12-05T01-19-02Z.csv) | 2 |
+| Portuguese | `pt` | [2026-12-05 01:19 UTC](data/pt/new-articles-2026-12-05T01-19-02Z.csv) | 3 |
+| Polish | `pl` | [2026-12-05 01:19 UTC](data/pl/new-articles-2026-12-05T01-19-02Z.csv) | 7 |
+| Arabic | `ar` | [2026-12-05 01:19 UTC](data/ar/new-articles-2026-12-05T01-19-02Z.csv) | 3 |
+| Persian | `fa` | [2026-12-05 01:19 UTC](data/fa/new-articles-2026-12-05T01-19-02Z.csv) | 1 |
+| Turkish | `tr` | [2026-12-05 01:19 UTC](data/tr/new-articles-2026-12-05T01-19-02Z.csv) | 2 |
+| Hebrew | `he` | [2026-12-05 01:19 UTC](data/he/new-articles-2026-12-05T01-19-02Z.csv) | 1 |
+| Swedish | `sv` | [2026-12-05 01:19 UTC](data/sv/new-articles-2026-12-05T01-19-02Z.csv) | 2 |
+| Dutch | `nl` | [2026-12-05 01:19 UTC](data/nl/new-articles-2026-12-05T01-19-02Z.csv) | 3 |
+| Korean | `ko` | [2026-12-05 01:19 UTC](data/ko/new-articles-2026-12-05T01-19-02Z.csv) | 5 |
+| Indonesian | `id` | [2026-12-05 01:19 UTC](data/id/new-articles-2026-12-05T01-19-02Z.csv) | 3 |
+| Ukrainian | `uk` | [2026-12-05 01:19 UTC](data/uk/new-articles-2026-12-05T01-19-02Z.csv) | 3 |
+| Vietnamese | `vi` | [2026-12-05 01:19 UTC](data/vi/new-articles-2026-12-05T01-19-02Z.csv) | 2 |
 
-## English (en) — 2026-12-05 00:20 UTC
+## English (en) — 2026-12-05 01:19 UTC
 
-New articles created between 2026-12-04 23:20 UTC and 2026-12-05 00:20 UTC.
+New articles created between 2026-12-05 00:20 UTC and 2026-12-05 01:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-05T00-20-25Z.csv)
+[Full CSV](data/en/new-articles-2026-12-05T01-19-02Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-04 23:26:53 | [Wheels bus](https://en.wikipedia.org/wiki/Wheels_bus) | [Tol](https://en.wikipedia.org/wiki/User:Tol) | 294 |
-| 2026-12-04 23:37:19 | [Théophile-Narcisse Chauvel](https://en.wikipedia.org/wiki/Th%C3%A9ophile-Narcisse_Chauvel) | [WQUlrich](https://en.wikipedia.org/wiki/User:WQUlrich) | 4,767 |
-| 2026-12-04 23:41:15 | [Silver Panda (duo)](https://en.wikipedia.org/wiki/Silver_Panda_%28duo%29) | [קואורדינטה84](https://en.wikipedia.org/wiki/User:%D7%A7%D7%95%D7%90%D7%95%D7%A8%D7%93%D7%99%D7%A0%D7%98%D7%9484) | 11,042 |
-| 2026-12-04 23:59:19 | [1982–83 Tulsa Golden Hurricane men's basketball team](https://en.wikipedia.org/wiki/1982%E2%80%9383_Tulsa_Golden_Hurricane_men%27s_basketball_team) | [TDinKS](https://en.wikipedia.org/wiki/User:TDinKS) | 17,735 |
-| 2026-12-05 00:00:33 | [Grey Wardens](https://en.wikipedia.org/wiki/Grey_Wardens) | [Haleth](https://en.wikipedia.org/wiki/User:Haleth) | 23,544 |
-| 2026-12-05 00:03:13 | [Dan St. Hilaire](https://en.wikipedia.org/wiki/Dan_St._Hilaire) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 2,679 |
-| 2026-12-05 00:07:42 | [2026 Kendari riot](https://en.wikipedia.org/wiki/2026_Kendari_riot) | [Lavoisier Alvearus](https://en.wikipedia.org/wiki/User:Lavoisier_Alvearus) | 26,459 |
-| 2026-12-05 00:09:19 | [Upper Eurobin Falls](https://en.wikipedia.org/wiki/Upper_Eurobin_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,475 |
-| 2026-12-05 00:10:59 | [Bill Fifer](https://en.wikipedia.org/wiki/Bill_Fifer) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 8,531 |
-| 2026-12-05 00:11:00 | [SS Poland](https://en.wikipedia.org/wiki/SS_Poland) | [Omnis Scientia](https://en.wikipedia.org/wiki/User:Omnis_Scientia) | 4,324 |
-| 2026-12-05 00:12:49 | [The Coldest War](https://en.wikipedia.org/wiki/The_Coldest_War) | [Harambeyonce777](https://en.wikipedia.org/wiki/User:Harambeyonce777) | 11,678 |
-| 2026-12-05 00:16:28 | [List of presidential trips made by Lyndon B. Johnson (1965)](https://en.wikipedia.org/wiki/List_of_presidential_trips_made_by_Lyndon_B._Johnson_%281965%29) | [Reschultzed](https://en.wikipedia.org/wiki/User:Reschultzed) | 7,277 |
-| 2026-12-05 00:17:14 | [Walter Edward Smith](https://en.wikipedia.org/wiki/Walter_Edward_Smith) | [Harry Alexander T](https://en.wikipedia.org/wiki/User:Harry_Alexander_T) | 4,472 |
+| 2026-12-05 00:24:14 | [Lower Eurobin Falls](https://en.wikipedia.org/wiki/Lower_Eurobin_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,477 |
+| 2026-12-05 00:28:25 | [Matrine Chuulu](https://en.wikipedia.org/wiki/Matrine_Chuulu) | [Dsp13](https://en.wikipedia.org/wiki/User:Dsp13) | 1,507 |
+| 2026-12-05 00:31:54 | [Bill Cole (Alabama judge)](https://en.wikipedia.org/wiki/Bill_Cole_%28Alabama_judge%29) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 2,709 |
+| 2026-12-05 00:35:39 | [Ladies Bath Falls](https://en.wikipedia.org/wiki/Ladies_Bath_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,480 |
+| 2026-12-05 00:43:45 | [Catching a Mermaid](https://en.wikipedia.org/wiki/Catching_a_Mermaid) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 1,985 |
+| 2026-12-05 00:44:23 | [Lasioglossum morobeense](https://en.wikipedia.org/wiki/Lasioglossum_morobeense) | [Maias](https://en.wikipedia.org/wiki/User:Maias) | 2,484 |
+| 2026-12-05 00:48:37 | [Lasioglossum moreense](https://en.wikipedia.org/wiki/Lasioglossum_moreense) | [Maias](https://en.wikipedia.org/wiki/User:Maias) | 2,484 |
+| 2026-12-05 00:51:11 | [Jayden Goad](https://en.wikipedia.org/wiki/Jayden_Goad) | [Supersaints2014](https://en.wikipedia.org/wiki/User:Supersaints2014) | 6,440 |
+| 2026-12-05 00:52:47 | [Crystal Brook Falls](https://en.wikipedia.org/wiki/Crystal_Brook_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,197 |
+| 2026-12-05 00:56:24 | [Ivan Velychkovskyi](https://en.wikipedia.org/wiki/Ivan_Velychkovskyi) | [Skoropadsky](https://en.wikipedia.org/wiki/User:Skoropadsky) | 4,098 |
+| 2026-12-05 01:00:09 | [Murder of Liang Jie Cai](https://en.wikipedia.org/wiki/Murder_of_Liang_Jie_Cai) | [Dreepy](https://en.wikipedia.org/wiki/User:Dreepy) | 3,684 |
+| 2026-12-05 01:01:22 | [130th Battalion](https://en.wikipedia.org/wiki/130th_Battalion) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 454 |
+| 2026-12-05 01:04:00 | [Singgaramm](https://en.wikipedia.org/wiki/Singgaramm) | [Kailash29792](https://en.wikipedia.org/wiki/User:Kailash29792) | 3,578 |
+| 2026-12-05 01:05:19 | [2014–15 FC Emmen season](https://en.wikipedia.org/wiki/2014%E2%80%9315_FC_Emmen_season) | [Magawla61](https://en.wikipedia.org/wiki/User:Magawla61) | 5,839 |
+| 2026-12-05 01:06:33 | [Rhys Hodge](https://en.wikipedia.org/wiki/Rhys_Hodge) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 2,177 |
+| 2026-12-05 01:07:36 | [Dandongadale Falls](https://en.wikipedia.org/wiki/Dandongadale_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,656 |
+| 2026-12-05 01:08:14 | [Kobujime](https://en.wikipedia.org/wiki/Kobujime) | [Whonting](https://en.wikipedia.org/wiki/User:Whonting) | 3,201 |
+| 2026-12-05 01:13:36 | [Alloniscus boninensis](https://en.wikipedia.org/wiki/Alloniscus_boninensis) | [Alzariet](https://en.wikipedia.org/wiki/User:Alzariet) | 1,701 |
+| 2026-12-05 01:17:44 | [Albury & Border Football Association](https://en.wikipedia.org/wiki/Albury_%26_Border_Football_Association) | [Mrchikkin](https://en.wikipedia.org/wiki/User:Mrchikkin) | 15,534 |
