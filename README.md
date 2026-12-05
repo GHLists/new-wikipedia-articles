@@ -13,51 +13,49 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-05 01:19 UTC](data/en/new-articles-2026-12-05T01-19-02Z.csv) | 19 |
-| Japanese | `ja` | [2026-12-05 01:19 UTC](data/ja/new-articles-2026-12-05T01-19-02Z.csv) | 13 |
-| Chinese | `zh` | [2026-12-05 01:19 UTC](data/zh/new-articles-2026-12-05T01-19-02Z.csv) | 7 |
-| French | `fr` | [2026-12-05 01:19 UTC](data/fr/new-articles-2026-12-05T01-19-02Z.csv) | 2 |
-| German | `de` | [2026-12-05 01:19 UTC](data/de/new-articles-2026-12-05T01-19-02Z.csv) | 2 |
-| Russian | `ru` | [2026-12-05 01:19 UTC](data/ru/new-articles-2026-12-05T01-19-02Z.csv) | 2 |
-| Spanish | `es` | [2026-12-05 01:19 UTC](data/es/new-articles-2026-12-05T01-19-02Z.csv) | 10 |
-| Italian | `it` | [2026-12-05 01:19 UTC](data/it/new-articles-2026-12-05T01-19-02Z.csv) | 2 |
-| Portuguese | `pt` | [2026-12-05 01:19 UTC](data/pt/new-articles-2026-12-05T01-19-02Z.csv) | 3 |
-| Polish | `pl` | [2026-12-05 01:19 UTC](data/pl/new-articles-2026-12-05T01-19-02Z.csv) | 7 |
-| Arabic | `ar` | [2026-12-05 01:19 UTC](data/ar/new-articles-2026-12-05T01-19-02Z.csv) | 3 |
-| Persian | `fa` | [2026-12-05 01:19 UTC](data/fa/new-articles-2026-12-05T01-19-02Z.csv) | 1 |
-| Turkish | `tr` | [2026-12-05 01:19 UTC](data/tr/new-articles-2026-12-05T01-19-02Z.csv) | 2 |
-| Hebrew | `he` | [2026-12-05 01:19 UTC](data/he/new-articles-2026-12-05T01-19-02Z.csv) | 1 |
-| Swedish | `sv` | [2026-12-05 01:19 UTC](data/sv/new-articles-2026-12-05T01-19-02Z.csv) | 2 |
-| Dutch | `nl` | [2026-12-05 01:19 UTC](data/nl/new-articles-2026-12-05T01-19-02Z.csv) | 3 |
-| Korean | `ko` | [2026-12-05 01:19 UTC](data/ko/new-articles-2026-12-05T01-19-02Z.csv) | 5 |
-| Indonesian | `id` | [2026-12-05 01:19 UTC](data/id/new-articles-2026-12-05T01-19-02Z.csv) | 3 |
+| English | `en` | [2026-12-05 02:20 UTC](data/en/new-articles-2026-12-05T02-20-16Z.csv) | 17 |
+| Japanese | `ja` | [2026-12-05 02:20 UTC](data/ja/new-articles-2026-12-05T02-20-16Z.csv) | 14 |
+| Chinese | `zh` | [2026-12-05 02:20 UTC](data/zh/new-articles-2026-12-05T02-20-16Z.csv) | 5 |
+| French | `fr` | [2026-12-05 02:20 UTC](data/fr/new-articles-2026-12-05T02-20-16Z.csv) | 1 |
+| German | `de` | [2026-12-05 02:20 UTC](data/de/new-articles-2026-12-05T02-20-16Z.csv) | 2 |
+| Russian | `ru` | [2026-12-05 02:20 UTC](data/ru/new-articles-2026-12-05T02-20-16Z.csv) | 8 |
+| Spanish | `es` | [2026-12-05 02:20 UTC](data/es/new-articles-2026-12-05T02-20-16Z.csv) | 4 |
+| Italian | `it` | [2026-12-05 02:20 UTC](data/it/new-articles-2026-12-05T02-20-16Z.csv) | 2 |
+| Portuguese | `pt` | [2026-12-05 02:20 UTC](data/pt/new-articles-2026-12-05T02-20-16Z.csv) | 6 |
+| Polish | `pl` | [2026-12-05 02:20 UTC](data/pl/new-articles-2026-12-05T02-20-16Z.csv) | 1 |
+| Arabic | `ar` | [2026-12-05 02:20 UTC](data/ar/new-articles-2026-12-05T02-20-16Z.csv) | 11 |
+| Persian | `fa` | [2026-12-05 02:20 UTC](data/fa/new-articles-2026-12-05T02-20-16Z.csv) | 1 |
+| Turkish | `tr` | [2026-12-05 02:20 UTC](data/tr/new-articles-2026-12-05T02-20-16Z.csv) | 1 |
+| Hebrew | `he` | [2026-12-05 02:20 UTC](data/he/new-articles-2026-12-05T02-20-16Z.csv) | 4 |
+| Swedish | `sv` | [2026-12-05 02:20 UTC](data/sv/new-articles-2026-12-05T02-20-16Z.csv) | 4 |
+| Dutch | `nl` | [2026-12-05 02:20 UTC](data/nl/new-articles-2026-12-05T02-20-16Z.csv) | 3 |
+| Korean | `ko` | [2026-12-05 02:20 UTC](data/ko/new-articles-2026-12-05T02-20-16Z.csv) | 2 |
+| Indonesian | `id` | [2026-12-05 02:20 UTC](data/id/new-articles-2026-12-05T02-20-16Z.csv) | 10 |
 | Ukrainian | `uk` | [2026-12-05 01:19 UTC](data/uk/new-articles-2026-12-05T01-19-02Z.csv) | 3 |
-| Vietnamese | `vi` | [2026-12-05 01:19 UTC](data/vi/new-articles-2026-12-05T01-19-02Z.csv) | 2 |
+| Vietnamese | `vi` | [2026-12-05 02:20 UTC](data/vi/new-articles-2026-12-05T02-20-16Z.csv) | 1 |
 
-## English (en) — 2026-12-05 01:19 UTC
+## English (en) — 2026-12-05 02:20 UTC
 
-New articles created between 2026-12-05 00:20 UTC and 2026-12-05 01:19 UTC.
+New articles created between 2026-12-05 01:19 UTC and 2026-12-05 02:20 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-05T01-19-02Z.csv)
+[Full CSV](data/en/new-articles-2026-12-05T02-20-16Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-05 00:24:14 | [Lower Eurobin Falls](https://en.wikipedia.org/wiki/Lower_Eurobin_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,477 |
-| 2026-12-05 00:28:25 | [Matrine Chuulu](https://en.wikipedia.org/wiki/Matrine_Chuulu) | [Dsp13](https://en.wikipedia.org/wiki/User:Dsp13) | 1,507 |
-| 2026-12-05 00:31:54 | [Bill Cole (Alabama judge)](https://en.wikipedia.org/wiki/Bill_Cole_%28Alabama_judge%29) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 2,709 |
-| 2026-12-05 00:35:39 | [Ladies Bath Falls](https://en.wikipedia.org/wiki/Ladies_Bath_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,480 |
-| 2026-12-05 00:43:45 | [Catching a Mermaid](https://en.wikipedia.org/wiki/Catching_a_Mermaid) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 1,985 |
-| 2026-12-05 00:44:23 | [Lasioglossum morobeense](https://en.wikipedia.org/wiki/Lasioglossum_morobeense) | [Maias](https://en.wikipedia.org/wiki/User:Maias) | 2,484 |
-| 2026-12-05 00:48:37 | [Lasioglossum moreense](https://en.wikipedia.org/wiki/Lasioglossum_moreense) | [Maias](https://en.wikipedia.org/wiki/User:Maias) | 2,484 |
-| 2026-12-05 00:51:11 | [Jayden Goad](https://en.wikipedia.org/wiki/Jayden_Goad) | [Supersaints2014](https://en.wikipedia.org/wiki/User:Supersaints2014) | 6,440 |
-| 2026-12-05 00:52:47 | [Crystal Brook Falls](https://en.wikipedia.org/wiki/Crystal_Brook_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,197 |
-| 2026-12-05 00:56:24 | [Ivan Velychkovskyi](https://en.wikipedia.org/wiki/Ivan_Velychkovskyi) | [Skoropadsky](https://en.wikipedia.org/wiki/User:Skoropadsky) | 4,098 |
-| 2026-12-05 01:00:09 | [Murder of Liang Jie Cai](https://en.wikipedia.org/wiki/Murder_of_Liang_Jie_Cai) | [Dreepy](https://en.wikipedia.org/wiki/User:Dreepy) | 3,684 |
-| 2026-12-05 01:01:22 | [130th Battalion](https://en.wikipedia.org/wiki/130th_Battalion) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 454 |
-| 2026-12-05 01:04:00 | [Singgaramm](https://en.wikipedia.org/wiki/Singgaramm) | [Kailash29792](https://en.wikipedia.org/wiki/User:Kailash29792) | 3,578 |
-| 2026-12-05 01:05:19 | [2014–15 FC Emmen season](https://en.wikipedia.org/wiki/2014%E2%80%9315_FC_Emmen_season) | [Magawla61](https://en.wikipedia.org/wiki/User:Magawla61) | 5,839 |
-| 2026-12-05 01:06:33 | [Rhys Hodge](https://en.wikipedia.org/wiki/Rhys_Hodge) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 2,177 |
-| 2026-12-05 01:07:36 | [Dandongadale Falls](https://en.wikipedia.org/wiki/Dandongadale_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,656 |
-| 2026-12-05 01:08:14 | [Kobujime](https://en.wikipedia.org/wiki/Kobujime) | [Whonting](https://en.wikipedia.org/wiki/User:Whonting) | 3,201 |
-| 2026-12-05 01:13:36 | [Alloniscus boninensis](https://en.wikipedia.org/wiki/Alloniscus_boninensis) | [Alzariet](https://en.wikipedia.org/wiki/User:Alzariet) | 1,701 |
-| 2026-12-05 01:17:44 | [Albury & Border Football Association](https://en.wikipedia.org/wiki/Albury_%26_Border_Football_Association) | [Mrchikkin](https://en.wikipedia.org/wiki/User:Mrchikkin) | 15,534 |
+| 2026-12-05 01:26:46 | [Ivan Jurić (basketball)](https://en.wikipedia.org/wiki/Ivan_Juri%C4%87_%28basketball%29) | [TarheelBornBred](https://en.wikipedia.org/wiki/User:TarheelBornBred) | 10,628 |
+| 2026-12-05 01:28:48 | [St Kilda Primary School](https://en.wikipedia.org/wiki/St_Kilda_Primary_School) | [Rangasyd](https://en.wikipedia.org/wiki/User:Rangasyd) | 11,893 |
+| 2026-12-05 01:31:16 | [131st Battalion](https://en.wikipedia.org/wiki/131st_Battalion) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 583 |
+| 2026-12-05 01:37:50 | [150th Battalion](https://en.wikipedia.org/wiki/150th_Battalion) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 360 |
+| 2026-12-05 01:45:03 | [Loan Merrifield](https://en.wikipedia.org/wiki/Loan_Merrifield) | [Fan2football](https://en.wikipedia.org/wiki/User:Fan2football) | 8,735 |
+| 2026-12-05 01:45:08 | [151st Battalion](https://en.wikipedia.org/wiki/151st_Battalion) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 417 |
+| 2026-12-05 01:49:44 | [Michael Menssen](https://en.wikipedia.org/wiki/Michael_Menssen) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 2,735 |
+| 2026-12-05 01:51:58 | ['II – The Final Option](https://en.wikipedia.org/wiki/%27II_%E2%80%93_The_Final_Option) | [Tommass1](https://en.wikipedia.org/wiki/User:Tommass1) | 129 |
+| 2026-12-05 01:59:05 | [Cora Lynn Falls (Yarra Ranges Shire)](https://en.wikipedia.org/wiki/Cora_Lynn_Falls_%28Yarra_Ranges_Shire%29) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 3,127 |
+| 2026-12-05 02:03:24 | [1888 New Hampshire House of Representatives election](https://en.wikipedia.org/wiki/1888_New_Hampshire_House_of_Representatives_election) | [Longestview](https://en.wikipedia.org/wiki/User:Longestview) | 50,714 |
+| 2026-12-05 02:04:52 | [Altaicyathus](https://en.wikipedia.org/wiki/Altaicyathus) | [Lindianr](https://en.wikipedia.org/wiki/User:Lindianr) | 835 |
+| 2026-12-05 02:09:21 | [Battle of Ourcq](https://en.wikipedia.org/wiki/Battle_of_Ourcq) | [DnieperSniper](https://en.wikipedia.org/wiki/User:DnieperSniper) | 14,259 |
+| 2026-12-05 02:09:41 | [Twisted Tie](https://en.wikipedia.org/wiki/Twisted_Tie) | [Curiosidadetp1](https://en.wikipedia.org/wiki/User:Curiosidadetp1) | 4,958 |
+| 2026-12-05 02:11:52 | [Hölder's theorem (ordered groups)](https://en.wikipedia.org/wiki/H%C3%B6lder%27s_theorem_%28ordered_groups%29) | [Saroad](https://en.wikipedia.org/wiki/User:Saroad) | 14,172 |
+| 2026-12-05 02:12:52 | [Tired girl aesthetic](https://en.wikipedia.org/wiki/Tired_girl_aesthetic) | [HalfHazard98](https://en.wikipedia.org/wiki/User:HalfHazard98) | 1,761 |
+| 2026-12-05 02:15:36 | [One Night in Highland Park](https://en.wikipedia.org/wiki/One_Night_in_Highland_Park) | [The Ink Daddy!](https://en.wikipedia.org/wiki/User:The_Ink_Daddy%21) | 5,693 |
+| 2026-12-05 02:18:09 | [Yeong-ro](https://en.wikipedia.org/wiki/Yeong-ro) | [NelsonLee20042020](https://en.wikipedia.org/wiki/User:NelsonLee20042020) | 961 |
