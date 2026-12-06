@@ -13,43 +13,44 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-06 08:19 UTC](data/en/new-articles-2026-12-06T08-19-31Z.csv) | 11 |
-| Japanese | `ja` | [2026-12-06 08:19 UTC](data/ja/new-articles-2026-12-06T08-19-31Z.csv) | 8 |
-| Chinese | `zh` | [2026-12-06 08:19 UTC](data/zh/new-articles-2026-12-06T08-19-31Z.csv) | 6 |
-| French | `fr` | [2026-12-06 08:19 UTC](data/fr/new-articles-2026-12-06T08-19-31Z.csv) | 1 |
-| German | `de` | [2026-12-06 08:19 UTC](data/de/new-articles-2026-12-06T08-19-31Z.csv) | 4 |
-| Russian | `ru` | [2026-12-06 08:19 UTC](data/ru/new-articles-2026-12-06T08-19-31Z.csv) | 6 |
-| Spanish | `es` | [2026-12-06 08:19 UTC](data/es/new-articles-2026-12-06T08-19-31Z.csv) | 9 |
-| Italian | `it` | [2026-12-06 08:19 UTC](data/it/new-articles-2026-12-06T08-19-31Z.csv) | 1 |
-| Portuguese | `pt` | [2026-12-06 06:23 UTC](data/pt/new-articles-2026-12-06T06-23-24Z.csv) | 2 |
-| Polish | `pl` | [2026-12-06 08:19 UTC](data/pl/new-articles-2026-12-06T08-19-31Z.csv) | 2 |
-| Arabic | `ar` | [2026-12-06 08:19 UTC](data/ar/new-articles-2026-12-06T08-19-31Z.csv) | 2 |
-| Persian | `fa` | [2026-12-06 08:19 UTC](data/fa/new-articles-2026-12-06T08-19-31Z.csv) | 4 |
-| Turkish | `tr` | [2026-12-06 07:22 UTC](data/tr/new-articles-2026-12-06T07-22-06Z.csv) | 1 |
-| Hebrew | `he` | [2026-12-06 08:19 UTC](data/he/new-articles-2026-12-06T08-19-31Z.csv) | 3 |
-| Swedish | `sv` | [2026-12-06 08:19 UTC](data/sv/new-articles-2026-12-06T08-19-31Z.csv) | 2 |
-| Dutch | `nl` | [2026-12-06 08:19 UTC](data/nl/new-articles-2026-12-06T08-19-31Z.csv) | 3 |
-| Korean | `ko` | [2026-12-06 08:19 UTC](data/ko/new-articles-2026-12-06T08-19-31Z.csv) | 1 |
-| Indonesian | `id` | [2026-12-06 08:19 UTC](data/id/new-articles-2026-12-06T08-19-31Z.csv) | 4 |
-| Ukrainian | `uk` | [2026-12-06 08:19 UTC](data/uk/new-articles-2026-12-06T08-19-31Z.csv) | 6 |
-| Vietnamese | `vi` | [2026-12-06 08:19 UTC](data/vi/new-articles-2026-12-06T08-19-31Z.csv) | 3 |
+| English | `en` | [2026-12-06 09:19 UTC](data/en/new-articles-2026-12-06T09-19-05Z.csv) | 12 |
+| Japanese | `ja` | [2026-12-06 09:19 UTC](data/ja/new-articles-2026-12-06T09-19-05Z.csv) | 11 |
+| Chinese | `zh` | [2026-12-06 09:19 UTC](data/zh/new-articles-2026-12-06T09-19-05Z.csv) | 10 |
+| French | `fr` | [2026-12-06 09:19 UTC](data/fr/new-articles-2026-12-06T09-19-05Z.csv) | 5 |
+| German | `de` | [2026-12-06 09:19 UTC](data/de/new-articles-2026-12-06T09-19-05Z.csv) | 5 |
+| Russian | `ru` | [2026-12-06 09:19 UTC](data/ru/new-articles-2026-12-06T09-19-05Z.csv) | 11 |
+| Spanish | `es` | [2026-12-06 09:19 UTC](data/es/new-articles-2026-12-06T09-19-05Z.csv) | 3 |
+| Italian | `it` | [2026-12-06 09:19 UTC](data/it/new-articles-2026-12-06T09-19-05Z.csv) | 7 |
+| Portuguese | `pt` | [2026-12-06 09:19 UTC](data/pt/new-articles-2026-12-06T09-19-05Z.csv) | 1 |
+| Polish | `pl` | [2026-12-06 09:19 UTC](data/pl/new-articles-2026-12-06T09-19-05Z.csv) | 2 |
+| Arabic | `ar` | [2026-12-06 09:19 UTC](data/ar/new-articles-2026-12-06T09-19-05Z.csv) | 1 |
+| Persian | `fa` | [2026-12-06 09:19 UTC](data/fa/new-articles-2026-12-06T09-19-05Z.csv) | 9 |
+| Turkish | `tr` | [2026-12-06 09:19 UTC](data/tr/new-articles-2026-12-06T09-19-05Z.csv) | 1 |
+| Hebrew | `he` | [2026-12-06 09:19 UTC](data/he/new-articles-2026-12-06T09-19-05Z.csv) | 5 |
+| Swedish | `sv` | [2026-12-06 09:19 UTC](data/sv/new-articles-2026-12-06T09-19-05Z.csv) | 9 |
+| Dutch | `nl` | [2026-12-06 09:19 UTC](data/nl/new-articles-2026-12-06T09-19-05Z.csv) | 4 |
+| Korean | `ko` | [2026-12-06 09:19 UTC](data/ko/new-articles-2026-12-06T09-19-05Z.csv) | 6 |
+| Indonesian | `id` | [2026-12-06 09:19 UTC](data/id/new-articles-2026-12-06T09-19-05Z.csv) | 9 |
+| Ukrainian | `uk` | [2026-12-06 09:19 UTC](data/uk/new-articles-2026-12-06T09-19-05Z.csv) | 12 |
+| Vietnamese | `vi` | [2026-12-06 09:19 UTC](data/vi/new-articles-2026-12-06T09-19-05Z.csv) | 2 |
 
-## English (en) — 2026-12-06 08:19 UTC
+## English (en) — 2026-12-06 09:19 UTC
 
-New articles created between 2026-12-06 07:22 UTC and 2026-12-06 08:19 UTC.
+New articles created between 2026-12-06 08:19 UTC and 2026-12-06 09:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-06T08-19-31Z.csv)
+[Full CSV](data/en/new-articles-2026-12-06T09-19-05Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-06 07:22:18 | [Lakshminidhi](https://en.wikipedia.org/wiki/Lakshminidhi) | [Sntshkumar750](https://en.wikipedia.org/wiki/User:Sntshkumar750) | 2,314 |
-| 2026-12-06 07:22:27 | [2026 Men's FIH Youth Hockey5s World Cup squads](https://en.wikipedia.org/wiki/2026_Men%27s_FIH_Youth_Hockey5s_World_Cup_squads) | [SaoTanTeeta](https://en.wikipedia.org/wiki/User:SaoTanTeeta) | 1,054 |
-| 2026-12-06 07:33:24 | [Splitters Falls (Northern Grampians Shire)](https://en.wikipedia.org/wiki/Splitters_Falls_%28Northern_Grampians_Shire%29) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,228 |
-| 2026-12-06 07:39:57 | [The Central Bar, Leith](https://en.wikipedia.org/wiki/The_Central_Bar%2C_Leith) | [Mmberney](https://en.wikipedia.org/wiki/User:Mmberney) | 5,802 |
-| 2026-12-06 07:44:35 | [Mongolian Institute of Certified Public Accountants](https://en.wikipedia.org/wiki/Mongolian_Institute_of_Certified_Public_Accountants) | [Chongkian](https://en.wikipedia.org/wiki/User:Chongkian) | 3,292 |
-| 2026-12-06 07:44:56 | [Kimchu](https://en.wikipedia.org/wiki/Kimchu) | [Bermensterflora](https://en.wikipedia.org/wiki/User:Bermensterflora) | 2,444 |
-| 2026-12-06 07:55:45 | [Shean (singer)](https://en.wikipedia.org/wiki/Shean_%28singer%29) | [JmKissme](https://en.wikipedia.org/wiki/User:JmKissme) | 7,130 |
-| 2026-12-06 07:56:49 | [Moorabool Falls](https://en.wikipedia.org/wiki/Moorabool_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,919 |
-| 2026-12-06 08:07:13 | [Crowder Construction](https://en.wikipedia.org/wiki/Crowder_Construction) | [Burj Teefa](https://en.wikipedia.org/wiki/User:Burj_Teefa) | 4,418 |
-| 2026-12-06 08:09:48 | [Mongolian Re](https://en.wikipedia.org/wiki/Mongolian_Re) | [Chongkian](https://en.wikipedia.org/wiki/User:Chongkian) | 3,772 |
-| 2026-12-06 08:13:38 | [Islom Akhmedov](https://en.wikipedia.org/wiki/Islom_Akhmedov) | [Umarxon III](https://en.wikipedia.org/wiki/User:Umarxon_III) | 4,258 |
+| 2026-12-06 08:25:00 | [Hopkins Falls](https://en.wikipedia.org/wiki/Hopkins_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 1,853 |
+| 2026-12-06 08:26:10 | [Amsterdam Fund for the Arts](https://en.wikipedia.org/wiki/Amsterdam_Fund_for_the_Arts) | [Jvhertum](https://en.wikipedia.org/wiki/User:Jvhertum) | 14,118 |
+| 2026-12-06 08:26:19 | [Mahila Baag Jhalra](https://en.wikipedia.org/wiki/Mahila_Baag_Jhalra) | [Filmfan234](https://en.wikipedia.org/wiki/User:Filmfan234) | 2,430 |
+| 2026-12-06 08:37:32 | [Vasyl Orobko](https://en.wikipedia.org/wiki/Vasyl_Orobko) | [Замішанець](https://en.wikipedia.org/wiki/User:%D0%97%D0%B0%D0%BC%D1%96%D1%88%D0%B0%D0%BD%D0%B5%D1%86%D1%8C) | 11,575 |
+| 2026-12-06 08:43:38 | [2027 USA Indoor Track and Field Championships](https://en.wikipedia.org/wiki/2027_USA_Indoor_Track_and_Field_Championships) | [November 10 2026 Olympic Standards to WIki](https://en.wikipedia.org/wiki/User:November_10_2026_Olympic_Standards_to_WIki) | 11,958 |
+| 2026-12-06 08:44:18 | [FC Langkawi](https://en.wikipedia.org/wiki/FC_Langkawi) | [FM Malaysia](https://en.wikipedia.org/wiki/User:FM_Malaysia) | 9,618 |
+| 2026-12-06 08:45:09 | [Death of Sebastian Roque](https://en.wikipedia.org/wiki/Death_of_Sebastian_Roque) | [AdobongPogi](https://en.wikipedia.org/wiki/User:AdobongPogi) | 8,785 |
+| 2026-12-06 08:52:00 | [Annalise Wong](https://en.wikipedia.org/wiki/Annalise_Wong) | [DetroitFan7](https://en.wikipedia.org/wiki/User:DetroitFan7) | 7,841 |
+| 2026-12-06 08:57:07 | [Sheroo (1957 film)](https://en.wikipedia.org/wiki/Sheroo_%281957_film%29) | [LivingLife1976](https://en.wikipedia.org/wiki/User:LivingLife1976) | 1,874 |
+| 2026-12-06 09:06:26 | [Cornes du Chamois](https://en.wikipedia.org/wiki/Cornes_du_Chamois) | [Shirt58](https://en.wikipedia.org/wiki/User:Shirt58) | 595 |
+| 2026-12-06 09:06:59 | [Clep Bar](https://en.wikipedia.org/wiki/Clep_Bar) | [Mmberney](https://en.wikipedia.org/wiki/User:Mmberney) | 4,761 |
+| 2026-12-06 09:09:04 | [Duti Pata](https://en.wikipedia.org/wiki/Duti_Pata) | [Babin Mew](https://en.wikipedia.org/wiki/User:Babin_Mew) | 9,188 |
