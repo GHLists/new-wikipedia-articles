@@ -13,63 +13,55 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-06 16:20 UTC](data/en/new-articles-2026-12-06T16-20-57Z.csv) | 31 |
-| Japanese | `ja` | [2026-12-06 16:20 UTC](data/ja/new-articles-2026-12-06T16-20-57Z.csv) | 11 |
-| Chinese | `zh` | [2026-12-06 16:20 UTC](data/zh/new-articles-2026-12-06T16-20-57Z.csv) | 11 |
-| French | `fr` | [2026-12-06 16:20 UTC](data/fr/new-articles-2026-12-06T16-20-57Z.csv) | 15 |
-| German | `de` | [2026-12-06 16:20 UTC](data/de/new-articles-2026-12-06T16-20-57Z.csv) | 21 |
-| Russian | `ru` | [2026-12-06 16:20 UTC](data/ru/new-articles-2026-12-06T16-20-57Z.csv) | 11 |
-| Spanish | `es` | [2026-12-06 16:20 UTC](data/es/new-articles-2026-12-06T16-20-57Z.csv) | 6 |
-| Italian | `it` | [2026-12-06 16:20 UTC](data/it/new-articles-2026-12-06T16-20-57Z.csv) | 9 |
-| Portuguese | `pt` | [2026-12-06 16:20 UTC](data/pt/new-articles-2026-12-06T16-20-57Z.csv) | 4 |
-| Polish | `pl` | [2026-12-06 16:20 UTC](data/pl/new-articles-2026-12-06T16-20-57Z.csv) | 6 |
-| Arabic | `ar` | [2026-12-06 16:20 UTC](data/ar/new-articles-2026-12-06T16-20-57Z.csv) | 3 |
-| Persian | `fa` | [2026-12-06 16:20 UTC](data/fa/new-articles-2026-12-06T16-20-57Z.csv) | 5 |
-| Turkish | `tr` | [2026-12-06 16:20 UTC](data/tr/new-articles-2026-12-06T16-20-57Z.csv) | 4 |
-| Hebrew | `he` | [2026-12-06 16:20 UTC](data/he/new-articles-2026-12-06T16-20-57Z.csv) | 7 |
-| Swedish | `sv` | [2026-12-06 16:20 UTC](data/sv/new-articles-2026-12-06T16-20-57Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-06 16:20 UTC](data/nl/new-articles-2026-12-06T16-20-57Z.csv) | 6 |
-| Korean | `ko` | [2026-12-06 16:20 UTC](data/ko/new-articles-2026-12-06T16-20-57Z.csv) | 4 |
-| Indonesian | `id` | [2026-12-06 16:20 UTC](data/id/new-articles-2026-12-06T16-20-57Z.csv) | 3 |
-| Ukrainian | `uk` | [2026-12-06 16:20 UTC](data/uk/new-articles-2026-12-06T16-20-57Z.csv) | 10 |
-| Vietnamese | `vi` | [2026-12-06 16:20 UTC](data/vi/new-articles-2026-12-06T16-20-57Z.csv) | 3 |
+| English | `en` | [2026-12-06 17:19 UTC](data/en/new-articles-2026-12-06T17-19-04Z.csv) | 23 |
+| Japanese | `ja` | [2026-12-06 17:19 UTC](data/ja/new-articles-2026-12-06T17-19-04Z.csv) | 9 |
+| Chinese | `zh` | [2026-12-06 17:19 UTC](data/zh/new-articles-2026-12-06T17-19-04Z.csv) | 4 |
+| French | `fr` | [2026-12-06 17:19 UTC](data/fr/new-articles-2026-12-06T17-19-04Z.csv) | 18 |
+| German | `de` | [2026-12-06 17:19 UTC](data/de/new-articles-2026-12-06T17-19-04Z.csv) | 26 |
+| Russian | `ru` | [2026-12-06 17:19 UTC](data/ru/new-articles-2026-12-06T17-19-04Z.csv) | 11 |
+| Spanish | `es` | [2026-12-06 17:19 UTC](data/es/new-articles-2026-12-06T17-19-04Z.csv) | 7 |
+| Italian | `it` | [2026-12-06 17:19 UTC](data/it/new-articles-2026-12-06T17-19-04Z.csv) | 14 |
+| Portuguese | `pt` | [2026-12-06 17:19 UTC](data/pt/new-articles-2026-12-06T17-19-04Z.csv) | 4 |
+| Polish | `pl` | [2026-12-06 17:19 UTC](data/pl/new-articles-2026-12-06T17-19-04Z.csv) | 4 |
+| Arabic | `ar` | [2026-12-06 17:19 UTC](data/ar/new-articles-2026-12-06T17-19-04Z.csv) | 1 |
+| Persian | `fa` | [2026-12-06 17:19 UTC](data/fa/new-articles-2026-12-06T17-19-04Z.csv) | 21 |
+| Turkish | `tr` | [2026-12-06 17:19 UTC](data/tr/new-articles-2026-12-06T17-19-04Z.csv) | 3 |
+| Hebrew | `he` | [2026-12-06 17:19 UTC](data/he/new-articles-2026-12-06T17-19-04Z.csv) | 7 |
+| Swedish | `sv` | [2026-12-06 17:19 UTC](data/sv/new-articles-2026-12-06T17-19-04Z.csv) | 4 |
+| Dutch | `nl` | [2026-12-06 17:19 UTC](data/nl/new-articles-2026-12-06T17-19-04Z.csv) | 4 |
+| Korean | `ko` | [2026-12-06 17:19 UTC](data/ko/new-articles-2026-12-06T17-19-04Z.csv) | 4 |
+| Indonesian | `id` | [2026-12-06 17:19 UTC](data/id/new-articles-2026-12-06T17-19-04Z.csv) | 3 |
+| Ukrainian | `uk` | [2026-12-06 17:19 UTC](data/uk/new-articles-2026-12-06T17-19-04Z.csv) | 19 |
+| Vietnamese | `vi` | [2026-12-06 17:19 UTC](data/vi/new-articles-2026-12-06T17-19-04Z.csv) | 1 |
 
-## English (en) — 2026-12-06 16:20 UTC
+## English (en) — 2026-12-06 17:19 UTC
 
-New articles created between 2026-12-06 15:18 UTC and 2026-12-06 16:20 UTC.
+New articles created between 2026-12-06 16:20 UTC and 2026-12-06 17:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-06T16-20-57Z.csv)
+[Full CSV](data/en/new-articles-2026-12-06T17-19-04Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-06 15:19:54 | [Nong Shu](https://en.wikipedia.org/wiki/Nong_Shu) | [Wwbread](https://en.wikipedia.org/wiki/User:Wwbread) | 898 |
-| 2026-12-06 15:25:54 | [Luhur Tomb](https://en.wikipedia.org/wiki/Luhur_Tomb) | [Kashif123m](https://en.wikipedia.org/wiki/User:Kashif123m) | 1,569 |
-| 2026-12-06 15:36:29 | [UEFA Euro 2028 qualifying Group A](https://en.wikipedia.org/wiki/UEFA_Euro_2028_qualifying_Group_A) | [S.A. Julio](https://en.wikipedia.org/wiki/User:S.A._Julio) | 2,983 |
-| 2026-12-06 15:36:44 | [UEFA Euro 2028 qualifying Group B](https://en.wikipedia.org/wiki/UEFA_Euro_2028_qualifying_Group_B) | [S.A. Julio](https://en.wikipedia.org/wiki/User:S.A._Julio) | 2,983 |
-| 2026-12-06 15:36:56 | [UEFA Euro 2028 qualifying Group C](https://en.wikipedia.org/wiki/UEFA_Euro_2028_qualifying_Group_C) | [S.A. Julio](https://en.wikipedia.org/wiki/User:S.A._Julio) | 2,983 |
-| 2026-12-06 15:37:08 | [UEFA Euro 2028 qualifying Group D](https://en.wikipedia.org/wiki/UEFA_Euro_2028_qualifying_Group_D) | [S.A. Julio](https://en.wikipedia.org/wiki/User:S.A._Julio) | 2,983 |
-| 2026-12-06 15:37:20 | [UEFA Euro 2028 qualifying Group E](https://en.wikipedia.org/wiki/UEFA_Euro_2028_qualifying_Group_E) | [S.A. Julio](https://en.wikipedia.org/wiki/User:S.A._Julio) | 2,983 |
-| 2026-12-06 15:37:32 | [UEFA Euro 2028 qualifying Group F](https://en.wikipedia.org/wiki/UEFA_Euro_2028_qualifying_Group_F) | [S.A. Julio](https://en.wikipedia.org/wiki/User:S.A._Julio) | 2,983 |
-| 2026-12-06 15:37:48 | [UEFA Euro 2028 qualifying Group G](https://en.wikipedia.org/wiki/UEFA_Euro_2028_qualifying_Group_G) | [S.A. Julio](https://en.wikipedia.org/wiki/User:S.A._Julio) | 2,979 |
-| 2026-12-06 15:38:00 | [UEFA Euro 2028 qualifying Group H](https://en.wikipedia.org/wiki/UEFA_Euro_2028_qualifying_Group_H) | [S.A. Julio](https://en.wikipedia.org/wiki/User:S.A._Julio) | 2,979 |
-| 2026-12-06 15:38:11 | [UEFA Euro 2028 qualifying Group I](https://en.wikipedia.org/wiki/UEFA_Euro_2028_qualifying_Group_I) | [S.A. Julio](https://en.wikipedia.org/wiki/User:S.A._Julio) | 2,979 |
-| 2026-12-06 15:38:22 | [UEFA Euro 2028 qualifying Group J](https://en.wikipedia.org/wiki/UEFA_Euro_2028_qualifying_Group_J) | [S.A. Julio](https://en.wikipedia.org/wiki/User:S.A._Julio) | 2,979 |
-| 2026-12-06 15:38:32 | [UEFA Euro 2028 qualifying Group K](https://en.wikipedia.org/wiki/UEFA_Euro_2028_qualifying_Group_K) | [S.A. Julio](https://en.wikipedia.org/wiki/User:S.A._Julio) | 2,979 |
-| 2026-12-06 15:38:42 | [UEFA Euro 2028 qualifying Group L](https://en.wikipedia.org/wiki/UEFA_Euro_2028_qualifying_Group_L) | [S.A. Julio](https://en.wikipedia.org/wiki/User:S.A._Julio) | 2,979 |
-| 2026-12-06 15:43:54 | [Book of the Portraits of the Sasanian Kings](https://en.wikipedia.org/wiki/Book_of_the_Portraits_of_the_Sasanian_Kings) | [Marcus65537](https://en.wikipedia.org/wiki/User:Marcus65537) | 2,923 |
-| 2026-12-06 15:46:58 | [UNAF Schools Tournament](https://en.wikipedia.org/wiki/UNAF_Schools_Tournament) | [Faycal.09](https://en.wikipedia.org/wiki/User:Faycal.09) | 6,458 |
-| 2026-12-06 15:47:24 | [Partula desolata](https://en.wikipedia.org/wiki/Partula_desolata) | [Blucuriosity15](https://en.wikipedia.org/wiki/User:Blucuriosity15) | 2,143 |
-| 2026-12-06 15:51:29 | [Actaea grimaldii](https://en.wikipedia.org/wiki/Actaea_grimaldii) | [Blu Adi](https://en.wikipedia.org/wiki/User:Blu_Adi) | 8,689 |
-| 2026-12-06 15:54:35 | [Srilatha](https://en.wikipedia.org/wiki/Srilatha) | [Jax 0677](https://en.wikipedia.org/wiki/User:Jax_0677) | 129 |
-| 2026-12-06 15:56:44 | [207th New York State Legislature](https://en.wikipedia.org/wiki/207th_New_York_State_Legislature) | [DrBeat1](https://en.wikipedia.org/wiki/User:DrBeat1) | 47,341 |
-| 2026-12-06 15:57:02 | [Ode to Love](https://en.wikipedia.org/wiki/Ode_to_Love) | [Fixer88](https://en.wikipedia.org/wiki/User:Fixer88) | 6,046 |
-| 2026-12-06 16:01:22 | [Lydia (Lydia album)](https://en.wikipedia.org/wiki/Lydia_%28Lydia_album%29) | [Confessionsbabe](https://en.wikipedia.org/wiki/User:Confessionsbabe) | 3,016 |
-| 2026-12-06 16:04:18 | [Isabella Clara Eugenia Schetz](https://en.wikipedia.org/wiki/Isabella_Clara_Eugenia_Schetz) | [Andreas Philopater](https://en.wikipedia.org/wiki/User:Andreas_Philopater) | 2,397 |
-| 2026-12-06 16:04:22 | [Sobreira Formosa](https://en.wikipedia.org/wiki/Sobreira_Formosa) | [Filiep](https://en.wikipedia.org/wiki/User:Filiep) | 1,869 |
-| 2026-12-06 16:09:26 | [Frank Swinnen](https://en.wikipedia.org/wiki/Frank_Swinnen) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
-| 2026-12-06 16:10:16 | [2011 East Hertfordshire District Council election](https://en.wikipedia.org/wiki/2011_East_Hertfordshire_District_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 6,058 |
-| 2026-12-06 16:10:20 | [Harry Syers](https://en.wikipedia.org/wiki/Harry_Syers) | [Guylaen](https://en.wikipedia.org/wiki/User:Guylaen) | 12,020 |
-| 2026-12-06 16:16:34 | [Monster High Fright Song](https://en.wikipedia.org/wiki/Monster_High_Fright_Song) | [Caliorra](https://en.wikipedia.org/wiki/User:Caliorra) | 9,691 |
-| 2026-12-06 16:17:20 | [Korovinella](https://en.wikipedia.org/wiki/Korovinella) | [Lindianr](https://en.wikipedia.org/wiki/User:Lindianr) | 1,217 |
-| 2026-12-06 16:18:25 | [Appulse (video game)](https://en.wikipedia.org/wiki/Appulse_%28video_game%29) | [Wilbers](https://en.wikipedia.org/wiki/User:Wilbers) | 4,328 |
-| 2026-12-06 16:20:27 | [Community mural movement](https://en.wikipedia.org/wiki/Community_mural_movement) | [Eatgreens2](https://en.wikipedia.org/wiki/User:Eatgreens2) | 19,189 |
+| 2026-12-06 16:21:34 | [Matajirō Yokoyama](https://en.wikipedia.org/wiki/Matajir%C5%8D_Yokoyama) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
+| 2026-12-06 16:23:03 | [Zingiber neesanum](https://en.wikipedia.org/wiki/Zingiber_neesanum) | [BlakeALee](https://en.wikipedia.org/wiki/User:BlakeALee) | 1,960 |
+| 2026-12-06 16:24:38 | [Linguicide,](https://en.wikipedia.org/wiki/Linguicide%2C) | [Justin venswa](https://en.wikipedia.org/wiki/User:Justin_venswa) | 834 |
+| 2026-12-06 16:26:53 | [Violence against women in Serbia](https://en.wikipedia.org/wiki/Violence_against_women_in_Serbia) | [Ipigott](https://en.wikipedia.org/wiki/User:Ipigott) | 1,992 |
+| 2026-12-06 16:29:52 | [Jackie Ess](https://en.wikipedia.org/wiki/Jackie_Ess) | [Paox17](https://en.wikipedia.org/wiki/User:Paox17) | 5,340 |
+| 2026-12-06 16:31:00 | [Injra](https://en.wikipedia.org/wiki/Injra) | [Abdullahmalikokl](https://en.wikipedia.org/wiki/User:Abdullahmalikokl) | 4,124 |
+| 2026-12-06 16:31:53 | [Melis Tüzüngüç](https://en.wikipedia.org/wiki/Melis_T%C3%BCz%C3%BCng%C3%BC%C3%A7) | [Keivan.f](https://en.wikipedia.org/wiki/User:Keivan.f) | 11,281 |
+| 2026-12-06 16:33:07 | [American West Conference Men's Basketball Coach of the Year](https://en.wikipedia.org/wiki/American_West_Conference_Men%27s_Basketball_Coach_of_the_Year) | [SportsGuy789](https://en.wikipedia.org/wiki/User:SportsGuy789) | 5,430 |
+| 2026-12-06 16:33:38 | [Moving On (Lydia album)](https://en.wikipedia.org/wiki/Moving_On_%28Lydia_album%29) | [Confessionsbabe](https://en.wikipedia.org/wiki/User:Confessionsbabe) | 2,324 |
+| 2026-12-06 16:35:41 | [Kai Kai (disambiguation)](https://en.wikipedia.org/wiki/Kai_Kai_%28disambiguation%29) | [Lilyblossom](https://en.wikipedia.org/wiki/User:Lilyblossom) | 239 |
+| 2026-12-06 16:37:58 | [Cecil Hardy (disambiguation)](https://en.wikipedia.org/wiki/Cecil_Hardy_%28disambiguation%29) | [P.hogg](https://en.wikipedia.org/wiki/User:P.hogg) | 224 |
+| 2026-12-06 16:41:33 | [Marlborough Club](https://en.wikipedia.org/wiki/Marlborough_Club) | [RanulfLampard](https://en.wikipedia.org/wiki/User:RanulfLampard) | 6,004 |
+| 2026-12-06 16:51:33 | [List of Intangible Cultural Heritage elements in Vietnam](https://en.wikipedia.org/wiki/List_of_Intangible_Cultural_Heritage_elements_in_Vietnam) | [Ferclopedio](https://en.wikipedia.org/wiki/User:Ferclopedio) | 8,886 |
+| 2026-12-06 16:54:07 | [Easier to Love](https://en.wikipedia.org/wiki/Easier_to_Love) | [UltrasonicMadness](https://en.wikipedia.org/wiki/User:UltrasonicMadness) | 272 |
+| 2026-12-06 16:54:51 | [Euphorbia hamata](https://en.wikipedia.org/wiki/Euphorbia_hamata) | [Abductive](https://en.wikipedia.org/wiki/User:Abductive) | 2,721 |
+| 2026-12-06 16:55:54 | [Christopher A. Easton](https://en.wikipedia.org/wiki/Christopher_A._Easton) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 1,969 |
+| 2026-12-06 16:57:07 | [Jerode Banks](https://en.wikipedia.org/wiki/Jerode_Banks) | [CalDoesIt](https://en.wikipedia.org/wiki/User:CalDoesIt) | 8,026 |
+| 2026-12-06 17:01:00 | [Senjo](https://en.wikipedia.org/wiki/Senjo) | [Lilyblossom](https://en.wikipedia.org/wiki/User:Lilyblossom) | 210 |
+| 2026-12-06 17:01:12 | [2026–27 Buffalo Bulls men's basketball team](https://en.wikipedia.org/wiki/2026%E2%80%9327_Buffalo_Bulls_men%27s_basketball_team) | [TheAmazingRaspberry](https://en.wikipedia.org/wiki/User:TheAmazingRaspberry) | 28,213 |
+| 2026-12-06 17:02:53 | [Georgi Benkovski Bulgarian Air Force Academy](https://en.wikipedia.org/wiki/Georgi_Benkovski_Bulgarian_Air_Force_Academy) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 4,931 |
+| 2026-12-06 17:05:14 | [John Graham (botanist)](https://en.wikipedia.org/wiki/John_Graham_%28botanist%29) | [BlakeALee](https://en.wikipedia.org/wiki/User:BlakeALee) | 2,816 |
+| 2026-12-06 17:07:49 | [The Param Science Experience Centre](https://en.wikipedia.org/wiki/The_Param_Science_Experience_Centre) | [Gpkp](https://en.wikipedia.org/wiki/User:Gpkp) | 8,195 |
+| 2026-12-06 17:15:38 | [List of museums in Tokelau](https://en.wikipedia.org/wiki/List_of_museums_in_Tokelau) | [Jpbowen](https://en.wikipedia.org/wiki/User:Jpbowen) | 629 |
