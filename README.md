@@ -13,49 +13,46 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-06 04:21 UTC](data/en/new-articles-2026-12-06T04-21-33Z.csv) | 17 |
-| Japanese | `ja` | [2026-12-06 04:21 UTC](data/ja/new-articles-2026-12-06T04-21-33Z.csv) | 6 |
-| Chinese | `zh` | [2026-12-06 04:21 UTC](data/zh/new-articles-2026-12-06T04-21-33Z.csv) | 5 |
-| French | `fr` | [2026-12-06 04:21 UTC](data/fr/new-articles-2026-12-06T04-21-33Z.csv) | 1 |
-| German | `de` | [2026-12-06 04:21 UTC](data/de/new-articles-2026-12-06T04-21-33Z.csv) | 2 |
-| Russian | `ru` | [2026-12-06 04:21 UTC](data/ru/new-articles-2026-12-06T04-21-33Z.csv) | 5 |
-| Spanish | `es` | [2026-12-06 04:21 UTC](data/es/new-articles-2026-12-06T04-21-33Z.csv) | 2 |
-| Italian | `it` | [2026-12-06 04:21 UTC](data/it/new-articles-2026-12-06T04-21-33Z.csv) | 1 |
-| Portuguese | `pt` | [2026-12-06 03:19 UTC](data/pt/new-articles-2026-12-06T03-19-23Z.csv) | 4 |
-| Polish | `pl` | [2026-12-06 02:20 UTC](data/pl/new-articles-2026-12-06T02-20-40Z.csv) | 1 |
-| Arabic | `ar` | [2026-12-06 04:21 UTC](data/ar/new-articles-2026-12-06T04-21-33Z.csv) | 1 |
-| Persian | `fa` | [2026-12-06 04:21 UTC](data/fa/new-articles-2026-12-06T04-21-33Z.csv) | 4 |
-| Turkish | `tr` | [2026-12-06 04:21 UTC](data/tr/new-articles-2026-12-06T04-21-33Z.csv) | 2 |
-| Hebrew | `he` | [2026-12-06 04:21 UTC](data/he/new-articles-2026-12-06T04-21-33Z.csv) | 1 |
-| Swedish | `sv` | [2026-12-06 04:21 UTC](data/sv/new-articles-2026-12-06T04-21-33Z.csv) | 1 |
-| Dutch | `nl` | [2026-12-06 04:21 UTC](data/nl/new-articles-2026-12-06T04-21-33Z.csv) | 4 |
-| Korean | `ko` | [2026-12-06 03:19 UTC](data/ko/new-articles-2026-12-06T03-19-23Z.csv) | 6 |
-| Indonesian | `id` | [2026-12-06 04:21 UTC](data/id/new-articles-2026-12-06T04-21-33Z.csv) | 2 |
-| Ukrainian | `uk` | [2026-12-06 04:21 UTC](data/uk/new-articles-2026-12-06T04-21-33Z.csv) | 1 |
-| Vietnamese | `vi` | [2026-12-06 04:21 UTC](data/vi/new-articles-2026-12-06T04-21-33Z.csv) | 10 |
+| English | `en` | [2026-12-06 05:21 UTC](data/en/new-articles-2026-12-06T05-21-51Z.csv) | 14 |
+| Japanese | `ja` | [2026-12-06 05:21 UTC](data/ja/new-articles-2026-12-06T05-21-51Z.csv) | 11 |
+| Chinese | `zh` | [2026-12-06 05:21 UTC](data/zh/new-articles-2026-12-06T05-21-51Z.csv) | 3 |
+| French | `fr` | [2026-12-06 05:21 UTC](data/fr/new-articles-2026-12-06T05-21-51Z.csv) | 1 |
+| German | `de` | [2026-12-06 05:21 UTC](data/de/new-articles-2026-12-06T05-21-51Z.csv) | 1 |
+| Russian | `ru` | [2026-12-06 05:21 UTC](data/ru/new-articles-2026-12-06T05-21-51Z.csv) | 4 |
+| Spanish | `es` | [2026-12-06 05:21 UTC](data/es/new-articles-2026-12-06T05-21-51Z.csv) | 10 |
+| Italian | `it` | [2026-12-06 05:21 UTC](data/it/new-articles-2026-12-06T05-21-51Z.csv) | 1 |
+| Portuguese | `pt` | [2026-12-06 05:21 UTC](data/pt/new-articles-2026-12-06T05-21-51Z.csv) | 2 |
+| Polish | `pl` | [2026-12-06 05:21 UTC](data/pl/new-articles-2026-12-06T05-21-51Z.csv) | 5 |
+| Arabic | `ar` | [2026-12-06 05:21 UTC](data/ar/new-articles-2026-12-06T05-21-51Z.csv) | 3 |
+| Persian | `fa` | [2026-12-06 05:21 UTC](data/fa/new-articles-2026-12-06T05-21-51Z.csv) | 2 |
+| Turkish | `tr` | [2026-12-06 05:21 UTC](data/tr/new-articles-2026-12-06T05-21-51Z.csv) | 1 |
+| Hebrew | `he` | [2026-12-06 05:21 UTC](data/he/new-articles-2026-12-06T05-21-51Z.csv) | 3 |
+| Swedish | `sv` | [2026-12-06 05:21 UTC](data/sv/new-articles-2026-12-06T05-21-51Z.csv) | 2 |
+| Dutch | `nl` | [2026-12-06 05:21 UTC](data/nl/new-articles-2026-12-06T05-21-51Z.csv) | 2 |
+| Korean | `ko` | [2026-12-06 05:21 UTC](data/ko/new-articles-2026-12-06T05-21-51Z.csv) | 3 |
+| Indonesian | `id` | [2026-12-06 05:21 UTC](data/id/new-articles-2026-12-06T05-21-51Z.csv) | 6 |
+| Ukrainian | `uk` | [2026-12-06 05:21 UTC](data/uk/new-articles-2026-12-06T05-21-51Z.csv) | 1 |
+| Vietnamese | `vi` | [2026-12-06 05:21 UTC](data/vi/new-articles-2026-12-06T05-21-51Z.csv) | 25 |
 
-## English (en) — 2026-12-06 04:21 UTC
+## English (en) — 2026-12-06 05:21 UTC
 
-New articles created between 2026-12-06 03:19 UTC and 2026-12-06 04:21 UTC.
+New articles created between 2026-12-06 04:21 UTC and 2026-12-06 05:21 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-06T04-21-33Z.csv)
+[Full CSV](data/en/new-articles-2026-12-06T05-21-51Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-06 03:20:31 | [Papuadillo](https://en.wikipedia.org/wiki/Papuadillo) | [MarrissaM](https://en.wikipedia.org/wiki/User:MarrissaM) | 3,047 |
-| 2026-12-06 03:20:33 | [Erik Link](https://en.wikipedia.org/wiki/Erik_Link) | [BeanieFan11](https://en.wikipedia.org/wiki/User:BeanieFan11) | 530 |
-| 2026-12-06 03:21:29 | [Nyiwanawu language](https://en.wikipedia.org/wiki/Nyiwanawu_language) | [Kepler-1229b](https://en.wikipedia.org/wiki/User:Kepler-1229b) | 5,983 |
-| 2026-12-06 03:23:55 | [Highway 402 (Thailand)](https://en.wikipedia.org/wiki/Highway_402_%28Thailand%29) | [PewPewSkytrainLover](https://en.wikipedia.org/wiki/User:PewPewSkytrainLover) | 2,240 |
-| 2026-12-06 03:24:28 | [1982 North Dakota Fighting Sioux football team](https://en.wikipedia.org/wiki/1982_North_Dakota_Fighting_Sioux_football_team) | [Patriarca12](https://en.wikipedia.org/wiki/User:Patriarca12) | 7,127 |
-| 2026-12-06 03:27:13 | [Chiltern Valley](https://en.wikipedia.org/wiki/Chiltern_Valley) | [Viatori](https://en.wikipedia.org/wiki/User:Viatori) | 1,507 |
-| 2026-12-06 03:27:37 | [Gods Don't Give Gifts](https://en.wikipedia.org/wiki/Gods_Don%27t_Give_Gifts) | [Coqui002](https://en.wikipedia.org/wiki/User:Coqui002) | 1,627 |
-| 2026-12-06 03:30:59 | [John Nielsen (judge)](https://en.wikipedia.org/wiki/John_Nielsen_%28judge%29) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 2,461 |
-| 2026-12-06 03:33:11 | [1991 East Hertfordshire District Council election](https://en.wikipedia.org/wiki/1991_East_Hertfordshire_District_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 8,380 |
-| 2026-12-06 03:39:22 | [Raúl Perrone](https://en.wikipedia.org/wiki/Ra%C3%BAl_Perrone) | [Skaterlight2013](https://en.wikipedia.org/wiki/User:Skaterlight2013) | 6,070 |
-| 2026-12-06 03:45:09 | [1-800-THE-LOST](https://en.wikipedia.org/wiki/1-800-THE-LOST) | [Turtlewithabaseball](https://en.wikipedia.org/wiki/User:Turtlewithabaseball) | 4,365 |
-| 2026-12-06 03:53:48 | [Parakermania](https://en.wikipedia.org/wiki/Parakermania) | [MarrissaM](https://en.wikipedia.org/wiki/User:MarrissaM) | 3,347 |
-| 2026-12-06 03:56:21 | [Digital asset securities](https://en.wikipedia.org/wiki/Digital_asset_securities) | [Ravisriv](https://en.wikipedia.org/wiki/User:Ravisriv) | 4,086 |
-| 2026-12-06 03:59:45 | [Templeton railway station, New Zealand](https://en.wikipedia.org/wiki/Templeton_railway_station%2C_New_Zealand) | [Dlpkbr](https://en.wikipedia.org/wiki/User:Dlpkbr) | 9,388 |
-| 2026-12-06 04:10:43 | [The Bear and the Beavers](https://en.wikipedia.org/wiki/The_Bear_and_the_Beavers) | [Go D. Usopp](https://en.wikipedia.org/wiki/User:Go_D._Usopp) | 3,108 |
-| 2026-12-06 04:14:16 | [Partula incrassa](https://en.wikipedia.org/wiki/Partula_incrassa) | [Blucuriosity15](https://en.wikipedia.org/wiki/User:Blucuriosity15) | 1,657 |
-| 2026-12-06 04:20:46 | [Dr. John Hole](https://en.wikipedia.org/wiki/Dr._John_Hole) | [Dcb1995](https://en.wikipedia.org/wiki/User:Dcb1995) | 2,651 |
+| 2026-12-06 04:25:42 | [Popo Aguirre](https://en.wikipedia.org/wiki/Popo_Aguirre) | [Butters.From.SouthPark](https://en.wikipedia.org/wiki/User:Butters.From.SouthPark) | 3,442 |
+| 2026-12-06 04:26:39 | [1995 East Hertfordshire District Council election](https://en.wikipedia.org/wiki/1995_East_Hertfordshire_District_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 7,814 |
+| 2026-12-06 04:30:30 | [Nada Macura](https://en.wikipedia.org/wiki/Nada_Macura) | [CJCurrie](https://en.wikipedia.org/wiki/User:CJCurrie) | 9,131 |
+| 2026-12-06 04:40:32 | [Akka (TV Series 2026)](https://en.wikipedia.org/wiki/Akka_%28TV_Series_2026%29) | [A.amitkumar](https://en.wikipedia.org/wiki/User:A.amitkumar) | 11,197 |
+| 2026-12-06 04:46:56 | [Christopher Boden](https://en.wikipedia.org/wiki/Christopher_Boden) | [J krause27](https://en.wikipedia.org/wiki/User:J_krause27) | 16 |
+| 2026-12-06 04:50:26 | [Midwestern Conference Men's Basketball Coach of the Year](https://en.wikipedia.org/wiki/Midwestern_Conference_Men%27s_Basketball_Coach_of_the_Year) | [SportsGuy789](https://en.wikipedia.org/wiki/User:SportsGuy789) | 4,113 |
+| 2026-12-06 04:51:56 | [List of phorusrhacid genera](https://en.wikipedia.org/wiki/List_of_phorusrhacid_genera) | [Augustios Paleo](https://en.wikipedia.org/wiki/User:Augustios_Paleo) | 28,144 |
+| 2026-12-06 04:52:37 | [Brettl-Lieder](https://en.wikipedia.org/wiki/Brettl-Lieder) | [MONTENSEM](https://en.wikipedia.org/wiki/User:MONTENSEM) | 2,649 |
+| 2026-12-06 04:56:31 | [Menahem Golan filmography](https://en.wikipedia.org/wiki/Menahem_Golan_filmography) | [Filmman3000](https://en.wikipedia.org/wiki/User:Filmman3000) | 17,419 |
+| 2026-12-06 04:59:46 | [Valter Nilsson](https://en.wikipedia.org/wiki/Valter_Nilsson) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 3,208 |
+| 2026-12-06 05:00:34 | [1976 U.S. Tour](https://en.wikipedia.org/wiki/1976_U.S._Tour) | [SomethingToTellYou](https://en.wikipedia.org/wiki/User:SomethingToTellYou) | 8,317 |
+| 2026-12-06 05:02:07 | [Sara Stewart (ice hockey)](https://en.wikipedia.org/wiki/Sara_Stewart_%28ice_hockey%29) | [DetroitFan7](https://en.wikipedia.org/wiki/User:DetroitFan7) | 6,839 |
+| 2026-12-06 05:15:20 | [Fashion (1957 film)](https://en.wikipedia.org/wiki/Fashion_%281957_film%29) | [LivingLife1976](https://en.wikipedia.org/wiki/User:LivingLife1976) | 2,231 |
+| 2026-12-06 05:20:40 | [Ernst Pedro Casséus](https://en.wikipedia.org/wiki/Ernst_Pedro_Cass%C3%A9us) | [Cheney123](https://en.wikipedia.org/wiki/User:Cheney123) | 3,086 |
