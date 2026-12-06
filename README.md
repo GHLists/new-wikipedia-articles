@@ -13,43 +13,46 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-06 02:20 UTC](data/en/new-articles-2026-12-06T02-20-40Z.csv) | 11 |
-| Japanese | `ja` | [2026-12-06 02:20 UTC](data/ja/new-articles-2026-12-06T02-20-40Z.csv) | 17 |
-| Chinese | `zh` | [2026-12-06 02:20 UTC](data/zh/new-articles-2026-12-06T02-20-40Z.csv) | 3 |
-| French | `fr` | [2026-12-06 02:20 UTC](data/fr/new-articles-2026-12-06T02-20-40Z.csv) | 5 |
+| English | `en` | [2026-12-06 03:19 UTC](data/en/new-articles-2026-12-06T03-19-23Z.csv) | 14 |
+| Japanese | `ja` | [2026-12-06 03:19 UTC](data/ja/new-articles-2026-12-06T03-19-23Z.csv) | 11 |
+| Chinese | `zh` | [2026-12-06 03:19 UTC](data/zh/new-articles-2026-12-06T03-19-23Z.csv) | 7 |
+| French | `fr` | [2026-12-06 03:19 UTC](data/fr/new-articles-2026-12-06T03-19-23Z.csv) | 2 |
 | German | `de` | [2026-12-06 02:20 UTC](data/de/new-articles-2026-12-06T02-20-40Z.csv) | 2 |
-| Russian | `ru` | [2026-12-06 02:20 UTC](data/ru/new-articles-2026-12-06T02-20-40Z.csv) | 3 |
-| Spanish | `es` | [2026-12-06 02:20 UTC](data/es/new-articles-2026-12-06T02-20-40Z.csv) | 15 |
-| Italian | `it` | [2026-12-06 02:20 UTC](data/it/new-articles-2026-12-06T02-20-40Z.csv) | 3 |
-| Portuguese | `pt` | [2026-12-06 02:20 UTC](data/pt/new-articles-2026-12-06T02-20-40Z.csv) | 3 |
+| Russian | `ru` | [2026-12-06 03:19 UTC](data/ru/new-articles-2026-12-06T03-19-23Z.csv) | 2 |
+| Spanish | `es` | [2026-12-06 03:19 UTC](data/es/new-articles-2026-12-06T03-19-23Z.csv) | 12 |
+| Italian | `it` | [2026-12-06 03:19 UTC](data/it/new-articles-2026-12-06T03-19-23Z.csv) | 3 |
+| Portuguese | `pt` | [2026-12-06 03:19 UTC](data/pt/new-articles-2026-12-06T03-19-23Z.csv) | 4 |
 | Polish | `pl` | [2026-12-06 02:20 UTC](data/pl/new-articles-2026-12-06T02-20-40Z.csv) | 1 |
-| Arabic | `ar` | [2026-12-06 02:20 UTC](data/ar/new-articles-2026-12-06T02-20-40Z.csv) | 4 |
-| Persian | `fa` | [2026-12-06 02:20 UTC](data/fa/new-articles-2026-12-06T02-20-40Z.csv) | 3 |
+| Arabic | `ar` | [2026-12-06 03:19 UTC](data/ar/new-articles-2026-12-06T03-19-23Z.csv) | 2 |
+| Persian | `fa` | [2026-12-06 03:19 UTC](data/fa/new-articles-2026-12-06T03-19-23Z.csv) | 1 |
 | Turkish | `tr` | [2026-12-06 01:19 UTC](data/tr/new-articles-2026-12-06T01-19-04Z.csv) | 3 |
 | Hebrew | `he` | [2026-12-06 00:20 UTC](data/he/new-articles-2026-12-06T00-20-24Z.csv) | 1 |
-| Swedish | `sv` | [2026-12-06 02:20 UTC](data/sv/new-articles-2026-12-06T02-20-40Z.csv) | 4 |
+| Swedish | `sv` | [2026-12-06 03:19 UTC](data/sv/new-articles-2026-12-06T03-19-23Z.csv) | 5 |
 | Dutch | `nl` | [2026-12-06 02:20 UTC](data/nl/new-articles-2026-12-06T02-20-40Z.csv) | 1 |
-| Korean | `ko` | [2026-12-06 02:20 UTC](data/ko/new-articles-2026-12-06T02-20-40Z.csv) | 6 |
-| Indonesian | `id` | [2026-12-06 02:20 UTC](data/id/new-articles-2026-12-06T02-20-40Z.csv) | 4 |
+| Korean | `ko` | [2026-12-06 03:19 UTC](data/ko/new-articles-2026-12-06T03-19-23Z.csv) | 6 |
+| Indonesian | `id` | [2026-12-06 03:19 UTC](data/id/new-articles-2026-12-06T03-19-23Z.csv) | 11 |
 | Ukrainian | `uk` | [2026-12-06 02:20 UTC](data/uk/new-articles-2026-12-06T02-20-40Z.csv) | 4 |
-| Vietnamese | `vi` | [2026-12-06 02:20 UTC](data/vi/new-articles-2026-12-06T02-20-40Z.csv) | 2 |
+| Vietnamese | `vi` | [2026-12-06 03:19 UTC](data/vi/new-articles-2026-12-06T03-19-23Z.csv) | 4 |
 
-## English (en) — 2026-12-06 02:20 UTC
+## English (en) — 2026-12-06 03:19 UTC
 
-New articles created between 2026-12-06 01:19 UTC and 2026-12-06 02:20 UTC.
+New articles created between 2026-12-06 02:20 UTC and 2026-12-06 03:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-06T02-20-40Z.csv)
+[Full CSV](data/en/new-articles-2026-12-06T03-19-23Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-06 01:20:28 | [Oklevueha Native American Church](https://en.wikipedia.org/wiki/Oklevueha_Native_American_Church) | [AlyInWikiWonderland](https://en.wikipedia.org/wiki/User:AlyInWikiWonderland) | 4,332 |
-| 2026-12-06 01:20:32 | [South Sudan at the 2026 Summer Youth Olympics](https://en.wikipedia.org/wiki/South_Sudan_at_the_2026_Summer_Youth_Olympics) | [JuliánLeiva66](https://en.wikipedia.org/wiki/User:Juli%C3%A1nLeiva66) | 3,222 |
-| 2026-12-06 01:26:30 | [James Wray (disambiguation)](https://en.wikipedia.org/wiki/James_Wray_%28disambiguation%29) | [P.hogg](https://en.wikipedia.org/wiki/User:P.hogg) | 261 |
-| 2026-12-06 01:27:41 | [Ferrein Pharmacy](https://en.wikipedia.org/wiki/Ferrein_Pharmacy) | [Nckdrmn](https://en.wikipedia.org/wiki/User:Nckdrmn) | 4,030 |
-| 2026-12-06 01:30:38 | [Gold Rush: Parker‘s Trail](https://en.wikipedia.org/wiki/Gold_Rush%3A_Parker%E2%80%98s_Trail) | [Lefferage](https://en.wikipedia.org/wiki/User:Lefferage) | 3,873 |
-| 2026-12-06 01:50:47 | [The Aspern Papers (2010 film)](https://en.wikipedia.org/wiki/The_Aspern_Papers_%282010_film%29) | [Shelter3](https://en.wikipedia.org/wiki/User:Shelter3) | 771 |
-| 2026-12-06 02:01:47 | [Moscow Lutheran Cathedral](https://en.wikipedia.org/wiki/Moscow_Lutheran_Cathedral) | [Nckdrmn](https://en.wikipedia.org/wiki/User:Nckdrmn) | 6,943 |
-| 2026-12-06 02:07:53 | [Kawahiva do Rio Pardo](https://en.wikipedia.org/wiki/Kawahiva_do_Rio_Pardo) | [Kepler-1229b](https://en.wikipedia.org/wiki/User:Kepler-1229b) | 13,155 |
-| 2026-12-06 02:08:22 | [Louise Hansen (disambiguation)](https://en.wikipedia.org/wiki/Louise_Hansen_%28disambiguation%29) | [Sirlink2222](https://en.wikipedia.org/wiki/User:Sirlink2222) | 263 |
-| 2026-12-06 02:10:00 | [E. J. Carroll (actor)](https://en.wikipedia.org/wiki/E._J._Carroll_%28actor%29) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 4,242 |
-| 2026-12-06 02:14:45 | [Vince Kerrio Jr.](https://en.wikipedia.org/wiki/Vince_Kerrio_Jr.) | [Chickmav](https://en.wikipedia.org/wiki/User:Chickmav) | 8,615 |
+| 2026-12-06 02:25:06 | [Mackenzie Falls (Victoria)](https://en.wikipedia.org/wiki/Mackenzie_Falls_%28Victoria%29) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,782 |
+| 2026-12-06 02:26:03 | [Slovic](https://en.wikipedia.org/wiki/Slovic) | [Dmoore5556](https://en.wikipedia.org/wiki/User:Dmoore5556) | 25 |
+| 2026-12-06 02:27:15 | [2026 Fujian highway tunnel fire accident](https://en.wikipedia.org/wiki/2026_Fujian_highway_tunnel_fire_accident) | [Cfls](https://en.wikipedia.org/wiki/User:Cfls) | 5,331 |
+| 2026-12-06 02:29:36 | [Battle of Trafoier Eiswand](https://en.wikipedia.org/wiki/Battle_of_Trafoier_Eiswand) | [DnieperSniper](https://en.wikipedia.org/wiki/User:DnieperSniper) | 6,243 |
+| 2026-12-06 02:38:51 | [Supercopa LPR PRO](https://en.wikipedia.org/wiki/Supercopa_LPR_PRO) | [Yeahimaboss413](https://en.wikipedia.org/wiki/User:Yeahimaboss413) | 13,157 |
+| 2026-12-06 02:39:33 | [Wellington IT data breach](https://en.wikipedia.org/wiki/Wellington_IT_data_breach) | [Autarch](https://en.wikipedia.org/wiki/User:Autarch) | 2,369 |
+| 2026-12-06 02:44:02 | [Ishan S Wanniarachchi](https://en.wikipedia.org/wiki/Ishan_S_Wanniarachchi) | [Iamsanduns](https://en.wikipedia.org/wiki/User:Iamsanduns) | 726 |
+| 2026-12-06 02:44:47 | [Tun Razak City F.C.](https://en.wikipedia.org/wiki/Tun_Razak_City_F.C.) | [FM Malaysia](https://en.wikipedia.org/wiki/User:FM_Malaysia) | 7,434 |
+| 2026-12-06 02:50:14 | [Stony Falls](https://en.wikipedia.org/wiki/Stony_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,578 |
+| 2026-12-06 02:50:26 | [1982 South Dakota Coyotes football team](https://en.wikipedia.org/wiki/1982_South_Dakota_Coyotes_football_team) | [Patriarca12](https://en.wikipedia.org/wiki/User:Patriarca12) | 7,501 |
+| 2026-12-06 02:54:51 | [Stephen Dent (judge)](https://en.wikipedia.org/wiki/Stephen_Dent_%28judge%29) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 2,306 |
+| 2026-12-06 03:07:18 | [USCGC Maurice Jester](https://en.wikipedia.org/wiki/USCGC_Maurice_Jester) | [Zackmann08](https://en.wikipedia.org/wiki/User:Zackmann08) | 6,170 |
+| 2026-12-06 03:10:57 | [Pliciloricus ukupachaensis](https://en.wikipedia.org/wiki/Pliciloricus_ukupachaensis) | [LightningThrower](https://en.wikipedia.org/wiki/User:LightningThrower) | 6,241 |
+| 2026-12-06 03:19:01 | [Pasatorn Lertsathitwong](https://en.wikipedia.org/wiki/Pasatorn_Lertsathitwong) | [Curiosidadetp1](https://en.wikipedia.org/wiki/User:Curiosidadetp1) | 8,762 |
