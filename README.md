@@ -13,47 +13,46 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-07 21:20 UTC](data/en/new-articles-2026-12-07T21-20-46Z.csv) | 15 |
-| Japanese | `ja` | [2026-12-07 21:20 UTC](data/ja/new-articles-2026-12-07T21-20-46Z.csv) | 2 |
-| Chinese | `zh` | [2026-12-07 21:20 UTC](data/zh/new-articles-2026-12-07T21-20-46Z.csv) | 11 |
-| French | `fr` | [2026-12-07 21:20 UTC](data/fr/new-articles-2026-12-07T21-20-46Z.csv) | 24 |
-| German | `de` | [2026-12-07 21:20 UTC](data/de/new-articles-2026-12-07T21-20-46Z.csv) | 9 |
-| Russian | `ru` | [2026-12-07 21:20 UTC](data/ru/new-articles-2026-12-07T21-20-46Z.csv) | 5 |
-| Spanish | `es` | [2026-12-07 21:20 UTC](data/es/new-articles-2026-12-07T21-20-46Z.csv) | 10 |
-| Italian | `it` | [2026-12-07 21:20 UTC](data/it/new-articles-2026-12-07T21-20-46Z.csv) | 7 |
-| Portuguese | `pt` | [2026-12-07 21:20 UTC](data/pt/new-articles-2026-12-07T21-20-46Z.csv) | 12 |
-| Polish | `pl` | [2026-12-07 21:20 UTC](data/pl/new-articles-2026-12-07T21-20-46Z.csv) | 12 |
-| Arabic | `ar` | [2026-12-07 21:20 UTC](data/ar/new-articles-2026-12-07T21-20-46Z.csv) | 4 |
-| Persian | `fa` | [2026-12-07 21:20 UTC](data/fa/new-articles-2026-12-07T21-20-46Z.csv) | 6 |
-| Turkish | `tr` | [2026-12-07 21:20 UTC](data/tr/new-articles-2026-12-07T21-20-46Z.csv) | 7 |
-| Hebrew | `he` | [2026-12-07 21:20 UTC](data/he/new-articles-2026-12-07T21-20-46Z.csv) | 1 |
-| Swedish | `sv` | [2026-12-07 21:20 UTC](data/sv/new-articles-2026-12-07T21-20-46Z.csv) | 2 |
-| Dutch | `nl` | [2026-12-07 21:20 UTC](data/nl/new-articles-2026-12-07T21-20-46Z.csv) | 9 |
+| English | `en` | [2026-12-07 22:21 UTC](data/en/new-articles-2026-12-07T22-21-48Z.csv) | 14 |
+| Japanese | `ja` | [2026-12-07 22:21 UTC](data/ja/new-articles-2026-12-07T22-21-48Z.csv) | 1 |
+| Chinese | `zh` | [2026-12-07 22:21 UTC](data/zh/new-articles-2026-12-07T22-21-48Z.csv) | 2 |
+| French | `fr` | [2026-12-07 22:21 UTC](data/fr/new-articles-2026-12-07T22-21-48Z.csv) | 13 |
+| German | `de` | [2026-12-07 22:21 UTC](data/de/new-articles-2026-12-07T22-21-48Z.csv) | 12 |
+| Russian | `ru` | [2026-12-07 22:21 UTC](data/ru/new-articles-2026-12-07T22-21-48Z.csv) | 7 |
+| Spanish | `es` | [2026-12-07 22:21 UTC](data/es/new-articles-2026-12-07T22-21-48Z.csv) | 9 |
+| Italian | `it` | [2026-12-07 22:21 UTC](data/it/new-articles-2026-12-07T22-21-48Z.csv) | 8 |
+| Portuguese | `pt` | [2026-12-07 22:21 UTC](data/pt/new-articles-2026-12-07T22-21-48Z.csv) | 8 |
+| Polish | `pl` | [2026-12-07 22:21 UTC](data/pl/new-articles-2026-12-07T22-21-48Z.csv) | 11 |
+| Arabic | `ar` | [2026-12-07 22:21 UTC](data/ar/new-articles-2026-12-07T22-21-48Z.csv) | 4 |
+| Persian | `fa` | [2026-12-07 22:21 UTC](data/fa/new-articles-2026-12-07T22-21-48Z.csv) | 4 |
+| Turkish | `tr` | [2026-12-07 22:21 UTC](data/tr/new-articles-2026-12-07T22-21-48Z.csv) | 7 |
+| Hebrew | `he` | [2026-12-07 22:21 UTC](data/he/new-articles-2026-12-07T22-21-48Z.csv) | 9 |
+| Swedish | `sv` | [2026-12-07 22:21 UTC](data/sv/new-articles-2026-12-07T22-21-48Z.csv) | 2 |
+| Dutch | `nl` | [2026-12-07 22:21 UTC](data/nl/new-articles-2026-12-07T22-21-48Z.csv) | 6 |
 | Korean | `ko` | [2026-12-07 20:20 UTC](data/ko/new-articles-2026-12-07T20-20-49Z.csv) | 6 |
 | Indonesian | `id` | [2026-12-07 20:20 UTC](data/id/new-articles-2026-12-07T20-20-49Z.csv) | 2 |
-| Ukrainian | `uk` | [2026-12-07 21:20 UTC](data/uk/new-articles-2026-12-07T21-20-46Z.csv) | 11 |
+| Ukrainian | `uk` | [2026-12-07 22:21 UTC](data/uk/new-articles-2026-12-07T22-21-48Z.csv) | 6 |
 | Vietnamese | `vi` | [2026-12-07 18:18 UTC](data/vi/new-articles-2026-12-07T18-18-45Z.csv) | 1 |
 
-## English (en) — 2026-12-07 21:20 UTC
+## English (en) — 2026-12-07 22:21 UTC
 
-New articles created between 2026-12-07 20:20 UTC and 2026-12-07 21:20 UTC.
+New articles created between 2026-12-07 21:20 UTC and 2026-12-07 22:21 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-07T21-20-46Z.csv)
+[Full CSV](data/en/new-articles-2026-12-07T22-21-48Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-07 20:33:52 | [Jack Ryland](https://en.wikipedia.org/wiki/Jack_Ryland) | [MrDNERAD](https://en.wikipedia.org/wiki/User:MrDNERAD) | 129 |
-| 2026-12-07 20:35:29 | [1984 Three Rivers District Council election](https://en.wikipedia.org/wiki/1984_Three_Rivers_District_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 5,549 |
-| 2026-12-07 20:35:54 | [The King's Tailor](https://en.wikipedia.org/wiki/The_King%27s_Tailor) | [Asqueladd](https://en.wikipedia.org/wiki/User:Asqueladd) | 1,628 |
-| 2026-12-07 20:36:24 | [Burnham railway station (disambiguation)](https://en.wikipedia.org/wiki/Burnham_railway_station_%28disambiguation%29) | [Schwede66](https://en.wikipedia.org/wiki/User:Schwede66) | 366 |
-| 2026-12-07 20:42:52 | [Pterolestes](https://en.wikipedia.org/wiki/Pterolestes) | [SlvrHwk](https://en.wikipedia.org/wiki/User:SlvrHwk) | 1,625 |
-| 2026-12-07 20:44:31 | [Kirifi](https://en.wikipedia.org/wiki/Kirifi) | [Ebalia Nux](https://en.wikipedia.org/wiki/User:Ebalia_Nux) | 203 |
-| 2026-12-07 20:46:53 | [List of urban local bodies in Tripura](https://en.wikipedia.org/wiki/List_of_urban_local_bodies_in_Tripura) | [Bdm166](https://en.wikipedia.org/wiki/User:Bdm166) | 7,930 |
-| 2026-12-07 20:49:25 | [Christoph Pircher](https://en.wikipedia.org/wiki/Christoph_Pircher) | [Dem1997](https://en.wikipedia.org/wiki/User:Dem1997) | 9,040 |
-| 2026-12-07 20:54:06 | [FlightTime/General formatting (custom).js](https://en.wikipedia.org/wiki/FlightTime/General_formatting_%28custom%29.js) | [FlightTime](https://en.wikipedia.org/wiki/User:FlightTime) | 949 |
-| 2026-12-07 20:56:04 | [Dancing alone (disambiguation)](https://en.wikipedia.org/wiki/Dancing_alone_%28disambiguation%29) | [Goobab](https://en.wikipedia.org/wiki/User:Goobab) | 579 |
-| 2026-12-07 21:04:01 | [Martin Michalik](https://en.wikipedia.org/wiki/Martin_Michalik) | [Cilidus](https://en.wikipedia.org/wiki/User:Cilidus) | 1,596 |
-| 2026-12-07 21:06:58 | [1986 Three Rivers District Council election](https://en.wikipedia.org/wiki/1986_Three_Rivers_District_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 5,557 |
-| 2026-12-07 21:09:56 | [Esmeralda Meza](https://en.wikipedia.org/wiki/Esmeralda_Meza) | [KamyyFallon](https://en.wikipedia.org/wiki/User:KamyyFallon) | 5,164 |
-| 2026-12-07 21:13:14 | [Florence Nakachwa Dollo-Owiny](https://en.wikipedia.org/wiki/Florence_Nakachwa_Dollo-Owiny) | [Catherine Amia](https://en.wikipedia.org/wiki/User:Catherine_Amia) | 5,541 |
-| 2026-12-07 21:14:35 | [St Botolph's Church, Helpston](https://en.wikipedia.org/wiki/St_Botolph%27s_Church%2C_Helpston) | [MauraWen](https://en.wikipedia.org/wiki/User:MauraWen) | 7,145 |
+| 2026-12-07 21:22:31 | [Pericephalus](https://en.wikipedia.org/wiki/Pericephalus) | [MarrissaM](https://en.wikipedia.org/wiki/User:MarrissaM) | 1,891 |
+| 2026-12-07 21:22:36 | [List of exoplanets with evidence of magnetosphere](https://en.wikipedia.org/wiki/List_of_exoplanets_with_evidence_of_magnetosphere) | [Itsvankaitsvanko](https://en.wikipedia.org/wiki/User:Itsvankaitsvanko) | 137 |
+| 2026-12-07 21:35:04 | [General (China)](https://en.wikipedia.org/wiki/General_%28China%29) | [The Account 2](https://en.wikipedia.org/wiki/User:The_Account_2) | 25,155 |
+| 2026-12-07 21:48:19 | [Studina Solar Park](https://en.wikipedia.org/wiki/Studina_Solar_Park) | [Silviubr](https://en.wikipedia.org/wiki/User:Silviubr) | 4,183 |
+| 2026-12-07 21:50:17 | [Sapalli Tepe](https://en.wikipedia.org/wiki/Sapalli_Tepe) | [Y-barton](https://en.wikipedia.org/wiki/User:Y-barton) | 3,369 |
+| 2026-12-07 21:51:01 | [OruNewCulture](https://en.wikipedia.org/wiki/OruNewCulture) | [Imharrish](https://en.wikipedia.org/wiki/User:Imharrish) | 2,898 |
+| 2026-12-07 21:51:18 | [WXchaser:2027 Draft Run!](https://en.wikipedia.org/wiki/WXchaser%3A2027_Draft_Run%21) | [WXchaser](https://en.wikipedia.org/wiki/User:WXchaser) | 1,607 |
+| 2026-12-07 21:57:33 | [Yitzchok Kogan](https://en.wikipedia.org/wiki/Yitzchok_Kogan) | [Nckdrmn](https://en.wikipedia.org/wiki/User:Nckdrmn) | 2,222 |
+| 2026-12-07 21:58:49 | [Ostrov Mechty (Moscow Metro)](https://en.wikipedia.org/wiki/Ostrov_Mechty_%28Moscow_Metro%29) | [Brateevsky](https://en.wikipedia.org/wiki/User:Brateevsky) | 2,381 |
+| 2026-12-07 22:01:18 | [A. M. Hunter](https://en.wikipedia.org/wiki/A._M._Hunter) | [StAnselm](https://en.wikipedia.org/wiki/User:StAnselm) | 649 |
+| 2026-12-07 22:02:53 | [Frank Bryson](https://en.wikipedia.org/wiki/Frank_Bryson) | [Hirolovesswords](https://en.wikipedia.org/wiki/User:Hirolovesswords) | 6,370 |
+| 2026-12-07 22:08:21 | [2022 WPT Vienna Open](https://en.wikipedia.org/wiki/2022_WPT_Vienna_Open) | [ForçaSLB](https://en.wikipedia.org/wiki/User:For%C3%A7aSLB) | 41,398 |
+| 2026-12-07 22:18:38 | [Rosie Poultney](https://en.wikipedia.org/wiki/Rosie_Poultney) | [Chaiten1](https://en.wikipedia.org/wiki/User:Chaiten1) | 3,516 |
+| 2026-12-07 22:21:34 | [Mansoureh Shojaee](https://en.wikipedia.org/wiki/Mansoureh_Shojaee) | [Curiousgirl007](https://en.wikipedia.org/wiki/User:Curiousgirl007) | 7,452 |
