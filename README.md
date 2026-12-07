@@ -13,54 +13,48 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-06 23:19 UTC](data/en/new-articles-2026-12-06T23-19-12Z.csv) | 22 |
-| Japanese | `ja` | [2026-12-06 23:19 UTC](data/ja/new-articles-2026-12-06T23-19-12Z.csv) | 2 |
+| English | `en` | [2026-12-07 00:19 UTC](data/en/new-articles-2026-12-07T00-19-43Z.csv) | 16 |
+| Japanese | `ja` | [2026-12-07 00:19 UTC](data/ja/new-articles-2026-12-07T00-19-43Z.csv) | 6 |
 | Chinese | `zh` | [2026-12-06 23:19 UTC](data/zh/new-articles-2026-12-06T23-19-12Z.csv) | 2 |
-| French | `fr` | [2026-12-06 23:19 UTC](data/fr/new-articles-2026-12-06T23-19-12Z.csv) | 10 |
-| German | `de` | [2026-12-06 23:19 UTC](data/de/new-articles-2026-12-06T23-19-12Z.csv) | 12 |
-| Russian | `ru` | [2026-12-06 23:19 UTC](data/ru/new-articles-2026-12-06T23-19-12Z.csv) | 8 |
-| Spanish | `es` | [2026-12-06 23:19 UTC](data/es/new-articles-2026-12-06T23-19-12Z.csv) | 10 |
-| Italian | `it` | [2026-12-06 23:19 UTC](data/it/new-articles-2026-12-06T23-19-12Z.csv) | 9 |
-| Portuguese | `pt` | [2026-12-06 23:19 UTC](data/pt/new-articles-2026-12-06T23-19-12Z.csv) | 6 |
+| French | `fr` | [2026-12-07 00:19 UTC](data/fr/new-articles-2026-12-07T00-19-43Z.csv) | 3 |
+| German | `de` | [2026-12-07 00:19 UTC](data/de/new-articles-2026-12-07T00-19-43Z.csv) | 7 |
+| Russian | `ru` | [2026-12-07 00:19 UTC](data/ru/new-articles-2026-12-07T00-19-43Z.csv) | 6 |
+| Spanish | `es` | [2026-12-07 00:19 UTC](data/es/new-articles-2026-12-07T00-19-43Z.csv) | 14 |
+| Italian | `it` | [2026-12-07 00:19 UTC](data/it/new-articles-2026-12-07T00-19-43Z.csv) | 5 |
+| Portuguese | `pt` | [2026-12-07 00:19 UTC](data/pt/new-articles-2026-12-07T00-19-43Z.csv) | 8 |
 | Polish | `pl` | [2026-12-06 23:19 UTC](data/pl/new-articles-2026-12-06T23-19-12Z.csv) | 4 |
-| Arabic | `ar` | [2026-12-06 23:19 UTC](data/ar/new-articles-2026-12-06T23-19-12Z.csv) | 2 |
-| Persian | `fa` | [2026-12-06 23:19 UTC](data/fa/new-articles-2026-12-06T23-19-12Z.csv) | 3 |
-| Turkish | `tr` | [2026-12-06 23:19 UTC](data/tr/new-articles-2026-12-06T23-19-12Z.csv) | 2 |
-| Hebrew | `he` | [2026-12-06 22:23 UTC](data/he/new-articles-2026-12-06T22-23-22Z.csv) | 1 |
-| Swedish | `sv` | [2026-12-06 22:23 UTC](data/sv/new-articles-2026-12-06T22-23-22Z.csv) | 1 |
-| Dutch | `nl` | [2026-12-06 23:19 UTC](data/nl/new-articles-2026-12-06T23-19-12Z.csv) | 3 |
+| Arabic | `ar` | [2026-12-07 00:19 UTC](data/ar/new-articles-2026-12-07T00-19-43Z.csv) | 1 |
+| Persian | `fa` | [2026-12-07 00:19 UTC](data/fa/new-articles-2026-12-07T00-19-43Z.csv) | 2 |
+| Turkish | `tr` | [2026-12-07 00:19 UTC](data/tr/new-articles-2026-12-07T00-19-43Z.csv) | 5 |
+| Hebrew | `he` | [2026-12-07 00:19 UTC](data/he/new-articles-2026-12-07T00-19-43Z.csv) | 1 |
+| Swedish | `sv` | [2026-12-07 00:19 UTC](data/sv/new-articles-2026-12-07T00-19-43Z.csv) | 3 |
+| Dutch | `nl` | [2026-12-07 00:19 UTC](data/nl/new-articles-2026-12-07T00-19-43Z.csv) | 3 |
 | Korean | `ko` | [2026-12-06 22:23 UTC](data/ko/new-articles-2026-12-06T22-23-22Z.csv) | 1 |
 | Indonesian | `id` | [2026-12-06 22:23 UTC](data/id/new-articles-2026-12-06T22-23-22Z.csv) | 2 |
-| Ukrainian | `uk` | [2026-12-06 23:19 UTC](data/uk/new-articles-2026-12-06T23-19-12Z.csv) | 7 |
+| Ukrainian | `uk` | [2026-12-07 00:19 UTC](data/uk/new-articles-2026-12-07T00-19-43Z.csv) | 3 |
 | Vietnamese | `vi` | [2026-12-06 22:23 UTC](data/vi/new-articles-2026-12-06T22-23-22Z.csv) | 1 |
 
-## English (en) — 2026-12-06 23:19 UTC
+## English (en) — 2026-12-07 00:19 UTC
 
-New articles created between 2026-12-06 22:23 UTC and 2026-12-06 23:19 UTC.
+New articles created between 2026-12-06 23:19 UTC and 2026-12-07 00:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-06T23-19-12Z.csv)
+[Full CSV](data/en/new-articles-2026-12-07T00-19-43Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-06 22:23:40 | [Ïu Martínez](https://en.wikipedia.org/wiki/%C3%8Fu_Mart%C3%ADnez) | [Das osmnezz](https://en.wikipedia.org/wiki/User:Das_osmnezz) | 4,880 |
-| 2026-12-06 22:27:42 | [Church of the Awakening](https://en.wikipedia.org/wiki/Church_of_the_Awakening) | [AlyInWikiWonderland](https://en.wikipedia.org/wiki/User:AlyInWikiWonderland) | 12,188 |
-| 2026-12-06 22:29:27 | [1980 Kilkenny Intermediate Hurling Championship](https://en.wikipedia.org/wiki/1980_Kilkenny_Intermediate_Hurling_Championship) | [CorkMan](https://en.wikipedia.org/wiki/User:CorkMan) | 2,184 |
-| 2026-12-06 22:31:51 | [2027 Santos FC (women) season](https://en.wikipedia.org/wiki/2027_Santos_FC_%28women%29_season) | [BrazilianDude70](https://en.wikipedia.org/wiki/User:BrazilianDude70) | 17,588 |
-| 2026-12-06 22:32:02 | [Rhiannon Hampson](https://en.wikipedia.org/wiki/Rhiannon_Hampson) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 3,547 |
-| 2026-12-06 22:35:12 | [Kharkiv Commercial Institute](https://en.wikipedia.org/wiki/Kharkiv_Commercial_Institute) | [Trendorder](https://en.wikipedia.org/wiki/User:Trendorder) | 53,449 |
-| 2026-12-06 22:35:43 | [Harvey Pack](https://en.wikipedia.org/wiki/Harvey_Pack) | [Mark O'Keeffe](https://en.wikipedia.org/wiki/User:Mark_O%27Keeffe) | 3,453 |
-| 2026-12-06 22:38:28 | [Dyson Perrins Apocalypse](https://en.wikipedia.org/wiki/Dyson_Perrins_Apocalypse) | [Srnec](https://en.wikipedia.org/wiki/User:Srnec) | 1,986 |
-| 2026-12-06 22:38:32 | [Malina Chilila](https://en.wikipedia.org/wiki/Malina_Chilila) | [SDGB1217](https://en.wikipedia.org/wiki/User:SDGB1217) | 3,926 |
-| 2026-12-06 22:39:51 | [Trent E. Vellella](https://en.wikipedia.org/wiki/Trent_E._Vellella) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 2,585 |
-| 2026-12-06 22:45:33 | [Battle Bus](https://en.wikipedia.org/wiki/Battle_Bus) | [Realcosmixyt](https://en.wikipedia.org/wiki/User:Realcosmixyt) | 7,683 |
-| 2026-12-06 22:45:40 | [Agustín Monteverde](https://en.wikipedia.org/wiki/Agust%C3%ADn_Monteverde) | [Dainshku](https://en.wikipedia.org/wiki/User:Dainshku) | 9,025 |
-| 2026-12-06 22:48:01 | [Oxygen myanmarensis](https://en.wikipedia.org/wiki/Oxygen_myanmarensis) | [Kyaw Myo Aung](https://en.wikipedia.org/wiki/User:Kyaw_Myo_Aung) | 0 |
-| 2026-12-06 22:58:38 | [Jalen Buckley](https://en.wikipedia.org/wiki/Jalen_Buckley) | [Yankees10](https://en.wikipedia.org/wiki/User:Yankees10) | 83 |
-| 2026-12-06 23:00:13 | [1984 South Dakota Coyotes football team](https://en.wikipedia.org/wiki/1984_South_Dakota_Coyotes_football_team) | [Patriarca12](https://en.wikipedia.org/wiki/User:Patriarca12) | 7,847 |
-| 2026-12-06 23:02:39 | [John Sibbald (disambiguation)](https://en.wikipedia.org/wiki/John_Sibbald_%28disambiguation%29) | [P.hogg](https://en.wikipedia.org/wiki/User:P.hogg) | 274 |
-| 2026-12-06 23:02:43 | [Franko Giuliani](https://en.wikipedia.org/wiki/Franko_Giuliani) | [Ivan Chornyi](https://en.wikipedia.org/wiki/User:Ivan_Chornyi) | 6,253 |
-| 2026-12-06 23:06:36 | [Wanggar](https://en.wikipedia.org/wiki/Wanggar) | [Lavoisier Alvearus](https://en.wikipedia.org/wiki/User:Lavoisier_Alvearus) | 7,854 |
-| 2026-12-06 23:06:42 | [Narrandera Football Association](https://en.wikipedia.org/wiki/Narrandera_Football_Association) | [Mrchikkin](https://en.wikipedia.org/wiki/User:Mrchikkin) | 13,522 |
-| 2026-12-06 23:08:19 | [Winter Work](https://en.wikipedia.org/wiki/Winter_Work) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 1,788 |
-| 2026-12-06 23:16:23 | [Lasioglossum bremerense](https://en.wikipedia.org/wiki/Lasioglossum_bremerense) | [Maias](https://en.wikipedia.org/wiki/User:Maias) | 2,677 |
-| 2026-12-06 23:17:53 | [2026 Johannesburg municipal election](https://en.wikipedia.org/wiki/2026_Johannesburg_municipal_election) | [CaydynLendrum5000](https://en.wikipedia.org/wiki/User:CaydynLendrum5000) | 5,857 |
+| 2026-12-06 23:20:56 | [1978 Three Rivers District Council election](https://en.wikipedia.org/wiki/1978_Three_Rivers_District_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 5,760 |
+| 2026-12-06 23:25:03 | [Sovereigntists (Poland)](https://en.wikipedia.org/wiki/Sovereigntists_%28Poland%29) | [Brat Forelli](https://en.wikipedia.org/wiki/User:Brat_Forelli) | 11,791 |
+| 2026-12-06 23:29:42 | [2027 Lancaster City Council election](https://en.wikipedia.org/wiki/2027_Lancaster_City_Council_election) | [LancsPolitics](https://en.wikipedia.org/wiki/User:LancsPolitics) | 7,361 |
+| 2026-12-06 23:30:26 | [Alfred Webb (disambiguation)](https://en.wikipedia.org/wiki/Alfred_Webb_%28disambiguation%29) | [P.hogg](https://en.wikipedia.org/wiki/User:P.hogg) | 272 |
+| 2026-12-06 23:32:39 | [Jim Greer (American football)](https://en.wikipedia.org/wiki/Jim_Greer_%28American_football%29) | [Dafootballguy](https://en.wikipedia.org/wiki/User:Dafootballguy) | 160 |
+| 2026-12-06 23:37:54 | [National Sovereignty Alliance](https://en.wikipedia.org/wiki/National_Sovereignty_Alliance) | [Denninithan](https://en.wikipedia.org/wiki/User:Denninithan) | 4,196 |
+| 2026-12-06 23:43:27 | [Alex C. Spyropoulos](https://en.wikipedia.org/wiki/Alex_C._Spyropoulos) | [Olaverse](https://en.wikipedia.org/wiki/User:Olaverse) | 22,432 |
+| 2026-12-06 23:44:25 | [List of awards and nominations received by Chris Evans](https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Chris_Evans) | [Watagwaan](https://en.wikipedia.org/wiki/User:Watagwaan) | 28,787 |
+| 2026-12-06 23:46:13 | [1984 South Dakota State Jackrabbits football team](https://en.wikipedia.org/wiki/1984_South_Dakota_State_Jackrabbits_football_team) | [Patriarca12](https://en.wikipedia.org/wiki/User:Patriarca12) | 7,782 |
+| 2026-12-06 23:55:58 | [2002 Youngstown State Penguins football team](https://en.wikipedia.org/wiki/2002_Youngstown_State_Penguins_football_team) | [TheCatalyst31](https://en.wikipedia.org/wiki/User:TheCatalyst31) | 8,003 |
+| 2026-12-06 23:56:51 | [Ana Rita Oliveira](https://en.wikipedia.org/wiki/Ana_Rita_Oliveira) | [SDGB1217](https://en.wikipedia.org/wiki/User:SDGB1217) | 2,723 |
+| 2026-12-06 23:59:48 | [Liz (Warhol)](https://en.wikipedia.org/wiki/Liz_%28Warhol%29) | [Twixister](https://en.wikipedia.org/wiki/User:Twixister) | 7,864 |
+| 2026-12-07 00:11:03 | [National Security Council (Ghana)](https://en.wikipedia.org/wiki/National_Security_Council_%28Ghana%29) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 10,606 |
+| 2026-12-07 00:14:42 | [1984 North Dakota Fighting Sioux football team](https://en.wikipedia.org/wiki/1984_North_Dakota_Fighting_Sioux_football_team) | [Patriarca12](https://en.wikipedia.org/wiki/User:Patriarca12) | 6,079 |
+| 2026-12-07 00:17:57 | [Salah Aouidj](https://en.wikipedia.org/wiki/Salah_Aouidj) | [Theencyclopedian.tn](https://en.wikipedia.org/wiki/User:Theencyclopedian.tn) | 1,711 |
+| 2026-12-07 00:18:15 | [Tevarih-i Futuh-i Şirvan](https://en.wikipedia.org/wiki/Tevarih-i_Futuh-i_%C5%9Eirvan) | [LouisAragon](https://en.wikipedia.org/wiki/User:LouisAragon) | 951 |
