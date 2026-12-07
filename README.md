@@ -13,63 +13,52 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-07 03:22 UTC](data/en/new-articles-2026-12-07T03-22-04Z.csv) | 31 |
-| Japanese | `ja` | [2026-12-07 03:22 UTC](data/ja/new-articles-2026-12-07T03-22-04Z.csv) | 4 |
-| Chinese | `zh` | [2026-12-07 03:22 UTC](data/zh/new-articles-2026-12-07T03-22-04Z.csv) | 7 |
-| French | `fr` | [2026-12-07 03:22 UTC](data/fr/new-articles-2026-12-07T03-22-04Z.csv) | 2 |
+| English | `en` | [2026-12-07 04:21 UTC](data/en/new-articles-2026-12-07T04-21-34Z.csv) | 20 |
+| Japanese | `ja` | [2026-12-07 04:21 UTC](data/ja/new-articles-2026-12-07T04-21-34Z.csv) | 5 |
+| Chinese | `zh` | [2026-12-07 04:21 UTC](data/zh/new-articles-2026-12-07T04-21-34Z.csv) | 3 |
+| French | `fr` | [2026-12-07 04:21 UTC](data/fr/new-articles-2026-12-07T04-21-34Z.csv) | 3 |
 | German | `de` | [2026-12-07 02:21 UTC](data/de/new-articles-2026-12-07T02-21-16Z.csv) | 3 |
-| Russian | `ru` | [2026-12-07 03:22 UTC](data/ru/new-articles-2026-12-07T03-22-04Z.csv) | 3 |
-| Spanish | `es` | [2026-12-07 03:22 UTC](data/es/new-articles-2026-12-07T03-22-04Z.csv) | 12 |
-| Italian | `it` | [2026-12-07 03:22 UTC](data/it/new-articles-2026-12-07T03-22-04Z.csv) | 2 |
-| Portuguese | `pt` | [2026-12-07 03:22 UTC](data/pt/new-articles-2026-12-07T03-22-04Z.csv) | 4 |
+| Russian | `ru` | [2026-12-07 04:21 UTC](data/ru/new-articles-2026-12-07T04-21-34Z.csv) | 5 |
+| Spanish | `es` | [2026-12-07 04:21 UTC](data/es/new-articles-2026-12-07T04-21-34Z.csv) | 6 |
+| Italian | `it` | [2026-12-07 04:21 UTC](data/it/new-articles-2026-12-07T04-21-34Z.csv) | 1 |
+| Portuguese | `pt` | [2026-12-07 04:21 UTC](data/pt/new-articles-2026-12-07T04-21-34Z.csv) | 6 |
 | Polish | `pl` | [2026-12-07 02:21 UTC](data/pl/new-articles-2026-12-07T02-21-16Z.csv) | 1 |
 | Arabic | `ar` | [2026-12-07 03:22 UTC](data/ar/new-articles-2026-12-07T03-22-04Z.csv) | 1 |
-| Persian | `fa` | [2026-12-07 03:22 UTC](data/fa/new-articles-2026-12-07T03-22-04Z.csv) | 1 |
+| Persian | `fa` | [2026-12-07 04:21 UTC](data/fa/new-articles-2026-12-07T04-21-34Z.csv) | 4 |
 | Turkish | `tr` | [2026-12-07 03:22 UTC](data/tr/new-articles-2026-12-07T03-22-04Z.csv) | 2 |
-| Hebrew | `he` | [2026-12-07 03:22 UTC](data/he/new-articles-2026-12-07T03-22-04Z.csv) | 1 |
+| Hebrew | `he` | [2026-12-07 04:21 UTC](data/he/new-articles-2026-12-07T04-21-34Z.csv) | 2 |
 | Swedish | `sv` | [2026-12-07 03:22 UTC](data/sv/new-articles-2026-12-07T03-22-04Z.csv) | 2 |
-| Dutch | `nl` | [2026-12-07 03:22 UTC](data/nl/new-articles-2026-12-07T03-22-04Z.csv) | 1 |
-| Korean | `ko` | [2026-12-07 03:22 UTC](data/ko/new-articles-2026-12-07T03-22-04Z.csv) | 5 |
-| Indonesian | `id` | [2026-12-07 03:22 UTC](data/id/new-articles-2026-12-07T03-22-04Z.csv) | 13 |
-| Ukrainian | `uk` | [2026-12-07 03:22 UTC](data/uk/new-articles-2026-12-07T03-22-04Z.csv) | 3 |
+| Dutch | `nl` | [2026-12-07 04:21 UTC](data/nl/new-articles-2026-12-07T04-21-34Z.csv) | 2 |
+| Korean | `ko` | [2026-12-07 04:21 UTC](data/ko/new-articles-2026-12-07T04-21-34Z.csv) | 10 |
+| Indonesian | `id` | [2026-12-07 04:21 UTC](data/id/new-articles-2026-12-07T04-21-34Z.csv) | 3 |
+| Ukrainian | `uk` | [2026-12-07 04:21 UTC](data/uk/new-articles-2026-12-07T04-21-34Z.csv) | 5 |
 | Vietnamese | `vi` | [2026-12-07 02:21 UTC](data/vi/new-articles-2026-12-07T02-21-16Z.csv) | 1 |
 
-## English (en) — 2026-12-07 03:22 UTC
+## English (en) — 2026-12-07 04:21 UTC
 
-New articles created between 2026-12-07 02:21 UTC and 2026-12-07 03:22 UTC.
+New articles created between 2026-12-07 03:22 UTC and 2026-12-07 04:21 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-07T03-22-04Z.csv)
+[Full CSV](data/en/new-articles-2026-12-07T04-21-34Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-07 02:23:10 | [Strath Creek Falls](https://en.wikipedia.org/wiki/Strath_Creek_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 3,061 |
-| 2026-12-07 02:24:15 | [Arthur's Kindergarten](https://en.wikipedia.org/wiki/Arthur%27s_Kindergarten) | [Timur9008](https://en.wikipedia.org/wiki/User:Timur9008) | 3,691 |
-| 2026-12-07 02:24:34 | [1951 Eastern Washington Savages football team](https://en.wikipedia.org/wiki/1951_Eastern_Washington_Savages_football_team) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 7,333 |
-| 2026-12-07 02:24:50 | [Siege of Dara](https://en.wikipedia.org/wiki/Siege_of_Dara) | [A.Cython](https://en.wikipedia.org/wiki/User:A.Cython) | 282 |
-| 2026-12-07 02:26:05 | [Janet Mock (Roman Catholic sister)](https://en.wikipedia.org/wiki/Janet_Mock_%28Roman_Catholic_sister%29) | [Oh-Fortuna!](https://en.wikipedia.org/wiki/User:Oh-Fortuna%21) | 1,499 |
-| 2026-12-07 02:28:46 | [Holocaust Memorial at Beit HaNassi](https://en.wikipedia.org/wiki/Holocaust_Memorial_at_Beit_HaNassi) | [Nckdrmn](https://en.wikipedia.org/wiki/User:Nckdrmn) | 2,012 |
-| 2026-12-07 02:32:46 | [1979 Three Rivers District Council election](https://en.wikipedia.org/wiki/1979_Three_Rivers_District_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 6,248 |
-| 2026-12-07 02:34:42 | [Kathryn Calder (album)](https://en.wikipedia.org/wiki/Kathryn_Calder_%28album%29) | [Fundgy](https://en.wikipedia.org/wiki/User:Fundgy) | 14,256 |
-| 2026-12-07 02:34:50 | [Loddon Falls](https://en.wikipedia.org/wiki/Loddon_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,408 |
-| 2026-12-07 02:37:26 | [Jebel Bierno](https://en.wikipedia.org/wiki/Jebel_Bierno) | [Theencyclopedian.tn](https://en.wikipedia.org/wiki/User:Theencyclopedian.tn) | 1,577 |
-| 2026-12-07 02:37:43 | [Climbing at the 2027 Pan American Games](https://en.wikipedia.org/wiki/Climbing_at_the_2027_Pan_American_Games) | [Sportsfan 1234](https://en.wikipedia.org/wiki/User:Sportsfan_1234) | 5,225 |
-| 2026-12-07 02:43:14 | [Askar (name)](https://en.wikipedia.org/wiki/Askar_%28name%29) | [Altenmann](https://en.wikipedia.org/wiki/User:Altenmann) | 613 |
-| 2026-12-07 02:43:18 | [Lajord, Saskatchewan](https://en.wikipedia.org/wiki/Lajord%2C_Saskatchewan) | [MuzikMachine](https://en.wikipedia.org/wiki/User:MuzikMachine) | 5,475 |
-| 2026-12-07 02:46:21 | [Press Secretary of the President of the Republic of Belarus](https://en.wikipedia.org/wiki/Press_Secretary_of_the_President_of_the_Republic_of_Belarus) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 3,549 |
-| 2026-12-07 02:46:39 | [Ōwhiro Bay Quarry](https://en.wikipedia.org/wiki/%C5%8Cwhiro_Bay_Quarry) | [Franzo](https://en.wikipedia.org/wiki/User:Franzo) | 21,791 |
-| 2026-12-07 02:47:02 | [Pearls Falls](https://en.wikipedia.org/wiki/Pearls_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,403 |
-| 2026-12-07 02:48:34 | [Lasioglossum appositum](https://en.wikipedia.org/wiki/Lasioglossum_appositum) | [Maias](https://en.wikipedia.org/wiki/User:Maias) | 2,837 |
-| 2026-12-07 02:52:57 | [Summer Days (moroccan film)](https://en.wikipedia.org/wiki/Summer_Days_%28moroccan_film%29) | [Thelonelybunny](https://en.wikipedia.org/wiki/User:Thelonelybunny) | 6,790 |
-| 2026-12-07 02:54:08 | [Lighting Up Time (painting)](https://en.wikipedia.org/wiki/Lighting_Up_Time_%28painting%29) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 2,245 |
-| 2026-12-07 02:55:16 | [Stephanie Woods](https://en.wikipedia.org/wiki/Stephanie_Woods) | [Snailchildren](https://en.wikipedia.org/wiki/User:Snailchildren) | 8,265 |
-| 2026-12-07 02:56:05 | [2024 NZ Radio & Podcast Awards](https://en.wikipedia.org/wiki/2024_NZ_Radio_%26_Podcast_Awards) | [Joshuacouch](https://en.wikipedia.org/wiki/User:Joshuacouch) | 29,552 |
-| 2026-12-07 02:56:38 | [Tomb of Cao Zhi](https://en.wikipedia.org/wiki/Tomb_of_Cao_Zhi) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 10,261 |
-| 2026-12-07 02:58:45 | [Davide De Pierro](https://en.wikipedia.org/wiki/Davide_De_Pierro) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 4,038 |
-| 2026-12-07 02:59:43 | [Annie Matundu Mbambi](https://en.wikipedia.org/wiki/Annie_Matundu_Mbambi) | [Scourgezoned](https://en.wikipedia.org/wiki/User:Scourgezoned) | 4,853 |
-| 2026-12-07 02:59:53 | [Beehive Falls](https://en.wikipedia.org/wiki/Beehive_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,524 |
-| 2026-12-07 03:03:41 | [Lucid News](https://en.wikipedia.org/wiki/Lucid_News) | [AlyInWikiWonderland](https://en.wikipedia.org/wiki/User:AlyInWikiWonderland) | 4,530 |
-| 2026-12-07 03:04:12 | [Salna (food)](https://en.wikipedia.org/wiki/Salna_%28food%29) | [No rest for the weary](https://en.wikipedia.org/wiki/User:No_rest_for_the_weary) | 24 |
-| 2026-12-07 03:07:58 | [Chang mausoleum](https://en.wikipedia.org/wiki/Chang_mausoleum) | [FakeZlingus](https://en.wikipedia.org/wiki/User:FakeZlingus) | 1,875 |
-| 2026-12-07 03:08:16 | [Blue Highlights: Demos, Outtakes, Live](https://en.wikipedia.org/wiki/Blue_Highlights%3A_Demos%2C_Outtakes%2C_Live) | [SomethingToTellYou](https://en.wikipedia.org/wiki/User:SomethingToTellYou) | 5,130 |
-| 2026-12-07 03:13:16 | [Tianfei Palace (Nanjing)](https://en.wikipedia.org/wiki/Tianfei_Palace_%28Nanjing%29) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 6,125 |
-| 2026-12-07 03:18:21 | [The Blind Orchestra](https://en.wikipedia.org/wiki/The_Blind_Orchestra) | [Thelonelybunny](https://en.wikipedia.org/wiki/User:Thelonelybunny) | 9,653 |
+| 2026-12-07 03:22:16 | [Do Sau Bāvan Vaiṣṇavan kī Vārtā](https://en.wikipedia.org/wiki/Do_Sau_B%C4%81van_Vai%E1%B9%A3%E1%B9%87avan_k%C4%AB_V%C4%81rt%C4%81) | [Truwick](https://en.wikipedia.org/wiki/User:Truwick) | 745 |
+| 2026-12-07 03:24:57 | [Dvorine](https://en.wikipedia.org/wiki/Dvorine) | [Zoupan](https://en.wikipedia.org/wiki/User:Zoupan) | 7,600 |
+| 2026-12-07 03:27:01 | [Marh'ba](https://en.wikipedia.org/wiki/Marh%27ba) | [Thelonelybunny](https://en.wikipedia.org/wiki/User:Thelonelybunny) | 4,041 |
+| 2026-12-07 03:27:24 | [2027 Canterbury-Bankstown Bulldogs season](https://en.wikipedia.org/wiki/2027_Canterbury-Bankstown_Bulldogs_season) | [El-MagNick](https://en.wikipedia.org/wiki/User:El-MagNick) | 17,641 |
+| 2026-12-07 03:30:20 | [Reform Temple of Forest Hills](https://en.wikipedia.org/wiki/Reform_Temple_of_Forest_Hills) | [Teatreez](https://en.wikipedia.org/wiki/User:Teatreez) | 7,513 |
+| 2026-12-07 03:31:14 | [Climbing at the 2027 Pan American Games – Qualification](https://en.wikipedia.org/wiki/Climbing_at_the_2027_Pan_American_Games_%E2%80%93_Qualification) | [Sportsfan 1234](https://en.wikipedia.org/wiki/User:Sportsfan_1234) | 7,201 |
+| 2026-12-07 03:33:00 | [Jonny Oosthuyzen](https://en.wikipedia.org/wiki/Jonny_Oosthuyzen) | [MarioBayo](https://en.wikipedia.org/wiki/User:MarioBayo) | 6,185 |
+| 2026-12-07 03:35:46 | [List of songs recorded by Ella](https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Ella) | [ArtificialHumanity](https://en.wikipedia.org/wiki/User:ArtificialHumanity) | 18,391 |
+| 2026-12-07 03:38:07 | [Hastane Önünde İncir Ağacı](https://en.wikipedia.org/wiki/Hastane_%C3%96n%C3%BCnde_%C4%B0ncir_A%C4%9Fac%C4%B1) | [Keivan.f](https://en.wikipedia.org/wiki/User:Keivan.f) | 9,316 |
+| 2026-12-07 03:41:12 | [Rajveer Dey](https://en.wikipedia.org/wiki/Rajveer_Dey) | [Sakin Tajul](https://en.wikipedia.org/wiki/User:Sakin_Tajul) | 4,649 |
+| 2026-12-07 03:50:13 | [Paradise Falls (Victoria)](https://en.wikipedia.org/wiki/Paradise_Falls_%28Victoria%29) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,445 |
+| 2026-12-07 03:51:03 | [SV7](https://en.wikipedia.org/wiki/SV7) | [AGiantPulsatingMindisaTerribleThingtoWaste](https://en.wikipedia.org/wiki/User:AGiantPulsatingMindisaTerribleThingtoWaste) | 316 |
+| 2026-12-07 03:54:24 | [Leonardo Rodríguez (footballer, born 2004)](https://en.wikipedia.org/wiki/Leonardo_Rodr%C3%ADguez_%28footballer%2C_born_2004%29) | [Intruder007](https://en.wikipedia.org/wiki/User:Intruder007) | 3,182 |
+| 2026-12-07 03:58:32 | [Wombelano Falls](https://en.wikipedia.org/wiki/Wombelano_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,439 |
+| 2026-12-07 04:06:10 | [Hey Onbeşli](https://en.wikipedia.org/wiki/Hey_Onbe%C5%9Fli) | [Keivan.f](https://en.wikipedia.org/wiki/User:Keivan.f) | 12,460 |
+| 2026-12-07 04:08:47 | [Agnes Falls](https://en.wikipedia.org/wiki/Agnes_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,599 |
+| 2026-12-07 04:17:49 | [Court and Spark Demos](https://en.wikipedia.org/wiki/Court_and_Spark_Demos) | [SomethingToTellYou](https://en.wikipedia.org/wiki/User:SomethingToTellYou) | 2,997 |
+| 2026-12-07 04:17:53 | [Stoke Lodge, South Kensington](https://en.wikipedia.org/wiki/Stoke_Lodge%2C_South_Kensington) | [Amateur History Luke 24](https://en.wikipedia.org/wiki/User:Amateur_History_Luke_24) | 40,589 |
+| 2026-12-07 04:18:22 | [Marco Company](https://en.wikipedia.org/wiki/Marco_Company) | [Das osmnezz](https://en.wikipedia.org/wiki/User:Das_osmnezz) | 5,673 |
+| 2026-12-07 04:18:24 | [Jardwadjali Falls](https://en.wikipedia.org/wiki/Jardwadjali_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,151 |
