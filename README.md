@@ -13,56 +13,47 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-07 09:19 UTC](data/en/new-articles-2026-12-07T09-19-01Z.csv) | 24 |
-| Japanese | `ja` | [2026-12-07 09:19 UTC](data/ja/new-articles-2026-12-07T09-19-01Z.csv) | 12 |
-| Chinese | `zh` | [2026-12-07 09:19 UTC](data/zh/new-articles-2026-12-07T09-19-01Z.csv) | 7 |
-| French | `fr` | [2026-12-07 09:19 UTC](data/fr/new-articles-2026-12-07T09-19-01Z.csv) | 5 |
-| German | `de` | [2026-12-07 09:19 UTC](data/de/new-articles-2026-12-07T09-19-01Z.csv) | 12 |
-| Russian | `ru` | [2026-12-07 09:19 UTC](data/ru/new-articles-2026-12-07T09-19-01Z.csv) | 10 |
-| Spanish | `es` | [2026-12-07 09:19 UTC](data/es/new-articles-2026-12-07T09-19-01Z.csv) | 6 |
-| Italian | `it` | [2026-12-07 09:19 UTC](data/it/new-articles-2026-12-07T09-19-01Z.csv) | 3 |
-| Portuguese | `pt` | [2026-12-07 09:19 UTC](data/pt/new-articles-2026-12-07T09-19-01Z.csv) | 2 |
-| Polish | `pl` | [2026-12-07 09:19 UTC](data/pl/new-articles-2026-12-07T09-19-01Z.csv) | 2 |
+| English | `en` | [2026-12-07 10:20 UTC](data/en/new-articles-2026-12-07T10-20-41Z.csv) | 15 |
+| Japanese | `ja` | [2026-12-07 10:20 UTC](data/ja/new-articles-2026-12-07T10-20-41Z.csv) | 12 |
+| Chinese | `zh` | [2026-12-07 10:20 UTC](data/zh/new-articles-2026-12-07T10-20-41Z.csv) | 1 |
+| French | `fr` | [2026-12-07 10:20 UTC](data/fr/new-articles-2026-12-07T10-20-41Z.csv) | 11 |
+| German | `de` | [2026-12-07 10:20 UTC](data/de/new-articles-2026-12-07T10-20-41Z.csv) | 8 |
+| Russian | `ru` | [2026-12-07 10:20 UTC](data/ru/new-articles-2026-12-07T10-20-41Z.csv) | 7 |
+| Spanish | `es` | [2026-12-07 10:20 UTC](data/es/new-articles-2026-12-07T10-20-41Z.csv) | 6 |
+| Italian | `it` | [2026-12-07 10:20 UTC](data/it/new-articles-2026-12-07T10-20-41Z.csv) | 7 |
+| Portuguese | `pt` | [2026-12-07 10:20 UTC](data/pt/new-articles-2026-12-07T10-20-41Z.csv) | 1 |
+| Polish | `pl` | [2026-12-07 10:20 UTC](data/pl/new-articles-2026-12-07T10-20-41Z.csv) | 5 |
 | Arabic | `ar` | [2026-12-07 09:19 UTC](data/ar/new-articles-2026-12-07T09-19-01Z.csv) | 3 |
-| Persian | `fa` | [2026-12-07 09:19 UTC](data/fa/new-articles-2026-12-07T09-19-01Z.csv) | 6 |
-| Turkish | `tr` | [2026-12-07 09:19 UTC](data/tr/new-articles-2026-12-07T09-19-01Z.csv) | 1 |
-| Hebrew | `he` | [2026-12-07 09:19 UTC](data/he/new-articles-2026-12-07T09-19-01Z.csv) | 4 |
-| Swedish | `sv` | [2026-12-07 09:19 UTC](data/sv/new-articles-2026-12-07T09-19-01Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-07 09:19 UTC](data/nl/new-articles-2026-12-07T09-19-01Z.csv) | 2 |
-| Korean | `ko` | [2026-12-07 09:19 UTC](data/ko/new-articles-2026-12-07T09-19-01Z.csv) | 4 |
-| Indonesian | `id` | [2026-12-07 09:19 UTC](data/id/new-articles-2026-12-07T09-19-01Z.csv) | 6 |
-| Ukrainian | `uk` | [2026-12-07 09:19 UTC](data/uk/new-articles-2026-12-07T09-19-01Z.csv) | 7 |
-| Vietnamese | `vi` | [2026-12-07 09:19 UTC](data/vi/new-articles-2026-12-07T09-19-01Z.csv) | 2 |
+| Persian | `fa` | [2026-12-07 10:20 UTC](data/fa/new-articles-2026-12-07T10-20-41Z.csv) | 9 |
+| Turkish | `tr` | [2026-12-07 10:20 UTC](data/tr/new-articles-2026-12-07T10-20-41Z.csv) | 2 |
+| Hebrew | `he` | [2026-12-07 10:20 UTC](data/he/new-articles-2026-12-07T10-20-41Z.csv) | 8 |
+| Swedish | `sv` | [2026-12-07 10:20 UTC](data/sv/new-articles-2026-12-07T10-20-41Z.csv) | 5 |
+| Dutch | `nl` | [2026-12-07 10:20 UTC](data/nl/new-articles-2026-12-07T10-20-41Z.csv) | 5 |
+| Korean | `ko` | [2026-12-07 10:20 UTC](data/ko/new-articles-2026-12-07T10-20-41Z.csv) | 4 |
+| Indonesian | `id` | [2026-12-07 10:20 UTC](data/id/new-articles-2026-12-07T10-20-41Z.csv) | 3 |
+| Ukrainian | `uk` | [2026-12-07 10:20 UTC](data/uk/new-articles-2026-12-07T10-20-41Z.csv) | 6 |
+| Vietnamese | `vi` | [2026-12-07 10:20 UTC](data/vi/new-articles-2026-12-07T10-20-41Z.csv) | 3 |
 
-## English (en) — 2026-12-07 09:19 UTC
+## English (en) — 2026-12-07 10:20 UTC
 
-New articles created between 2026-12-07 08:19 UTC and 2026-12-07 09:19 UTC.
+New articles created between 2026-12-07 09:19 UTC and 2026-12-07 10:20 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-07T09-19-01Z.csv)
+[Full CSV](data/en/new-articles-2026-12-07T10-20-41Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-07 08:20:12 | [Rhyssemorphus mocquerysi](https://en.wikipedia.org/wiki/Rhyssemorphus_mocquerysi) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,042 |
-| 2026-12-07 08:22:35 | [Rhyssemorphus nitidus](https://en.wikipedia.org/wiki/Rhyssemorphus_nitidus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,894 |
-| 2026-12-07 08:27:20 | [2027 Super League season results](https://en.wikipedia.org/wiki/2027_Super_League_season_results) | [L1amw90](https://en.wikipedia.org/wiki/User:L1amw90) | 3,193 |
-| 2026-12-07 08:31:22 | [Rhyssemorphus clementi](https://en.wikipedia.org/wiki/Rhyssemorphus_clementi) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,986 |
-| 2026-12-07 08:32:08 | [Chelsea Dingman](https://en.wikipedia.org/wiki/Chelsea_Dingman) | [GreenBlast4](https://en.wikipedia.org/wiki/User:GreenBlast4) | 5,754 |
-| 2026-12-07 08:34:17 | [1997 UCI Road World Championships – Women's road race](https://en.wikipedia.org/wiki/1997_UCI_Road_World_Championships_%E2%80%93_Women%27s_road_race) | [Kiwipete](https://en.wikipedia.org/wiki/User:Kiwipete) | 9,876 |
-| 2026-12-07 08:37:11 | [Frankford Road (Tasmania)](https://en.wikipedia.org/wiki/Frankford_Road_%28Tasmania%29) | [1Ink](https://en.wikipedia.org/wiki/User:1Ink) | 8,069 |
-| 2026-12-07 08:37:11 | [The Tree of Authenticity](https://en.wikipedia.org/wiki/The_Tree_of_Authenticity) | [MontmartreMeta](https://en.wikipedia.org/wiki/User:MontmartreMeta) | 5,335 |
-| 2026-12-07 08:39:06 | [Beijige Meteorological Observatory](https://en.wikipedia.org/wiki/Beijige_Meteorological_Observatory) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 7,413 |
-| 2026-12-07 08:40:44 | [Ashni Platoon](https://en.wikipedia.org/wiki/Ashni_Platoon) | [Anand2202](https://en.wikipedia.org/wiki/User:Anand2202) | 4,364 |
-| 2026-12-07 08:42:13 | [Evergrande Life](https://en.wikipedia.org/wiki/Evergrande_Life) | [The Account 2](https://en.wikipedia.org/wiki/User:The_Account_2) | 13,398 |
-| 2026-12-07 08:46:49 | [2026 USA Marathon Championships](https://en.wikipedia.org/wiki/2026_USA_Marathon_Championships) | [November 10 2026 Olympic Standards to WIki](https://en.wikipedia.org/wiki/User:November_10_2026_Olympic_Standards_to_WIki) | 3,761 |
-| 2026-12-07 08:46:53 | [Udaipur, Himachal Pradesh](https://en.wikipedia.org/wiki/Udaipur%2C_Himachal_Pradesh) | [Crashed greek](https://en.wikipedia.org/wiki/User:Crashed_greek) | 39 |
-| 2026-12-07 08:47:23 | [D. S. Senanayake College/temp](https://en.wikipedia.org/wiki/D._S._Senanayake_College/temp) | [Graham87](https://en.wikipedia.org/wiki/User:Graham87) | 38 |
-| 2026-12-07 08:53:30 | [TSS The Super Series](https://en.wikipedia.org/wiki/TSS_The_Super_Series) | [Manh2107](https://en.wikipedia.org/wiki/User:Manh2107) | 2,428 |
-| 2026-12-07 08:59:35 | [Rhyssemorphus rakovici](https://en.wikipedia.org/wiki/Rhyssemorphus_rakovici) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,009 |
-| 2026-12-07 09:01:43 | [Rhyssemorphus vadoni](https://en.wikipedia.org/wiki/Rhyssemorphus_vadoni) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,966 |
-| 2026-12-07 09:05:11 | [Platytomus gomyi](https://en.wikipedia.org/wiki/Platytomus_gomyi) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,887 |
-| 2026-12-07 09:08:35 | [Eastern Orthodox worship/temp](https://en.wikipedia.org/wiki/Eastern_Orthodox_worship/temp) | [Graham87](https://en.wikipedia.org/wiki/User:Graham87) | 36 |
-| 2026-12-07 09:10:19 | [Pleurophorus madagassus](https://en.wikipedia.org/wiki/Pleurophorus_madagassus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,986 |
-| 2026-12-07 09:11:50 | [Xia Haijun](https://en.wikipedia.org/wiki/Xia_Haijun) | [The Account 2](https://en.wikipedia.org/wiki/User:The_Account_2) | 6,037 |
-| 2026-12-07 09:12:22 | [Osbornes Flat](https://en.wikipedia.org/wiki/Osbornes_Flat) | [Tymewalk](https://en.wikipedia.org/wiki/User:Tymewalk) | 2,425 |
-| 2026-12-07 09:14:39 | [Emil Engqvist](https://en.wikipedia.org/wiki/Emil_Engqvist) | [Geschichte](https://en.wikipedia.org/wiki/User:Geschichte) | 7,709 |
-| 2026-12-07 09:14:55 | [Pinnacle Road](https://en.wikipedia.org/wiki/Pinnacle_Road) | [1Ink](https://en.wikipedia.org/wiki/User:1Ink) | 6,040 |
+| 2026-12-07 09:21:51 | [A serious pileup occurred on the SS434 national road in Legnago, Verona Province](https://en.wikipedia.org/wiki/A_serious_pileup_occurred_on_the_SS434_national_road_in_Legnago%2C_Verona_Province) | [DJGJGHG](https://en.wikipedia.org/wiki/User:DJGJGHG) | 758 |
+| 2026-12-07 09:31:11 | [Nedurumalli Rajyalakshmi](https://en.wikipedia.org/wiki/Nedurumalli_Rajyalakshmi) | [Davidindia](https://en.wikipedia.org/wiki/User:Davidindia) | 2,346 |
+| 2026-12-07 09:32:26 | [Phimai Kingdom](https://en.wikipedia.org/wiki/Phimai_Kingdom) | [Pataratorn](https://en.wikipedia.org/wiki/User:Pataratorn) | 1,761 |
+| 2026-12-07 09:32:49 | [Tai Sasaki](https://en.wikipedia.org/wiki/Tai_Sasaki) | [SuspiciousPenguin2](https://en.wikipedia.org/wiki/User:SuspiciousPenguin2) | 6,286 |
+| 2026-12-07 09:38:39 | [Rhyparus desjardinsi](https://en.wikipedia.org/wiki/Rhyparus_desjardinsi) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,913 |
+| 2026-12-07 09:54:01 | [Alusa Continua (Bien album)](https://en.wikipedia.org/wiki/Alusa_Continua_%28Bien_album%29) | [Mundia Nick](https://en.wikipedia.org/wiki/User:Mundia_Nick) | 11,403 |
+| 2026-12-07 09:54:19 | [Thunder Mountain (Alberta)](https://en.wikipedia.org/wiki/Thunder_Mountain_%28Alberta%29) | [Botyte](https://en.wikipedia.org/wiki/User:Botyte) | 2,955 |
+| 2026-12-07 09:54:49 | [Rhyparus suturalis](https://en.wikipedia.org/wiki/Rhyparus_suturalis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,781 |
+| 2026-12-07 10:02:32 | [Dorothea Kerslake](https://en.wikipedia.org/wiki/Dorothea_Kerslake) | [Bondegezou](https://en.wikipedia.org/wiki/User:Bondegezou) | 5,493 |
+| 2026-12-07 10:06:13 | [Rhyparus occidentalis](https://en.wikipedia.org/wiki/Rhyparus_occidentalis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,836 |
+| 2026-12-07 10:08:13 | [Kabori/temp](https://en.wikipedia.org/wiki/Kabori/temp) | [Graham87](https://en.wikipedia.org/wiki/User:Graham87) | 20 |
+| 2026-12-07 10:11:24 | [Rhyparus comorianus](https://en.wikipedia.org/wiki/Rhyparus_comorianus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,813 |
+| 2026-12-07 10:13:17 | [Rhyparus clavipes](https://en.wikipedia.org/wiki/Rhyparus_clavipes) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,770 |
+| 2026-12-07 10:15:00 | [Rhyparus sogai](https://en.wikipedia.org/wiki/Rhyparus_sogai) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,730 |
+| 2026-12-07 10:17:29 | [Lahpet Thonk](https://en.wikipedia.org/wiki/Lahpet_Thonk) | [Marcus MT](https://en.wikipedia.org/wiki/User:Marcus_MT) | 9,170 |
