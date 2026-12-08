@@ -13,43 +13,42 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-08 12:22 UTC](data/en/new-articles-2026-12-08T12-22-20Z.csv) | 11 |
-| Japanese | `ja` | [2026-12-08 12:22 UTC](data/ja/new-articles-2026-12-08T12-22-20Z.csv) | 12 |
-| Chinese | `zh` | [2026-12-08 12:22 UTC](data/zh/new-articles-2026-12-08T12-22-20Z.csv) | 6 |
-| French | `fr` | [2026-12-08 12:22 UTC](data/fr/new-articles-2026-12-08T12-22-20Z.csv) | 3 |
-| German | `de` | [2026-12-08 12:22 UTC](data/de/new-articles-2026-12-08T12-22-20Z.csv) | 19 |
-| Russian | `ru` | [2026-12-08 12:22 UTC](data/ru/new-articles-2026-12-08T12-22-20Z.csv) | 11 |
-| Spanish | `es` | [2026-12-08 12:22 UTC](data/es/new-articles-2026-12-08T12-22-20Z.csv) | 5 |
-| Italian | `it` | [2026-12-08 12:22 UTC](data/it/new-articles-2026-12-08T12-22-20Z.csv) | 8 |
-| Portuguese | `pt` | [2026-12-08 12:22 UTC](data/pt/new-articles-2026-12-08T12-22-20Z.csv) | 7 |
-| Polish | `pl` | [2026-12-08 12:22 UTC](data/pl/new-articles-2026-12-08T12-22-20Z.csv) | 11 |
-| Arabic | `ar` | [2026-12-08 12:22 UTC](data/ar/new-articles-2026-12-08T12-22-20Z.csv) | 7 |
-| Persian | `fa` | [2026-12-08 12:22 UTC](data/fa/new-articles-2026-12-08T12-22-20Z.csv) | 12 |
-| Turkish | `tr` | [2026-12-08 12:22 UTC](data/tr/new-articles-2026-12-08T12-22-20Z.csv) | 7 |
-| Hebrew | `he` | [2026-12-08 12:22 UTC](data/he/new-articles-2026-12-08T12-22-20Z.csv) | 5 |
-| Swedish | `sv` | [2026-12-08 12:22 UTC](data/sv/new-articles-2026-12-08T12-22-20Z.csv) | 6 |
-| Dutch | `nl` | [2026-12-08 12:22 UTC](data/nl/new-articles-2026-12-08T12-22-20Z.csv) | 5 |
-| Korean | `ko` | [2026-12-08 12:22 UTC](data/ko/new-articles-2026-12-08T12-22-20Z.csv) | 8 |
-| Indonesian | `id` | [2026-12-08 12:22 UTC](data/id/new-articles-2026-12-08T12-22-20Z.csv) | 3 |
-| Ukrainian | `uk` | [2026-12-08 12:22 UTC](data/uk/new-articles-2026-12-08T12-22-20Z.csv) | 12 |
-| Vietnamese | `vi` | [2026-12-08 12:22 UTC](data/vi/new-articles-2026-12-08T12-22-20Z.csv) | 4 |
+| English | `en` | [2026-12-08 13:21 UTC](data/en/new-articles-2026-12-08T13-21-03Z.csv) | 10 |
+| Japanese | `ja` | [2026-12-08 13:21 UTC](data/ja/new-articles-2026-12-08T13-21-03Z.csv) | 12 |
+| Chinese | `zh` | [2026-12-08 13:21 UTC](data/zh/new-articles-2026-12-08T13-21-03Z.csv) | 4 |
+| French | `fr` | [2026-12-08 13:21 UTC](data/fr/new-articles-2026-12-08T13-21-03Z.csv) | 6 |
+| German | `de` | [2026-12-08 13:21 UTC](data/de/new-articles-2026-12-08T13-21-03Z.csv) | 13 |
+| Russian | `ru` | [2026-12-08 13:21 UTC](data/ru/new-articles-2026-12-08T13-21-03Z.csv) | 15 |
+| Spanish | `es` | [2026-12-08 13:21 UTC](data/es/new-articles-2026-12-08T13-21-03Z.csv) | 8 |
+| Italian | `it` | [2026-12-08 13:21 UTC](data/it/new-articles-2026-12-08T13-21-03Z.csv) | 6 |
+| Portuguese | `pt` | [2026-12-08 13:21 UTC](data/pt/new-articles-2026-12-08T13-21-03Z.csv) | 1 |
+| Polish | `pl` | [2026-12-08 13:21 UTC](data/pl/new-articles-2026-12-08T13-21-03Z.csv) | 2 |
+| Arabic | `ar` | [2026-12-08 13:21 UTC](data/ar/new-articles-2026-12-08T13-21-03Z.csv) | 2 |
+| Persian | `fa` | [2026-12-08 13:21 UTC](data/fa/new-articles-2026-12-08T13-21-03Z.csv) | 3 |
+| Turkish | `tr` | [2026-12-08 13:21 UTC](data/tr/new-articles-2026-12-08T13-21-03Z.csv) | 5 |
+| Hebrew | `he` | [2026-12-08 13:21 UTC](data/he/new-articles-2026-12-08T13-21-03Z.csv) | 2 |
+| Swedish | `sv` | [2026-12-08 13:21 UTC](data/sv/new-articles-2026-12-08T13-21-03Z.csv) | 6 |
+| Dutch | `nl` | [2026-12-08 13:21 UTC](data/nl/new-articles-2026-12-08T13-21-03Z.csv) | 5 |
+| Korean | `ko` | [2026-12-08 13:21 UTC](data/ko/new-articles-2026-12-08T13-21-03Z.csv) | 10 |
+| Indonesian | `id` | [2026-12-08 13:21 UTC](data/id/new-articles-2026-12-08T13-21-03Z.csv) | 5 |
+| Ukrainian | `uk` | [2026-12-08 13:21 UTC](data/uk/new-articles-2026-12-08T13-21-03Z.csv) | 8 |
+| Vietnamese | `vi` | [2026-12-08 13:21 UTC](data/vi/new-articles-2026-12-08T13-21-03Z.csv) | 4 |
 
-## English (en) — 2026-12-08 12:22 UTC
+## English (en) — 2026-12-08 13:21 UTC
 
-New articles created between 2026-12-08 11:22 UTC and 2026-12-08 12:22 UTC.
+New articles created between 2026-12-08 12:22 UTC and 2026-12-08 13:21 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-08T12-22-20Z.csv)
+[Full CSV](data/en/new-articles-2026-12-08T13-21-03Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-08 11:28:24 | [Viktor Saygin](https://en.wikipedia.org/wiki/Viktor_Saygin) | [Athanasius238](https://en.wikipedia.org/wiki/User:Athanasius238) | 2,384 |
-| 2026-12-08 11:30:38 | [Day Job (web series)](https://en.wikipedia.org/wiki/Day_Job_%28web_series%29) | [Garnet Moss](https://en.wikipedia.org/wiki/User:Garnet_Moss) | 4,810 |
-| 2026-12-08 11:32:54 | [Empordanesa (goose breed)](https://en.wikipedia.org/wiki/Empordanesa_%28goose_breed%29) | [Justlettersandnumbers](https://en.wikipedia.org/wiki/User:Justlettersandnumbers) | 8,196 |
-| 2026-12-08 11:37:08 | [Telered 21](https://en.wikipedia.org/wiki/Telered_21) | [RandomMe98](https://en.wikipedia.org/wiki/User:RandomMe98) | 4,461 |
-| 2026-12-08 11:38:29 | [Day job (disambiguation)](https://en.wikipedia.org/wiki/Day_job_%28disambiguation%29) | [Garnet Moss](https://en.wikipedia.org/wiki/User:Garnet_Moss) | 372 |
-| 2026-12-08 11:42:32 | [Boom and Bust: A Minister's Dilemma](https://en.wikipedia.org/wiki/Boom_and_Bust%3A_A_Minister%27s_Dilemma) | [Goran.Mont](https://en.wikipedia.org/wiki/User:Goran.Mont) | 6,748 |
-| 2026-12-08 12:00:52 | [The Grill, Aberdeen](https://en.wikipedia.org/wiki/The_Grill%2C_Aberdeen) | [Mmberney](https://en.wikipedia.org/wiki/User:Mmberney) | 5,171 |
-| 2026-12-08 12:03:25 | [Mark J. Eitelberg](https://en.wikipedia.org/wiki/Mark_J._Eitelberg) | [Chuthan](https://en.wikipedia.org/wiki/User:Chuthan) | 3,925 |
-| 2026-12-08 12:07:44 | [Taraza (hat)](https://en.wikipedia.org/wiki/Taraza_%28hat%29) | [Ideophagous](https://en.wikipedia.org/wiki/User:Ideophagous) | 8,180 |
-| 2026-12-08 12:19:11 | [Barba Negra](https://en.wikipedia.org/wiki/Barba_Negra) | [Meiaz](https://en.wikipedia.org/wiki/User:Meiaz) | 3,810 |
-| 2026-12-08 12:20:34 | [Silver Tongue (musical)](https://en.wikipedia.org/wiki/Silver_Tongue_%28musical%29) | [NinjaTazzyDevil](https://en.wikipedia.org/wiki/User:NinjaTazzyDevil) | 8,549 |
+| 2026-12-08 12:33:31 | [2027 St Patrick's Athletic F.C. season](https://en.wikipedia.org/wiki/2027_St_Patrick%27s_Athletic_F.C._season) | [Supersaints2014](https://en.wikipedia.org/wiki/User:Supersaints2014) | 48,060 |
+| 2026-12-08 12:33:47 | [Tomás Gómez San Román](https://en.wikipedia.org/wiki/Tom%C3%A1s_G%C3%B3mez_San_Rom%C3%A1n) | [MangonalMarathon](https://en.wikipedia.org/wiki/User:MangonalMarathon) | 10,757 |
+| 2026-12-08 12:34:17 | [Roadmouth](https://en.wikipedia.org/wiki/Roadmouth) | [Caro7200](https://en.wikipedia.org/wiki/User:Caro7200) | 3,946 |
+| 2026-12-08 12:49:40 | [Architectural Place](https://en.wikipedia.org/wiki/Architectural_Place) | [Wikisempra](https://en.wikipedia.org/wiki/User:Wikisempra) | 7,202 |
+| 2026-12-08 12:57:51 | [Sandesh Kadur Filmography](https://en.wikipedia.org/wiki/Sandesh_Kadur_Filmography) | [Greenbangalore](https://en.wikipedia.org/wiki/User:Greenbangalore) | 3,607 |
+| 2026-12-08 12:58:10 | [Mr Gay World 2015](https://en.wikipedia.org/wiki/Mr_Gay_World_2015) | [Two piece chicken](https://en.wikipedia.org/wiki/User:Two_piece_chicken) | 628 |
+| 2026-12-08 13:03:09 | [Oleksii Filiuk](https://en.wikipedia.org/wiki/Oleksii_Filiuk) | [Замішанець](https://en.wikipedia.org/wiki/User:%D0%97%D0%B0%D0%BC%D1%96%D1%88%D0%B0%D0%BD%D0%B5%D1%86%D1%8C) | 9,487 |
+| 2026-12-08 13:07:06 | [2027 Albanian presidential election](https://en.wikipedia.org/wiki/2027_Albanian_presidential_election) | [DrAndCol](https://en.wikipedia.org/wiki/User:DrAndCol) | 1,407 |
+| 2026-12-08 13:07:29 | [Weightless (2025 film)](https://en.wikipedia.org/wiki/Weightless_%282025_film%29) | [MontmartreMeta](https://en.wikipedia.org/wiki/User:MontmartreMeta) | 6,143 |
+| 2026-12-08 13:12:24 | [Siegmund cabinet](https://en.wikipedia.org/wiki/Siegmund_cabinet) | [DuxLoKi](https://en.wikipedia.org/wiki/User:DuxLoKi) | 543 |
