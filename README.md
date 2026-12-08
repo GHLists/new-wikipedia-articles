@@ -13,49 +13,53 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-08 15:20 UTC](data/en/new-articles-2026-12-08T15-20-15Z.csv) | 17 |
-| Japanese | `ja` | [2026-12-08 15:20 UTC](data/ja/new-articles-2026-12-08T15-20-15Z.csv) | 10 |
-| Chinese | `zh` | [2026-12-08 15:20 UTC](data/zh/new-articles-2026-12-08T15-20-15Z.csv) | 3 |
-| French | `fr` | [2026-12-08 15:20 UTC](data/fr/new-articles-2026-12-08T15-20-15Z.csv) | 17 |
-| German | `de` | [2026-12-08 15:20 UTC](data/de/new-articles-2026-12-08T15-20-15Z.csv) | 18 |
-| Russian | `ru` | [2026-12-08 15:20 UTC](data/ru/new-articles-2026-12-08T15-20-15Z.csv) | 20 |
-| Spanish | `es` | [2026-12-08 15:20 UTC](data/es/new-articles-2026-12-08T15-20-15Z.csv) | 22 |
-| Italian | `it` | [2026-12-08 15:20 UTC](data/it/new-articles-2026-12-08T15-20-15Z.csv) | 11 |
-| Portuguese | `pt` | [2026-12-08 15:20 UTC](data/pt/new-articles-2026-12-08T15-20-15Z.csv) | 6 |
-| Polish | `pl` | [2026-12-08 15:20 UTC](data/pl/new-articles-2026-12-08T15-20-15Z.csv) | 3 |
-| Arabic | `ar` | [2026-12-08 15:20 UTC](data/ar/new-articles-2026-12-08T15-20-15Z.csv) | 5 |
-| Persian | `fa` | [2026-12-08 15:20 UTC](data/fa/new-articles-2026-12-08T15-20-15Z.csv) | 9 |
-| Turkish | `tr` | [2026-12-08 15:20 UTC](data/tr/new-articles-2026-12-08T15-20-15Z.csv) | 7 |
-| Hebrew | `he` | [2026-12-08 15:20 UTC](data/he/new-articles-2026-12-08T15-20-15Z.csv) | 7 |
-| Swedish | `sv` | [2026-12-08 15:20 UTC](data/sv/new-articles-2026-12-08T15-20-15Z.csv) | 2 |
-| Dutch | `nl` | [2026-12-08 15:20 UTC](data/nl/new-articles-2026-12-08T15-20-15Z.csv) | 7 |
-| Korean | `ko` | [2026-12-08 15:20 UTC](data/ko/new-articles-2026-12-08T15-20-15Z.csv) | 12 |
-| Indonesian | `id` | [2026-12-08 15:20 UTC](data/id/new-articles-2026-12-08T15-20-15Z.csv) | 5 |
-| Ukrainian | `uk` | [2026-12-08 15:20 UTC](data/uk/new-articles-2026-12-08T15-20-15Z.csv) | 13 |
+| English | `en` | [2026-12-08 16:18 UTC](data/en/new-articles-2026-12-08T16-18-38Z.csv) | 21 |
+| Japanese | `ja` | [2026-12-08 16:18 UTC](data/ja/new-articles-2026-12-08T16-18-38Z.csv) | 11 |
+| Chinese | `zh` | [2026-12-08 16:18 UTC](data/zh/new-articles-2026-12-08T16-18-38Z.csv) | 2 |
+| French | `fr` | [2026-12-08 16:18 UTC](data/fr/new-articles-2026-12-08T16-18-38Z.csv) | 13 |
+| German | `de` | [2026-12-08 16:18 UTC](data/de/new-articles-2026-12-08T16-18-38Z.csv) | 19 |
+| Russian | `ru` | [2026-12-08 16:18 UTC](data/ru/new-articles-2026-12-08T16-18-38Z.csv) | 7 |
+| Spanish | `es` | [2026-12-08 16:18 UTC](data/es/new-articles-2026-12-08T16-18-38Z.csv) | 6 |
+| Italian | `it` | [2026-12-08 16:18 UTC](data/it/new-articles-2026-12-08T16-18-38Z.csv) | 6 |
+| Portuguese | `pt` | [2026-12-08 16:18 UTC](data/pt/new-articles-2026-12-08T16-18-38Z.csv) | 8 |
+| Polish | `pl` | [2026-12-08 16:18 UTC](data/pl/new-articles-2026-12-08T16-18-38Z.csv) | 2 |
+| Arabic | `ar` | [2026-12-08 16:18 UTC](data/ar/new-articles-2026-12-08T16-18-38Z.csv) | 3 |
+| Persian | `fa` | [2026-12-08 16:18 UTC](data/fa/new-articles-2026-12-08T16-18-38Z.csv) | 9 |
+| Turkish | `tr` | [2026-12-08 16:18 UTC](data/tr/new-articles-2026-12-08T16-18-38Z.csv) | 8 |
+| Hebrew | `he` | [2026-12-08 16:18 UTC](data/he/new-articles-2026-12-08T16-18-38Z.csv) | 9 |
+| Swedish | `sv` | [2026-12-08 16:18 UTC](data/sv/new-articles-2026-12-08T16-18-38Z.csv) | 5 |
+| Dutch | `nl` | [2026-12-08 16:18 UTC](data/nl/new-articles-2026-12-08T16-18-38Z.csv) | 8 |
+| Korean | `ko` | [2026-12-08 16:18 UTC](data/ko/new-articles-2026-12-08T16-18-38Z.csv) | 13 |
+| Indonesian | `id` | [2026-12-08 16:18 UTC](data/id/new-articles-2026-12-08T16-18-38Z.csv) | 3 |
+| Ukrainian | `uk` | [2026-12-08 16:18 UTC](data/uk/new-articles-2026-12-08T16-18-38Z.csv) | 14 |
 | Vietnamese | `vi` | [2026-12-08 15:20 UTC](data/vi/new-articles-2026-12-08T15-20-15Z.csv) | 1 |
 
-## English (en) — 2026-12-08 15:20 UTC
+## English (en) — 2026-12-08 16:18 UTC
 
-New articles created between 2026-12-08 14:20 UTC and 2026-12-08 15:20 UTC.
+New articles created between 2026-12-08 15:20 UTC and 2026-12-08 16:18 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-08T15-20-15Z.csv)
+[Full CSV](data/en/new-articles-2026-12-08T16-18-38Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-08 14:24:30 | [Harjinder Singh (ragi)](https://en.wikipedia.org/wiki/Harjinder_Singh_%28ragi%29) | [Kuldeepburjbhalaike](https://en.wikipedia.org/wiki/User:Kuldeepburjbhalaike) | 643 |
-| 2026-12-08 14:27:27 | [Urumajó Futebol Clube](https://en.wikipedia.org/wiki/Urumaj%C3%B3_Futebol_Clube) | [Rafaelzis](https://en.wikipedia.org/wiki/User:Rafaelzis) | 3,919 |
-| 2026-12-08 14:35:00 | [Exchequer Court (building)](https://en.wikipedia.org/wiki/Exchequer_Court_%28building%29) | [Paul W](https://en.wikipedia.org/wiki/User:Paul_W) | 3,308 |
-| 2026-12-08 14:36:54 | [Carlos F. Heredero](https://en.wikipedia.org/wiki/Carlos_F._Heredero) | [Asqueladd](https://en.wikipedia.org/wiki/User:Asqueladd) | 3,802 |
-| 2026-12-08 14:41:04 | [Las Vegas Hacienda flight division](https://en.wikipedia.org/wiki/Las_Vegas_Hacienda_flight_division) | [Enplaned](https://en.wikipedia.org/wiki/User:Enplaned) | 17,143 |
-| 2026-12-08 14:42:24 | [List of Intangible Cultural Heritage elements in Ivory Coast](https://en.wikipedia.org/wiki/List_of_Intangible_Cultural_Heritage_elements_in_Ivory_Coast) | [Ferclopedio](https://en.wikipedia.org/wiki/User:Ferclopedio) | 4,849 |
-| 2026-12-08 14:46:03 | [2026 FIVB Volleyball Women's Club World Championship](https://en.wikipedia.org/wiki/2026_FIVB_Volleyball_Women%27s_Club_World_Championship) | [Jonas kam](https://en.wikipedia.org/wiki/User:Jonas_kam) | 11,573 |
-| 2026-12-08 14:47:13 | [Ghimpați Solar Park](https://en.wikipedia.org/wiki/Ghimpa%C8%9Bi_Solar_Park) | [Silviubr](https://en.wikipedia.org/wiki/User:Silviubr) | 3,207 |
-| 2026-12-08 14:47:18 | [S.K.A.T.E. (album)](https://en.wikipedia.org/wiki/S.K.A.T.E._%28album%29) | [Scientelensia](https://en.wikipedia.org/wiki/User:Scientelensia) | 6,220 |
-| 2026-12-08 14:55:24 | [List of Norwegian football transfers winter 2026–27](https://en.wikipedia.org/wiki/List_of_Norwegian_football_transfers_winter_2026%E2%80%9327) | [Geschichte](https://en.wikipedia.org/wiki/User:Geschichte) | 11,035 |
-| 2026-12-08 15:00:58 | [Cheikh Tidiane Thiam](https://en.wikipedia.org/wiki/Cheikh_Tidiane_Thiam) | [BrazilianDude70](https://en.wikipedia.org/wiki/User:BrazilianDude70) | 6,600 |
-| 2026-12-08 15:01:28 | [2026–27 Elon Phoenix men's basketball team](https://en.wikipedia.org/wiki/2026%E2%80%9327_Elon_Phoenix_men%27s_basketball_team) | [RedSox39](https://en.wikipedia.org/wiki/User:RedSox39) | 21,986 |
-| 2026-12-08 15:07:55 | [Bolama Question](https://en.wikipedia.org/wiki/Bolama_Question) | [Wareno](https://en.wikipedia.org/wiki/User:Wareno) | 6,831 |
-| 2026-12-08 15:10:46 | [Ateuchetus](https://en.wikipedia.org/wiki/Ateuchetus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,825 |
-| 2026-12-08 15:14:29 | [Vicky and Her Mystery](https://en.wikipedia.org/wiki/Vicky_and_Her_Mystery) | [KyleSirTalksAlot](https://en.wikipedia.org/wiki/User:KyleSirTalksAlot) | 4,618 |
-| 2026-12-08 15:14:38 | [Ateuchetus cicatricosus](https://en.wikipedia.org/wiki/Ateuchetus_cicatricosus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,406 |
-| 2026-12-08 15:15:12 | [Last Chance Motel](https://en.wikipedia.org/wiki/Last_Chance_Motel) | [AngelOfDestiny](https://en.wikipedia.org/wiki/User:AngelOfDestiny) | 6,935 |
+| 2026-12-08 15:22:48 | [The Original (novel)](https://en.wikipedia.org/wiki/The_Original_%28novel%29) | [Paox17](https://en.wikipedia.org/wiki/User:Paox17) | 3,498 |
+| 2026-12-08 15:24:32 | [Deirdre Tobias](https://en.wikipedia.org/wiki/Deirdre_Tobias) | [Ezardwizard](https://en.wikipedia.org/wiki/User:Ezardwizard) | 2,374 |
+| 2026-12-08 15:25:48 | [King of the World (Billy Currington album)](https://en.wikipedia.org/wiki/King_of_the_World_%28Billy_Currington_album%29) | [Thetreesarespeakingtome](https://en.wikipedia.org/wiki/User:Thetreesarespeakingtome) | 7,472 |
+| 2026-12-08 15:26:13 | [Ateuchetus semipunctatus](https://en.wikipedia.org/wiki/Ateuchetus_semipunctatus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,368 |
+| 2026-12-08 15:27:32 | [Encyclopedia Pazardzhik](https://en.wikipedia.org/wiki/Encyclopedia_Pazardzhik) | [Nannoyani](https://en.wikipedia.org/wiki/User:Nannoyani) | 2,909 |
+| 2026-12-08 15:34:50 | [Ateuchetus variolosus](https://en.wikipedia.org/wiki/Ateuchetus_variolosus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,191 |
+| 2026-12-08 15:38:55 | [Bajo Chiquito](https://en.wikipedia.org/wiki/Bajo_Chiquito) | [StudentOfEtherium](https://en.wikipedia.org/wiki/User:StudentOfEtherium) | 16,080 |
+| 2026-12-08 15:40:39 | [Netsai Mushonga](https://en.wikipedia.org/wiki/Netsai_Mushonga) | [Victuallers](https://en.wikipedia.org/wiki/User:Victuallers) | 3,808 |
+| 2026-12-08 15:40:51 | [2026–27 SK Slavia Prague season](https://en.wikipedia.org/wiki/2026%E2%80%9327_SK_Slavia_Prague_season) | [Klio654](https://en.wikipedia.org/wiki/User:Klio654) | 57,250 |
+| 2026-12-08 15:43:17 | [Robert Stoll](https://en.wikipedia.org/wiki/Robert_Stoll) | [Factofk1ckboxing](https://en.wikipedia.org/wiki/User:Factofk1ckboxing) | 1,341 |
+| 2026-12-08 15:44:35 | [Daniel Szarata](https://en.wikipedia.org/wiki/Daniel_Szarata) | [Cilidus](https://en.wikipedia.org/wiki/User:Cilidus) | 1,786 |
+| 2026-12-08 15:46:19 | [Bob Heck](https://en.wikipedia.org/wiki/Bob_Heck) | [WikiOriginal-9](https://en.wikipedia.org/wiki/User:WikiOriginal-9) | 8,406 |
+| 2026-12-08 15:46:57 | [Pran Sabharwal](https://en.wikipedia.org/wiki/Pran_Sabharwal) | [Kuldeepburjbhalaike](https://en.wikipedia.org/wiki/User:Kuldeepburjbhalaike) | 1,834 |
+| 2026-12-08 15:50:51 | [No Way Out (Peter Gabriel song)](https://en.wikipedia.org/wiki/No_Way_Out_%28Peter_Gabriel_song%29) | [Elephantranges](https://en.wikipedia.org/wiki/User:Elephantranges) | 4,111 |
+| 2026-12-08 15:50:55 | [Aaron Măcăilă](https://en.wikipedia.org/wiki/Aaron_M%C4%83c%C4%83il%C4%83) | [Factofk1ckboxing](https://en.wikipedia.org/wiki/User:Factofk1ckboxing) | 1,309 |
+| 2026-12-08 15:56:33 | [Winter Wonders](https://en.wikipedia.org/wiki/Winter_Wonders) | [Jason Lagos](https://en.wikipedia.org/wiki/User:Jason_Lagos) | 1,335 |
+| 2026-12-08 15:56:41 | [Rant (surname)](https://en.wikipedia.org/wiki/Rant_%28surname%29) | [Altenmann](https://en.wikipedia.org/wiki/User:Altenmann) | 1,000 |
+| 2026-12-08 16:02:02 | [Raffaella Giuliani](https://en.wikipedia.org/wiki/Raffaella_Giuliani) | [Alsor97](https://en.wikipedia.org/wiki/User:Alsor97) | 4,297 |
+| 2026-12-08 16:02:23 | [Salasco Castle](https://en.wikipedia.org/wiki/Salasco_Castle) | [Plumbago Capensis](https://en.wikipedia.org/wiki/User:Plumbago_Capensis) | 2,668 |
+| 2026-12-08 16:11:59 | [Jordi Albert](https://en.wikipedia.org/wiki/Jordi_Albert) | [Obi2canibe](https://en.wikipedia.org/wiki/User:Obi2canibe) | 8,674 |
+| 2026-12-08 16:15:48 | [Tekka Superchef Messiagalade](https://en.wikipedia.org/wiki/Tekka_Superchef_Messiagalade) | [Arthur KS Dos Santos](https://en.wikipedia.org/wiki/User:Arthur_KS_Dos_Santos) | 2,620 |
