@@ -13,42 +13,48 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-08 13:21 UTC](data/en/new-articles-2026-12-08T13-21-03Z.csv) | 10 |
-| Japanese | `ja` | [2026-12-08 13:21 UTC](data/ja/new-articles-2026-12-08T13-21-03Z.csv) | 12 |
-| Chinese | `zh` | [2026-12-08 13:21 UTC](data/zh/new-articles-2026-12-08T13-21-03Z.csv) | 4 |
-| French | `fr` | [2026-12-08 13:21 UTC](data/fr/new-articles-2026-12-08T13-21-03Z.csv) | 6 |
-| German | `de` | [2026-12-08 13:21 UTC](data/de/new-articles-2026-12-08T13-21-03Z.csv) | 13 |
-| Russian | `ru` | [2026-12-08 13:21 UTC](data/ru/new-articles-2026-12-08T13-21-03Z.csv) | 15 |
-| Spanish | `es` | [2026-12-08 13:21 UTC](data/es/new-articles-2026-12-08T13-21-03Z.csv) | 8 |
-| Italian | `it` | [2026-12-08 13:21 UTC](data/it/new-articles-2026-12-08T13-21-03Z.csv) | 6 |
-| Portuguese | `pt` | [2026-12-08 13:21 UTC](data/pt/new-articles-2026-12-08T13-21-03Z.csv) | 1 |
-| Polish | `pl` | [2026-12-08 13:21 UTC](data/pl/new-articles-2026-12-08T13-21-03Z.csv) | 2 |
-| Arabic | `ar` | [2026-12-08 13:21 UTC](data/ar/new-articles-2026-12-08T13-21-03Z.csv) | 2 |
-| Persian | `fa` | [2026-12-08 13:21 UTC](data/fa/new-articles-2026-12-08T13-21-03Z.csv) | 3 |
-| Turkish | `tr` | [2026-12-08 13:21 UTC](data/tr/new-articles-2026-12-08T13-21-03Z.csv) | 5 |
-| Hebrew | `he` | [2026-12-08 13:21 UTC](data/he/new-articles-2026-12-08T13-21-03Z.csv) | 2 |
-| Swedish | `sv` | [2026-12-08 13:21 UTC](data/sv/new-articles-2026-12-08T13-21-03Z.csv) | 6 |
-| Dutch | `nl` | [2026-12-08 13:21 UTC](data/nl/new-articles-2026-12-08T13-21-03Z.csv) | 5 |
-| Korean | `ko` | [2026-12-08 13:21 UTC](data/ko/new-articles-2026-12-08T13-21-03Z.csv) | 10 |
-| Indonesian | `id` | [2026-12-08 13:21 UTC](data/id/new-articles-2026-12-08T13-21-03Z.csv) | 5 |
-| Ukrainian | `uk` | [2026-12-08 13:21 UTC](data/uk/new-articles-2026-12-08T13-21-03Z.csv) | 8 |
-| Vietnamese | `vi` | [2026-12-08 13:21 UTC](data/vi/new-articles-2026-12-08T13-21-03Z.csv) | 4 |
+| English | `en` | [2026-12-08 14:20 UTC](data/en/new-articles-2026-12-08T14-20-13Z.csv) | 16 |
+| Japanese | `ja` | [2026-12-08 14:20 UTC](data/ja/new-articles-2026-12-08T14-20-13Z.csv) | 12 |
+| Chinese | `zh` | [2026-12-08 14:20 UTC](data/zh/new-articles-2026-12-08T14-20-13Z.csv) | 6 |
+| French | `fr` | [2026-12-08 14:20 UTC](data/fr/new-articles-2026-12-08T14-20-13Z.csv) | 10 |
+| German | `de` | [2026-12-08 14:20 UTC](data/de/new-articles-2026-12-08T14-20-13Z.csv) | 20 |
+| Russian | `ru` | [2026-12-08 14:20 UTC](data/ru/new-articles-2026-12-08T14-20-13Z.csv) | 8 |
+| Spanish | `es` | [2026-12-08 14:20 UTC](data/es/new-articles-2026-12-08T14-20-13Z.csv) | 14 |
+| Italian | `it` | [2026-12-08 14:20 UTC](data/it/new-articles-2026-12-08T14-20-13Z.csv) | 9 |
+| Portuguese | `pt` | [2026-12-08 14:20 UTC](data/pt/new-articles-2026-12-08T14-20-13Z.csv) | 12 |
+| Polish | `pl` | [2026-12-08 14:20 UTC](data/pl/new-articles-2026-12-08T14-20-13Z.csv) | 6 |
+| Arabic | `ar` | [2026-12-08 14:20 UTC](data/ar/new-articles-2026-12-08T14-20-13Z.csv) | 1 |
+| Persian | `fa` | [2026-12-08 14:20 UTC](data/fa/new-articles-2026-12-08T14-20-13Z.csv) | 11 |
+| Turkish | `tr` | [2026-12-08 14:20 UTC](data/tr/new-articles-2026-12-08T14-20-13Z.csv) | 3 |
+| Hebrew | `he` | [2026-12-08 14:20 UTC](data/he/new-articles-2026-12-08T14-20-13Z.csv) | 6 |
+| Swedish | `sv` | [2026-12-08 14:20 UTC](data/sv/new-articles-2026-12-08T14-20-13Z.csv) | 1 |
+| Dutch | `nl` | [2026-12-08 14:20 UTC](data/nl/new-articles-2026-12-08T14-20-13Z.csv) | 1 |
+| Korean | `ko` | [2026-12-08 14:20 UTC](data/ko/new-articles-2026-12-08T14-20-13Z.csv) | 10 |
+| Indonesian | `id` | [2026-12-08 14:20 UTC](data/id/new-articles-2026-12-08T14-20-13Z.csv) | 7 |
+| Ukrainian | `uk` | [2026-12-08 14:20 UTC](data/uk/new-articles-2026-12-08T14-20-13Z.csv) | 15 |
+| Vietnamese | `vi` | [2026-12-08 14:20 UTC](data/vi/new-articles-2026-12-08T14-20-13Z.csv) | 1 |
 
-## English (en) — 2026-12-08 13:21 UTC
+## English (en) — 2026-12-08 14:20 UTC
 
-New articles created between 2026-12-08 12:22 UTC and 2026-12-08 13:21 UTC.
+New articles created between 2026-12-08 13:21 UTC and 2026-12-08 14:20 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-08T13-21-03Z.csv)
+[Full CSV](data/en/new-articles-2026-12-08T14-20-13Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-08 12:33:31 | [2027 St Patrick's Athletic F.C. season](https://en.wikipedia.org/wiki/2027_St_Patrick%27s_Athletic_F.C._season) | [Supersaints2014](https://en.wikipedia.org/wiki/User:Supersaints2014) | 48,060 |
-| 2026-12-08 12:33:47 | [Tomás Gómez San Román](https://en.wikipedia.org/wiki/Tom%C3%A1s_G%C3%B3mez_San_Rom%C3%A1n) | [MangonalMarathon](https://en.wikipedia.org/wiki/User:MangonalMarathon) | 10,757 |
-| 2026-12-08 12:34:17 | [Roadmouth](https://en.wikipedia.org/wiki/Roadmouth) | [Caro7200](https://en.wikipedia.org/wiki/User:Caro7200) | 3,946 |
-| 2026-12-08 12:49:40 | [Architectural Place](https://en.wikipedia.org/wiki/Architectural_Place) | [Wikisempra](https://en.wikipedia.org/wiki/User:Wikisempra) | 7,202 |
-| 2026-12-08 12:57:51 | [Sandesh Kadur Filmography](https://en.wikipedia.org/wiki/Sandesh_Kadur_Filmography) | [Greenbangalore](https://en.wikipedia.org/wiki/User:Greenbangalore) | 3,607 |
-| 2026-12-08 12:58:10 | [Mr Gay World 2015](https://en.wikipedia.org/wiki/Mr_Gay_World_2015) | [Two piece chicken](https://en.wikipedia.org/wiki/User:Two_piece_chicken) | 628 |
-| 2026-12-08 13:03:09 | [Oleksii Filiuk](https://en.wikipedia.org/wiki/Oleksii_Filiuk) | [Замішанець](https://en.wikipedia.org/wiki/User:%D0%97%D0%B0%D0%BC%D1%96%D1%88%D0%B0%D0%BD%D0%B5%D1%86%D1%8C) | 9,487 |
-| 2026-12-08 13:07:06 | [2027 Albanian presidential election](https://en.wikipedia.org/wiki/2027_Albanian_presidential_election) | [DrAndCol](https://en.wikipedia.org/wiki/User:DrAndCol) | 1,407 |
-| 2026-12-08 13:07:29 | [Weightless (2025 film)](https://en.wikipedia.org/wiki/Weightless_%282025_film%29) | [MontmartreMeta](https://en.wikipedia.org/wiki/User:MontmartreMeta) | 6,143 |
-| 2026-12-08 13:12:24 | [Siegmund cabinet](https://en.wikipedia.org/wiki/Siegmund_cabinet) | [DuxLoKi](https://en.wikipedia.org/wiki/User:DuxLoKi) | 543 |
+| 2026-12-08 13:22:12 | [Katherine L. Tucker](https://en.wikipedia.org/wiki/Katherine_L._Tucker) | [WikiWagician](https://en.wikipedia.org/wiki/User:WikiWagician) | 17,178 |
+| 2026-12-08 13:32:06 | [Iepurești Solar Park](https://en.wikipedia.org/wiki/Iepure%C8%99ti_Solar_Park) | [Silviubr](https://en.wikipedia.org/wiki/User:Silviubr) | 3,409 |
+| 2026-12-08 13:32:51 | [2010–11 Newport County A.F.C. season](https://en.wikipedia.org/wiki/2010%E2%80%9311_Newport_County_A.F.C._season) | [DARRIN01](https://en.wikipedia.org/wiki/User:DARRIN01) | 33,978 |
+| 2026-12-08 13:34:38 | [Arturo Carpi](https://en.wikipedia.org/wiki/Arturo_Carpi) | [Alienautic](https://en.wikipedia.org/wiki/User:Alienautic) | 2,366 |
+| 2026-12-08 13:37:21 | [Roblox Obby](https://en.wikipedia.org/wiki/Roblox_Obby) | [Imharold](https://en.wikipedia.org/wiki/User:Imharold) | 1,366 |
+| 2026-12-08 13:38:19 | [2014 Cambodian provincial elections](https://en.wikipedia.org/wiki/2014_Cambodian_provincial_elections) | [Camsep7](https://en.wikipedia.org/wiki/User:Camsep7) | 3,177 |
+| 2026-12-08 13:38:45 | [Boatman (sculpture)](https://en.wikipedia.org/wiki/Boatman_%28sculpture%29) | [KJP1](https://en.wikipedia.org/wiki/User:KJP1) | 7,051 |
+| 2026-12-08 13:42:25 | [List of Intangible Cultural Heritage elements in Malawi](https://en.wikipedia.org/wiki/List_of_Intangible_Cultural_Heritage_elements_in_Malawi) | [Ferclopedio](https://en.wikipedia.org/wiki/User:Ferclopedio) | 5,175 |
+| 2026-12-08 13:42:57 | [2027 Torneo DIMAYOR](https://en.wikipedia.org/wiki/2027_Torneo_DIMAYOR) | [Albiceleste2006](https://en.wikipedia.org/wiki/User:Albiceleste2006) | 812 |
+| 2026-12-08 13:43:04 | [Baldev Singh (field hockey coach)](https://en.wikipedia.org/wiki/Baldev_Singh_%28field_hockey_coach%29) | [Kuldeepburjbhalaike](https://en.wikipedia.org/wiki/User:Kuldeepburjbhalaike) | 926 |
+| 2026-12-08 13:46:54 | [Annibale Rellini](https://en.wikipedia.org/wiki/Annibale_Rellini) | [Alienautic](https://en.wikipedia.org/wiki/User:Alienautic) | 2,229 |
+| 2026-12-08 14:00:09 | [H67](https://en.wikipedia.org/wiki/H67) | [LittleWink](https://en.wikipedia.org/wiki/User:LittleWink) | 235 |
+| 2026-12-08 14:00:40 | [Sebastiano Del Buono](https://en.wikipedia.org/wiki/Sebastiano_Del_Buono) | [Alienautic](https://en.wikipedia.org/wiki/User:Alienautic) | 2,130 |
+| 2026-12-08 14:03:39 | [Divisional Commander (rank)](https://en.wikipedia.org/wiki/Divisional_Commander_%28rank%29) | [LureciLuvani](https://en.wikipedia.org/wiki/User:LureciLuvani) | 18,868 |
+| 2026-12-08 14:09:08 | [List of Intangible Cultural Heritage elements in Zambia](https://en.wikipedia.org/wiki/List_of_Intangible_Cultural_Heritage_elements_in_Zambia) | [Ferclopedio](https://en.wikipedia.org/wiki/User:Ferclopedio) | 4,650 |
+| 2026-12-08 14:11:24 | [Eduardo Magaldi](https://en.wikipedia.org/wiki/Eduardo_Magaldi) | [Cilidus](https://en.wikipedia.org/wiki/User:Cilidus) | 1,825 |
