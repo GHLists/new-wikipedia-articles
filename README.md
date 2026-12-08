@@ -13,51 +13,46 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-08 01:18 UTC](data/en/new-articles-2026-12-08T01-18-34Z.csv) | 19 |
-| Japanese | `ja` | [2026-12-08 01:18 UTC](data/ja/new-articles-2026-12-08T01-18-34Z.csv) | 6 |
-| Chinese | `zh` | [2026-12-08 01:18 UTC](data/zh/new-articles-2026-12-08T01-18-34Z.csv) | 1 |
-| French | `fr` | [2026-12-08 01:18 UTC](data/fr/new-articles-2026-12-08T01-18-34Z.csv) | 3 |
+| English | `en` | [2026-12-08 02:21 UTC](data/en/new-articles-2026-12-08T02-21-43Z.csv) | 14 |
+| Japanese | `ja` | [2026-12-08 02:21 UTC](data/ja/new-articles-2026-12-08T02-21-43Z.csv) | 13 |
+| Chinese | `zh` | [2026-12-08 02:21 UTC](data/zh/new-articles-2026-12-08T02-21-43Z.csv) | 6 |
+| French | `fr` | [2026-12-08 02:21 UTC](data/fr/new-articles-2026-12-08T02-21-43Z.csv) | 2 |
 | German | `de` | [2026-12-08 00:20 UTC](data/de/new-articles-2026-12-08T00-20-52Z.csv) | 1 |
-| Russian | `ru` | [2026-12-08 01:18 UTC](data/ru/new-articles-2026-12-08T01-18-34Z.csv) | 5 |
-| Spanish | `es` | [2026-12-08 01:18 UTC](data/es/new-articles-2026-12-08T01-18-34Z.csv) | 16 |
-| Italian | `it` | [2026-12-08 01:18 UTC](data/it/new-articles-2026-12-08T01-18-34Z.csv) | 1 |
-| Portuguese | `pt` | [2026-12-08 01:18 UTC](data/pt/new-articles-2026-12-08T01-18-34Z.csv) | 7 |
+| Russian | `ru` | [2026-12-08 02:21 UTC](data/ru/new-articles-2026-12-08T02-21-43Z.csv) | 1 |
+| Spanish | `es` | [2026-12-08 02:21 UTC](data/es/new-articles-2026-12-08T02-21-43Z.csv) | 12 |
+| Italian | `it` | [2026-12-08 02:21 UTC](data/it/new-articles-2026-12-08T02-21-43Z.csv) | 2 |
+| Portuguese | `pt` | [2026-12-08 02:21 UTC](data/pt/new-articles-2026-12-08T02-21-43Z.csv) | 7 |
 | Polish | `pl` | [2026-12-08 01:18 UTC](data/pl/new-articles-2026-12-08T01-18-34Z.csv) | 2 |
 | Arabic | `ar` | [2026-12-08 01:18 UTC](data/ar/new-articles-2026-12-08T01-18-34Z.csv) | 2 |
-| Persian | `fa` | [2026-12-08 01:18 UTC](data/fa/new-articles-2026-12-08T01-18-34Z.csv) | 2 |
-| Turkish | `tr` | [2026-12-08 01:18 UTC](data/tr/new-articles-2026-12-08T01-18-34Z.csv) | 2 |
-| Hebrew | `he` | [2026-12-08 01:18 UTC](data/he/new-articles-2026-12-08T01-18-34Z.csv) | 1 |
-| Swedish | `sv` | [2026-12-08 01:18 UTC](data/sv/new-articles-2026-12-08T01-18-34Z.csv) | 1 |
-| Dutch | `nl` | [2026-12-08 01:18 UTC](data/nl/new-articles-2026-12-08T01-18-34Z.csv) | 3 |
-| Korean | `ko` | [2026-12-08 01:18 UTC](data/ko/new-articles-2026-12-08T01-18-34Z.csv) | 2 |
-| Indonesian | `id` | [2026-12-08 01:18 UTC](data/id/new-articles-2026-12-08T01-18-34Z.csv) | 3 |
-| Ukrainian | `uk` | [2026-12-08 01:18 UTC](data/uk/new-articles-2026-12-08T01-18-34Z.csv) | 4 |
+| Persian | `fa` | [2026-12-08 02:21 UTC](data/fa/new-articles-2026-12-08T02-21-43Z.csv) | 1 |
+| Turkish | `tr` | [2026-12-08 02:21 UTC](data/tr/new-articles-2026-12-08T02-21-43Z.csv) | 1 |
+| Hebrew | `he` | [2026-12-08 02:21 UTC](data/he/new-articles-2026-12-08T02-21-43Z.csv) | 1 |
+| Swedish | `sv` | [2026-12-08 02:21 UTC](data/sv/new-articles-2026-12-08T02-21-43Z.csv) | 1 |
+| Dutch | `nl` | [2026-12-08 02:21 UTC](data/nl/new-articles-2026-12-08T02-21-43Z.csv) | 1 |
+| Korean | `ko` | [2026-12-08 02:21 UTC](data/ko/new-articles-2026-12-08T02-21-43Z.csv) | 7 |
+| Indonesian | `id` | [2026-12-08 02:21 UTC](data/id/new-articles-2026-12-08T02-21-43Z.csv) | 2 |
+| Ukrainian | `uk` | [2026-12-08 02:21 UTC](data/uk/new-articles-2026-12-08T02-21-43Z.csv) | 1 |
 | Vietnamese | `vi` | [2026-12-08 00:20 UTC](data/vi/new-articles-2026-12-08T00-20-52Z.csv) | 1 |
 
-## English (en) — 2026-12-08 01:18 UTC
+## English (en) — 2026-12-08 02:21 UTC
 
-New articles created between 2026-12-08 00:20 UTC and 2026-12-08 01:18 UTC.
+New articles created between 2026-12-08 01:18 UTC and 2026-12-08 02:21 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-08T01-18-34Z.csv)
+[Full CSV](data/en/new-articles-2026-12-08T02-21-43Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-08 00:23:52 | [Matthew Alonge](https://en.wikipedia.org/wiki/Matthew_Alonge) | [Supersaints2014](https://en.wikipedia.org/wiki/User:Supersaints2014) | 5,399 |
-| 2026-12-08 00:26:14 | [Dunaliella acidophila](https://en.wikipedia.org/wiki/Dunaliella_acidophila) | [Pekania pennanti](https://en.wikipedia.org/wiki/User:Pekania_pennanti) | 2,419 |
-| 2026-12-08 00:27:13 | [Wilhelmina Falls](https://en.wikipedia.org/wiki/Wilhelmina_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,859 |
-| 2026-12-08 00:29:25 | [Former Site of Academia Sinica](https://en.wikipedia.org/wiki/Former_Site_of_Academia_Sinica) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 6,012 |
-| 2026-12-08 00:30:03 | [Juliane Amato Lumumba](https://en.wikipedia.org/wiki/Juliane_Amato_Lumumba) | [JulDer](https://en.wikipedia.org/wiki/User:JulDer) | 1,909 |
-| 2026-12-08 00:30:34 | [Julieta Corroza](https://en.wikipedia.org/wiki/Julieta_Corroza) | [Dainshku](https://en.wikipedia.org/wiki/User:Dainshku) | 9,038 |
-| 2026-12-08 00:35:32 | [Diego Velazco](https://en.wikipedia.org/wiki/Diego_Velazco) | [Fadesga](https://en.wikipedia.org/wiki/User:Fadesga) | 1,956 |
-| 2026-12-08 00:37:38 | [Nanjing Museum of Paleontology](https://en.wikipedia.org/wiki/Nanjing_Museum_of_Paleontology) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 5,687 |
-| 2026-12-08 00:42:21 | [Chronicle House](https://en.wikipedia.org/wiki/Chronicle_House) | [RanulfLampard](https://en.wikipedia.org/wiki/User:RanulfLampard) | 4,168 |
-| 2026-12-08 00:42:39 | [68–69 Fenchurch Street](https://en.wikipedia.org/wiki/68%E2%80%9369_Fenchurch_Street) | [RanulfLampard](https://en.wikipedia.org/wiki/User:RanulfLampard) | 5,765 |
-| 2026-12-08 00:52:17 | [Radio Studio 54 Network](https://en.wikipedia.org/wiki/Radio_Studio_54_Network) | [23456fdy](https://en.wikipedia.org/wiki/User:23456fdy) | 719 |
-| 2026-12-08 00:53:16 | [Taggerty Cascades](https://en.wikipedia.org/wiki/Taggerty_Cascades) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,675 |
-| 2026-12-08 00:56:16 | [Nanjing Geological Museum](https://en.wikipedia.org/wiki/Nanjing_Geological_Museum) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 5,504 |
-| 2026-12-08 01:02:04 | [Vehicle registration plates of Sierra Leone](https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Sierra_Leone) | [Chickmav](https://en.wikipedia.org/wiki/User:Chickmav) | 9,105 |
-| 2026-12-08 01:07:30 | [Brian Heywood](https://en.wikipedia.org/wiki/Brian_Heywood) | [VWM0251](https://en.wikipedia.org/wiki/User:VWM0251) | 1,211 |
-| 2026-12-08 01:11:07 | [APT Luxury Travel](https://en.wikipedia.org/wiki/APT_Luxury_Travel) | [Fourthrottle](https://en.wikipedia.org/wiki/User:Fourthrottle) | 10,502 |
-| 2026-12-08 01:11:42 | [Mikado Film](https://en.wikipedia.org/wiki/Mikado_Film) | [Laterthanyouthink](https://en.wikipedia.org/wiki/User:Laterthanyouthink) | 4,769 |
-| 2026-12-08 01:15:09 | [Nanjing Institute of Geology and Palaeontology](https://en.wikipedia.org/wiki/Nanjing_Institute_of_Geology_and_Palaeontology) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 5,757 |
-| 2026-12-08 01:18:04 | [Kings Meadows Link](https://en.wikipedia.org/wiki/Kings_Meadows_Link) | [1Ink](https://en.wikipedia.org/wiki/User:1Ink) | 5,253 |
+| 2026-12-08 01:29:07 | [Hellenic Cinema and Television School Stavrakos](https://en.wikipedia.org/wiki/Hellenic_Cinema_and_Television_School_Stavrakos) | [Ema13w](https://en.wikipedia.org/wiki/User:Ema13w) | 1,702 |
+| 2026-12-08 01:34:02 | [Former Central Broadcasting Station](https://en.wikipedia.org/wiki/Former_Central_Broadcasting_Station) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 5,524 |
+| 2026-12-08 01:35:04 | [Trawool Falls](https://en.wikipedia.org/wiki/Trawool_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,645 |
+| 2026-12-08 01:37:59 | [Lasioglossum exoneuroides](https://en.wikipedia.org/wiki/Lasioglossum_exoneuroides) | [Maias](https://en.wikipedia.org/wiki/User:Maias) | 2,868 |
+| 2026-12-08 01:44:10 | [Saga Arena](https://en.wikipedia.org/wiki/Saga_Arena) | [Yzjenn](https://en.wikipedia.org/wiki/User:Yzjenn) | 3,835 |
+| 2026-12-08 01:44:29 | [Édgar Jiménez (footballer, born 2001)](https://en.wikipedia.org/wiki/%C3%89dgar_Jim%C3%A9nez_%28footballer%2C_born_2001%29) | [Intruder007](https://en.wikipedia.org/wiki/User:Intruder007) | 4,442 |
+| 2026-12-08 01:46:29 | [List of The Jennifer Hudson Show episodes](https://en.wikipedia.org/wiki/List_of_The_Jennifer_Hudson_Show_episodes) | [Is it Juan?](https://en.wikipedia.org/wiki/User:Is_it_Juan%3F) | 246,550 |
+| 2026-12-08 01:47:18 | [Bill Brown (American football quarterback)](https://en.wikipedia.org/wiki/Bill_Brown_%28American_football_quarterback%29) | [MisterCake](https://en.wikipedia.org/wiki/User:MisterCake) | 1,099 |
+| 2026-12-08 01:53:03 | [Vasyl Sokil (ethnographer)](https://en.wikipedia.org/wiki/Vasyl_Sokil_%28ethnographer%29) | [Altenmann](https://en.wikipedia.org/wiki/User:Altenmann) | 7,294 |
+| 2026-12-08 02:07:54 | [Ningbo–Guangzhou high-speed railway](https://en.wikipedia.org/wiki/Ningbo%E2%80%93Guangzhou_high-speed_railway) | [Grahamec](https://en.wikipedia.org/wiki/User:Grahamec) | 20,181 |
+| 2026-12-08 02:09:18 | [David M. Sacks](https://en.wikipedia.org/wiki/David_M._Sacks) | [Louis P. Boog](https://en.wikipedia.org/wiki/User:Louis_P._Boog) | 1,933 |
+| 2026-12-08 02:09:24 | [Pamela McGovern](https://en.wikipedia.org/wiki/Pamela_McGovern) | [David Eppstein](https://en.wikipedia.org/wiki/User:David_Eppstein) | 2,532 |
+| 2026-12-08 02:18:04 | [The Uninvited (South Korean TV series)](https://en.wikipedia.org/wiki/The_Uninvited_%28South_Korean_TV_series%29) | [Aidillia](https://en.wikipedia.org/wiki/User:Aidillia) | 7,455 |
+| 2026-12-08 02:21:11 | [Piero Puccioni](https://en.wikipedia.org/wiki/Piero_Puccioni) | [Alienautic](https://en.wikipedia.org/wiki/User:Alienautic) | 3,690 |
