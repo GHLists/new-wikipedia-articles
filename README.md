@@ -13,48 +13,46 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-09 02:21 UTC](data/en/new-articles-2026-12-09T02-21-49Z.csv) | 16 |
-| Japanese | `ja` | [2026-12-09 02:21 UTC](data/ja/new-articles-2026-12-09T02-21-49Z.csv) | 11 |
-| Chinese | `zh` | [2026-12-09 02:21 UTC](data/zh/new-articles-2026-12-09T02-21-49Z.csv) | 3 |
-| French | `fr` | [2026-12-09 02:21 UTC](data/fr/new-articles-2026-12-09T02-21-49Z.csv) | 1 |
+| English | `en` | [2026-12-09 03:20 UTC](data/en/new-articles-2026-12-09T03-20-03Z.csv) | 14 |
+| Japanese | `ja` | [2026-12-09 03:20 UTC](data/ja/new-articles-2026-12-09T03-20-03Z.csv) | 11 |
+| Chinese | `zh` | [2026-12-09 03:20 UTC](data/zh/new-articles-2026-12-09T03-20-03Z.csv) | 9 |
+| French | `fr` | [2026-12-09 03:20 UTC](data/fr/new-articles-2026-12-09T03-20-03Z.csv) | 2 |
 | German | `de` | [2026-12-09 02:21 UTC](data/de/new-articles-2026-12-09T02-21-49Z.csv) | 1 |
-| Russian | `ru` | [2026-12-09 02:21 UTC](data/ru/new-articles-2026-12-09T02-21-49Z.csv) | 5 |
-| Spanish | `es` | [2026-12-09 02:21 UTC](data/es/new-articles-2026-12-09T02-21-49Z.csv) | 9 |
-| Italian | `it` | [2026-12-09 02:21 UTC](data/it/new-articles-2026-12-09T02-21-49Z.csv) | 1 |
-| Portuguese | `pt` | [2026-12-09 02:21 UTC](data/pt/new-articles-2026-12-09T02-21-49Z.csv) | 2 |
+| Russian | `ru` | [2026-12-09 03:20 UTC](data/ru/new-articles-2026-12-09T03-20-03Z.csv) | 2 |
+| Spanish | `es` | [2026-12-09 03:20 UTC](data/es/new-articles-2026-12-09T03-20-03Z.csv) | 19 |
+| Italian | `it` | [2026-12-09 03:20 UTC](data/it/new-articles-2026-12-09T03-20-03Z.csv) | 2 |
+| Portuguese | `pt` | [2026-12-09 03:20 UTC](data/pt/new-articles-2026-12-09T03-20-03Z.csv) | 3 |
 | Polish | `pl` | [2026-12-09 02:21 UTC](data/pl/new-articles-2026-12-09T02-21-49Z.csv) | 2 |
-| Arabic | `ar` | [2026-12-09 02:21 UTC](data/ar/new-articles-2026-12-09T02-21-49Z.csv) | 5 |
-| Persian | `fa` | [2026-12-09 02:21 UTC](data/fa/new-articles-2026-12-09T02-21-49Z.csv) | 4 |
+| Arabic | `ar` | [2026-12-09 03:20 UTC](data/ar/new-articles-2026-12-09T03-20-03Z.csv) | 3 |
+| Persian | `fa` | [2026-12-09 03:20 UTC](data/fa/new-articles-2026-12-09T03-20-03Z.csv) | 1 |
 | Turkish | `tr` | [2026-12-09 02:21 UTC](data/tr/new-articles-2026-12-09T02-21-49Z.csv) | 1 |
-| Hebrew | `he` | [2026-12-09 01:20 UTC](data/he/new-articles-2026-12-09T01-20-41Z.csv) | 1 |
+| Hebrew | `he` | [2026-12-09 03:20 UTC](data/he/new-articles-2026-12-09T03-20-03Z.csv) | 1 |
 | Swedish | `sv` | [2026-12-09 02:21 UTC](data/sv/new-articles-2026-12-09T02-21-49Z.csv) | 3 |
 | Dutch | `nl` | [2026-12-09 02:21 UTC](data/nl/new-articles-2026-12-09T02-21-49Z.csv) | 1 |
-| Korean | `ko` | [2026-12-09 02:21 UTC](data/ko/new-articles-2026-12-09T02-21-49Z.csv) | 7 |
-| Indonesian | `id` | [2026-12-09 02:21 UTC](data/id/new-articles-2026-12-09T02-21-49Z.csv) | 6 |
-| Ukrainian | `uk` | [2026-12-09 02:21 UTC](data/uk/new-articles-2026-12-09T02-21-49Z.csv) | 1 |
-| Vietnamese | `vi` | [2026-12-09 02:21 UTC](data/vi/new-articles-2026-12-09T02-21-49Z.csv) | 1 |
+| Korean | `ko` | [2026-12-09 03:20 UTC](data/ko/new-articles-2026-12-09T03-20-03Z.csv) | 2 |
+| Indonesian | `id` | [2026-12-09 03:20 UTC](data/id/new-articles-2026-12-09T03-20-03Z.csv) | 6 |
+| Ukrainian | `uk` | [2026-12-09 03:20 UTC](data/uk/new-articles-2026-12-09T03-20-03Z.csv) | 3 |
+| Vietnamese | `vi` | [2026-12-09 03:20 UTC](data/vi/new-articles-2026-12-09T03-20-03Z.csv) | 2 |
 
-## English (en) — 2026-12-09 02:21 UTC
+## English (en) — 2026-12-09 03:20 UTC
 
-New articles created between 2026-12-09 01:20 UTC and 2026-12-09 02:21 UTC.
+New articles created between 2026-12-09 02:21 UTC and 2026-12-09 03:20 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-09T02-21-49Z.csv)
+[Full CSV](data/en/new-articles-2026-12-09T03-20-03Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-09 01:24:52 | [Olivier Sarbil](https://en.wikipedia.org/wiki/Olivier_Sarbil) | [Jakwaka](https://en.wikipedia.org/wiki/User:Jakwaka) | 2,357 |
-| 2026-12-09 01:25:07 | [Cyathea Falls](https://en.wikipedia.org/wiki/Cyathea_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,237 |
-| 2026-12-09 01:29:55 | [1994 Three Rivers District Council election](https://en.wikipedia.org/wiki/1994_Three_Rivers_District_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 22,607 |
-| 2026-12-09 01:38:31 | [Tarra Falls](https://en.wikipedia.org/wiki/Tarra_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,180 |
-| 2026-12-09 01:39:30 | [OurAirports](https://en.wikipedia.org/wiki/OurAirports) | [MauMauUprising](https://en.wikipedia.org/wiki/User:MauMauUprising) | 3,702 |
-| 2026-12-09 01:42:27 | [Wen Shu (crater)](https://en.wikipedia.org/wiki/Wen_Shu_%28crater%29) | [Vitorperrut555](https://en.wikipedia.org/wiki/User:Vitorperrut555) | 1,395 |
-| 2026-12-09 01:47:20 | [2027 SE Palmeiras season](https://en.wikipedia.org/wiki/2027_SE_Palmeiras_season) | [Guilherme](https://en.wikipedia.org/wiki/User:Guilherme) | 11,365 |
-| 2026-12-09 01:54:23 | [Haandi](https://en.wikipedia.org/wiki/Haandi) | [Qmat](https://en.wikipedia.org/wiki/User:Qmat) | 3,657 |
-| 2026-12-09 02:04:25 | [Tilwinda Falls](https://en.wikipedia.org/wiki/Tilwinda_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,422 |
-| 2026-12-09 02:05:52 | [Antonio Velilla Miró](https://en.wikipedia.org/wiki/Antonio_Velilla_Mir%C3%B3) | [BrazilianDude70](https://en.wikipedia.org/wiki/User:BrazilianDude70) | 4,593 |
-| 2026-12-09 02:07:00 | [Matthew Bailey (American football)](https://en.wikipedia.org/wiki/Matthew_Bailey_%28American_football%29) | [Butters.From.SouthPark](https://en.wikipedia.org/wiki/User:Butters.From.SouthPark) | 3,309 |
-| 2026-12-09 02:12:42 | [Kalymna Falls](https://en.wikipedia.org/wiki/Kalymna_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,401 |
-| 2026-12-09 02:18:33 | [Wayne Brooks](https://en.wikipedia.org/wiki/Wayne_Brooks) | [Fastestchuk](https://en.wikipedia.org/wiki/User:Fastestchuk) | 5,473 |
-| 2026-12-09 02:19:56 | [Visalia Transit Center](https://en.wikipedia.org/wiki/Visalia_Transit_Center) | [LA1745](https://en.wikipedia.org/wiki/User:LA1745) | 1,741 |
-| 2026-12-09 02:21:12 | [Grace Park, Caloocan](https://en.wikipedia.org/wiki/Grace_Park%2C_Caloocan) | [Nath A Lee](https://en.wikipedia.org/wiki/User:Nath_A_Lee) | 6,183 |
-| 2026-12-09 02:21:29 | [Turret Falls](https://en.wikipedia.org/wiki/Turret_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,364 |
+| 2026-12-09 02:22:45 | [1933 National Soccer League season](https://en.wikipedia.org/wiki/1933_National_Soccer_League_season) | [Rscott187](https://en.wikipedia.org/wiki/User:Rscott187) | 10,522 |
+| 2026-12-09 02:23:48 | [Grand Theatre, Footscray](https://en.wikipedia.org/wiki/Grand_Theatre%2C_Footscray) | [Reputationrecords](https://en.wikipedia.org/wiki/User:Reputationrecords) | 9,958 |
+| 2026-12-09 02:28:43 | [Joey Gerlach](https://en.wikipedia.org/wiki/Joey_Gerlach) | [Butters.From.SouthPark](https://en.wikipedia.org/wiki/User:Butters.From.SouthPark) | 1,579 |
+| 2026-12-09 02:38:59 | [1st Signal Regiment](https://en.wikipedia.org/wiki/1st_Signal_Regiment) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 213 |
+| 2026-12-09 02:41:20 | [Carroll Harris Simms](https://en.wikipedia.org/wiki/Carroll_Harris_Simms) | [Ghost Witch](https://en.wikipedia.org/wiki/User:Ghost_Witch) | 6,997 |
+| 2026-12-09 02:44:43 | [Christoph Stark](https://en.wikipedia.org/wiki/Christoph_Stark) | [EchidnaLives](https://en.wikipedia.org/wiki/User:EchidnaLives) | 120 |
+| 2026-12-09 02:54:14 | [Juventius (comic poet)](https://en.wikipedia.org/wiki/Juventius_%28comic_poet%29) | [Graearms](https://en.wikipedia.org/wiki/User:Graearms) | 1,160 |
+| 2026-12-09 02:59:36 | [Juozas Garelis](https://en.wikipedia.org/wiki/Juozas_Garelis) | [Renata3](https://en.wikipedia.org/wiki/User:Renata3) | 9,595 |
+| 2026-12-09 03:03:01 | [Zhao Jinlan](https://en.wikipedia.org/wiki/Zhao_Jinlan) | [DetroitFan7](https://en.wikipedia.org/wiki/User:DetroitFan7) | 3,755 |
+| 2026-12-09 03:03:10 | [You First: A Joe Goldberg Prequel](https://en.wikipedia.org/wiki/You_First%3A_A_Joe_Goldberg_Prequel) | [Solkidsol](https://en.wikipedia.org/wiki/User:Solkidsol) | 764 |
+| 2026-12-09 03:10:54 | [1995 Three Rivers District Council election](https://en.wikipedia.org/wiki/1995_Three_Rivers_District_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 22,487 |
+| 2026-12-09 03:11:07 | [Peter Holiday](https://en.wikipedia.org/wiki/Peter_Holiday) | [Thriley](https://en.wikipedia.org/wiki/User:Thriley) | 302 |
+| 2026-12-09 03:11:24 | [Matsumae Maru](https://en.wikipedia.org/wiki/Matsumae_Maru) | [DrZmasterXM](https://en.wikipedia.org/wiki/User:DrZmasterXM) | 2,287 |
+| 2026-12-09 03:12:53 | [Stefan Regmunt](https://en.wikipedia.org/wiki/Stefan_Regmunt) | [Thriley](https://en.wikipedia.org/wiki/User:Thriley) | 494 |
