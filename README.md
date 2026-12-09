@@ -13,50 +13,52 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-09 22:19 UTC](data/en/new-articles-2026-12-09T22-19-46Z.csv) | 18 |
-| Japanese | `ja` | [2026-12-09 22:19 UTC](data/ja/new-articles-2026-12-09T22-19-46Z.csv) | 2 |
-| Chinese | `zh` | [2026-12-09 22:19 UTC](data/zh/new-articles-2026-12-09T22-19-46Z.csv) | 3 |
-| French | `fr` | [2026-12-09 22:19 UTC](data/fr/new-articles-2026-12-09T22-19-46Z.csv) | 8 |
-| German | `de` | [2026-12-09 22:19 UTC](data/de/new-articles-2026-12-09T22-19-46Z.csv) | 17 |
-| Russian | `ru` | [2026-12-09 22:19 UTC](data/ru/new-articles-2026-12-09T22-19-46Z.csv) | 5 |
-| Spanish | `es` | [2026-12-09 22:19 UTC](data/es/new-articles-2026-12-09T22-19-46Z.csv) | 14 |
-| Italian | `it` | [2026-12-09 22:19 UTC](data/it/new-articles-2026-12-09T22-19-46Z.csv) | 11 |
-| Portuguese | `pt` | [2026-12-09 22:19 UTC](data/pt/new-articles-2026-12-09T22-19-46Z.csv) | 3 |
-| Polish | `pl` | [2026-12-09 22:19 UTC](data/pl/new-articles-2026-12-09T22-19-46Z.csv) | 6 |
-| Arabic | `ar` | [2026-12-09 22:19 UTC](data/ar/new-articles-2026-12-09T22-19-46Z.csv) | 18 |
-| Persian | `fa` | [2026-12-09 22:19 UTC](data/fa/new-articles-2026-12-09T22-19-46Z.csv) | 2 |
-| Turkish | `tr` | [2026-12-09 21:20 UTC](data/tr/new-articles-2026-12-09T21-20-30Z.csv) | 6 |
-| Hebrew | `he` | [2026-12-09 22:19 UTC](data/he/new-articles-2026-12-09T22-19-46Z.csv) | 6 |
-| Swedish | `sv` | [2026-12-09 22:19 UTC](data/sv/new-articles-2026-12-09T22-19-46Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-09 22:19 UTC](data/nl/new-articles-2026-12-09T22-19-46Z.csv) | 5 |
+| English | `en` | [2026-12-09 23:21 UTC](data/en/new-articles-2026-12-09T23-21-52Z.csv) | 20 |
+| Japanese | `ja` | [2026-12-09 23:21 UTC](data/ja/new-articles-2026-12-09T23-21-52Z.csv) | 4 |
+| Chinese | `zh` | [2026-12-09 23:21 UTC](data/zh/new-articles-2026-12-09T23-21-52Z.csv) | 3 |
+| French | `fr` | [2026-12-09 23:21 UTC](data/fr/new-articles-2026-12-09T23-21-52Z.csv) | 10 |
+| German | `de` | [2026-12-09 23:21 UTC](data/de/new-articles-2026-12-09T23-21-52Z.csv) | 19 |
+| Russian | `ru` | [2026-12-09 23:21 UTC](data/ru/new-articles-2026-12-09T23-21-52Z.csv) | 7 |
+| Spanish | `es` | [2026-12-09 23:21 UTC](data/es/new-articles-2026-12-09T23-21-52Z.csv) | 20 |
+| Italian | `it` | [2026-12-09 23:21 UTC](data/it/new-articles-2026-12-09T23-21-52Z.csv) | 9 |
+| Portuguese | `pt` | [2026-12-09 23:21 UTC](data/pt/new-articles-2026-12-09T23-21-52Z.csv) | 15 |
+| Polish | `pl` | [2026-12-09 23:21 UTC](data/pl/new-articles-2026-12-09T23-21-52Z.csv) | 10 |
+| Arabic | `ar` | [2026-12-09 23:21 UTC](data/ar/new-articles-2026-12-09T23-21-52Z.csv) | 26 |
+| Persian | `fa` | [2026-12-09 23:21 UTC](data/fa/new-articles-2026-12-09T23-21-52Z.csv) | 3 |
+| Turkish | `tr` | [2026-12-09 23:21 UTC](data/tr/new-articles-2026-12-09T23-21-52Z.csv) | 2 |
+| Hebrew | `he` | [2026-12-09 23:21 UTC](data/he/new-articles-2026-12-09T23-21-52Z.csv) | 1 |
+| Swedish | `sv` | [2026-12-09 23:21 UTC](data/sv/new-articles-2026-12-09T23-21-52Z.csv) | 4 |
+| Dutch | `nl` | [2026-12-09 23:21 UTC](data/nl/new-articles-2026-12-09T23-21-52Z.csv) | 2 |
 | Korean | `ko` | [2026-12-09 22:19 UTC](data/ko/new-articles-2026-12-09T22-19-46Z.csv) | 1 |
 | Indonesian | `id` | [2026-12-09 20:18 UTC](data/id/new-articles-2026-12-09T20-18-47Z.csv) | 1 |
 | Ukrainian | `uk` | [2026-12-09 21:20 UTC](data/uk/new-articles-2026-12-09T21-20-30Z.csv) | 8 |
 | Vietnamese | `vi` | [2026-12-09 16:18 UTC](data/vi/new-articles-2026-12-09T16-18-34Z.csv) | 2 |
 
-## English (en) — 2026-12-09 22:19 UTC
+## English (en) — 2026-12-09 23:21 UTC
 
-New articles created between 2026-12-09 21:20 UTC and 2026-12-09 22:19 UTC.
+New articles created between 2026-12-09 22:19 UTC and 2026-12-09 23:21 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-09T22-19-46Z.csv)
+[Full CSV](data/en/new-articles-2026-12-09T23-21-52Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-09 21:22:22 | [Moan (white tiger)](https://en.wikipedia.org/wiki/Moan_%28white_tiger%29) | [Tomer T](https://en.wikipedia.org/wiki/User:Tomer_T) | 9,309 |
-| 2026-12-09 21:28:23 | [Twin Peaks: The Game](https://en.wikipedia.org/wiki/Twin_Peaks%3A_The_Game) | [Folkezoft](https://en.wikipedia.org/wiki/User:Folkezoft) | 801 |
-| 2026-12-09 21:31:40 | [Miguel Scott Belem Escribano](https://en.wikipedia.org/wiki/Miguel_Scott_Belem_Escribano) | [BrazilianDude70](https://en.wikipedia.org/wiki/User:BrazilianDude70) | 5,349 |
-| 2026-12-09 21:32:28 | [Mie Junior and Senior High School](https://en.wikipedia.org/wiki/Mie_Junior_and_Senior_High_School) | [RedGunslinger](https://en.wikipedia.org/wiki/User:RedGunslinger) | 8,498 |
-| 2026-12-09 21:32:49 | [Alexei Claire](https://en.wikipedia.org/wiki/Alexei_Claire) | [Handsome Ellis](https://en.wikipedia.org/wiki/User:Handsome_Ellis) | 9,177 |
-| 2026-12-09 21:36:40 | [Disappearance of Marco Aurélio Simon](https://en.wikipedia.org/wiki/Disappearance_of_Marco_Aur%C3%A9lio_Simon) | [Davidgoodheart](https://en.wikipedia.org/wiki/User:Davidgoodheart) | 38 |
-| 2026-12-09 21:36:46 | [Małgorzata Kujawińska](https://en.wikipedia.org/wiki/Ma%C5%82gorzata_Kujawi%C5%84ska) | [David Eppstein](https://en.wikipedia.org/wiki/User:David_Eppstein) | 3,986 |
-| 2026-12-09 21:37:40 | [Travis Anderson](https://en.wikipedia.org/wiki/Travis_Anderson) | [Butters.From.SouthPark](https://en.wikipedia.org/wiki/User:Butters.From.SouthPark) | 3,979 |
-| 2026-12-09 21:39:25 | [Bahadour](https://en.wikipedia.org/wiki/Bahadour) | [Perry Middlemiss](https://en.wikipedia.org/wiki/User:Perry_Middlemiss) | 6,333 |
-| 2026-12-09 21:41:30 | [Kujawiński](https://en.wikipedia.org/wiki/Kujawi%C5%84ski) | [David Eppstein](https://en.wikipedia.org/wiki/User:David_Eppstein) | 277 |
-| 2026-12-09 21:45:04 | [ICKL](https://en.wikipedia.org/wiki/ICKL) | [Tevildo](https://en.wikipedia.org/wiki/User:Tevildo) | 137 |
-| 2026-12-09 21:47:16 | [Qatar Skills](https://en.wikipedia.org/wiki/Qatar_Skills) | [Suampdum](https://en.wikipedia.org/wiki/User:Suampdum) | 3,224 |
-| 2026-12-09 21:49:05 | [ARD-Deutschlandtrend](https://en.wikipedia.org/wiki/ARD-Deutschlandtrend) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 3,698 |
-| 2026-12-09 21:50:05 | [Club Confessions](https://en.wikipedia.org/wiki/Club_Confessions) | [Julioprodriguez35](https://en.wikipedia.org/wiki/User:Julioprodriguez35) | 74,990 |
-| 2026-12-09 21:51:13 | [Mariia Gladun](https://en.wikipedia.org/wiki/Mariia_Gladun) | [AvocadoPilea](https://en.wikipedia.org/wiki/User:AvocadoPilea) | 3,735 |
-| 2026-12-09 21:58:54 | [Anna Jestříbková](https://en.wikipedia.org/wiki/Anna_Jest%C5%99%C3%ADbkov%C3%A1) | [AvocadoPilea](https://en.wikipedia.org/wiki/User:AvocadoPilea) | 3,532 |
-| 2026-12-09 22:00:08 | [National Road Safety Agency](https://en.wikipedia.org/wiki/National_Road_Safety_Agency) | [Aym-ifk](https://en.wikipedia.org/wiki/User:Aym-ifk) | 5,579 |
-| 2026-12-09 22:06:38 | [Giuseppe Agnino](https://en.wikipedia.org/wiki/Giuseppe_Agnino) | [Alienautic](https://en.wikipedia.org/wiki/User:Alienautic) | 4,815 |
+| 2026-12-09 22:25:44 | [Tongue House](https://en.wikipedia.org/wiki/Tongue_House) | [Ipflo](https://en.wikipedia.org/wiki/User:Ipflo) | 7,073 |
+| 2026-12-09 22:27:35 | [George F. Pelham Jr.](https://en.wikipedia.org/wiki/George_F._Pelham_Jr.) | [Seasider53](https://en.wikipedia.org/wiki/User:Seasider53) | 3,471 |
+| 2026-12-09 22:27:44 | [Lina Luaces](https://en.wikipedia.org/wiki/Lina_Luaces) | [RealestPageants](https://en.wikipedia.org/wiki/User:RealestPageants) | 3,965 |
+| 2026-12-09 22:28:10 | [Oksana Hrudzynska](https://en.wikipedia.org/wiki/Oksana_Hrudzynska) | [Arkistointi](https://en.wikipedia.org/wiki/User:Arkistointi) | 2,503 |
+| 2026-12-09 22:43:53 | [Ethiopian National Defense Force Headquarters](https://en.wikipedia.org/wiki/Ethiopian_National_Defense_Force_Headquarters) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 4,328 |
+| 2026-12-09 22:47:09 | [Dante III Alighieri](https://en.wikipedia.org/wiki/Dante_III_Alighieri) | [MacBrenner](https://en.wikipedia.org/wiki/User:MacBrenner) | 3,748 |
+| 2026-12-09 22:47:33 | [Joel Pérez Ramírez](https://en.wikipedia.org/wiki/Joel_P%C3%A9rez_Ram%C3%ADrez) | [BrazilianDude70](https://en.wikipedia.org/wiki/User:BrazilianDude70) | 3,346 |
+| 2026-12-09 22:50:20 | [Miss Palestine](https://en.wikipedia.org/wiki/Miss_Palestine) | [RaSriAiem](https://en.wikipedia.org/wiki/User:RaSriAiem) | 13,286 |
+| 2026-12-09 22:51:01 | [Euophrys undulata](https://en.wikipedia.org/wiki/Euophrys_undulata) | [Simongraham](https://en.wikipedia.org/wiki/User:Simongraham) | 1,052 |
+| 2026-12-09 22:51:50 | [Şehzade Mahmud](https://en.wikipedia.org/wiki/%C5%9Eehzade_Mahmud) | [Keivan.f](https://en.wikipedia.org/wiki/User:Keivan.f) | 208 |
+| 2026-12-09 22:58:09 | [Jonathan Moore (racing driver)](https://en.wikipedia.org/wiki/Jonathan_Moore_%28racing_driver%29) | [OJN-TinyBean](https://en.wikipedia.org/wiki/User:OJN-TinyBean) | 265 |
+| 2026-12-09 23:00:45 | [Collect & Praise series](https://en.wikipedia.org/wiki/Collect_%26_Praise_series) | [Mrtierne](https://en.wikipedia.org/wiki/User:Mrtierne) | 8,012 |
+| 2026-12-09 23:00:49 | [Xanti Pupuma](https://en.wikipedia.org/wiki/Xanti_Pupuma) | [Aneirinn](https://en.wikipedia.org/wiki/User:Aneirinn) | 8,671 |
+| 2026-12-09 23:02:02 | [Raúl Martínez Martínez](https://en.wikipedia.org/wiki/Ra%C3%BAl_Mart%C3%ADnez_Mart%C3%ADnez) | [BrazilianDude70](https://en.wikipedia.org/wiki/User:BrazilianDude70) | 3,617 |
+| 2026-12-09 23:02:48 | [Julia Cluett](https://en.wikipedia.org/wiki/Julia_Cluett) | [RealestPageants](https://en.wikipedia.org/wiki/User:RealestPageants) | 6,569 |
+| 2026-12-09 23:02:59 | [Chicago Film Critics Association Awards 2026](https://en.wikipedia.org/wiki/Chicago_Film_Critics_Association_Awards_2026) | [JuliánLeiva66](https://en.wikipedia.org/wiki/User:Juli%C3%A1nLeiva66) | 11,698 |
+| 2026-12-09 23:06:27 | [2026–27 Loyola Greyhounds women's basketball team](https://en.wikipedia.org/wiki/2026%E2%80%9327_Loyola_Greyhounds_women%27s_basketball_team) | [Lucas-4648](https://en.wikipedia.org/wiki/User:Lucas-4648) | 30,354 |
+| 2026-12-09 23:10:37 | [Vivian Stanley Thorp](https://en.wikipedia.org/wiki/Vivian_Stanley_Thorp) | [Penny Richards](https://en.wikipedia.org/wiki/User:Penny_Richards) | 9,712 |
+| 2026-12-09 23:17:37 | [Johannes Klingenberg](https://en.wikipedia.org/wiki/Johannes_Klingenberg) | [Maestroukr](https://en.wikipedia.org/wiki/User:Maestroukr) | 16,722 |
+| 2026-12-09 23:17:59 | [Forest of Illusion](https://en.wikipedia.org/wiki/Forest_of_Illusion) | [Iconoclasty](https://en.wikipedia.org/wiki/User:Iconoclasty) | 75,160 |
