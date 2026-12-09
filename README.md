@@ -13,45 +13,44 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-09 07:21 UTC](data/en/new-articles-2026-12-09T07-21-41Z.csv) | 13 |
-| Japanese | `ja` | [2026-12-09 07:21 UTC](data/ja/new-articles-2026-12-09T07-21-41Z.csv) | 12 |
-| Chinese | `zh` | [2026-12-09 07:21 UTC](data/zh/new-articles-2026-12-09T07-21-41Z.csv) | 4 |
-| French | `fr` | [2026-12-09 07:21 UTC](data/fr/new-articles-2026-12-09T07-21-41Z.csv) | 2 |
-| German | `de` | [2026-12-09 07:21 UTC](data/de/new-articles-2026-12-09T07-21-41Z.csv) | 6 |
-| Russian | `ru` | [2026-12-09 07:21 UTC](data/ru/new-articles-2026-12-09T07-21-41Z.csv) | 6 |
-| Spanish | `es` | [2026-12-09 07:21 UTC](data/es/new-articles-2026-12-09T07-21-41Z.csv) | 5 |
-| Italian | `it` | [2026-12-09 07:21 UTC](data/it/new-articles-2026-12-09T07-21-41Z.csv) | 2 |
+| English | `en` | [2026-12-09 08:19 UTC](data/en/new-articles-2026-12-09T08-19-50Z.csv) | 12 |
+| Japanese | `ja` | [2026-12-09 08:19 UTC](data/ja/new-articles-2026-12-09T08-19-50Z.csv) | 8 |
+| Chinese | `zh` | [2026-12-09 08:19 UTC](data/zh/new-articles-2026-12-09T08-19-50Z.csv) | 2 |
+| French | `fr` | [2026-12-09 08:19 UTC](data/fr/new-articles-2026-12-09T08-19-50Z.csv) | 3 |
+| German | `de` | [2026-12-09 08:19 UTC](data/de/new-articles-2026-12-09T08-19-50Z.csv) | 10 |
+| Russian | `ru` | [2026-12-09 08:19 UTC](data/ru/new-articles-2026-12-09T08-19-50Z.csv) | 7 |
+| Spanish | `es` | [2026-12-09 08:19 UTC](data/es/new-articles-2026-12-09T08-19-50Z.csv) | 6 |
+| Italian | `it` | [2026-12-09 08:19 UTC](data/it/new-articles-2026-12-09T08-19-50Z.csv) | 7 |
 | Portuguese | `pt` | [2026-12-09 04:21 UTC](data/pt/new-articles-2026-12-09T04-21-01Z.csv) | 4 |
-| Polish | `pl` | [2026-12-09 06:19 UTC](data/pl/new-articles-2026-12-09T06-19-18Z.csv) | 1 |
-| Arabic | `ar` | [2026-12-09 07:21 UTC](data/ar/new-articles-2026-12-09T07-21-41Z.csv) | 1 |
-| Persian | `fa` | [2026-12-09 07:21 UTC](data/fa/new-articles-2026-12-09T07-21-41Z.csv) | 5 |
-| Turkish | `tr` | [2026-12-09 06:19 UTC](data/tr/new-articles-2026-12-09T06-19-18Z.csv) | 2 |
-| Hebrew | `he` | [2026-12-09 07:21 UTC](data/he/new-articles-2026-12-09T07-21-41Z.csv) | 4 |
-| Swedish | `sv` | [2026-12-09 07:21 UTC](data/sv/new-articles-2026-12-09T07-21-41Z.csv) | 1 |
+| Polish | `pl` | [2026-12-09 08:19 UTC](data/pl/new-articles-2026-12-09T08-19-50Z.csv) | 3 |
+| Arabic | `ar` | [2026-12-09 08:19 UTC](data/ar/new-articles-2026-12-09T08-19-50Z.csv) | 3 |
+| Persian | `fa` | [2026-12-09 08:19 UTC](data/fa/new-articles-2026-12-09T08-19-50Z.csv) | 4 |
+| Turkish | `tr` | [2026-12-09 08:19 UTC](data/tr/new-articles-2026-12-09T08-19-50Z.csv) | 17 |
+| Hebrew | `he` | [2026-12-09 08:19 UTC](data/he/new-articles-2026-12-09T08-19-50Z.csv) | 4 |
+| Swedish | `sv` | [2026-12-09 08:19 UTC](data/sv/new-articles-2026-12-09T08-19-50Z.csv) | 4 |
 | Dutch | `nl` | [2026-12-09 02:21 UTC](data/nl/new-articles-2026-12-09T02-21-49Z.csv) | 1 |
-| Korean | `ko` | [2026-12-09 06:19 UTC](data/ko/new-articles-2026-12-09T06-19-18Z.csv) | 9 |
-| Indonesian | `id` | [2026-12-09 07:21 UTC](data/id/new-articles-2026-12-09T07-21-41Z.csv) | 41 |
-| Ukrainian | `uk` | [2026-12-09 07:21 UTC](data/uk/new-articles-2026-12-09T07-21-41Z.csv) | 2 |
-| Vietnamese | `vi` | [2026-12-09 07:21 UTC](data/vi/new-articles-2026-12-09T07-21-41Z.csv) | 2 |
+| Korean | `ko` | [2026-12-09 08:19 UTC](data/ko/new-articles-2026-12-09T08-19-50Z.csv) | 10 |
+| Indonesian | `id` | [2026-12-09 08:19 UTC](data/id/new-articles-2026-12-09T08-19-50Z.csv) | 17 |
+| Ukrainian | `uk` | [2026-12-09 08:19 UTC](data/uk/new-articles-2026-12-09T08-19-50Z.csv) | 8 |
+| Vietnamese | `vi` | [2026-12-09 08:19 UTC](data/vi/new-articles-2026-12-09T08-19-50Z.csv) | 3 |
 
-## English (en) — 2026-12-09 07:21 UTC
+## English (en) — 2026-12-09 08:19 UTC
 
-New articles created between 2026-12-09 06:19 UTC and 2026-12-09 07:21 UTC.
+New articles created between 2026-12-09 07:21 UTC and 2026-12-09 08:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-09T07-21-41Z.csv)
+[Full CSV](data/en/new-articles-2026-12-09T08-19-50Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-09 06:19:23 | [Mazliah ben Elijah ibn al-Bazak](https://en.wikipedia.org/wiki/Mazliah_ben_Elijah_ibn_al-Bazak) | [JewFan88](https://en.wikipedia.org/wiki/User:JewFan88) | 1,625 |
-| 2026-12-09 06:29:22 | [Nobitex](https://en.wikipedia.org/wiki/Nobitex) | [Winderone](https://en.wikipedia.org/wiki/User:Winderone) | 3,892 |
-| 2026-12-09 06:30:56 | [Chinese People Can Fly](https://en.wikipedia.org/wiki/Chinese_People_Can_Fly) | [Calisyrre](https://en.wikipedia.org/wiki/User:Calisyrre) | 3,589 |
-| 2026-12-09 06:33:10 | [Airlie, Melbourne](https://en.wikipedia.org/wiki/Airlie%2C_Melbourne) | [Rangasyd](https://en.wikipedia.org/wiki/User:Rangasyd) | 12,869 |
-| 2026-12-09 06:35:38 | [2021 Canadian federal election in Manitoba](https://en.wikipedia.org/wiki/2021_Canadian_federal_election_in_Manitoba) | [Politicsenthusiast06](https://en.wikipedia.org/wiki/User:Politicsenthusiast06) | 13,728 |
-| 2026-12-09 06:39:22 | [If on a Winter's Night (film)](https://en.wikipedia.org/wiki/If_on_a_Winter%27s_Night_%28film%29) | [Ajeeshkumar4u](https://en.wikipedia.org/wiki/User:Ajeeshkumar4u) | 14,939 |
-| 2026-12-09 06:42:29 | [Elizabeth L. Crory](https://en.wikipedia.org/wiki/Elizabeth_L._Crory) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 2,654 |
-| 2026-12-09 06:50:40 | [Strongylodon loheri](https://en.wikipedia.org/wiki/Strongylodon_loheri) | [Blucuriosity15](https://en.wikipedia.org/wiki/User:Blucuriosity15) | 1,579 |
-| 2026-12-09 07:09:54 | [Jugoslav Gašić](https://en.wikipedia.org/wiki/Jugoslav_Ga%C5%A1i%C4%87) | [Boja02](https://en.wikipedia.org/wiki/User:Boja02) | 2,831 |
-| 2026-12-09 07:12:21 | [Kunst zij ons doel (Amsterdam)](https://en.wikipedia.org/wiki/Kunst_zij_ons_doel_%28Amsterdam%29) | [Jvhertum](https://en.wikipedia.org/wiki/User:Jvhertum) | 8,013 |
-| 2026-12-09 07:16:58 | [Gautam Das (physician)](https://en.wikipedia.org/wiki/Gautam_Das_%28physician%29) | [Abeguragbf](https://en.wikipedia.org/wiki/User:Abeguragbf) | 9,431 |
-| 2026-12-09 07:18:56 | [Neobolus](https://en.wikipedia.org/wiki/Neobolus) | [WhyIsNameSoHardOmg- -](https://en.wikipedia.org/wiki/User:WhyIsNameSoHardOmg-_-) | 2,274 |
-| 2026-12-09 07:19:33 | [Philinorbis teramachii](https://en.wikipedia.org/wiki/Philinorbis_teramachii) | [MargaretRDonald](https://en.wikipedia.org/wiki/User:MargaretRDonald) | 1,536 |
+| 2026-12-09 07:21:52 | [Frank Nance](https://en.wikipedia.org/wiki/Frank_Nance) | [Hirolovesswords](https://en.wikipedia.org/wiki/User:Hirolovesswords) | 9,206 |
+| 2026-12-09 07:29:04 | [Thomas H. Begay](https://en.wikipedia.org/wiki/Thomas_H._Begay) | [SkateawayDS](https://en.wikipedia.org/wiki/User:SkateawayDS) | 8,851 |
+| 2026-12-09 07:36:25 | [M. K. Baig](https://en.wikipedia.org/wiki/M._K._Baig) | [Davidindia](https://en.wikipedia.org/wiki/User:Davidindia) | 2,375 |
+| 2026-12-09 07:47:00 | [Melbourne University Liberal Club](https://en.wikipedia.org/wiki/Melbourne_University_Liberal_Club) | [Cdeverist3934](https://en.wikipedia.org/wiki/User:Cdeverist3934) | 6,899 |
+| 2026-12-09 07:52:53 | [Siege of Ciudad Rodrigo (1706)](https://en.wikipedia.org/wiki/Siege_of_Ciudad_Rodrigo_%281706%29) | [Filiep](https://en.wikipedia.org/wiki/User:Filiep) | 5,683 |
+| 2026-12-09 07:53:32 | [Scarabaeus wilsoni](https://en.wikipedia.org/wiki/Scarabaeus_wilsoni) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,989 |
+| 2026-12-09 07:54:44 | [Zahalan (album)](https://en.wikipedia.org/wiki/Zahalan_%28album%29) | [Karl Twist](https://en.wikipedia.org/wiki/User:Karl_Twist) | 4,458 |
+| 2026-12-09 08:05:16 | [Chirodiner](https://en.wikipedia.org/wiki/Chirodiner) | [Tiger Shankar](https://en.wikipedia.org/wiki/User:Tiger_Shankar) | 10,318 |
+| 2026-12-09 08:08:28 | [Life Guidance](https://en.wikipedia.org/wiki/Life_Guidance) | [Cavarrone](https://en.wikipedia.org/wiki/User:Cavarrone) | 4,233 |
+| 2026-12-09 08:12:23 | [Foodie Media Berhad](https://en.wikipedia.org/wiki/Foodie_Media_Berhad) | [Benlol98](https://en.wikipedia.org/wiki/User:Benlol98) | 3,191 |
+| 2026-12-09 08:15:32 | [Klasiko F.C.](https://en.wikipedia.org/wiki/Klasiko_F.C.) | [FM Malaysia](https://en.wikipedia.org/wiki/User:FM_Malaysia) | 7,668 |
+| 2026-12-09 08:18:05 | [Jagat Singh of Bahanpur](https://en.wikipedia.org/wiki/Jagat_Singh_of_Bahanpur) | [How3336](https://en.wikipedia.org/wiki/User:How3336) | 880 |
