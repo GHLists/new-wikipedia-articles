@@ -13,37 +13,43 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-10 03:20 UTC](data/en/new-articles-2026-12-10T03-20-22Z.csv) | 5 |
-| Japanese | `ja` | [2026-12-10 03:20 UTC](data/ja/new-articles-2026-12-10T03-20-22Z.csv) | 10 |
-| Chinese | `zh` | [2026-12-10 03:20 UTC](data/zh/new-articles-2026-12-10T03-20-22Z.csv) | 6 |
+| English | `en` | [2026-12-10 04:23 UTC](data/en/new-articles-2026-12-10T04-23-27Z.csv) | 11 |
+| Japanese | `ja` | [2026-12-10 04:23 UTC](data/ja/new-articles-2026-12-10T04-23-27Z.csv) | 3 |
+| Chinese | `zh` | [2026-12-10 04:23 UTC](data/zh/new-articles-2026-12-10T04-23-27Z.csv) | 4 |
 | French | `fr` | [2026-12-10 03:20 UTC](data/fr/new-articles-2026-12-10T03-20-22Z.csv) | 1 |
-| German | `de` | [2026-12-10 03:20 UTC](data/de/new-articles-2026-12-10T03-20-22Z.csv) | 4 |
-| Russian | `ru` | [2026-12-10 03:20 UTC](data/ru/new-articles-2026-12-10T03-20-22Z.csv) | 2 |
-| Spanish | `es` | [2026-12-10 03:20 UTC](data/es/new-articles-2026-12-10T03-20-22Z.csv) | 11 |
+| German | `de` | [2026-12-10 04:23 UTC](data/de/new-articles-2026-12-10T04-23-27Z.csv) | 1 |
+| Russian | `ru` | [2026-12-10 04:23 UTC](data/ru/new-articles-2026-12-10T04-23-27Z.csv) | 4 |
+| Spanish | `es` | [2026-12-10 04:23 UTC](data/es/new-articles-2026-12-10T04-23-27Z.csv) | 11 |
 | Italian | `it` | [2026-12-10 03:20 UTC](data/it/new-articles-2026-12-10T03-20-22Z.csv) | 1 |
-| Portuguese | `pt` | [2026-12-10 03:20 UTC](data/pt/new-articles-2026-12-10T03-20-22Z.csv) | 4 |
-| Polish | `pl` | [2026-12-10 03:20 UTC](data/pl/new-articles-2026-12-10T03-20-22Z.csv) | 4 |
-| Arabic | `ar` | [2026-12-10 03:20 UTC](data/ar/new-articles-2026-12-10T03-20-22Z.csv) | 7 |
-| Persian | `fa` | [2026-12-10 02:18 UTC](data/fa/new-articles-2026-12-10T02-18-39Z.csv) | 1 |
+| Portuguese | `pt` | [2026-12-10 04:23 UTC](data/pt/new-articles-2026-12-10T04-23-27Z.csv) | 4 |
+| Polish | `pl` | [2026-12-10 04:23 UTC](data/pl/new-articles-2026-12-10T04-23-27Z.csv) | 1 |
+| Arabic | `ar` | [2026-12-10 04:23 UTC](data/ar/new-articles-2026-12-10T04-23-27Z.csv) | 7 |
+| Persian | `fa` | [2026-12-10 04:23 UTC](data/fa/new-articles-2026-12-10T04-23-27Z.csv) | 1 |
 | Turkish | `tr` | [2026-12-10 03:20 UTC](data/tr/new-articles-2026-12-10T03-20-22Z.csv) | 1 |
-| Hebrew | `he` | [2026-12-10 03:20 UTC](data/he/new-articles-2026-12-10T03-20-22Z.csv) | 1 |
-| Swedish | `sv` | [2026-12-10 03:20 UTC](data/sv/new-articles-2026-12-10T03-20-22Z.csv) | 2 |
-| Dutch | `nl` | [2026-12-10 03:20 UTC](data/nl/new-articles-2026-12-10T03-20-22Z.csv) | 1 |
-| Korean | `ko` | [2026-12-10 03:20 UTC](data/ko/new-articles-2026-12-10T03-20-22Z.csv) | 2 |
-| Indonesian | `id` | [2026-12-10 03:20 UTC](data/id/new-articles-2026-12-10T03-20-22Z.csv) | 9 |
-| Ukrainian | `uk` | [2026-12-10 02:18 UTC](data/uk/new-articles-2026-12-10T02-18-39Z.csv) | 1 |
-| Vietnamese | `vi` | [2026-12-10 02:18 UTC](data/vi/new-articles-2026-12-10T02-18-39Z.csv) | 1 |
+| Hebrew | `he` | [2026-12-10 04:23 UTC](data/he/new-articles-2026-12-10T04-23-27Z.csv) | 1 |
+| Swedish | `sv` | [2026-12-10 04:23 UTC](data/sv/new-articles-2026-12-10T04-23-27Z.csv) | 1 |
+| Dutch | `nl` | [2026-12-10 04:23 UTC](data/nl/new-articles-2026-12-10T04-23-27Z.csv) | 2 |
+| Korean | `ko` | [2026-12-10 04:23 UTC](data/ko/new-articles-2026-12-10T04-23-27Z.csv) | 5 |
+| Indonesian | `id` | [2026-12-10 04:23 UTC](data/id/new-articles-2026-12-10T04-23-27Z.csv) | 17 |
+| Ukrainian | `uk` | [2026-12-10 04:23 UTC](data/uk/new-articles-2026-12-10T04-23-27Z.csv) | 1 |
+| Vietnamese | `vi` | [2026-12-10 04:23 UTC](data/vi/new-articles-2026-12-10T04-23-27Z.csv) | 3 |
 
-## English (en) — 2026-12-10 03:20 UTC
+## English (en) — 2026-12-10 04:23 UTC
 
-New articles created between 2026-12-10 02:18 UTC and 2026-12-10 03:20 UTC.
+New articles created between 2026-12-10 03:20 UTC and 2026-12-10 04:23 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-10T03-20-22Z.csv)
+[Full CSV](data/en/new-articles-2026-12-10T04-23-27Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-10 02:30:30 | [1995 UCI Road World Championships – Women's road race](https://en.wikipedia.org/wiki/1995_UCI_Road_World_Championships_%E2%80%93_Women%27s_road_race) | [Kiwipete](https://en.wikipedia.org/wiki/User:Kiwipete) | 11,124 |
-| 2026-12-10 02:46:06 | [Laski family](https://en.wikipedia.org/wiki/Laski_family) | [Ernst007](https://en.wikipedia.org/wiki/User:Ernst007) | 7,603 |
-| 2026-12-10 02:58:55 | [Zhemchug building](https://en.wikipedia.org/wiki/Zhemchug_building) | [Mupper-san](https://en.wikipedia.org/wiki/User:Mupper-san) | 15,347 |
-| 2026-12-10 03:06:36 | [Paractiornis](https://en.wikipedia.org/wiki/Paractiornis) | [NGPezz](https://en.wikipedia.org/wiki/User:NGPezz) | 2,596 |
-| 2026-12-10 03:18:32 | [Chaeropus baynesi](https://en.wikipedia.org/wiki/Chaeropus_baynesi) | [Ankylosaur Enthusiast](https://en.wikipedia.org/wiki/User:Ankylosaur_Enthusiast) | 10,824 |
+| 2026-12-10 03:22:22 | [Porter's Chapel Academy](https://en.wikipedia.org/wiki/Porter%27s_Chapel_Academy) | [XTREME542](https://en.wikipedia.org/wiki/User:XTREME542) | 3,477 |
+| 2026-12-10 03:27:48 | [Baye Ndongo](https://en.wikipedia.org/wiki/Baye_Ndongo) | [TarheelBornBred](https://en.wikipedia.org/wiki/User:TarheelBornBred) | 18,237 |
+| 2026-12-10 03:38:25 | [Nikita Kokosh](https://en.wikipedia.org/wiki/Nikita_Kokosh) | [Factofk1ckboxing](https://en.wikipedia.org/wiki/User:Factofk1ckboxing) | 1,329 |
+| 2026-12-10 03:39:39 | [Vasile Corcodel](https://en.wikipedia.org/wiki/Vasile_Corcodel) | [Factofk1ckboxing](https://en.wikipedia.org/wiki/User:Factofk1ckboxing) | 1,350 |
+| 2026-12-10 03:46:42 | [Sergio Aguayo (footballer)](https://en.wikipedia.org/wiki/Sergio_Aguayo_%28footballer%29) | [Intruder007](https://en.wikipedia.org/wiki/User:Intruder007) | 8,882 |
+| 2026-12-10 03:59:27 | [Tante Sonya](https://en.wikipedia.org/wiki/Tante_Sonya) | [DannyMalhotra](https://en.wikipedia.org/wiki/User:DannyMalhotra) | 6,896 |
+| 2026-12-10 04:06:20 | [Wanda Northcutt](https://en.wikipedia.org/wiki/Wanda_Northcutt) | [Koala15](https://en.wikipedia.org/wiki/User:Koala15) | 1,831 |
+| 2026-12-10 04:10:01 | [Salil Arora](https://en.wikipedia.org/wiki/Salil_Arora) | [Independent26](https://en.wikipedia.org/wiki/User:Independent26) | 6,182 |
+| 2026-12-10 04:10:06 | [Charles Gauci (officer of arms)](https://en.wikipedia.org/wiki/Charles_Gauci_%28officer_of_arms%29) | [ChuckDabs](https://en.wikipedia.org/wiki/User:ChuckDabs) | 7,743 |
+| 2026-12-10 04:10:45 | [Tales of Reincarnation in Maydare](https://en.wikipedia.org/wiki/Tales_of_Reincarnation_in_Maydare) | [Narutolovehinata5](https://en.wikipedia.org/wiki/User:Narutolovehinata5) | 302 |
+| 2026-12-10 04:13:44 | [Cherry Garden](https://en.wikipedia.org/wiki/Cherry_Garden) | [Another Believer](https://en.wikipedia.org/wiki/User:Another_Believer) | 5,958 |
