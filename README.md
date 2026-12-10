@@ -13,46 +13,46 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-10 07:21 UTC](data/en/new-articles-2026-12-10T07-21-20Z.csv) | 14 |
-| Japanese | `ja` | [2026-12-10 07:21 UTC](data/ja/new-articles-2026-12-10T07-21-20Z.csv) | 10 |
-| Chinese | `zh` | [2026-12-10 07:21 UTC](data/zh/new-articles-2026-12-10T07-21-20Z.csv) | 10 |
-| French | `fr` | [2026-12-10 07:21 UTC](data/fr/new-articles-2026-12-10T07-21-20Z.csv) | 3 |
-| German | `de` | [2026-12-10 07:21 UTC](data/de/new-articles-2026-12-10T07-21-20Z.csv) | 10 |
-| Russian | `ru` | [2026-12-10 07:21 UTC](data/ru/new-articles-2026-12-10T07-21-20Z.csv) | 9 |
-| Spanish | `es` | [2026-12-10 07:21 UTC](data/es/new-articles-2026-12-10T07-21-20Z.csv) | 4 |
-| Italian | `it` | [2026-12-10 07:21 UTC](data/it/new-articles-2026-12-10T07-21-20Z.csv) | 2 |
+| English | `en` | [2026-12-10 08:18 UTC](data/en/new-articles-2026-12-10T08-18-35Z.csv) | 14 |
+| Japanese | `ja` | [2026-12-10 08:18 UTC](data/ja/new-articles-2026-12-10T08-18-35Z.csv) | 11 |
+| Chinese | `zh` | [2026-12-10 08:18 UTC](data/zh/new-articles-2026-12-10T08-18-35Z.csv) | 6 |
+| French | `fr` | [2026-12-10 08:18 UTC](data/fr/new-articles-2026-12-10T08-18-35Z.csv) | 4 |
+| German | `de` | [2026-12-10 08:18 UTC](data/de/new-articles-2026-12-10T08-18-35Z.csv) | 12 |
+| Russian | `ru` | [2026-12-10 08:18 UTC](data/ru/new-articles-2026-12-10T08-18-35Z.csv) | 11 |
+| Spanish | `es` | [2026-12-10 08:18 UTC](data/es/new-articles-2026-12-10T08-18-35Z.csv) | 8 |
+| Italian | `it` | [2026-12-10 08:18 UTC](data/it/new-articles-2026-12-10T08-18-35Z.csv) | 5 |
 | Portuguese | `pt` | [2026-12-10 07:21 UTC](data/pt/new-articles-2026-12-10T07-21-20Z.csv) | 3 |
-| Polish | `pl` | [2026-12-10 07:21 UTC](data/pl/new-articles-2026-12-10T07-21-20Z.csv) | 3 |
-| Arabic | `ar` | [2026-12-10 07:21 UTC](data/ar/new-articles-2026-12-10T07-21-20Z.csv) | 2 |
-| Persian | `fa` | [2026-12-10 07:21 UTC](data/fa/new-articles-2026-12-10T07-21-20Z.csv) | 3 |
-| Turkish | `tr` | [2026-12-10 07:21 UTC](data/tr/new-articles-2026-12-10T07-21-20Z.csv) | 2 |
-| Hebrew | `he` | [2026-12-10 07:21 UTC](data/he/new-articles-2026-12-10T07-21-20Z.csv) | 3 |
-| Swedish | `sv` | [2026-12-10 07:21 UTC](data/sv/new-articles-2026-12-10T07-21-20Z.csv) | 4 |
-| Dutch | `nl` | [2026-12-10 07:21 UTC](data/nl/new-articles-2026-12-10T07-21-20Z.csv) | 3 |
-| Korean | `ko` | [2026-12-10 07:21 UTC](data/ko/new-articles-2026-12-10T07-21-20Z.csv) | 3 |
-| Indonesian | `id` | [2026-12-10 07:21 UTC](data/id/new-articles-2026-12-10T07-21-20Z.csv) | 7 |
-| Ukrainian | `uk` | [2026-12-10 07:21 UTC](data/uk/new-articles-2026-12-10T07-21-20Z.csv) | 8 |
-| Vietnamese | `vi` | [2026-12-10 06:18 UTC](data/vi/new-articles-2026-12-10T06-18-34Z.csv) | 1 |
+| Polish | `pl` | [2026-12-10 08:18 UTC](data/pl/new-articles-2026-12-10T08-18-35Z.csv) | 3 |
+| Arabic | `ar` | [2026-12-10 08:18 UTC](data/ar/new-articles-2026-12-10T08-18-35Z.csv) | 10 |
+| Persian | `fa` | [2026-12-10 08:18 UTC](data/fa/new-articles-2026-12-10T08-18-35Z.csv) | 4 |
+| Turkish | `tr` | [2026-12-10 08:18 UTC](data/tr/new-articles-2026-12-10T08-18-35Z.csv) | 2 |
+| Hebrew | `he` | [2026-12-10 08:18 UTC](data/he/new-articles-2026-12-10T08-18-35Z.csv) | 3 |
+| Swedish | `sv` | [2026-12-10 08:18 UTC](data/sv/new-articles-2026-12-10T08-18-35Z.csv) | 6 |
+| Dutch | `nl` | [2026-12-10 08:18 UTC](data/nl/new-articles-2026-12-10T08-18-35Z.csv) | 6 |
+| Korean | `ko` | [2026-12-10 08:18 UTC](data/ko/new-articles-2026-12-10T08-18-35Z.csv) | 6 |
+| Indonesian | `id` | [2026-12-10 08:18 UTC](data/id/new-articles-2026-12-10T08-18-35Z.csv) | 4 |
+| Ukrainian | `uk` | [2026-12-10 08:18 UTC](data/uk/new-articles-2026-12-10T08-18-35Z.csv) | 4 |
+| Vietnamese | `vi` | [2026-12-10 08:18 UTC](data/vi/new-articles-2026-12-10T08-18-35Z.csv) | 3 |
 
-## English (en) — 2026-12-10 07:21 UTC
+## English (en) — 2026-12-10 08:18 UTC
 
-New articles created between 2026-12-10 06:18 UTC and 2026-12-10 07:21 UTC.
+New articles created between 2026-12-10 07:21 UTC and 2026-12-10 08:18 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-10T07-21-20Z.csv)
+[Full CSV](data/en/new-articles-2026-12-10T08-18-35Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-10 06:19:49 | [List of Uzbekistan Super League hat-tricks](https://en.wikipedia.org/wiki/List_of_Uzbekistan_Super_League_hat-tricks) | [Umarxon III](https://en.wikipedia.org/wiki/User:Umarxon_III) | 40,747 |
-| 2026-12-10 06:23:52 | [Shayad Kay Bahar Aaye](https://en.wikipedia.org/wiki/Shayad_Kay_Bahar_Aaye) | [Qoeudjsn](https://en.wikipedia.org/wiki/User:Qoeudjsn) | 1,481 |
-| 2026-12-10 06:24:11 | [Encube ethical](https://en.wikipedia.org/wiki/Encube_ethical) | [Jparag2k](https://en.wikipedia.org/wiki/User:Jparag2k) | 4,958 |
-| 2026-12-10 06:37:21 | [Martín Goerling Lara](https://en.wikipedia.org/wiki/Mart%C3%ADn_Goerling_Lara) | [Dainshku](https://en.wikipedia.org/wiki/User:Dainshku) | 7,993 |
-| 2026-12-10 06:45:51 | [Battle of Vahator](https://en.wikipedia.org/wiki/Battle_of_Vahator) | [Lightningblade23](https://en.wikipedia.org/wiki/User:Lightningblade23) | 11,570 |
-| 2026-12-10 06:48:05 | [Askar Suleimenov](https://en.wikipedia.org/wiki/Askar_Suleimenov) | [Mmmuuu666](https://en.wikipedia.org/wiki/User:Mmmuuu666) | 36,787 |
-| 2026-12-10 06:49:19 | [Piatt Pund](https://en.wikipedia.org/wiki/Piatt_Pund) | [Evedawn99](https://en.wikipedia.org/wiki/User:Evedawn99) | 8,571 |
-| 2026-12-10 06:55:52 | [2027 Taiwanese legislative by-elections](https://en.wikipedia.org/wiki/2027_Taiwanese_legislative_by-elections) | [Vycl1994](https://en.wikipedia.org/wiki/User:Vycl1994) | 1,061 |
-| 2026-12-10 06:56:34 | [National Film Award for Best Non-Feature Film Promoting National, Social and Environmental Values](https://en.wikipedia.org/wiki/National_Film_Award_for_Best_Non-Feature_Film_Promoting_National%2C_Social_and_Environmental_Values) | [Jayanthkumar123](https://en.wikipedia.org/wiki/User:Jayanthkumar123) | 5,926 |
-| 2026-12-10 07:07:49 | [Tamirul Millat Kamil Madrasa](https://en.wikipedia.org/wiki/Tamirul_Millat_Kamil_Madrasa) | [Ahammed Saad](https://en.wikipedia.org/wiki/User:Ahammed_Saad) | 17,368 |
-| 2026-12-10 07:09:26 | [Z32 (film)](https://en.wikipedia.org/wiki/Z32_%28film%29) | [Cavarrone](https://en.wikipedia.org/wiki/User:Cavarrone) | 2,854 |
-| 2026-12-10 07:11:08 | [Mohunbaganer Meye](https://en.wikipedia.org/wiki/Mohunbaganer_Meye) | [Pinakpani](https://en.wikipedia.org/wiki/User:Pinakpani) | 1,646 |
-| 2026-12-10 07:11:50 | [Beihekou Waterworks](https://en.wikipedia.org/wiki/Beihekou_Waterworks) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 6,223 |
-| 2026-12-10 07:17:24 | [National Film Award for Best Documentary](https://en.wikipedia.org/wiki/National_Film_Award_for_Best_Documentary) | [Jayanthkumar123](https://en.wikipedia.org/wiki/User:Jayanthkumar123) | 5,766 |
+| 2026-12-10 07:27:36 | [2027 Malaysia Open (badminton)](https://en.wikipedia.org/wiki/2027_Malaysia_Open_%28badminton%29) | [Sky fan.1](https://en.wikipedia.org/wiki/User:Sky_fan.1) | 65,338 |
+| 2026-12-10 07:28:10 | [Covi Quintana](https://en.wikipedia.org/wiki/Covi_Quintana) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 5,063 |
+| 2026-12-10 07:33:50 | [Mohini (white tiger)](https://en.wikipedia.org/wiki/Mohini_%28white_tiger%29) | [Tomer T](https://en.wikipedia.org/wiki/User:Tomer_T) | 10,236 |
+| 2026-12-10 07:39:16 | [Mathers Bar](https://en.wikipedia.org/wiki/Mathers_Bar) | [Mmberney](https://en.wikipedia.org/wiki/User:Mmberney) | 6,095 |
+| 2026-12-10 07:43:57 | [Sorm Borith](https://en.wikipedia.org/wiki/Sorm_Borith) | [Camboeditor](https://en.wikipedia.org/wiki/User:Camboeditor) | 2,885 |
+| 2026-12-10 07:48:05 | [2027 World Wheelchair Curling Championship](https://en.wikipedia.org/wiki/2027_World_Wheelchair_Curling_Championship) | [TracyFleuryFan](https://en.wikipedia.org/wiki/User:TracyFleuryFan) | 21,033 |
+| 2026-12-10 07:52:05 | [Gorrie (surname)](https://en.wikipedia.org/wiki/Gorrie_%28surname%29) | [Charles Matthews](https://en.wikipedia.org/wiki/User:Charles_Matthews) | 607 |
+| 2026-12-10 07:52:34 | [Tonya Burns (mayor)](https://en.wikipedia.org/wiki/Tonya_Burns_%28mayor%29) | [RoundSquare](https://en.wikipedia.org/wiki/User:RoundSquare) | 6,903 |
+| 2026-12-10 07:53:14 | [1944–45 American Basketball League season](https://en.wikipedia.org/wiki/1944%E2%80%9345_American_Basketball_League_season) | [QBKennedy](https://en.wikipedia.org/wiki/User:QBKennedy) | 27,083 |
+| 2026-12-10 07:55:45 | [1945–46 American Basketball League season](https://en.wikipedia.org/wiki/1945%E2%80%9346_American_Basketball_League_season) | [QBKennedy](https://en.wikipedia.org/wiki/User:QBKennedy) | 25,624 |
+| 2026-12-10 08:01:06 | [1946–47 American Basketball League season](https://en.wikipedia.org/wiki/1946%E2%80%9347_American_Basketball_League_season) | [QBKennedy](https://en.wikipedia.org/wiki/User:QBKennedy) | 46,945 |
+| 2026-12-10 08:05:10 | [A History of Paper](https://en.wikipedia.org/wiki/A_History_of_Paper) | [Del Alon](https://en.wikipedia.org/wiki/User:Del_Alon) | 5,975 |
+| 2026-12-10 08:05:49 | [Senso (White Out album)](https://en.wikipedia.org/wiki/Senso_%28White_Out_album%29) | [Fundgy](https://en.wikipedia.org/wiki/User:Fundgy) | 7,712 |
+| 2026-12-10 08:16:20 | [Plankton (Ryuichi Sakamoto album)](https://en.wikipedia.org/wiki/Plankton_%28Ryuichi_Sakamoto_album%29) | [Lamro](https://en.wikipedia.org/wiki/User:Lamro) | 3,191 |
