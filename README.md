@@ -13,48 +13,55 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-10 12:18 UTC](data/en/new-articles-2026-12-10T12-18-39Z.csv) | 16 |
-| Japanese | `ja` | [2026-12-10 12:18 UTC](data/ja/new-articles-2026-12-10T12-18-39Z.csv) | 7 |
-| Chinese | `zh` | [2026-12-10 12:18 UTC](data/zh/new-articles-2026-12-10T12-18-39Z.csv) | 25 |
-| French | `fr` | [2026-12-10 12:18 UTC](data/fr/new-articles-2026-12-10T12-18-39Z.csv) | 7 |
-| German | `de` | [2026-12-10 12:18 UTC](data/de/new-articles-2026-12-10T12-18-39Z.csv) | 9 |
-| Russian | `ru` | [2026-12-10 12:18 UTC](data/ru/new-articles-2026-12-10T12-18-39Z.csv) | 10 |
-| Spanish | `es` | [2026-12-10 12:18 UTC](data/es/new-articles-2026-12-10T12-18-39Z.csv) | 4 |
-| Italian | `it` | [2026-12-10 12:18 UTC](data/it/new-articles-2026-12-10T12-18-39Z.csv) | 9 |
-| Portuguese | `pt` | [2026-12-10 12:18 UTC](data/pt/new-articles-2026-12-10T12-18-39Z.csv) | 3 |
-| Polish | `pl` | [2026-12-10 12:18 UTC](data/pl/new-articles-2026-12-10T12-18-39Z.csv) | 2 |
-| Arabic | `ar` | [2026-12-10 12:18 UTC](data/ar/new-articles-2026-12-10T12-18-39Z.csv) | 13 |
-| Persian | `fa` | [2026-12-10 12:18 UTC](data/fa/new-articles-2026-12-10T12-18-39Z.csv) | 7 |
-| Turkish | `tr` | [2026-12-10 12:18 UTC](data/tr/new-articles-2026-12-10T12-18-39Z.csv) | 4 |
-| Hebrew | `he` | [2026-12-10 12:18 UTC](data/he/new-articles-2026-12-10T12-18-39Z.csv) | 3 |
-| Swedish | `sv` | [2026-12-10 12:18 UTC](data/sv/new-articles-2026-12-10T12-18-39Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-10 12:18 UTC](data/nl/new-articles-2026-12-10T12-18-39Z.csv) | 11 |
-| Korean | `ko` | [2026-12-10 12:18 UTC](data/ko/new-articles-2026-12-10T12-18-39Z.csv) | 6 |
-| Indonesian | `id` | [2026-12-10 12:18 UTC](data/id/new-articles-2026-12-10T12-18-39Z.csv) | 3 |
-| Ukrainian | `uk` | [2026-12-10 12:18 UTC](data/uk/new-articles-2026-12-10T12-18-39Z.csv) | 15 |
-| Vietnamese | `vi` | [2026-12-10 12:18 UTC](data/vi/new-articles-2026-12-10T12-18-39Z.csv) | 2 |
+| English | `en` | [2026-12-10 13:20 UTC](data/en/new-articles-2026-12-10T13-20-51Z.csv) | 23 |
+| Japanese | `ja` | [2026-12-10 13:20 UTC](data/ja/new-articles-2026-12-10T13-20-51Z.csv) | 13 |
+| Chinese | `zh` | [2026-12-10 13:20 UTC](data/zh/new-articles-2026-12-10T13-20-51Z.csv) | 16 |
+| French | `fr` | [2026-12-10 13:20 UTC](data/fr/new-articles-2026-12-10T13-20-51Z.csv) | 6 |
+| German | `de` | [2026-12-10 13:20 UTC](data/de/new-articles-2026-12-10T13-20-51Z.csv) | 12 |
+| Russian | `ru` | [2026-12-10 13:20 UTC](data/ru/new-articles-2026-12-10T13-20-51Z.csv) | 11 |
+| Spanish | `es` | [2026-12-10 13:20 UTC](data/es/new-articles-2026-12-10T13-20-51Z.csv) | 5 |
+| Italian | `it` | [2026-12-10 13:20 UTC](data/it/new-articles-2026-12-10T13-20-51Z.csv) | 5 |
+| Portuguese | `pt` | [2026-12-10 13:20 UTC](data/pt/new-articles-2026-12-10T13-20-51Z.csv) | 5 |
+| Polish | `pl` | [2026-12-10 13:20 UTC](data/pl/new-articles-2026-12-10T13-20-51Z.csv) | 5 |
+| Arabic | `ar` | [2026-12-10 13:20 UTC](data/ar/new-articles-2026-12-10T13-20-51Z.csv) | 12 |
+| Persian | `fa` | [2026-12-10 13:20 UTC](data/fa/new-articles-2026-12-10T13-20-51Z.csv) | 8 |
+| Turkish | `tr` | [2026-12-10 13:20 UTC](data/tr/new-articles-2026-12-10T13-20-51Z.csv) | 1 |
+| Hebrew | `he` | [2026-12-10 13:20 UTC](data/he/new-articles-2026-12-10T13-20-51Z.csv) | 3 |
+| Swedish | `sv` | [2026-12-10 13:20 UTC](data/sv/new-articles-2026-12-10T13-20-51Z.csv) | 7 |
+| Dutch | `nl` | [2026-12-10 13:20 UTC](data/nl/new-articles-2026-12-10T13-20-51Z.csv) | 9 |
+| Korean | `ko` | [2026-12-10 13:20 UTC](data/ko/new-articles-2026-12-10T13-20-51Z.csv) | 9 |
+| Indonesian | `id` | [2026-12-10 13:20 UTC](data/id/new-articles-2026-12-10T13-20-51Z.csv) | 4 |
+| Ukrainian | `uk` | [2026-12-10 13:20 UTC](data/uk/new-articles-2026-12-10T13-20-51Z.csv) | 5 |
+| Vietnamese | `vi` | [2026-12-10 13:20 UTC](data/vi/new-articles-2026-12-10T13-20-51Z.csv) | 6 |
 
-## English (en) — 2026-12-10 12:18 UTC
+## English (en) — 2026-12-10 13:20 UTC
 
-New articles created between 2026-12-10 11:18 UTC and 2026-12-10 12:18 UTC.
+New articles created between 2026-12-10 12:18 UTC and 2026-12-10 13:20 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-10T12-18-39Z.csv)
+[Full CSV](data/en/new-articles-2026-12-10T13-20-51Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-10 11:23:43 | [Bayraktar Spor Kulübü](https://en.wikipedia.org/wiki/Bayraktar_Spor_Kul%C3%BCb%C3%BC) | [The Leroysane](https://en.wikipedia.org/wiki/User:The_Leroysane) | 1,395 |
-| 2026-12-10 11:28:57 | [Garreta nitens](https://en.wikipedia.org/wiki/Garreta_nitens) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,794 |
-| 2026-12-10 11:29:40 | [2027 ASB Classic](https://en.wikipedia.org/wiki/2027_ASB_Classic) | [Yimingbao](https://en.wikipedia.org/wiki/User:Yimingbao) | 5,356 |
-| 2026-12-10 11:31:35 | [National Film Award for Best Script](https://en.wikipedia.org/wiki/National_Film_Award_for_Best_Script) | [Jayanthkumar123](https://en.wikipedia.org/wiki/User:Jayanthkumar123) | 4,454 |
-| 2026-12-10 11:36:03 | [Galleria dello Scudo](https://en.wikipedia.org/wiki/Galleria_dello_Scudo) | [Neuromancer2022](https://en.wikipedia.org/wiki/User:Neuromancer2022) | 17,679 |
-| 2026-12-10 11:36:58 | [Garreta wahlbergi](https://en.wikipedia.org/wiki/Garreta_wahlbergi) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,276 |
-| 2026-12-10 11:42:32 | [Garreta rutilans](https://en.wikipedia.org/wiki/Garreta_rutilans) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,192 |
-| 2026-12-10 11:46:23 | [UNC5792](https://en.wikipedia.org/wiki/UNC5792) | [Jgmac1106](https://en.wikipedia.org/wiki/User:Jgmac1106) | 172 |
-| 2026-12-10 11:47:54 | [Roy Lanterman](https://en.wikipedia.org/wiki/Roy_Lanterman) | [Hirolovesswords](https://en.wikipedia.org/wiki/User:Hirolovesswords) | 7,924 |
-| 2026-12-10 11:54:30 | [Garreta lugens](https://en.wikipedia.org/wiki/Garreta_lugens) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,067 |
-| 2026-12-10 11:56:52 | [Honigpumpe](https://en.wikipedia.org/wiki/Honigpumpe) | [フランベ](https://en.wikipedia.org/wiki/User:%E3%83%95%E3%83%A9%E3%83%B3%E3%83%99) | 6,610 |
-| 2026-12-10 12:01:48 | [2023 France Women's Sevens](https://en.wikipedia.org/wiki/2023_France_Women%27s_Sevens) | [StefanCoetzee5739](https://en.wikipedia.org/wiki/User:StefanCoetzee5739) | 9,730 |
-| 2026-12-10 12:03:42 | [Crassula aphylla](https://en.wikipedia.org/wiki/Crassula_aphylla) | [Abductive](https://en.wikipedia.org/wiki/User:Abductive) | 1,804 |
-| 2026-12-10 12:06:01 | [Biggest Heist Ever](https://en.wikipedia.org/wiki/Biggest_Heist_Ever) | [Nicholas0](https://en.wikipedia.org/wiki/User:Nicholas0) | 4,699 |
-| 2026-12-10 12:12:18 | [Violence against women in the country of Georgia](https://en.wikipedia.org/wiki/Violence_against_women_in_the_country_of_Georgia) | [Ipigott](https://en.wikipedia.org/wiki/User:Ipigott) | 2,152 |
-| 2026-12-10 12:17:31 | [Joseph boam](https://en.wikipedia.org/wiki/Joseph_boam) | [WeWexiPix](https://en.wikipedia.org/wiki/User:WeWexiPix) | 7,706 |
+| 2026-12-10 12:19:28 | [Stavros A. Zenios (author)](https://en.wikipedia.org/wiki/Stavros_A._Zenios_%28author%29) | [Valariana](https://en.wikipedia.org/wiki/User:Valariana) | 12,571 |
+| 2026-12-10 12:25:23 | [2027 Premier League Darts](https://en.wikipedia.org/wiki/2027_Premier_League_Darts) | [Mamamagaleones](https://en.wikipedia.org/wiki/User:Mamamagaleones) | 522 |
+| 2026-12-10 12:26:03 | [Ray Ekpu](https://en.wikipedia.org/wiki/Ray_Ekpu) | [Opyquad](https://en.wikipedia.org/wiki/User:Opyquad) | 5,720 |
+| 2026-12-10 12:29:25 | [Important Projects of Common European Interest](https://en.wikipedia.org/wiki/Important_Projects_of_Common_European_Interest) | [Karmelki90](https://en.wikipedia.org/wiki/User:Karmelki90) | 12,593 |
+| 2026-12-10 12:30:48 | [Lasioglossum cephalochilum](https://en.wikipedia.org/wiki/Lasioglossum_cephalochilum) | [Maias](https://en.wikipedia.org/wiki/User:Maias) | 2,742 |
+| 2026-12-10 12:32:12 | [Tāheke River](https://en.wikipedia.org/wiki/T%C4%81heke_River) | [Paora](https://en.wikipedia.org/wiki/User:Paora) | 1,227 |
+| 2026-12-10 12:34:26 | [Garreta laetus](https://en.wikipedia.org/wiki/Garreta_laetus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 3,445 |
+| 2026-12-10 12:35:26 | [Aali Angavar](https://en.wikipedia.org/wiki/Aali_Angavar) | [Goalata](https://en.wikipedia.org/wiki/User:Goalata) | 4,327 |
+| 2026-12-10 12:38:38 | [Garreta caffer](https://en.wikipedia.org/wiki/Garreta_caffer) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,087 |
+| 2026-12-10 12:42:35 | [Garreta nyassicus](https://en.wikipedia.org/wiki/Garreta_nyassicus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,043 |
+| 2026-12-10 12:43:12 | [Hoya camphorifolia](https://en.wikipedia.org/wiki/Hoya_camphorifolia) | [Abductive](https://en.wikipedia.org/wiki/User:Abductive) | 1,215 |
+| 2026-12-10 12:45:13 | [Evelyn Hollow](https://en.wikipedia.org/wiki/Evelyn_Hollow) | [IJA](https://en.wikipedia.org/wiki/User:IJA) | 12,525 |
+| 2026-12-10 12:45:59 | [Garreta ruficornis](https://en.wikipedia.org/wiki/Garreta_ruficornis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,185 |
+| 2026-12-10 12:52:08 | [Mona Mina Leon](https://en.wikipedia.org/wiki/Mona_Mina_Leon) | [Teirlinck](https://en.wikipedia.org/wiki/User:Teirlinck) | 8,521 |
+| 2026-12-10 12:57:30 | [Carlos Lumbreras Solano](https://en.wikipedia.org/wiki/Carlos_Lumbreras_Solano) | [BrazilianDude70](https://en.wikipedia.org/wiki/User:BrazilianDude70) | 4,754 |
+| 2026-12-10 13:02:37 | [Digi Kerala](https://en.wikipedia.org/wiki/Digi_Kerala) | [Mims Mentor](https://en.wikipedia.org/wiki/User:Mims_Mentor) | 23,187 |
+| 2026-12-10 13:04:05 | [Garreta gilleti](https://en.wikipedia.org/wiki/Garreta_gilleti) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,098 |
+| 2026-12-10 13:05:19 | [Abdulaziz Abdulaziz](https://en.wikipedia.org/wiki/Abdulaziz_Abdulaziz) | [Fankuru](https://en.wikipedia.org/wiki/User:Fankuru) | 1,886 |
+| 2026-12-10 13:05:40 | [Leipzig Festival Field](https://en.wikipedia.org/wiki/Leipzig_Festival_Field) | [Andreas Wolf 01](https://en.wikipedia.org/wiki/User:Andreas_Wolf_01) | 10,032 |
+| 2026-12-10 13:17:12 | [Garreta opacus](https://en.wikipedia.org/wiki/Garreta_opacus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,117 |
+| 2026-12-10 13:18:23 | [Tawas (disambiguation)](https://en.wikipedia.org/wiki/Tawas_%28disambiguation%29) | [RFNirmala](https://en.wikipedia.org/wiki/User:RFNirmala) | 394 |
+| 2026-12-10 13:18:39 | [Delos Infinity](https://en.wikipedia.org/wiki/Delos_Infinity) | [Dingdongd1887](https://en.wikipedia.org/wiki/User:Dingdongd1887) | 1,669 |
+| 2026-12-10 13:19:47 | [Rainer Brendel](https://en.wikipedia.org/wiki/Rainer_Brendel) | [Eatgreens2](https://en.wikipedia.org/wiki/User:Eatgreens2) | 4,807 |
