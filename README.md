@@ -13,45 +13,54 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-11 12:20 UTC](data/en/new-articles-2026-12-11T12-20-54Z.csv) | 13 |
-| Japanese | `ja` | [2026-12-11 12:20 UTC](data/ja/new-articles-2026-12-11T12-20-54Z.csv) | 12 |
-| Chinese | `zh` | [2026-12-11 12:20 UTC](data/zh/new-articles-2026-12-11T12-20-54Z.csv) | 11 |
-| French | `fr` | [2026-12-11 12:20 UTC](data/fr/new-articles-2026-12-11T12-20-54Z.csv) | 6 |
-| German | `de` | [2026-12-11 12:20 UTC](data/de/new-articles-2026-12-11T12-20-54Z.csv) | 10 |
-| Russian | `ru` | [2026-12-11 12:20 UTC](data/ru/new-articles-2026-12-11T12-20-54Z.csv) | 14 |
-| Spanish | `es` | [2026-12-11 12:20 UTC](data/es/new-articles-2026-12-11T12-20-54Z.csv) | 9 |
-| Italian | `it` | [2026-12-11 12:20 UTC](data/it/new-articles-2026-12-11T12-20-54Z.csv) | 9 |
-| Portuguese | `pt` | [2026-12-11 12:20 UTC](data/pt/new-articles-2026-12-11T12-20-54Z.csv) | 3 |
-| Polish | `pl` | [2026-12-11 12:20 UTC](data/pl/new-articles-2026-12-11T12-20-54Z.csv) | 5 |
-| Arabic | `ar` | [2026-12-11 12:20 UTC](data/ar/new-articles-2026-12-11T12-20-54Z.csv) | 10 |
-| Persian | `fa` | [2026-12-11 12:20 UTC](data/fa/new-articles-2026-12-11T12-20-54Z.csv) | 2 |
-| Turkish | `tr` | [2026-12-11 12:20 UTC](data/tr/new-articles-2026-12-11T12-20-54Z.csv) | 35 |
-| Hebrew | `he` | [2026-12-11 12:20 UTC](data/he/new-articles-2026-12-11T12-20-54Z.csv) | 7 |
-| Swedish | `sv` | [2026-12-11 12:20 UTC](data/sv/new-articles-2026-12-11T12-20-54Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-11 12:20 UTC](data/nl/new-articles-2026-12-11T12-20-54Z.csv) | 5 |
-| Korean | `ko` | [2026-12-11 12:20 UTC](data/ko/new-articles-2026-12-11T12-20-54Z.csv) | 1 |
-| Indonesian | `id` | [2026-12-11 12:20 UTC](data/id/new-articles-2026-12-11T12-20-54Z.csv) | 7 |
-| Ukrainian | `uk` | [2026-12-11 12:20 UTC](data/uk/new-articles-2026-12-11T12-20-54Z.csv) | 14 |
-| Vietnamese | `vi` | [2026-12-11 12:20 UTC](data/vi/new-articles-2026-12-11T12-20-54Z.csv) | 4 |
+| English | `en` | [2026-12-11 13:22 UTC](data/en/new-articles-2026-12-11T13-22-34Z.csv) | 22 |
+| Japanese | `ja` | [2026-12-11 13:22 UTC](data/ja/new-articles-2026-12-11T13-22-34Z.csv) | 13 |
+| Chinese | `zh` | [2026-12-11 13:22 UTC](data/zh/new-articles-2026-12-11T13-22-34Z.csv) | 8 |
+| French | `fr` | [2026-12-11 13:22 UTC](data/fr/new-articles-2026-12-11T13-22-34Z.csv) | 6 |
+| German | `de` | [2026-12-11 13:22 UTC](data/de/new-articles-2026-12-11T13-22-34Z.csv) | 17 |
+| Russian | `ru` | [2026-12-11 13:22 UTC](data/ru/new-articles-2026-12-11T13-22-34Z.csv) | 15 |
+| Spanish | `es` | [2026-12-11 13:22 UTC](data/es/new-articles-2026-12-11T13-22-34Z.csv) | 8 |
+| Italian | `it` | [2026-12-11 13:22 UTC](data/it/new-articles-2026-12-11T13-22-34Z.csv) | 7 |
+| Portuguese | `pt` | [2026-12-11 13:22 UTC](data/pt/new-articles-2026-12-11T13-22-34Z.csv) | 6 |
+| Polish | `pl` | [2026-12-11 13:22 UTC](data/pl/new-articles-2026-12-11T13-22-34Z.csv) | 4 |
+| Arabic | `ar` | [2026-12-11 13:22 UTC](data/ar/new-articles-2026-12-11T13-22-34Z.csv) | 30 |
+| Persian | `fa` | [2026-12-11 13:22 UTC](data/fa/new-articles-2026-12-11T13-22-34Z.csv) | 8 |
+| Turkish | `tr` | [2026-12-11 13:22 UTC](data/tr/new-articles-2026-12-11T13-22-34Z.csv) | 9 |
+| Hebrew | `he` | [2026-12-11 13:22 UTC](data/he/new-articles-2026-12-11T13-22-34Z.csv) | 7 |
+| Swedish | `sv` | [2026-12-11 13:22 UTC](data/sv/new-articles-2026-12-11T13-22-34Z.csv) | 5 |
+| Dutch | `nl` | [2026-12-11 13:22 UTC](data/nl/new-articles-2026-12-11T13-22-34Z.csv) | 13 |
+| Korean | `ko` | [2026-12-11 13:22 UTC](data/ko/new-articles-2026-12-11T13-22-34Z.csv) | 1 |
+| Indonesian | `id` | [2026-12-11 13:22 UTC](data/id/new-articles-2026-12-11T13-22-34Z.csv) | 3 |
+| Ukrainian | `uk` | [2026-12-11 13:22 UTC](data/uk/new-articles-2026-12-11T13-22-34Z.csv) | 14 |
+| Vietnamese | `vi` | [2026-12-11 13:22 UTC](data/vi/new-articles-2026-12-11T13-22-34Z.csv) | 3 |
 
-## English (en) — 2026-12-11 12:20 UTC
+## English (en) — 2026-12-11 13:22 UTC
 
-New articles created between 2026-12-11 11:20 UTC and 2026-12-11 12:20 UTC.
+New articles created between 2026-12-11 12:20 UTC and 2026-12-11 13:22 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-11T12-20-54Z.csv)
+[Full CSV](data/en/new-articles-2026-12-11T13-22-34Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-11 11:20:43 | [Love Island: All Stars series 4](https://en.wikipedia.org/wiki/Love_Island%3A_All_Stars_series_4) | [Meena](https://en.wikipedia.org/wiki/User:Meena) | 7,122 |
-| 2026-12-11 11:21:21 | [Camilo Triana](https://en.wikipedia.org/wiki/Camilo_Triana) | [Syvä-äksy](https://en.wikipedia.org/wiki/User:Syv%C3%A4-%C3%A4ksy) | 3,340 |
-| 2026-12-11 11:24:43 | [Thekkampatti Sundarrajan](https://en.wikipedia.org/wiki/Thekkampatti_Sundarrajan) | [Velikathan](https://en.wikipedia.org/wiki/User:Velikathan) | 5,543 |
-| 2026-12-11 11:25:39 | [The Masked Singer (British TV series) series 8](https://en.wikipedia.org/wiki/The_Masked_Singer_%28British_TV_series%29_series_8) | [Meena](https://en.wikipedia.org/wiki/User:Meena) | 7,238 |
-| 2026-12-11 11:37:13 | [Sisyphus sordidus](https://en.wikipedia.org/wiki/Sisyphus_sordidus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,096 |
-| 2026-12-11 11:37:19 | [The Apprentice (British TV series) series 21](https://en.wikipedia.org/wiki/The_Apprentice_%28British_TV_series%29_series_21) | [Meena](https://en.wikipedia.org/wiki/User:Meena) | 5,979 |
-| 2026-12-11 11:38:15 | [Scarlet Skips](https://en.wikipedia.org/wiki/Scarlet_Skips) | [LlV2](https://en.wikipedia.org/wiki/User:LlV2) | 3,279 |
-| 2026-12-11 11:41:31 | [Heather ale](https://en.wikipedia.org/wiki/Heather_ale) | [Whonting](https://en.wikipedia.org/wiki/User:Whonting) | 5,881 |
-| 2026-12-11 11:48:24 | [Flatland (album)](https://en.wikipedia.org/wiki/Flatland_%28album%29) | [フランベ](https://en.wikipedia.org/wiki/User:%E3%83%95%E3%83%A9%E3%83%B3%E3%83%99) | 12,631 |
-| 2026-12-11 11:53:52 | [Sisyphus umbraphilus](https://en.wikipedia.org/wiki/Sisyphus_umbraphilus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,952 |
-| 2026-12-11 11:54:45 | [2026 World Aquatics Swimming Championships (25 m) – Women's 100 metre backstroke](https://en.wikipedia.org/wiki/2026_World_Aquatics_Swimming_Championships_%2825_m%29_%E2%80%93_Women%27s_100_metre_backstroke) | [Almagestas](https://en.wikipedia.org/wiki/User:Almagestas) | 11,334 |
-| 2026-12-11 12:19:54 | [2022–23 The League (Mongolia) season](https://en.wikipedia.org/wiki/2022%E2%80%9323_The_League_%28Mongolia%29_season) | [Temuugen Naranbaatar](https://en.wikipedia.org/wiki/User:Temuugen_Naranbaatar) | 5,726 |
-| 2026-12-11 12:19:59 | [Sisyphus impressipennis](https://en.wikipedia.org/wiki/Sisyphus_impressipennis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,202 |
+| 2026-12-11 12:22:01 | [Antonio C. Marques](https://en.wikipedia.org/wiki/Antonio_C._Marques) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 110 |
+| 2026-12-11 12:22:46 | [Violence against women in the Netherlands](https://en.wikipedia.org/wiki/Violence_against_women_in_the_Netherlands) | [Ipigott](https://en.wikipedia.org/wiki/User:Ipigott) | 1,714 |
+| 2026-12-11 12:23:53 | [Jeffrey R. Holt (physiologist)](https://en.wikipedia.org/wiki/Jeffrey_R._Holt_%28physiologist%29) | [Redoforest89](https://en.wikipedia.org/wiki/User:Redoforest89) | 18,073 |
+| 2026-12-11 12:31:27 | [Sisyphus costatus](https://en.wikipedia.org/wiki/Sisyphus_costatus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,192 |
+| 2026-12-11 12:33:29 | [Sisyphus gazanus](https://en.wikipedia.org/wiki/Sisyphus_gazanus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,103 |
+| 2026-12-11 12:35:54 | [Sisyphus inconspicuus](https://en.wikipedia.org/wiki/Sisyphus_inconspicuus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,148 |
+| 2026-12-11 12:38:25 | [Sisyphus auricomus](https://en.wikipedia.org/wiki/Sisyphus_auricomus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,039 |
+| 2026-12-11 12:39:16 | [Crushed (Freya Skye song)](https://en.wikipedia.org/wiki/Crushed_%28Freya_Skye_song%29) | [Meena](https://en.wikipedia.org/wiki/User:Meena) | 8,344 |
+| 2026-12-11 12:40:20 | [Sisyphus australis](https://en.wikipedia.org/wiki/Sisyphus_australis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,147 |
+| 2026-12-11 12:43:13 | [Sisyphus seminulum](https://en.wikipedia.org/wiki/Sisyphus_seminulum) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,874 |
+| 2026-12-11 12:44:52 | [Sisyphus splendidus](https://en.wikipedia.org/wiki/Sisyphus_splendidus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,865 |
+| 2026-12-11 12:50:50 | [Yang Zilie](https://en.wikipedia.org/wiki/Yang_Zilie) | [Toadboy123](https://en.wikipedia.org/wiki/User:Toadboy123) | 12,316 |
+| 2026-12-11 12:54:31 | [Amar Haïdara](https://en.wikipedia.org/wiki/Amar_Ha%C3%AFdara) | [Gri3720](https://en.wikipedia.org/wiki/User:Gri3720) | 2,067 |
+| 2026-12-11 12:58:52 | [Sisyphus oralensis](https://en.wikipedia.org/wiki/Sisyphus_oralensis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,945 |
+| 2026-12-11 13:05:04 | [6th Carmen Awards](https://en.wikipedia.org/wiki/6th_Carmen_Awards) | [Asqueladd](https://en.wikipedia.org/wiki/User:Asqueladd) | 12,121 |
+| 2026-12-11 13:09:28 | [Sisyphus nanniscus](https://en.wikipedia.org/wiki/Sisyphus_nanniscus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,185 |
+| 2026-12-11 13:12:31 | [Martincano](https://en.wikipedia.org/wiki/Martincano) | [Bupasival](https://en.wikipedia.org/wiki/User:Bupasival) | 7,108 |
+| 2026-12-11 13:13:36 | [Sisyphus barbarossa](https://en.wikipedia.org/wiki/Sisyphus_barbarossa) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,140 |
+| 2026-12-11 13:15:50 | [Philip Alderslade](https://en.wikipedia.org/wiki/Philip_Alderslade) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
+| 2026-12-11 13:16:04 | [YIMBY Action](https://en.wikipedia.org/wiki/YIMBY_Action) | [Jenny8lee](https://en.wikipedia.org/wiki/User:Jenny8lee) | 648 |
+| 2026-12-11 13:17:42 | [Sisyphus calcaratus](https://en.wikipedia.org/wiki/Sisyphus_calcaratus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,098 |
+| 2026-12-11 13:20:14 | [Lloyd Italiano](https://en.wikipedia.org/wiki/Lloyd_Italiano) | [Omnis Scientia](https://en.wikipedia.org/wiki/User:Omnis_Scientia) | 4,104 |
