@@ -13,46 +13,48 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-10 23:19 UTC](data/en/new-articles-2026-12-10T23-19-58Z.csv) | 14 |
-| Japanese | `ja` | [2026-12-10 23:19 UTC](data/ja/new-articles-2026-12-10T23-19-58Z.csv) | 4 |
-| Chinese | `zh` | [2026-12-10 23:19 UTC](data/zh/new-articles-2026-12-10T23-19-58Z.csv) | 3 |
-| French | `fr` | [2026-12-10 23:19 UTC](data/fr/new-articles-2026-12-10T23-19-58Z.csv) | 4 |
-| German | `de` | [2026-12-10 23:19 UTC](data/de/new-articles-2026-12-10T23-19-58Z.csv) | 12 |
-| Russian | `ru` | [2026-12-10 23:19 UTC](data/ru/new-articles-2026-12-10T23-19-58Z.csv) | 3 |
-| Spanish | `es` | [2026-12-10 23:19 UTC](data/es/new-articles-2026-12-10T23-19-58Z.csv) | 5 |
-| Italian | `it` | [2026-12-10 23:19 UTC](data/it/new-articles-2026-12-10T23-19-58Z.csv) | 19 |
-| Portuguese | `pt` | [2026-12-10 23:19 UTC](data/pt/new-articles-2026-12-10T23-19-58Z.csv) | 11 |
-| Polish | `pl` | [2026-12-10 23:19 UTC](data/pl/new-articles-2026-12-10T23-19-58Z.csv) | 9 |
-| Arabic | `ar` | [2026-12-10 23:19 UTC](data/ar/new-articles-2026-12-10T23-19-58Z.csv) | 14 |
-| Persian | `fa` | [2026-12-10 23:19 UTC](data/fa/new-articles-2026-12-10T23-19-58Z.csv) | 3 |
-| Turkish | `tr` | [2026-12-10 23:19 UTC](data/tr/new-articles-2026-12-10T23-19-58Z.csv) | 3 |
-| Hebrew | `he` | [2026-12-10 23:19 UTC](data/he/new-articles-2026-12-10T23-19-58Z.csv) | 1 |
-| Swedish | `sv` | [2026-12-10 23:19 UTC](data/sv/new-articles-2026-12-10T23-19-58Z.csv) | 2 |
-| Dutch | `nl` | [2026-12-10 23:19 UTC](data/nl/new-articles-2026-12-10T23-19-58Z.csv) | 4 |
-| Korean | `ko` | [2026-12-10 21:20 UTC](data/ko/new-articles-2026-12-10T21-20-38Z.csv) | 1 |
+| English | `en` | [2026-12-11 00:18 UTC](data/en/new-articles-2026-12-11T00-18-50Z.csv) | 16 |
+| Japanese | `ja` | [2026-12-11 00:18 UTC](data/ja/new-articles-2026-12-11T00-18-50Z.csv) | 4 |
+| Chinese | `zh` | [2026-12-11 00:18 UTC](data/zh/new-articles-2026-12-11T00-18-50Z.csv) | 5 |
+| French | `fr` | [2026-12-11 00:18 UTC](data/fr/new-articles-2026-12-11T00-18-50Z.csv) | 7 |
+| German | `de` | [2026-12-11 00:18 UTC](data/de/new-articles-2026-12-11T00-18-50Z.csv) | 4 |
+| Russian | `ru` | [2026-12-11 00:18 UTC](data/ru/new-articles-2026-12-11T00-18-50Z.csv) | 6 |
+| Spanish | `es` | [2026-12-11 00:18 UTC](data/es/new-articles-2026-12-11T00-18-50Z.csv) | 8 |
+| Italian | `it` | [2026-12-11 00:18 UTC](data/it/new-articles-2026-12-11T00-18-50Z.csv) | 7 |
+| Portuguese | `pt` | [2026-12-11 00:18 UTC](data/pt/new-articles-2026-12-11T00-18-50Z.csv) | 5 |
+| Polish | `pl` | [2026-12-11 00:18 UTC](data/pl/new-articles-2026-12-11T00-18-50Z.csv) | 3 |
+| Arabic | `ar` | [2026-12-11 00:18 UTC](data/ar/new-articles-2026-12-11T00-18-50Z.csv) | 9 |
+| Persian | `fa` | [2026-12-11 00:18 UTC](data/fa/new-articles-2026-12-11T00-18-50Z.csv) | 2 |
+| Turkish | `tr` | [2026-12-11 00:18 UTC](data/tr/new-articles-2026-12-11T00-18-50Z.csv) | 2 |
+| Hebrew | `he` | [2026-12-11 00:18 UTC](data/he/new-articles-2026-12-11T00-18-50Z.csv) | 1 |
+| Swedish | `sv` | [2026-12-11 00:18 UTC](data/sv/new-articles-2026-12-11T00-18-50Z.csv) | 1 |
+| Dutch | `nl` | [2026-12-11 00:18 UTC](data/nl/new-articles-2026-12-11T00-18-50Z.csv) | 2 |
+| Korean | `ko` | [2026-12-11 00:18 UTC](data/ko/new-articles-2026-12-11T00-18-50Z.csv) | 1 |
 | Indonesian | `id` | [2026-12-10 23:19 UTC](data/id/new-articles-2026-12-10T23-19-58Z.csv) | 1 |
-| Ukrainian | `uk` | [2026-12-10 23:19 UTC](data/uk/new-articles-2026-12-10T23-19-58Z.csv) | 15 |
+| Ukrainian | `uk` | [2026-12-11 00:18 UTC](data/uk/new-articles-2026-12-11T00-18-50Z.csv) | 7 |
 | Vietnamese | `vi` | [2026-12-10 23:19 UTC](data/vi/new-articles-2026-12-10T23-19-58Z.csv) | 1 |
 
-## English (en) — 2026-12-10 23:19 UTC
+## English (en) — 2026-12-11 00:18 UTC
 
-New articles created between 2026-12-10 22:18 UTC and 2026-12-10 23:19 UTC.
+New articles created between 2026-12-10 23:19 UTC and 2026-12-11 00:18 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-10T23-19-58Z.csv)
+[Full CSV](data/en/new-articles-2026-12-11T00-18-50Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-10 22:28:38 | [Liberty Township, Woodson County, Kansas](https://en.wikipedia.org/wiki/Liberty_Township%2C_Woodson_County%2C_Kansas) | [Mtcat101](https://en.wikipedia.org/wiki/User:Mtcat101) | 5,807 |
-| 2026-12-10 22:29:30 | [Hilmes (The Heroic Legend of Arslan)](https://en.wikipedia.org/wiki/Hilmes_%28The_Heroic_Legend_of_Arslan%29) | [Tintor2](https://en.wikipedia.org/wiki/User:Tintor2) | 11,790 |
-| 2026-12-10 22:38:40 | [Goods Hill](https://en.wikipedia.org/wiki/Goods_Hill) | [Vinegarymass911](https://en.wikipedia.org/wiki/User:Vinegarymass911) | 8,653 |
-| 2026-12-10 22:48:35 | [Economic history of Hainan](https://en.wikipedia.org/wiki/Economic_history_of_Hainan) | [Ash.tahno](https://en.wikipedia.org/wiki/User:Ash.tahno) | 10,271 |
-| 2026-12-10 22:50:55 | [Rubicon Falls](https://en.wikipedia.org/wiki/Rubicon_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 3,105 |
-| 2026-12-10 22:56:22 | [Neosho Falls Township, Kansas](https://en.wikipedia.org/wiki/Neosho_Falls_Township%2C_Kansas) | [Mtcat101](https://en.wikipedia.org/wiki/User:Mtcat101) | 6,222 |
-| 2026-12-10 22:57:03 | [Jeff Ifrah](https://en.wikipedia.org/wiki/Jeff_Ifrah) | [Oshn7](https://en.wikipedia.org/wiki/User:Oshn7) | 9,427 |
-| 2026-12-10 22:59:34 | [Yun Zeng](https://en.wikipedia.org/wiki/Yun_Zeng) | [GeorgeMHall](https://en.wikipedia.org/wiki/User:GeorgeMHall) | 2,966 |
-| 2026-12-10 22:59:49 | [Valeriia O'Connor-Vilinska](https://en.wikipedia.org/wiki/Valeriia_O%27Connor-Vilinska) | [Skoropadsky](https://en.wikipedia.org/wiki/User:Skoropadsky) | 9,967 |
-| 2026-12-10 23:02:36 | [Sushi Sakuta](https://en.wikipedia.org/wiki/Sushi_Sakuta) | [Another Believer](https://en.wikipedia.org/wiki/User:Another_Believer) | 4,229 |
-| 2026-12-10 23:06:01 | [Jarmoc](https://en.wikipedia.org/wiki/Jarmoc) | [Fskel](https://en.wikipedia.org/wiki/User:Fskel) | 335 |
-| 2026-12-10 23:13:38 | [Epacris Falls](https://en.wikipedia.org/wiki/Epacris_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,561 |
-| 2026-12-10 23:14:34 | [José María Carambia](https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Carambia) | [Dainshku](https://en.wikipedia.org/wiki/User:Dainshku) | 12,102 |
-| 2026-12-10 23:17:09 | [Huang Youlong](https://en.wikipedia.org/wiki/Huang_Youlong) | [The Account 2](https://en.wikipedia.org/wiki/User:The_Account_2) | 23,374 |
+| 2026-12-10 23:20:15 | [Giovanni di Scherano Fancelli](https://en.wikipedia.org/wiki/Giovanni_di_Scherano_Fancelli) | [Urbourbo](https://en.wikipedia.org/wiki/User:Urbourbo) | 7,289 |
+| 2026-12-10 23:26:21 | [Aloka Chakravarty](https://en.wikipedia.org/wiki/Aloka_Chakravarty) | [David Eppstein](https://en.wikipedia.org/wiki/User:David_Eppstein) | 3,289 |
+| 2026-12-10 23:27:49 | [America Aavi](https://en.wikipedia.org/wiki/America_Aavi) | [Kailash29792](https://en.wikipedia.org/wiki/User:Kailash29792) | 2,592 |
+| 2026-12-10 23:31:52 | [Chris Britton (The Troggs)](https://en.wikipedia.org/wiki/Chris_Britton_%28The_Troggs%29) | [Russo-winner1234](https://en.wikipedia.org/wiki/User:Russo-winner1234) | 4,581 |
+| 2026-12-10 23:35:22 | [Corinella Falls](https://en.wikipedia.org/wiki/Corinella_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,784 |
+| 2026-12-10 23:42:33 | [Honorary FBI Special Agent](https://en.wikipedia.org/wiki/Honorary_FBI_Special_Agent) | [Folkezoft](https://en.wikipedia.org/wiki/User:Folkezoft) | 1,577 |
+| 2026-12-10 23:42:45 | [Minh Thái](https://en.wikipedia.org/wiki/Minh_Th%C3%A1i) | [Thepharoah17](https://en.wikipedia.org/wiki/User:Thepharoah17) | 23 |
+| 2026-12-10 23:50:27 | [Lasagna (surname)](https://en.wikipedia.org/wiki/Lasagna_%28surname%29) | [Altenmann](https://en.wikipedia.org/wiki/User:Altenmann) | 411 |
+| 2026-12-10 23:54:57 | [List of Michelin-starred restaurants in Fujian](https://en.wikipedia.org/wiki/List_of_Michelin-starred_restaurants_in_Fujian) | [Expandinglight5](https://en.wikipedia.org/wiki/User:Expandinglight5) | 7,059 |
+| 2026-12-10 23:56:19 | [Britannia Creek Falls](https://en.wikipedia.org/wiki/Britannia_Creek_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 3,079 |
+| 2026-12-10 23:58:43 | [Jill Lord](https://en.wikipedia.org/wiki/Jill_Lord) | [Zoe3456](https://en.wikipedia.org/wiki/User:Zoe3456) | 3,239 |
+| 2026-12-11 00:03:54 | [Mount Zero](https://en.wikipedia.org/wiki/Mount_Zero) | [Laterthanyouthink](https://en.wikipedia.org/wiki/User:Laterthanyouthink) | 421 |
+| 2026-12-11 00:09:38 | [Cumberland Falls (Yarra Ranges Shire)](https://en.wikipedia.org/wiki/Cumberland_Falls_%28Yarra_Ranges_Shire%29) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 1,850 |
+| 2026-12-11 00:09:50 | [Wilhelm Ludwig Lehmann](https://en.wikipedia.org/wiki/Wilhelm_Ludwig_Lehmann) | [WQUlrich](https://en.wikipedia.org/wiki/User:WQUlrich) | 4,593 |
+| 2026-12-11 00:15:55 | [St Peter's Church, Rowley](https://en.wikipedia.org/wiki/St_Peter%27s_Church%2C_Rowley) | [Warofdreams](https://en.wikipedia.org/wiki/User:Warofdreams) | 2,271 |
+| 2026-12-11 00:17:43 | [Lingyuan New Village Post Office](https://en.wikipedia.org/wiki/Lingyuan_New_Village_Post_Office) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 3,850 |
