@@ -13,47 +13,61 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-11 16:18 UTC](data/en/new-articles-2026-12-11T16-18-31Z.csv) | 15 |
-| Japanese | `ja` | [2026-12-11 16:18 UTC](data/ja/new-articles-2026-12-11T16-18-31Z.csv) | 7 |
-| Chinese | `zh` | [2026-12-11 16:18 UTC](data/zh/new-articles-2026-12-11T16-18-31Z.csv) | 3 |
-| French | `fr` | [2026-12-11 16:18 UTC](data/fr/new-articles-2026-12-11T16-18-31Z.csv) | 14 |
-| German | `de` | [2026-12-11 16:18 UTC](data/de/new-articles-2026-12-11T16-18-31Z.csv) | 13 |
-| Russian | `ru` | [2026-12-11 16:18 UTC](data/ru/new-articles-2026-12-11T16-18-31Z.csv) | 5 |
-| Spanish | `es` | [2026-12-11 16:18 UTC](data/es/new-articles-2026-12-11T16-18-31Z.csv) | 19 |
-| Italian | `it` | [2026-12-11 16:18 UTC](data/it/new-articles-2026-12-11T16-18-31Z.csv) | 7 |
-| Portuguese | `pt` | [2026-12-11 16:18 UTC](data/pt/new-articles-2026-12-11T16-18-31Z.csv) | 12 |
-| Polish | `pl` | [2026-12-11 16:18 UTC](data/pl/new-articles-2026-12-11T16-18-31Z.csv) | 3 |
-| Arabic | `ar` | [2026-12-11 16:18 UTC](data/ar/new-articles-2026-12-11T16-18-31Z.csv) | 19 |
-| Persian | `fa` | [2026-12-11 16:18 UTC](data/fa/new-articles-2026-12-11T16-18-31Z.csv) | 12 |
-| Turkish | `tr` | [2026-12-11 16:18 UTC](data/tr/new-articles-2026-12-11T16-18-31Z.csv) | 2 |
-| Hebrew | `he` | [2026-12-11 16:18 UTC](data/he/new-articles-2026-12-11T16-18-31Z.csv) | 2 |
-| Swedish | `sv` | [2026-12-11 16:18 UTC](data/sv/new-articles-2026-12-11T16-18-31Z.csv) | 2 |
-| Dutch | `nl` | [2026-12-11 16:18 UTC](data/nl/new-articles-2026-12-11T16-18-31Z.csv) | 10 |
-| Korean | `ko` | [2026-12-11 15:21 UTC](data/ko/new-articles-2026-12-11T15-21-30Z.csv) | 29 |
-| Indonesian | `id` | [2026-12-11 15:21 UTC](data/id/new-articles-2026-12-11T15-21-30Z.csv) | 3 |
-| Ukrainian | `uk` | [2026-12-11 16:18 UTC](data/uk/new-articles-2026-12-11T16-18-31Z.csv) | 7 |
-| Vietnamese | `vi` | [2026-12-11 15:21 UTC](data/vi/new-articles-2026-12-11T15-21-30Z.csv) | 1 |
+| English | `en` | [2026-12-11 17:21 UTC](data/en/new-articles-2026-12-11T17-21-55Z.csv) | 29 |
+| Japanese | `ja` | [2026-12-11 17:21 UTC](data/ja/new-articles-2026-12-11T17-21-55Z.csv) | 7 |
+| Chinese | `zh` | [2026-12-11 17:21 UTC](data/zh/new-articles-2026-12-11T17-21-55Z.csv) | 6 |
+| French | `fr` | [2026-12-11 17:21 UTC](data/fr/new-articles-2026-12-11T17-21-55Z.csv) | 23 |
+| German | `de` | [2026-12-11 17:21 UTC](data/de/new-articles-2026-12-11T17-21-55Z.csv) | 18 |
+| Russian | `ru` | [2026-12-11 17:21 UTC](data/ru/new-articles-2026-12-11T17-21-55Z.csv) | 16 |
+| Spanish | `es` | [2026-12-11 17:21 UTC](data/es/new-articles-2026-12-11T17-21-55Z.csv) | 5 |
+| Italian | `it` | [2026-12-11 17:21 UTC](data/it/new-articles-2026-12-11T17-21-55Z.csv) | 14 |
+| Portuguese | `pt` | [2026-12-11 17:21 UTC](data/pt/new-articles-2026-12-11T17-21-55Z.csv) | 15 |
+| Polish | `pl` | [2026-12-11 17:21 UTC](data/pl/new-articles-2026-12-11T17-21-55Z.csv) | 12 |
+| Arabic | `ar` | [2026-12-11 17:21 UTC](data/ar/new-articles-2026-12-11T17-21-55Z.csv) | 24 |
+| Persian | `fa` | [2026-12-11 17:21 UTC](data/fa/new-articles-2026-12-11T17-21-55Z.csv) | 18 |
+| Turkish | `tr` | [2026-12-11 17:21 UTC](data/tr/new-articles-2026-12-11T17-21-55Z.csv) | 7 |
+| Hebrew | `he` | [2026-12-11 17:21 UTC](data/he/new-articles-2026-12-11T17-21-55Z.csv) | 2 |
+| Swedish | `sv` | [2026-12-11 17:21 UTC](data/sv/new-articles-2026-12-11T17-21-55Z.csv) | 2 |
+| Dutch | `nl` | [2026-12-11 17:21 UTC](data/nl/new-articles-2026-12-11T17-21-55Z.csv) | 6 |
+| Korean | `ko` | [2026-12-11 17:21 UTC](data/ko/new-articles-2026-12-11T17-21-55Z.csv) | 1 |
+| Indonesian | `id` | [2026-12-11 17:21 UTC](data/id/new-articles-2026-12-11T17-21-55Z.csv) | 3 |
+| Ukrainian | `uk` | [2026-12-11 17:21 UTC](data/uk/new-articles-2026-12-11T17-21-55Z.csv) | 27 |
+| Vietnamese | `vi` | [2026-12-11 17:21 UTC](data/vi/new-articles-2026-12-11T17-21-55Z.csv) | 1 |
 
-## English (en) — 2026-12-11 16:18 UTC
+## English (en) — 2026-12-11 17:21 UTC
 
-New articles created between 2026-12-11 15:21 UTC and 2026-12-11 16:18 UTC.
+New articles created between 2026-12-11 16:18 UTC and 2026-12-11 17:21 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-11T16-18-31Z.csv)
+[Full CSV](data/en/new-articles-2026-12-11T17-21-55Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-11 15:28:39 | [Marlene Daut](https://en.wikipedia.org/wiki/Marlene_Daut) | [Paox17](https://en.wikipedia.org/wiki/User:Paox17) | 6,647 |
-| 2026-12-11 15:29:38 | [Dunleath, Saskatchewan](https://en.wikipedia.org/wiki/Dunleath%2C_Saskatchewan) | [MuzikMachine](https://en.wikipedia.org/wiki/User:MuzikMachine) | 6,246 |
-| 2026-12-11 15:31:18 | [Linda Christenson](https://en.wikipedia.org/wiki/Linda_Christenson) | [Tymewalk](https://en.wikipedia.org/wiki/User:Tymewalk) | 9,060 |
-| 2026-12-11 15:37:01 | [Rhododendrons and the Various Hybrids](https://en.wikipedia.org/wiki/Rhododendrons_and_the_Various_Hybrids) | [LilianArt](https://en.wikipedia.org/wiki/User:LilianArt) | 9,503 |
-| 2026-12-11 15:37:02 | [Railway Inn, West Calder](https://en.wikipedia.org/wiki/Railway_Inn%2C_West_Calder) | [Mmberney](https://en.wikipedia.org/wiki/User:Mmberney) | 3,996 |
-| 2026-12-11 15:38:23 | [RADOGOST – Archaeological Data Repository](https://en.wikipedia.org/wiki/RADOGOST_%E2%80%93_Archaeological_Data_Repository) | [Nbarchaeo](https://en.wikipedia.org/wiki/User:Nbarchaeo) | 3,041 |
-| 2026-12-11 15:41:55 | [2025–26 NK Celje season](https://en.wikipedia.org/wiki/2025%E2%80%9326_NK_Celje_season) | [Rakeck](https://en.wikipedia.org/wiki/User:Rakeck) | 4,430 |
-| 2026-12-11 15:43:52 | [Harry Varthakouris](https://en.wikipedia.org/wiki/Harry_Varthakouris) | [Spiros Kalogiannis](https://en.wikipedia.org/wiki/User:Spiros_Kalogiannis) | 7,208 |
-| 2026-12-11 15:49:07 | [Robert Kelley Memorial Award](https://en.wikipedia.org/wiki/Robert_Kelley_Memorial_Award) | [TheEngineerHistorian](https://en.wikipedia.org/wiki/User:TheEngineerHistorian) | 1,945 |
-| 2026-12-11 15:49:58 | [1995 Thanet District Council election](https://en.wikipedia.org/wiki/1995_Thanet_District_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 7,182 |
-| 2026-12-11 15:55:27 | [2026–27 Southeastern Conference men's basketball season](https://en.wikipedia.org/wiki/2026%E2%80%9327_Southeastern_Conference_men%27s_basketball_season) | [Trocksuk4415](https://en.wikipedia.org/wiki/User:Trocksuk4415) | 20,874 |
-| 2026-12-11 15:58:09 | [KTM Class 84](https://en.wikipedia.org/wiki/KTM_Class_84) | [Cno 19](https://en.wikipedia.org/wiki/User:Cno_19) | 1,991 |
-| 2026-12-11 15:58:32 | [Dos + dos](https://en.wikipedia.org/wiki/Dos_%2B_dos) | [Asqueladd](https://en.wikipedia.org/wiki/User:Asqueladd) | 5,441 |
-| 2026-12-11 16:04:07 | [Seroja (restaurant)](https://en.wikipedia.org/wiki/Seroja_%28restaurant%29) | [Another Believer](https://en.wikipedia.org/wiki/User:Another_Believer) | 2,615 |
-| 2026-12-11 16:17:11 | [The GC's Big Night Out](https://en.wikipedia.org/wiki/The_GC%27s_Big_Night_Out) | [Meena](https://en.wikipedia.org/wiki/User:Meena) | 6,829 |
+| 2026-12-11 16:25:01 | [St Vedast's Church, Norwich](https://en.wikipedia.org/wiki/St_Vedast%27s_Church%2C_Norwich) | [Beejamjam](https://en.wikipedia.org/wiki/User:Beejamjam) | 10,347 |
+| 2026-12-11 16:25:52 | [Gao jianguo (biographer)](https://en.wikipedia.org/wiki/Gao_jianguo_%28biographer%29) | [RevolutionaryAppreciator](https://en.wikipedia.org/wiki/User:RevolutionaryAppreciator) | 6,645 |
+| 2026-12-11 16:26:12 | [Martin M. Winkler](https://en.wikipedia.org/wiki/Martin_M._Winkler) | [Urbourbo](https://en.wikipedia.org/wiki/User:Urbourbo) | 3,637 |
+| 2026-12-11 16:27:03 | [Solomonic Gates](https://en.wikipedia.org/wiki/Solomonic_Gates) | [WXchaser](https://en.wikipedia.org/wiki/User:WXchaser) | 1,319 |
+| 2026-12-11 16:27:39 | [An Evening with the Real Gemma Collins](https://en.wikipedia.org/wiki/An_Evening_with_the_Real_Gemma_Collins) | [Meena](https://en.wikipedia.org/wiki/User:Meena) | 6,385 |
+| 2026-12-11 16:28:22 | [Kirk Jones (American football)](https://en.wikipedia.org/wiki/Kirk_Jones_%28American_football%29) | [WikiOriginal-9](https://en.wikipedia.org/wiki/User:WikiOriginal-9) | 5,081 |
+| 2026-12-11 16:32:48 | [Dutaravali](https://en.wikipedia.org/wiki/Dutaravali) | [Dsrprj](https://en.wikipedia.org/wiki/User:Dsrprj) | 370 |
+| 2026-12-11 16:39:34 | [Bousei-kyō](https://en.wikipedia.org/wiki/Bousei-ky%C5%8D) | [WXchaser](https://en.wikipedia.org/wiki/User:WXchaser) | 1,884 |
+| 2026-12-11 16:39:34 | [Carolina Agudo](https://en.wikipedia.org/wiki/Carolina_Agudo) | [Cilidus](https://en.wikipedia.org/wiki/User:Cilidus) | 2,184 |
+| 2026-12-11 16:39:37 | [Vellakkal metro station](https://en.wikipedia.org/wiki/Vellakkal_metro_station) | [Blu Adi](https://en.wikipedia.org/wiki/User:Blu_Adi) | 9,263 |
+| 2026-12-11 16:43:11 | [Emilio Bianchi (politician)](https://en.wikipedia.org/wiki/Emilio_Bianchi_%28politician%29) | [Alienautic](https://en.wikipedia.org/wiki/User:Alienautic) | 3,452 |
+| 2026-12-11 16:47:52 | [Tariq Mehmood Malik](https://en.wikipedia.org/wiki/Tariq_Mehmood_Malik) | [Abdullahmalikokl](https://en.wikipedia.org/wiki/User:Abdullahmalikokl) | 1,809 |
+| 2026-12-11 16:49:02 | [The Composing Processes of Twelfth Graders](https://en.wikipedia.org/wiki/The_Composing_Processes_of_Twelfth_Graders) | [Matthewvetter](https://en.wikipedia.org/wiki/User:Matthewvetter) | 2,335 |
+| 2026-12-11 16:53:30 | [Jimmy Buckley (singer)](https://en.wikipedia.org/wiki/Jimmy_Buckley_%28singer%29) | [Sockie16](https://en.wikipedia.org/wiki/User:Sockie16) | 12,943 |
+| 2026-12-11 17:00:03 | [2027 FIFA Women's World Cup Group A](https://en.wikipedia.org/wiki/2027_FIFA_Women%27s_World_Cup_Group_A) | [S.A. Julio](https://en.wikipedia.org/wiki/User:S.A._Julio) | 7,762 |
+| 2026-12-11 17:00:25 | [2027 Volleyball World Beach Pro Tour](https://en.wikipedia.org/wiki/2027_Volleyball_World_Beach_Pro_Tour) | [Raymond Cruise](https://en.wikipedia.org/wiki/User:Raymond_Cruise) | 13,345 |
+| 2026-12-11 17:03:32 | [2027 FIFA Women's World Cup Group B](https://en.wikipedia.org/wiki/2027_FIFA_Women%27s_World_Cup_Group_B) | [S.A. Julio](https://en.wikipedia.org/wiki/User:S.A._Julio) | 7,862 |
+| 2026-12-11 17:03:41 | [2027 FIFA Women's World Cup Group C](https://en.wikipedia.org/wiki/2027_FIFA_Women%27s_World_Cup_Group_C) | [S.A. Julio](https://en.wikipedia.org/wiki/User:S.A._Julio) | 7,882 |
+| 2026-12-11 17:03:53 | [2027 FIFA Women's World Cup Group D](https://en.wikipedia.org/wiki/2027_FIFA_Women%27s_World_Cup_Group_D) | [S.A. Julio](https://en.wikipedia.org/wiki/User:S.A._Julio) | 7,832 |
+| 2026-12-11 17:04:03 | [2027 FIFA Women's World Cup Group E](https://en.wikipedia.org/wiki/2027_FIFA_Women%27s_World_Cup_Group_E) | [S.A. Julio](https://en.wikipedia.org/wiki/User:S.A._Julio) | 7,862 |
+| 2026-12-11 17:04:13 | [2027 FIFA Women's World Cup Group F](https://en.wikipedia.org/wiki/2027_FIFA_Women%27s_World_Cup_Group_F) | [S.A. Julio](https://en.wikipedia.org/wiki/User:S.A._Julio) | 7,954 |
+| 2026-12-11 17:04:21 | [2027 FIFA Women's World Cup Group G](https://en.wikipedia.org/wiki/2027_FIFA_Women%27s_World_Cup_Group_G) | [S.A. Julio](https://en.wikipedia.org/wiki/User:S.A._Julio) | 7,764 |
+| 2026-12-11 17:04:30 | [2027 FIFA Women's World Cup Group H](https://en.wikipedia.org/wiki/2027_FIFA_Women%27s_World_Cup_Group_H) | [S.A. Julio](https://en.wikipedia.org/wiki/User:S.A._Julio) | 7,936 |
+| 2026-12-11 17:06:13 | [Ahsan Habib (civil servant)](https://en.wikipedia.org/wiki/Ahsan_Habib_%28civil_servant%29) | [Xoak](https://en.wikipedia.org/wiki/User:Xoak) | 1,539 |
+| 2026-12-11 17:10:13 | [Talagang (disambiguation)](https://en.wikipedia.org/wiki/Talagang_%28disambiguation%29) | [Abdullahmalikokl](https://en.wikipedia.org/wiki/User:Abdullahmalikokl) | 976 |
+| 2026-12-11 17:15:21 | [Imagination (Xymox song)](https://en.wikipedia.org/wiki/Imagination_%28Xymox_song%29) | [Hyggefrost](https://en.wikipedia.org/wiki/User:Hyggefrost) | 5,120 |
+| 2026-12-11 17:17:00 | [Adekunle Owolabi](https://en.wikipedia.org/wiki/Adekunle_Owolabi) | [Adekunleowo](https://en.wikipedia.org/wiki/User:Adekunleowo) | 4,655 |
+| 2026-12-11 17:21:26 | [Giuseppe Raffaello Cerrai](https://en.wikipedia.org/wiki/Giuseppe_Raffaello_Cerrai) | [Alienautic](https://en.wikipedia.org/wiki/User:Alienautic) | 3,364 |
+| 2026-12-11 17:21:48 | [Hilda Heinemann](https://en.wikipedia.org/wiki/Hilda_Heinemann) | [Keivan.f](https://en.wikipedia.org/wiki/User:Keivan.f) | 6,296 |
