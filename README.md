@@ -13,49 +13,43 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-11 07:20 UTC](data/en/new-articles-2026-12-11T07-20-45Z.csv) | 17 |
-| Japanese | `ja` | [2026-12-11 07:20 UTC](data/ja/new-articles-2026-12-11T07-20-45Z.csv) | 4 |
-| Chinese | `zh` | [2026-12-11 07:20 UTC](data/zh/new-articles-2026-12-11T07-20-45Z.csv) | 11 |
-| French | `fr` | [2026-12-11 07:20 UTC](data/fr/new-articles-2026-12-11T07-20-45Z.csv) | 2 |
-| German | `de` | [2026-12-11 07:20 UTC](data/de/new-articles-2026-12-11T07-20-45Z.csv) | 2 |
-| Russian | `ru` | [2026-12-11 07:20 UTC](data/ru/new-articles-2026-12-11T07-20-45Z.csv) | 9 |
-| Spanish | `es` | [2026-12-11 07:20 UTC](data/es/new-articles-2026-12-11T07-20-45Z.csv) | 3 |
-| Italian | `it` | [2026-12-11 07:20 UTC](data/it/new-articles-2026-12-11T07-20-45Z.csv) | 7 |
+| English | `en` | [2026-12-11 08:19 UTC](data/en/new-articles-2026-12-11T08-19-11Z.csv) | 11 |
+| Japanese | `ja` | [2026-12-11 08:19 UTC](data/ja/new-articles-2026-12-11T08-19-11Z.csv) | 4 |
+| Chinese | `zh` | [2026-12-11 08:19 UTC](data/zh/new-articles-2026-12-11T08-19-11Z.csv) | 15 |
+| French | `fr` | [2026-12-11 08:19 UTC](data/fr/new-articles-2026-12-11T08-19-11Z.csv) | 2 |
+| German | `de` | [2026-12-11 08:19 UTC](data/de/new-articles-2026-12-11T08-19-11Z.csv) | 13 |
+| Russian | `ru` | [2026-12-11 08:19 UTC](data/ru/new-articles-2026-12-11T08-19-11Z.csv) | 6 |
+| Spanish | `es` | [2026-12-11 08:19 UTC](data/es/new-articles-2026-12-11T08-19-11Z.csv) | 6 |
+| Italian | `it` | [2026-12-11 08:19 UTC](data/it/new-articles-2026-12-11T08-19-11Z.csv) | 10 |
 | Portuguese | `pt` | [2026-12-11 06:19 UTC](data/pt/new-articles-2026-12-11T06-19-47Z.csv) | 1 |
-| Polish | `pl` | [2026-12-11 07:20 UTC](data/pl/new-articles-2026-12-11T07-20-45Z.csv) | 2 |
-| Arabic | `ar` | [2026-12-11 07:20 UTC](data/ar/new-articles-2026-12-11T07-20-45Z.csv) | 5 |
-| Persian | `fa` | [2026-12-11 07:20 UTC](data/fa/new-articles-2026-12-11T07-20-45Z.csv) | 3 |
+| Polish | `pl` | [2026-12-11 08:19 UTC](data/pl/new-articles-2026-12-11T08-19-11Z.csv) | 4 |
+| Arabic | `ar` | [2026-12-11 08:19 UTC](data/ar/new-articles-2026-12-11T08-19-11Z.csv) | 3 |
+| Persian | `fa` | [2026-12-11 08:19 UTC](data/fa/new-articles-2026-12-11T08-19-11Z.csv) | 1 |
 | Turkish | `tr` | [2026-12-11 07:20 UTC](data/tr/new-articles-2026-12-11T07-20-45Z.csv) | 1 |
-| Hebrew | `he` | [2026-12-11 07:20 UTC](data/he/new-articles-2026-12-11T07-20-45Z.csv) | 3 |
-| Swedish | `sv` | [2026-12-11 07:20 UTC](data/sv/new-articles-2026-12-11T07-20-45Z.csv) | 4 |
-| Dutch | `nl` | [2026-12-11 07:20 UTC](data/nl/new-articles-2026-12-11T07-20-45Z.csv) | 3 |
-| Korean | `ko` | [2026-12-11 07:20 UTC](data/ko/new-articles-2026-12-11T07-20-45Z.csv) | 4 |
-| Indonesian | `id` | [2026-12-11 07:20 UTC](data/id/new-articles-2026-12-11T07-20-45Z.csv) | 26 |
-| Ukrainian | `uk` | [2026-12-11 07:20 UTC](data/uk/new-articles-2026-12-11T07-20-45Z.csv) | 9 |
-| Vietnamese | `vi` | [2026-12-11 07:20 UTC](data/vi/new-articles-2026-12-11T07-20-45Z.csv) | 5 |
+| Hebrew | `he` | [2026-12-11 08:19 UTC](data/he/new-articles-2026-12-11T08-19-11Z.csv) | 4 |
+| Swedish | `sv` | [2026-12-11 08:19 UTC](data/sv/new-articles-2026-12-11T08-19-11Z.csv) | 4 |
+| Dutch | `nl` | [2026-12-11 08:19 UTC](data/nl/new-articles-2026-12-11T08-19-11Z.csv) | 3 |
+| Korean | `ko` | [2026-12-11 08:19 UTC](data/ko/new-articles-2026-12-11T08-19-11Z.csv) | 14 |
+| Indonesian | `id` | [2026-12-11 08:19 UTC](data/id/new-articles-2026-12-11T08-19-11Z.csv) | 7 |
+| Ukrainian | `uk` | [2026-12-11 08:19 UTC](data/uk/new-articles-2026-12-11T08-19-11Z.csv) | 20 |
+| Vietnamese | `vi` | [2026-12-11 08:19 UTC](data/vi/new-articles-2026-12-11T08-19-11Z.csv) | 4 |
 
-## English (en) — 2026-12-11 07:20 UTC
+## English (en) — 2026-12-11 08:19 UTC
 
-New articles created between 2026-12-11 06:19 UTC and 2026-12-11 07:20 UTC.
+New articles created between 2026-12-11 07:20 UTC and 2026-12-11 08:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-11T07-20-45Z.csv)
+[Full CSV](data/en/new-articles-2026-12-11T08-19-11Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-11 06:24:52 | [Sonja Ayeb-Karlsson](https://en.wikipedia.org/wiki/Sonja_Ayeb-Karlsson) | [Jesswade88](https://en.wikipedia.org/wiki/User:Jesswade88) | 8,234 |
-| 2026-12-11 06:25:41 | [2002 Beijing Sevens](https://en.wikipedia.org/wiki/2002_Beijing_Sevens) | [StefanCoetzee5739](https://en.wikipedia.org/wiki/User:StefanCoetzee5739) | 16,176 |
-| 2026-12-11 06:26:45 | [Optinova](https://en.wikipedia.org/wiki/Optinova) | [Asjafs](https://en.wikipedia.org/wiki/User:Asjafs) | 604 |
-| 2026-12-11 06:31:20 | [SG Apes](https://en.wikipedia.org/wiki/SG_Apes) | [Temuugen Naranbaatar](https://en.wikipedia.org/wiki/User:Temuugen_Naranbaatar) | 4,008 |
-| 2026-12-11 06:33:08 | [Erdenet Miners](https://en.wikipedia.org/wiki/Erdenet_Miners) | [Temuugen Naranbaatar](https://en.wikipedia.org/wiki/User:Temuugen_Naranbaatar) | 4,334 |
-| 2026-12-11 06:34:39 | [BCH Knights](https://en.wikipedia.org/wiki/BCH_Knights) | [Temuugen Naranbaatar](https://en.wikipedia.org/wiki/User:Temuugen_Naranbaatar) | 3,649 |
-| 2026-12-11 06:36:25 | [Selenge Bodons](https://en.wikipedia.org/wiki/Selenge_Bodons) | [Temuugen Naranbaatar](https://en.wikipedia.org/wiki/User:Temuugen_Naranbaatar) | 3,494 |
-| 2026-12-11 06:38:49 | [Khovd Falcons](https://en.wikipedia.org/wiki/Khovd_Falcons) | [Temuugen Naranbaatar](https://en.wikipedia.org/wiki/User:Temuugen_Naranbaatar) | 4,770 |
-| 2026-12-11 06:40:29 | [Darkhan United](https://en.wikipedia.org/wiki/Darkhan_United) | [Temuugen Naranbaatar](https://en.wikipedia.org/wiki/User:Temuugen_Naranbaatar) | 4,623 |
-| 2026-12-11 06:42:46 | [Zavkhan Brothers](https://en.wikipedia.org/wiki/Zavkhan_Brothers) | [Temuugen Naranbaatar](https://en.wikipedia.org/wiki/User:Temuugen_Naranbaatar) | 2,973 |
-| 2026-12-11 06:44:13 | [BurenScore Mongolians](https://en.wikipedia.org/wiki/BurenScore_Mongolians) | [Temuugen Naranbaatar](https://en.wikipedia.org/wiki/User:Temuugen_Naranbaatar) | 3,254 |
-| 2026-12-11 06:49:00 | [M Development League](https://en.wikipedia.org/wiki/M_Development_League) | [Temuugen Naranbaatar](https://en.wikipedia.org/wiki/User:Temuugen_Naranbaatar) | 3,491 |
-| 2026-12-11 06:49:49 | [East Bengaler Chhele](https://en.wikipedia.org/wiki/East_Bengaler_Chhele) | [Pinakpani](https://en.wikipedia.org/wiki/User:Pinakpani) | 2,150 |
-| 2026-12-11 06:51:41 | [Taranaki Club Building](https://en.wikipedia.org/wiki/Taranaki_Club_Building) | [Itineris55](https://en.wikipedia.org/wiki/User:Itineris55) | 1,643 |
-| 2026-12-11 06:54:00 | [Iván Gámez](https://en.wikipedia.org/wiki/Iv%C3%A1n_G%C3%A1mez) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 4,489 |
-| 2026-12-11 07:09:36 | [Mongolian Basketball Association](https://en.wikipedia.org/wiki/Mongolian_Basketball_Association) | [Temuugen Naranbaatar](https://en.wikipedia.org/wiki/User:Temuugen_Naranbaatar) | 6,588 |
-| 2026-12-11 07:20:42 | [Satyendra Mohan Dhar](https://en.wikipedia.org/wiki/Satyendra_Mohan_Dhar) | [Ayaan Idris Khan](https://en.wikipedia.org/wiki/User:Ayaan_Idris_Khan) | 10,121 |
+| 2026-12-11 07:35:31 | [MBA Cup](https://en.wikipedia.org/wiki/MBA_Cup) | [Temuugen Naranbaatar](https://en.wikipedia.org/wiki/User:Temuugen_Naranbaatar) | 4,554 |
+| 2026-12-11 07:41:51 | [2026 MBA Cup](https://en.wikipedia.org/wiki/2026_MBA_Cup) | [Temuugen Naranbaatar](https://en.wikipedia.org/wiki/User:Temuugen_Naranbaatar) | 6,547 |
+| 2026-12-11 07:46:40 | [2025 MBA Cup](https://en.wikipedia.org/wiki/2025_MBA_Cup) | [Temuugen Naranbaatar](https://en.wikipedia.org/wiki/User:Temuugen_Naranbaatar) | 5,955 |
+| 2026-12-11 07:53:31 | [2025–26 The League (Mongolia) season](https://en.wikipedia.org/wiki/2025%E2%80%9326_The_League_%28Mongolia%29_season) | [Temuugen Naranbaatar](https://en.wikipedia.org/wiki/User:Temuugen_Naranbaatar) | 6,504 |
+| 2026-12-11 07:53:43 | [Japan Electronic System for Travel Authorization](https://en.wikipedia.org/wiki/Japan_Electronic_System_for_Travel_Authorization) | [Milhouse10000](https://en.wikipedia.org/wiki/User:Milhouse10000) | 3,042 |
+| 2026-12-11 07:56:37 | [Battle of Nysa](https://en.wikipedia.org/wiki/Battle_of_Nysa) | [Bedivere.cs](https://en.wikipedia.org/wiki/User:Bedivere.cs) | 9,047 |
+| 2026-12-11 07:57:49 | [2024–25 The League (Mongolia) season](https://en.wikipedia.org/wiki/2024%E2%80%9325_The_League_%28Mongolia%29_season) | [Temuugen Naranbaatar](https://en.wikipedia.org/wiki/User:Temuugen_Naranbaatar) | 5,066 |
+| 2026-12-11 08:00:45 | [Sisyphus mendicus](https://en.wikipedia.org/wiki/Sisyphus_mendicus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,073 |
+| 2026-12-11 08:04:34 | [Alo Amar Alo](https://en.wikipedia.org/wiki/Alo_Amar_Alo) | [Tiger Shankar](https://en.wikipedia.org/wiki/User:Tiger_Shankar) | 11,727 |
+| 2026-12-11 08:13:39 | [Battle of Zwettl](https://en.wikipedia.org/wiki/Battle_of_Zwettl) | [Bedivere.cs](https://en.wikipedia.org/wiki/User:Bedivere.cs) | 9,872 |
+| 2026-12-11 08:18:08 | [Portland Arms](https://en.wikipedia.org/wiki/Portland_Arms) | [Mmberney](https://en.wikipedia.org/wiki/User:Mmberney) | 5,338 |
