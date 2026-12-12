@@ -13,45 +13,42 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-12 08:21 UTC](data/en/new-articles-2026-12-12T08-21-14Z.csv) | 13 |
-| Japanese | `ja` | [2026-12-12 08:21 UTC](data/ja/new-articles-2026-12-12T08-21-14Z.csv) | 12 |
-| Chinese | `zh` | [2026-12-12 08:21 UTC](data/zh/new-articles-2026-12-12T08-21-14Z.csv) | 10 |
-| French | `fr` | [2026-12-12 08:21 UTC](data/fr/new-articles-2026-12-12T08-21-14Z.csv) | 6 |
-| German | `de` | [2026-12-12 08:21 UTC](data/de/new-articles-2026-12-12T08-21-14Z.csv) | 9 |
-| Russian | `ru` | [2026-12-12 08:21 UTC](data/ru/new-articles-2026-12-12T08-21-14Z.csv) | 4 |
-| Spanish | `es` | [2026-12-12 08:21 UTC](data/es/new-articles-2026-12-12T08-21-14Z.csv) | 6 |
-| Italian | `it` | [2026-12-12 08:21 UTC](data/it/new-articles-2026-12-12T08-21-14Z.csv) | 4 |
-| Portuguese | `pt` | [2026-12-12 07:20 UTC](data/pt/new-articles-2026-12-12T07-20-46Z.csv) | 1 |
-| Polish | `pl` | [2026-12-12 08:21 UTC](data/pl/new-articles-2026-12-12T08-21-14Z.csv) | 4 |
-| Arabic | `ar` | [2026-12-12 08:21 UTC](data/ar/new-articles-2026-12-12T08-21-14Z.csv) | 9 |
-| Persian | `fa` | [2026-12-12 08:21 UTC](data/fa/new-articles-2026-12-12T08-21-14Z.csv) | 291 |
-| Turkish | `tr` | [2026-12-12 08:21 UTC](data/tr/new-articles-2026-12-12T08-21-14Z.csv) | 1 |
-| Hebrew | `he` | [2026-12-12 07:20 UTC](data/he/new-articles-2026-12-12T07-20-46Z.csv) | 7 |
-| Swedish | `sv` | [2026-12-12 08:21 UTC](data/sv/new-articles-2026-12-12T08-21-14Z.csv) | 5 |
-| Dutch | `nl` | [2026-12-12 08:21 UTC](data/nl/new-articles-2026-12-12T08-21-14Z.csv) | 4 |
+| English | `en` | [2026-12-12 09:18 UTC](data/en/new-articles-2026-12-12T09-18-35Z.csv) | 10 |
+| Japanese | `ja` | [2026-12-12 09:18 UTC](data/ja/new-articles-2026-12-12T09-18-35Z.csv) | 19 |
+| Chinese | `zh` | [2026-12-12 09:18 UTC](data/zh/new-articles-2026-12-12T09-18-35Z.csv) | 7 |
+| French | `fr` | [2026-12-12 09:18 UTC](data/fr/new-articles-2026-12-12T09-18-35Z.csv) | 10 |
+| German | `de` | [2026-12-12 09:18 UTC](data/de/new-articles-2026-12-12T09-18-35Z.csv) | 8 |
+| Russian | `ru` | [2026-12-12 09:18 UTC](data/ru/new-articles-2026-12-12T09-18-35Z.csv) | 4 |
+| Spanish | `es` | [2026-12-12 09:18 UTC](data/es/new-articles-2026-12-12T09-18-35Z.csv) | 6 |
+| Italian | `it` | [2026-12-12 09:18 UTC](data/it/new-articles-2026-12-12T09-18-35Z.csv) | 6 |
+| Portuguese | `pt` | [2026-12-12 09:18 UTC](data/pt/new-articles-2026-12-12T09-18-35Z.csv) | 1 |
+| Polish | `pl` | [2026-12-12 09:18 UTC](data/pl/new-articles-2026-12-12T09-18-35Z.csv) | 4 |
+| Arabic | `ar` | [2026-12-12 09:18 UTC](data/ar/new-articles-2026-12-12T09-18-35Z.csv) | 11 |
+| Persian | `fa` | [2026-12-12 09:18 UTC](data/fa/new-articles-2026-12-12T09-18-35Z.csv) | 287 |
+| Turkish | `tr` | [2026-12-12 09:18 UTC](data/tr/new-articles-2026-12-12T09-18-35Z.csv) | 2 |
+| Hebrew | `he` | [2026-12-12 09:18 UTC](data/he/new-articles-2026-12-12T09-18-35Z.csv) | 8 |
+| Swedish | `sv` | [2026-12-12 09:18 UTC](data/sv/new-articles-2026-12-12T09-18-35Z.csv) | 7 |
+| Dutch | `nl` | [2026-12-12 09:18 UTC](data/nl/new-articles-2026-12-12T09-18-35Z.csv) | 3 |
 | Korean | `ko` | [2026-12-12 08:21 UTC](data/ko/new-articles-2026-12-12T08-21-14Z.csv) | 6 |
-| Indonesian | `id` | [2026-12-12 08:21 UTC](data/id/new-articles-2026-12-12T08-21-14Z.csv) | 7 |
-| Ukrainian | `uk` | [2026-12-12 08:21 UTC](data/uk/new-articles-2026-12-12T08-21-14Z.csv) | 5 |
-| Vietnamese | `vi` | [2026-12-12 08:21 UTC](data/vi/new-articles-2026-12-12T08-21-14Z.csv) | 2 |
+| Indonesian | `id` | [2026-12-12 09:18 UTC](data/id/new-articles-2026-12-12T09-18-35Z.csv) | 6 |
+| Ukrainian | `uk` | [2026-12-12 09:18 UTC](data/uk/new-articles-2026-12-12T09-18-35Z.csv) | 8 |
+| Vietnamese | `vi` | [2026-12-12 09:18 UTC](data/vi/new-articles-2026-12-12T09-18-35Z.csv) | 2 |
 
-## English (en) — 2026-12-12 08:21 UTC
+## English (en) — 2026-12-12 09:18 UTC
 
-New articles created between 2026-12-12 07:20 UTC and 2026-12-12 08:21 UTC.
+New articles created between 2026-12-12 08:21 UTC and 2026-12-12 09:18 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-12T08-21-14Z.csv)
+[Full CSV](data/en/new-articles-2026-12-12T09-18-35Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-12 07:25:52 | [The Railway Tavern, Glasgow](https://en.wikipedia.org/wiki/The_Railway_Tavern%2C_Glasgow) | [Mmberney](https://en.wikipedia.org/wiki/User:Mmberney) | 4,865 |
-| 2026-12-12 07:40:47 | [Shandy Park, London](https://en.wikipedia.org/wiki/Shandy_Park%2C_London) | [M R Karim Reza](https://en.wikipedia.org/wiki/User:M_R_Karim_Reza) | 5,921 |
-| 2026-12-12 07:41:36 | [Wehyat Alby](https://en.wikipedia.org/wiki/Wehyat_Alby) | [Felayan](https://en.wikipedia.org/wiki/User:Felayan) | 8,898 |
-| 2026-12-12 07:43:31 | [Yawer Hassan](https://en.wikipedia.org/wiki/Yawer_Hassan) | [Independent26](https://en.wikipedia.org/wiki/User:Independent26) | 3,109 |
-| 2026-12-12 07:44:51 | [Viktor Chekh](https://en.wikipedia.org/wiki/Viktor_Chekh) | [Замішанець](https://en.wikipedia.org/wiki/User:%D0%97%D0%B0%D0%BC%D1%96%D1%88%D0%B0%D0%BD%D0%B5%D1%86%D1%8C) | 7,072 |
-| 2026-12-12 07:50:14 | [M. S. S. Koteswara Rao](https://en.wikipedia.org/wiki/M._S._S._Koteswara_Rao) | [Davidindia](https://en.wikipedia.org/wiki/User:Davidindia) | 1,789 |
-| 2026-12-12 07:52:36 | [2026 Barič explosion](https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosion) | [Nythar](https://en.wikipedia.org/wiki/User:Nythar) | 659 |
-| 2026-12-12 07:53:37 | [Twaha Mwaipaya](https://en.wikipedia.org/wiki/Twaha_Mwaipaya) | [Animaliak](https://en.wikipedia.org/wiki/User:Animaliak) | 8,199 |
-| 2026-12-12 07:55:23 | [Without Kelly](https://en.wikipedia.org/wiki/Without_Kelly) | [Pwanconsole](https://en.wikipedia.org/wiki/User:Pwanconsole) | 5,731 |
-| 2026-12-12 07:56:26 | [Remember Your Black Day](https://en.wikipedia.org/wiki/Remember_Your_Black_Day) | [フランベ](https://en.wikipedia.org/wiki/User:%E3%83%95%E3%83%A9%E3%83%B3%E3%83%99) | 9,949 |
-| 2026-12-12 07:57:36 | [2027 Porsche Carrera Cup Australia](https://en.wikipedia.org/wiki/2027_Porsche_Carrera_Cup_Australia) | [SquirrelIAm](https://en.wikipedia.org/wiki/User:SquirrelIAm) | 5,151 |
-| 2026-12-12 08:12:39 | [Wayan Superman](https://en.wikipedia.org/wiki/Wayan_Superman) | [Jeromi Mikhael](https://en.wikipedia.org/wiki/User:Jeromi_Mikhael) | 21,070 |
-| 2026-12-12 08:15:35 | [Alochana (2026 film)](https://en.wikipedia.org/wiki/Alochana_%282026_film%29) | [Creativefrog](https://en.wikipedia.org/wiki/User:Creativefrog) | 10,464 |
+| 2026-12-12 08:25:00 | [Joe Hubenak](https://en.wikipedia.org/wiki/Joe_Hubenak) | [Koala15](https://en.wikipedia.org/wiki/User:Koala15) | 1,930 |
+| 2026-12-12 08:32:32 | [East Kirkby Windmill](https://en.wikipedia.org/wiki/East_Kirkby_Windmill) | [Mjroots](https://en.wikipedia.org/wiki/User:Mjroots) | 4,055 |
+| 2026-12-12 08:34:07 | [Fernando Mascarenhas, 2nd Marquis of Fronteira](https://en.wikipedia.org/wiki/Fernando_Mascarenhas%2C_2nd_Marquis_of_Fronteira) | [Filiep](https://en.wikipedia.org/wiki/User:Filiep) | 4,071 |
+| 2026-12-12 08:51:49 | [Shinko Tire](https://en.wikipedia.org/wiki/Shinko_Tire) | [Mechanical Keyboarder](https://en.wikipedia.org/wiki/User:Mechanical_Keyboarder) | 303 |
+| 2026-12-12 08:55:59 | [Zhengis Reskhan](https://en.wikipedia.org/wiki/Zhengis_Reskhan) | [Animaliak](https://en.wikipedia.org/wiki/User:Animaliak) | 10,479 |
+| 2026-12-12 08:57:10 | [Wildebeest pistol](https://en.wikipedia.org/wiki/Wildebeest_pistol) | [Banana3842](https://en.wikipedia.org/wiki/User:Banana3842) | 3,489 |
+| 2026-12-12 08:58:38 | [Saari Bhool Hamari Thi](https://en.wikipedia.org/wiki/Saari_Bhool_Hamari_Thi) | [Libraa2019](https://en.wikipedia.org/wiki/User:Libraa2019) | 3,313 |
+| 2026-12-12 09:02:07 | [All Things Bright and Beautiful (film)](https://en.wikipedia.org/wiki/All_Things_Bright_and_Beautiful_%28film%29) | [Cinemaniac86](https://en.wikipedia.org/wiki/User:Cinemaniac86) | 3,029 |
+| 2026-12-12 09:05:19 | [Bart D. Ehrman bibliography](https://en.wikipedia.org/wiki/Bart_D._Ehrman_bibliography) | [VeryLazy1313](https://en.wikipedia.org/wiki/User:VeryLazy1313) | 86,129 |
+| 2026-12-12 09:08:12 | [Larkiyan Mohallay Ki](https://en.wikipedia.org/wiki/Larkiyan_Mohallay_Ki) | [Libraa2019](https://en.wikipedia.org/wiki/User:Libraa2019) | 1,369 |
