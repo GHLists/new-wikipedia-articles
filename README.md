@@ -13,53 +13,61 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-12 22:18 UTC](data/en/new-articles-2026-12-12T22-18-30Z.csv) | 21 |
-| Japanese | `ja` | [2026-12-12 22:18 UTC](data/ja/new-articles-2026-12-12T22-18-30Z.csv) | 4 |
-| Chinese | `zh` | [2026-12-12 22:18 UTC](data/zh/new-articles-2026-12-12T22-18-30Z.csv) | 4 |
-| French | `fr` | [2026-12-12 22:18 UTC](data/fr/new-articles-2026-12-12T22-18-30Z.csv) | 19 |
-| German | `de` | [2026-12-12 22:18 UTC](data/de/new-articles-2026-12-12T22-18-30Z.csv) | 10 |
-| Russian | `ru` | [2026-12-12 22:18 UTC](data/ru/new-articles-2026-12-12T22-18-30Z.csv) | 2 |
-| Spanish | `es` | [2026-12-12 22:18 UTC](data/es/new-articles-2026-12-12T22-18-30Z.csv) | 16 |
-| Italian | `it` | [2026-12-12 22:18 UTC](data/it/new-articles-2026-12-12T22-18-30Z.csv) | 10 |
-| Portuguese | `pt` | [2026-12-12 22:18 UTC](data/pt/new-articles-2026-12-12T22-18-30Z.csv) | 10 |
-| Polish | `pl` | [2026-12-12 22:18 UTC](data/pl/new-articles-2026-12-12T22-18-30Z.csv) | 10 |
-| Arabic | `ar` | [2026-12-12 22:18 UTC](data/ar/new-articles-2026-12-12T22-18-30Z.csv) | 15 |
-| Persian | `fa` | [2026-12-12 22:18 UTC](data/fa/new-articles-2026-12-12T22-18-30Z.csv) | 291 |
-| Turkish | `tr` | [2026-12-12 22:18 UTC](data/tr/new-articles-2026-12-12T22-18-30Z.csv) | 10 |
-| Hebrew | `he` | [2026-12-12 22:18 UTC](data/he/new-articles-2026-12-12T22-18-30Z.csv) | 3 |
-| Swedish | `sv` | [2026-12-12 22:18 UTC](data/sv/new-articles-2026-12-12T22-18-30Z.csv) | 9 |
-| Dutch | `nl` | [2026-12-12 22:18 UTC](data/nl/new-articles-2026-12-12T22-18-30Z.csv) | 5 |
+| English | `en` | [2026-12-12 23:22 UTC](data/en/new-articles-2026-12-12T23-22-06Z.csv) | 29 |
+| Japanese | `ja` | [2026-12-12 23:22 UTC](data/ja/new-articles-2026-12-12T23-22-06Z.csv) | 6 |
+| Chinese | `zh` | [2026-12-12 23:22 UTC](data/zh/new-articles-2026-12-12T23-22-06Z.csv) | 4 |
+| French | `fr` | [2026-12-12 23:22 UTC](data/fr/new-articles-2026-12-12T23-22-06Z.csv) | 9 |
+| German | `de` | [2026-12-12 23:22 UTC](data/de/new-articles-2026-12-12T23-22-06Z.csv) | 6 |
+| Russian | `ru` | [2026-12-12 23:22 UTC](data/ru/new-articles-2026-12-12T23-22-06Z.csv) | 5 |
+| Spanish | `es` | [2026-12-12 23:22 UTC](data/es/new-articles-2026-12-12T23-22-06Z.csv) | 16 |
+| Italian | `it` | [2026-12-12 23:22 UTC](data/it/new-articles-2026-12-12T23-22-06Z.csv) | 6 |
+| Portuguese | `pt` | [2026-12-12 23:22 UTC](data/pt/new-articles-2026-12-12T23-22-06Z.csv) | 8 |
+| Polish | `pl` | [2026-12-12 23:22 UTC](data/pl/new-articles-2026-12-12T23-22-06Z.csv) | 7 |
+| Arabic | `ar` | [2026-12-12 23:22 UTC](data/ar/new-articles-2026-12-12T23-22-06Z.csv) | 19 |
+| Persian | `fa` | [2026-12-12 23:22 UTC](data/fa/new-articles-2026-12-12T23-22-06Z.csv) | 307 |
+| Turkish | `tr` | [2026-12-12 23:22 UTC](data/tr/new-articles-2026-12-12T23-22-06Z.csv) | 2 |
+| Hebrew | `he` | [2026-12-12 23:22 UTC](data/he/new-articles-2026-12-12T23-22-06Z.csv) | 4 |
+| Swedish | `sv` | [2026-12-12 23:22 UTC](data/sv/new-articles-2026-12-12T23-22-06Z.csv) | 3 |
+| Dutch | `nl` | [2026-12-12 23:22 UTC](data/nl/new-articles-2026-12-12T23-22-06Z.csv) | 3 |
 | Korean | `ko` | [2026-12-12 19:20 UTC](data/ko/new-articles-2026-12-12T19-20-33Z.csv) | 1 |
-| Indonesian | `id` | [2026-12-12 22:18 UTC](data/id/new-articles-2026-12-12T22-18-30Z.csv) | 2 |
-| Ukrainian | `uk` | [2026-12-12 22:18 UTC](data/uk/new-articles-2026-12-12T22-18-30Z.csv) | 3 |
+| Indonesian | `id` | [2026-12-12 23:22 UTC](data/id/new-articles-2026-12-12T23-22-06Z.csv) | 7 |
+| Ukrainian | `uk` | [2026-12-12 23:22 UTC](data/uk/new-articles-2026-12-12T23-22-06Z.csv) | 11 |
 | Vietnamese | `vi` | [2026-12-12 18:20 UTC](data/vi/new-articles-2026-12-12T18-20-33Z.csv) | 2 |
 
-## English (en) — 2026-12-12 22:18 UTC
+## English (en) — 2026-12-12 23:22 UTC
 
-New articles created between 2026-12-12 21:18 UTC and 2026-12-12 22:18 UTC.
+New articles created between 2026-12-12 22:18 UTC and 2026-12-12 23:22 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-12T22-18-30Z.csv)
+[Full CSV](data/en/new-articles-2026-12-12T23-22-06Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-12 21:24:56 | [The Opportunist](https://en.wikipedia.org/wiki/The_Opportunist) | [Asqueladd](https://en.wikipedia.org/wiki/User:Asqueladd) | 3,872 |
-| 2026-12-12 21:27:49 | [This Time (Kirk Franklin song)](https://en.wikipedia.org/wiki/This_Time_%28Kirk_Franklin_song%29) | [Hometown Kid](https://en.wikipedia.org/wiki/User:Hometown_Kid) | 2,917 |
-| 2026-12-12 21:30:41 | [Thomas Colvill-Jones](https://en.wikipedia.org/wiki/Thomas_Colvill-Jones) | [Gaia Octavia Agrippa](https://en.wikipedia.org/wiki/User:Gaia_Octavia_Agrippa) | 1,459 |
-| 2026-12-12 21:32:42 | [Ground Game: The Election of Zohran Mamdani](https://en.wikipedia.org/wiki/Ground_Game%3A_The_Election_of_Zohran_Mamdani) | [Cinemacriterion](https://en.wikipedia.org/wiki/User:Cinemacriterion) | 1,446 |
-| 2026-12-12 21:33:36 | [2010 in science fiction](https://en.wikipedia.org/wiki/2010_in_science_fiction) | [Jfpierce](https://en.wikipedia.org/wiki/User:Jfpierce) | 8,052 |
-| 2026-12-12 21:34:33 | [Jessie Parker](https://en.wikipedia.org/wiki/Jessie_Parker) | [Tassedethe](https://en.wikipedia.org/wiki/User:Tassedethe) | 232 |
-| 2026-12-12 21:34:44 | [Elias Ruzhansky](https://en.wikipedia.org/wiki/Elias_Ruzhansky) | [GeorgeMHall](https://en.wikipedia.org/wiki/User:GeorgeMHall) | 2,381 |
-| 2026-12-12 21:40:48 | [1952 Eastern Washington Savages football team](https://en.wikipedia.org/wiki/1952_Eastern_Washington_Savages_football_team) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 7,059 |
-| 2026-12-12 21:41:38 | [BMW 331](https://en.wikipedia.org/wiki/BMW_331) | [RabidTuberculosis](https://en.wikipedia.org/wiki/User:RabidTuberculosis) | 7,148 |
-| 2026-12-12 21:45:59 | [Prince Arthur and Hubert](https://en.wikipedia.org/wiki/Prince_Arthur_and_Hubert) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 2,673 |
-| 2026-12-12 21:49:43 | [List of Guadeloupeans](https://en.wikipedia.org/wiki/List_of_Guadeloupeans) | [Megalibrarygirl](https://en.wikipedia.org/wiki/User:Megalibrarygirl) | 25,293 |
-| 2026-12-12 21:50:02 | [Gemella bergeri](https://en.wikipedia.org/wiki/Gemella_bergeri) | [MicrobiologyDragon](https://en.wikipedia.org/wiki/User:MicrobiologyDragon) | 8,929 |
-| 2026-12-12 21:54:57 | [Indigenous ancestry of the Americas in Bermuda](https://en.wikipedia.org/wiki/Indigenous_ancestry_of_the_Americas_in_Bermuda) | [Bohemian Baltimore](https://en.wikipedia.org/wiki/User:Bohemian_Baltimore) | 13,716 |
-| 2026-12-12 21:56:19 | [New West Charter School](https://en.wikipedia.org/wiki/New_West_Charter_School) | [Orga8](https://en.wikipedia.org/wiki/User:Orga8) | 1,006 |
-| 2026-12-12 21:57:45 | [The Storyteller (2027 film)](https://en.wikipedia.org/wiki/The_Storyteller_%282027_film%29) | [Cinemacriterion](https://en.wikipedia.org/wiki/User:Cinemacriterion) | 2,886 |
-| 2026-12-12 22:02:45 | [Mia Bays](https://en.wikipedia.org/wiki/Mia_Bays) | [Pwanconsole](https://en.wikipedia.org/wiki/User:Pwanconsole) | 10,407 |
-| 2026-12-12 22:06:05 | [This Symphony May Contain Hope](https://en.wikipedia.org/wiki/This_Symphony_May_Contain_Hope) | [Zirthes](https://en.wikipedia.org/wiki/User:Zirthes) | 979 |
-| 2026-12-12 22:06:10 | [2027 Mansfield District Council election](https://en.wikipedia.org/wiki/2027_Mansfield_District_Council_election) | [Alextheconservative](https://en.wikipedia.org/wiki/User:Alextheconservative) | 6,545 |
-| 2026-12-12 22:07:16 | [Boris Atangana](https://en.wikipedia.org/wiki/Boris_Atangana) | [Salomo81](https://en.wikipedia.org/wiki/User:Salomo81) | 4,473 |
-| 2026-12-12 22:12:17 | [Sang-ah](https://en.wikipedia.org/wiki/Sang-ah) | [Duckmather](https://en.wikipedia.org/wiki/User:Duckmather) | 1,333 |
-| 2026-12-12 22:18:27 | [Pavan agarwal](https://en.wikipedia.org/wiki/Pavan_agarwal) | [Thumbnails72](https://en.wikipedia.org/wiki/User:Thumbnails72) | 4,332 |
+| 2026-12-12 22:23:56 | [Folkston ICE Processing Center](https://en.wikipedia.org/wiki/Folkston_ICE_Processing_Center) | [Carwil](https://en.wikipedia.org/wiki/User:Carwil) | 2,176 |
+| 2026-12-12 22:26:22 | [Ophelia Williams-Jackson](https://en.wikipedia.org/wiki/Ophelia_Williams-Jackson) | [Jkeezy1990](https://en.wikipedia.org/wiki/User:Jkeezy1990) | 1,340 |
+| 2026-12-12 22:27:14 | [WD (Brazilian singer)](https://en.wikipedia.org/wiki/WD_%28Brazilian_singer%29) | [Wanda.Salles](https://en.wikipedia.org/wiki/User:Wanda.Salles) | 6,483 |
+| 2026-12-12 22:30:15 | [1983 Ashford Borough Council election](https://en.wikipedia.org/wiki/1983_Ashford_Borough_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 7,678 |
+| 2026-12-12 22:30:40 | [Paul Benjamin (musician)](https://en.wikipedia.org/wiki/Paul_Benjamin_%28musician%29) | [Jenny8lee](https://en.wikipedia.org/wiki/User:Jenny8lee) | 808 |
+| 2026-12-12 22:36:58 | [1898 South Dakota Coyotes football team](https://en.wikipedia.org/wiki/1898_South_Dakota_Coyotes_football_team) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 2,384 |
+| 2026-12-12 22:37:24 | [Forging the Anchor](https://en.wikipedia.org/wiki/Forging_the_Anchor) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 1,923 |
+| 2026-12-12 22:37:28 | [Lisa Charles](https://en.wikipedia.org/wiki/Lisa_Charles) | [Jkeezy1990](https://en.wikipedia.org/wiki/User:Jkeezy1990) | 969 |
+| 2026-12-12 22:40:34 | [Robert Gound](https://en.wikipedia.org/wiki/Robert_Gound) | [Cagliost](https://en.wikipedia.org/wiki/User:Cagliost) | 477 |
+| 2026-12-12 22:45:14 | [Tiger 114](https://en.wikipedia.org/wiki/Tiger_114) | [Eastfarthingan](https://en.wikipedia.org/wiki/User:Eastfarthingan) | 7,970 |
+| 2026-12-12 22:45:38 | [Tracks (Davidson book)](https://en.wikipedia.org/wiki/Tracks_%28Davidson_book%29) | [Perry Middlemiss](https://en.wikipedia.org/wiki/User:Perry_Middlemiss) | 10,160 |
+| 2026-12-12 22:45:58 | [Smita (given name)](https://en.wikipedia.org/wiki/Smita_%28given_name%29) | [Duckmather](https://en.wikipedia.org/wiki/User:Duckmather) | 722 |
+| 2026-12-12 22:47:29 | [Battle of Kingdom](https://en.wikipedia.org/wiki/Battle_of_Kingdom) | [Andrzejbanas](https://en.wikipedia.org/wiki/User:Andrzejbanas) | 5,425 |
+| 2026-12-12 22:51:33 | [List of Elisabeth Moss performances](https://en.wikipedia.org/wiki/List_of_Elisabeth_Moss_performances) | [Cnadiain](https://en.wikipedia.org/wiki/User:Cnadiain) | 19,138 |
+| 2026-12-12 22:51:58 | [Interracial couple emoji](https://en.wikipedia.org/wiki/Interracial_couple_emoji) | [Zhrimp](https://en.wikipedia.org/wiki/User:Zhrimp) | 5,955 |
+| 2026-12-12 22:55:58 | [Elena Edith Segura Trejo](https://en.wikipedia.org/wiki/Elena_Edith_Segura_Trejo) | [Moscow Mule](https://en.wikipedia.org/wiki/User:Moscow_Mule) | 5,162 |
+| 2026-12-12 22:57:03 | [Kolhe](https://en.wikipedia.org/wiki/Kolhe) | [Duckmather](https://en.wikipedia.org/wiki/User:Duckmather) | 352 |
+| 2026-12-12 22:57:28 | [Robert J. Byrne](https://en.wikipedia.org/wiki/Robert_J._Byrne) | [Billmckern](https://en.wikipedia.org/wiki/User:Billmckern) | 9,357 |
+| 2026-12-12 22:58:00 | [Laura Pelay](https://en.wikipedia.org/wiki/Laura_Pelay) | [Obi2canibe](https://en.wikipedia.org/wiki/User:Obi2canibe) | 8,572 |
+| 2026-12-12 23:01:54 | [Ty Ewens-Findlay](https://en.wikipedia.org/wiki/Ty_Ewens-Findlay) | [SKennedy157](https://en.wikipedia.org/wiki/User:SKennedy157) | 5,002 |
+| 2026-12-12 23:01:59 | [Robert Murton-Neale](https://en.wikipedia.org/wiki/Robert_Murton-Neale) | [In Vitrio](https://en.wikipedia.org/wiki/User:In_Vitrio) | 5,211 |
+| 2026-12-12 23:02:15 | [1987 Kilkenny Intermediate Hurling Championship](https://en.wikipedia.org/wiki/1987_Kilkenny_Intermediate_Hurling_Championship) | [CorkMan](https://en.wikipedia.org/wiki/User:CorkMan) | 2,884 |
+| 2026-12-12 23:09:12 | [Familiar Strangers (2027 film)](https://en.wikipedia.org/wiki/Familiar_Strangers_%282027_film%29) | [Asqueladd](https://en.wikipedia.org/wiki/User:Asqueladd) | 5,526 |
+| 2026-12-12 23:10:13 | [Spermophora kaindi](https://en.wikipedia.org/wiki/Spermophora_kaindi) | [Chazbrew](https://en.wikipedia.org/wiki/User:Chazbrew) | 1,032 |
+| 2026-12-12 23:10:43 | [Lolibahiaa](https://en.wikipedia.org/wiki/Lolibahiaa) | [Elbigwiro99](https://en.wikipedia.org/wiki/User:Elbigwiro99) | 24 |
+| 2026-12-12 23:11:36 | [Discodeine](https://en.wikipedia.org/wiki/Discodeine) | [Kineticcrusher](https://en.wikipedia.org/wiki/User:Kineticcrusher) | 3,562 |
+| 2026-12-12 23:13:37 | [@lolibahiaa](https://en.wikipedia.org/wiki/%40lolibahiaa) | [Elbigwiro99](https://en.wikipedia.org/wiki/User:Elbigwiro99) | 90 |
+| 2026-12-12 23:16:37 | [Thorpe Hall, Rudston](https://en.wikipedia.org/wiki/Thorpe_Hall%2C_Rudston) | [Warofdreams](https://en.wikipedia.org/wiki/User:Warofdreams) | 2,965 |
+| 2026-12-12 23:19:49 | [Joey Kennedy (actress)](https://en.wikipedia.org/wiki/Joey_Kennedy_%28actress%29) | [Thisbe Schultz](https://en.wikipedia.org/wiki/User:Thisbe_Schultz) | 895 |
