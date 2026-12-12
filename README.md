@@ -13,46 +13,41 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-12 05:21 UTC](data/en/new-articles-2026-12-12T05-21-46Z.csv) | 14 |
-| Japanese | `ja` | [2026-12-12 05:21 UTC](data/ja/new-articles-2026-12-12T05-21-46Z.csv) | 12 |
-| Chinese | `zh` | [2026-12-12 05:21 UTC](data/zh/new-articles-2026-12-12T05-21-46Z.csv) | 5 |
-| French | `fr` | [2026-12-12 03:19 UTC](data/fr/new-articles-2026-12-12T03-19-30Z.csv) | 1 |
-| German | `de` | [2026-12-12 05:21 UTC](data/de/new-articles-2026-12-12T05-21-46Z.csv) | 2 |
-| Russian | `ru` | [2026-12-12 05:21 UTC](data/ru/new-articles-2026-12-12T05-21-46Z.csv) | 3 |
-| Spanish | `es` | [2026-12-12 05:21 UTC](data/es/new-articles-2026-12-12T05-21-46Z.csv) | 7 |
-| Italian | `it` | [2026-12-12 05:21 UTC](data/it/new-articles-2026-12-12T05-21-46Z.csv) | 1 |
-| Portuguese | `pt` | [2026-12-12 05:21 UTC](data/pt/new-articles-2026-12-12T05-21-46Z.csv) | 18 |
-| Polish | `pl` | [2026-12-12 01:20 UTC](data/pl/new-articles-2026-12-12T01-20-20Z.csv) | 2 |
-| Arabic | `ar` | [2026-12-12 05:21 UTC](data/ar/new-articles-2026-12-12T05-21-46Z.csv) | 6 |
-| Persian | `fa` | [2026-12-12 05:21 UTC](data/fa/new-articles-2026-12-12T05-21-46Z.csv) | 297 |
-| Turkish | `tr` | [2026-12-12 00:18 UTC](data/tr/new-articles-2026-12-12T00-18-35Z.csv) | 1 |
-| Hebrew | `he` | [2026-12-12 03:19 UTC](data/he/new-articles-2026-12-12T03-19-30Z.csv) | 1 |
-| Swedish | `sv` | [2026-12-12 04:20 UTC](data/sv/new-articles-2026-12-12T04-20-34Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-12 04:20 UTC](data/nl/new-articles-2026-12-12T04-20-34Z.csv) | 1 |
-| Korean | `ko` | [2026-12-12 05:21 UTC](data/ko/new-articles-2026-12-12T05-21-46Z.csv) | 4 |
-| Indonesian | `id` | [2026-12-12 05:21 UTC](data/id/new-articles-2026-12-12T05-21-46Z.csv) | 12 |
-| Ukrainian | `uk` | [2026-12-12 03:19 UTC](data/uk/new-articles-2026-12-12T03-19-30Z.csv) | 2 |
-| Vietnamese | `vi` | [2026-12-12 05:21 UTC](data/vi/new-articles-2026-12-12T05-21-46Z.csv) | 2 |
+| English | `en` | [2026-12-12 06:19 UTC](data/en/new-articles-2026-12-12T06-19-11Z.csv) | 9 |
+| Japanese | `ja` | [2026-12-12 06:19 UTC](data/ja/new-articles-2026-12-12T06-19-11Z.csv) | 19 |
+| Chinese | `zh` | [2026-12-12 06:19 UTC](data/zh/new-articles-2026-12-12T06-19-11Z.csv) | 6 |
+| French | `fr` | [2026-12-12 06:19 UTC](data/fr/new-articles-2026-12-12T06-19-11Z.csv) | 1 |
+| German | `de` | [2026-12-12 06:19 UTC](data/de/new-articles-2026-12-12T06-19-11Z.csv) | 2 |
+| Russian | `ru` | [2026-12-12 06:19 UTC](data/ru/new-articles-2026-12-12T06-19-11Z.csv) | 4 |
+| Spanish | `es` | [2026-12-12 06:19 UTC](data/es/new-articles-2026-12-12T06-19-11Z.csv) | 4 |
+| Italian | `it` | [2026-12-12 06:19 UTC](data/it/new-articles-2026-12-12T06-19-11Z.csv) | 1 |
+| Portuguese | `pt` | [2026-12-12 06:19 UTC](data/pt/new-articles-2026-12-12T06-19-11Z.csv) | 1 |
+| Polish | `pl` | [2026-12-12 06:19 UTC](data/pl/new-articles-2026-12-12T06-19-11Z.csv) | 1 |
+| Arabic | `ar` | [2026-12-12 06:19 UTC](data/ar/new-articles-2026-12-12T06-19-11Z.csv) | 6 |
+| Persian | `fa` | [2026-12-12 06:19 UTC](data/fa/new-articles-2026-12-12T06-19-11Z.csv) | 309 |
+| Turkish | `tr` | [2026-12-12 06:19 UTC](data/tr/new-articles-2026-12-12T06-19-11Z.csv) | 2 |
+| Hebrew | `he` | [2026-12-12 06:19 UTC](data/he/new-articles-2026-12-12T06-19-11Z.csv) | 6 |
+| Swedish | `sv` | [2026-12-12 06:19 UTC](data/sv/new-articles-2026-12-12T06-19-11Z.csv) | 1 |
+| Dutch | `nl` | [2026-12-12 06:19 UTC](data/nl/new-articles-2026-12-12T06-19-11Z.csv) | 2 |
+| Korean | `ko` | [2026-12-12 06:19 UTC](data/ko/new-articles-2026-12-12T06-19-11Z.csv) | 1 |
+| Indonesian | `id` | [2026-12-12 06:19 UTC](data/id/new-articles-2026-12-12T06-19-11Z.csv) | 5 |
+| Ukrainian | `uk` | [2026-12-12 06:19 UTC](data/uk/new-articles-2026-12-12T06-19-11Z.csv) | 5 |
+| Vietnamese | `vi` | [2026-12-12 06:19 UTC](data/vi/new-articles-2026-12-12T06-19-11Z.csv) | 1 |
 
-## English (en) — 2026-12-12 05:21 UTC
+## English (en) — 2026-12-12 06:19 UTC
 
-New articles created between 2026-12-12 04:20 UTC and 2026-12-12 05:21 UTC.
+New articles created between 2026-12-12 05:21 UTC and 2026-12-12 06:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-12T05-21-46Z.csv)
+[Full CSV](data/en/new-articles-2026-12-12T06-19-11Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-12 04:34:27 | [Max Esquivel Faerron](https://en.wikipedia.org/wiki/Max_Esquivel_Faerron) | [Leroji](https://en.wikipedia.org/wiki/User:Leroji) | 10,628 |
-| 2026-12-12 04:35:11 | [List of storms named Yani](https://en.wikipedia.org/wiki/List_of_storms_named_Yani) | [Sleepinthestars](https://en.wikipedia.org/wiki/User:Sleepinthestars) | 381 |
-| 2026-12-12 04:38:31 | [Schiedea amplexicaulis](https://en.wikipedia.org/wiki/Schiedea_amplexicaulis) | [Blucuriosity15](https://en.wikipedia.org/wiki/User:Blucuriosity15) | 3,880 |
-| 2026-12-12 04:43:13 | [Oahu icterid-like gaper](https://en.wikipedia.org/wiki/Oahu_icterid-like_gaper) | [TreeCreeper](https://en.wikipedia.org/wiki/User:TreeCreeper) | 2,044 |
-| 2026-12-12 04:53:19 | [Karamanos](https://en.wikipedia.org/wiki/Karamanos) | [Ookap](https://en.wikipedia.org/wiki/User:Ookap) | 359 |
-| 2026-12-12 04:55:06 | [Caliphate of Umar](https://en.wikipedia.org/wiki/Caliphate_of_Umar) | [Thegreatrebellion](https://en.wikipedia.org/wiki/User:Thegreatrebellion) | 759 |
-| 2026-12-12 05:00:30 | [Adam Isa](https://en.wikipedia.org/wiki/Adam_Isa) | [Jiilaal](https://en.wikipedia.org/wiki/User:Jiilaal) | 2,175 |
-| 2026-12-12 05:03:31 | [2026–27 Monmouth Hawks men's basketball team](https://en.wikipedia.org/wiki/2026%E2%80%9327_Monmouth_Hawks_men%27s_basketball_team) | [RedSox39](https://en.wikipedia.org/wiki/User:RedSox39) | 24,612 |
-| 2026-12-12 05:04:03 | [Concert Hall (Anaheim)](https://en.wikipedia.org/wiki/Concert_Hall_%28Anaheim%29) | [Haruhi8](https://en.wikipedia.org/wiki/User:Haruhi8) | 15,851 |
-| 2026-12-12 05:05:40 | [American Ironworks](https://en.wikipedia.org/wiki/American_Ironworks) | [SassylittleSeagull](https://en.wikipedia.org/wiki/User:SassylittleSeagull) | 14,567 |
-| 2026-12-12 05:08:58 | [Mohamed Isa](https://en.wikipedia.org/wiki/Mohamed_Isa) | [Jiilaal](https://en.wikipedia.org/wiki/User:Jiilaal) | 2,191 |
-| 2026-12-12 05:12:38 | [John Poerner](https://en.wikipedia.org/wiki/John_Poerner) | [Koala15](https://en.wikipedia.org/wiki/User:Koala15) | 2,021 |
-| 2026-12-12 05:15:12 | [2027 World Wheelchair Mixed Doubles Curling Championship](https://en.wikipedia.org/wiki/2027_World_Wheelchair_Mixed_Doubles_Curling_Championship) | [TracyFleuryFan](https://en.wikipedia.org/wiki/User:TracyFleuryFan) | 28,755 |
-| 2026-12-12 05:20:10 | [Sickle-billed gaper](https://en.wikipedia.org/wiki/Sickle-billed_gaper) | [TreeCreeper](https://en.wikipedia.org/wiki/User:TreeCreeper) | 2,237 |
+| 2026-12-12 05:33:51 | [Covered: The Life Story – Child of God](https://en.wikipedia.org/wiki/Covered%3A_The_Life_Story_%E2%80%93_Child_of_God) | [KadenClerville](https://en.wikipedia.org/wiki/User:KadenClerville) | 7,072 |
+| 2026-12-12 05:35:15 | [2026 Torneo Clausura final](https://en.wikipedia.org/wiki/2026_Torneo_Clausura_final) | [Pnslotero2](https://en.wikipedia.org/wiki/User:Pnslotero2) | 15,955 |
+| 2026-12-12 05:40:41 | [Aika (Filipino singer)](https://en.wikipedia.org/wiki/Aika_%28Filipino_singer%29) | [Muziak](https://en.wikipedia.org/wiki/User:Muziak) | 7,095 |
+| 2026-12-12 05:52:23 | [Ayala Triangle Gardens Tower 2](https://en.wikipedia.org/wiki/Ayala_Triangle_Gardens_Tower_2) | [Trypp](https://en.wikipedia.org/wiki/User:Trypp) | 5,019 |
+| 2026-12-12 05:55:11 | [2027 Alexander Zverev tennis season](https://en.wikipedia.org/wiki/2027_Alexander_Zverev_tennis_season) | [Dddenilson](https://en.wikipedia.org/wiki/User:Dddenilson) | 3,299 |
+| 2026-12-12 06:00:22 | [Tales of the Wounded Land](https://en.wikipedia.org/wiki/Tales_of_the_Wounded_Land) | [MontmartreMeta](https://en.wikipedia.org/wiki/User:MontmartreMeta) | 5,507 |
+| 2026-12-12 06:02:12 | [Lasioglossum atrum](https://en.wikipedia.org/wiki/Lasioglossum_atrum) | [Maias](https://en.wikipedia.org/wiki/User:Maias) | 2,630 |
+| 2026-12-12 06:03:13 | [Maui Nui icterid-like gaper](https://en.wikipedia.org/wiki/Maui_Nui_icterid-like_gaper) | [TreeCreeper](https://en.wikipedia.org/wiki/User:TreeCreeper) | 2,235 |
+| 2026-12-12 06:12:59 | [Lucas Schaefer](https://en.wikipedia.org/wiki/Lucas_Schaefer) | [Golan1911](https://en.wikipedia.org/wiki/User:Golan1911) | 3,893 |
