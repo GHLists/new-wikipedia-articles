@@ -13,42 +13,52 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-12 11:18 UTC](data/en/new-articles-2026-12-12T11-18-43Z.csv) | 10 |
-| Japanese | `ja` | [2026-12-12 11:18 UTC](data/ja/new-articles-2026-12-12T11-18-43Z.csv) | 9 |
-| Chinese | `zh` | [2026-12-12 11:18 UTC](data/zh/new-articles-2026-12-12T11-18-43Z.csv) | 3 |
-| French | `fr` | [2026-12-12 11:18 UTC](data/fr/new-articles-2026-12-12T11-18-43Z.csv) | 8 |
-| German | `de` | [2026-12-12 11:18 UTC](data/de/new-articles-2026-12-12T11-18-43Z.csv) | 13 |
-| Russian | `ru` | [2026-12-12 11:18 UTC](data/ru/new-articles-2026-12-12T11-18-43Z.csv) | 16 |
-| Spanish | `es` | [2026-12-12 11:18 UTC](data/es/new-articles-2026-12-12T11-18-43Z.csv) | 4 |
-| Italian | `it` | [2026-12-12 11:18 UTC](data/it/new-articles-2026-12-12T11-18-43Z.csv) | 3 |
-| Portuguese | `pt` | [2026-12-12 11:18 UTC](data/pt/new-articles-2026-12-12T11-18-43Z.csv) | 1 |
-| Polish | `pl` | [2026-12-12 11:18 UTC](data/pl/new-articles-2026-12-12T11-18-43Z.csv) | 9 |
-| Arabic | `ar` | [2026-12-12 11:18 UTC](data/ar/new-articles-2026-12-12T11-18-43Z.csv) | 14 |
-| Persian | `fa` | [2026-12-12 11:18 UTC](data/fa/new-articles-2026-12-12T11-18-43Z.csv) | 280 |
-| Turkish | `tr` | [2026-12-12 11:18 UTC](data/tr/new-articles-2026-12-12T11-18-43Z.csv) | 5 |
-| Hebrew | `he` | [2026-12-12 11:18 UTC](data/he/new-articles-2026-12-12T11-18-43Z.csv) | 10 |
-| Swedish | `sv` | [2026-12-12 11:18 UTC](data/sv/new-articles-2026-12-12T11-18-43Z.csv) | 4 |
-| Dutch | `nl` | [2026-12-12 11:18 UTC](data/nl/new-articles-2026-12-12T11-18-43Z.csv) | 6 |
-| Korean | `ko` | [2026-12-12 11:18 UTC](data/ko/new-articles-2026-12-12T11-18-43Z.csv) | 2 |
-| Indonesian | `id` | [2026-12-12 11:18 UTC](data/id/new-articles-2026-12-12T11-18-43Z.csv) | 4 |
-| Ukrainian | `uk` | [2026-12-12 11:18 UTC](data/uk/new-articles-2026-12-12T11-18-43Z.csv) | 14 |
-| Vietnamese | `vi` | [2026-12-12 11:18 UTC](data/vi/new-articles-2026-12-12T11-18-43Z.csv) | 2 |
+| English | `en` | [2026-12-12 12:19 UTC](data/en/new-articles-2026-12-12T12-19-10Z.csv) | 20 |
+| Japanese | `ja` | [2026-12-12 12:19 UTC](data/ja/new-articles-2026-12-12T12-19-10Z.csv) | 13 |
+| Chinese | `zh` | [2026-12-12 12:19 UTC](data/zh/new-articles-2026-12-12T12-19-10Z.csv) | 24 |
+| French | `fr` | [2026-12-12 12:19 UTC](data/fr/new-articles-2026-12-12T12-19-10Z.csv) | 5 |
+| German | `de` | [2026-12-12 12:19 UTC](data/de/new-articles-2026-12-12T12-19-10Z.csv) | 16 |
+| Russian | `ru` | [2026-12-12 12:19 UTC](data/ru/new-articles-2026-12-12T12-19-10Z.csv) | 7 |
+| Spanish | `es` | [2026-12-12 12:19 UTC](data/es/new-articles-2026-12-12T12-19-10Z.csv) | 11 |
+| Italian | `it` | [2026-12-12 12:19 UTC](data/it/new-articles-2026-12-12T12-19-10Z.csv) | 14 |
+| Portuguese | `pt` | [2026-12-12 12:19 UTC](data/pt/new-articles-2026-12-12T12-19-10Z.csv) | 6 |
+| Polish | `pl` | [2026-12-12 12:19 UTC](data/pl/new-articles-2026-12-12T12-19-10Z.csv) | 9 |
+| Arabic | `ar` | [2026-12-12 12:19 UTC](data/ar/new-articles-2026-12-12T12-19-10Z.csv) | 14 |
+| Persian | `fa` | [2026-12-12 12:19 UTC](data/fa/new-articles-2026-12-12T12-19-10Z.csv) | 296 |
+| Turkish | `tr` | [2026-12-12 12:19 UTC](data/tr/new-articles-2026-12-12T12-19-10Z.csv) | 5 |
+| Hebrew | `he` | [2026-12-12 12:19 UTC](data/he/new-articles-2026-12-12T12-19-10Z.csv) | 6 |
+| Swedish | `sv` | [2026-12-12 12:19 UTC](data/sv/new-articles-2026-12-12T12-19-10Z.csv) | 2 |
+| Dutch | `nl` | [2026-12-12 12:19 UTC](data/nl/new-articles-2026-12-12T12-19-10Z.csv) | 7 |
+| Korean | `ko` | [2026-12-12 12:19 UTC](data/ko/new-articles-2026-12-12T12-19-10Z.csv) | 3 |
+| Indonesian | `id` | [2026-12-12 12:19 UTC](data/id/new-articles-2026-12-12T12-19-10Z.csv) | 2 |
+| Ukrainian | `uk` | [2026-12-12 12:19 UTC](data/uk/new-articles-2026-12-12T12-19-10Z.csv) | 8 |
+| Vietnamese | `vi` | [2026-12-12 12:19 UTC](data/vi/new-articles-2026-12-12T12-19-10Z.csv) | 5 |
 
-## English (en) — 2026-12-12 11:18 UTC
+## English (en) — 2026-12-12 12:19 UTC
 
-New articles created between 2026-12-12 10:20 UTC and 2026-12-12 11:18 UTC.
+New articles created between 2026-12-12 11:18 UTC and 2026-12-12 12:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-12T11-18-43Z.csv)
+[Full CSV](data/en/new-articles-2026-12-12T12-19-10Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-12 10:22:00 | [Exatlón Estados Unidos: Arena de Campeones](https://en.wikipedia.org/wiki/Exatl%C3%B3n_Estados_Unidos%3A_Arena_de_Campeones) | [Telenovelafan215](https://en.wikipedia.org/wiki/User:Telenovelafan215) | 28,128 |
-| 2026-12-12 10:23:42 | [Sailing at the 2026 Summer Youth Olympics – Male Techno 293](https://en.wikipedia.org/wiki/Sailing_at_the_2026_Summer_Youth_Olympics_%E2%80%93_Male_Techno_293) | [Yachty4000](https://en.wikipedia.org/wiki/User:Yachty4000) | 5,442 |
-| 2026-12-12 10:25:13 | [Adel Woods rock carving](https://en.wikipedia.org/wiki/Adel_Woods_rock_carving) | [Francis19799797](https://en.wikipedia.org/wiki/User:Francis19799797) | 3,877 |
-| 2026-12-12 10:28:25 | [Jiang Chengen](https://en.wikipedia.org/wiki/Jiang_Chengen) | [EtVVV](https://en.wikipedia.org/wiki/User:EtVVV) | 4,769 |
-| 2026-12-12 10:29:27 | [Patnam Subbaiah](https://en.wikipedia.org/wiki/Patnam_Subbaiah) | [Davidindia](https://en.wikipedia.org/wiki/User:Davidindia) | 2,901 |
-| 2026-12-12 10:50:54 | [Reshetylivka urban hromada](https://en.wikipedia.org/wiki/Reshetylivka_urban_hromada) | [Almanbet Janışev](https://en.wikipedia.org/wiki/User:Almanbet_Jan%C4%B1%C5%9Fev) | 10,985 |
-| 2026-12-12 10:52:21 | [Xu Zhengpeng](https://en.wikipedia.org/wiki/Xu_Zhengpeng) | [EtVVV](https://en.wikipedia.org/wiki/User:EtVVV) | 6,057 |
-| 2026-12-12 10:56:41 | [Russkoe Bistro](https://en.wikipedia.org/wiki/Russkoe_Bistro) | [Прикли](https://en.wikipedia.org/wiki/User:%D0%9F%D1%80%D0%B8%D0%BA%D0%BB%D0%B8) | 25,743 |
-| 2026-12-12 10:57:20 | [2026–27 ISU Speed Skating World Cup – World Cup 4](https://en.wikipedia.org/wiki/2026%E2%80%9327_ISU_Speed_Skating_World_Cup_%E2%80%93_World_Cup_4) | [Tinoano](https://en.wikipedia.org/wiki/User:Tinoano) | 43,062 |
-| 2026-12-12 11:18:27 | [Dinglin Temple](https://en.wikipedia.org/wiki/Dinglin_Temple) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 706 |
+| 2026-12-12 11:23:10 | [Hugh Featherstone](https://en.wikipedia.org/wiki/Hugh_Featherstone) | [Rundstef](https://en.wikipedia.org/wiki/User:Rundstef) | 6,350 |
+| 2026-12-12 11:26:25 | [Beesia calthifolia](https://en.wikipedia.org/wiki/Beesia_calthifolia) | [Abductive](https://en.wikipedia.org/wiki/User:Abductive) | 1,814 |
+| 2026-12-12 11:26:56 | [Li Jiarun](https://en.wikipedia.org/wiki/Li_Jiarun) | [EtVVV](https://en.wikipedia.org/wiki/User:EtVVV) | 6,965 |
+| 2026-12-12 11:27:37 | [Dinglin Temple ruins (Purple Mountain)](https://en.wikipedia.org/wiki/Dinglin_Temple_ruins_%28Purple_Mountain%29) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 5,748 |
+| 2026-12-12 11:30:30 | [Zavodske urban hromada](https://en.wikipedia.org/wiki/Zavodske_urban_hromada) | [Almanbet Janışev](https://en.wikipedia.org/wiki/User:Almanbet_Jan%C4%B1%C5%9Fev) | 3,160 |
+| 2026-12-12 11:35:51 | [Survivor Türkiye 2027](https://en.wikipedia.org/wiki/Survivor_T%C3%BCrkiye_2027) | [A random Dutch wikipedian](https://en.wikipedia.org/wiki/User:A_random_Dutch_wikipedian) | 8,527 |
+| 2026-12-12 11:37:44 | [Kendall Dudley](https://en.wikipedia.org/wiki/Kendall_Dudley) | [DetroitFan7](https://en.wikipedia.org/wiki/User:DetroitFan7) | 13,428 |
+| 2026-12-12 11:39:25 | [Mauricio Arnillas](https://en.wikipedia.org/wiki/Mauricio_Arnillas) | [Waltuh Heisenberg](https://en.wikipedia.org/wiki/User:Waltuh_Heisenberg) | 1,401 |
+| 2026-12-12 11:39:25 | [NGC 4922](https://en.wikipedia.org/wiki/NGC_4922) | [Galaxybeing](https://en.wikipedia.org/wiki/User:Galaxybeing) | 10,931 |
+| 2026-12-12 11:42:43 | [Nandou Xingjun](https://en.wikipedia.org/wiki/Nandou_Xingjun) | [Slabain258](https://en.wikipedia.org/wiki/User:Slabain258) | 3,001 |
+| 2026-12-12 11:43:48 | [Dinglin Temple (Fangshan)](https://en.wikipedia.org/wiki/Dinglin_Temple_%28Fangshan%29) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 5,909 |
+| 2026-12-12 11:50:36 | [The Railway Tavern, Kincardine](https://en.wikipedia.org/wiki/The_Railway_Tavern%2C_Kincardine) | [Mmberney](https://en.wikipedia.org/wiki/User:Mmberney) | 5,628 |
+| 2026-12-12 11:52:09 | [Dinglin Temple (Gaoping)](https://en.wikipedia.org/wiki/Dinglin_Temple_%28Gaoping%29) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 4,706 |
+| 2026-12-12 11:56:49 | [Basudeb Mete](https://en.wikipedia.org/wiki/Basudeb_Mete) | [Mointa Roy](https://en.wikipedia.org/wiki/User:Mointa_Roy) | 1,439 |
+| 2026-12-12 11:57:50 | [Conchucos massacre](https://en.wikipedia.org/wiki/Conchucos_massacre) | [Lubberland](https://en.wikipedia.org/wiki/User:Lubberland) | 9,289 |
+| 2026-12-12 12:00:18 | [Dinglin Temple (Ju County)](https://en.wikipedia.org/wiki/Dinglin_Temple_%28Ju_County%29) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 4,634 |
+| 2026-12-12 12:00:49 | [T4 endonuclease IV](https://en.wikipedia.org/wiki/T4_endonuclease_IV) | [Boghog](https://en.wikipedia.org/wiki/User:Boghog) | 1,709 |
+| 2026-12-12 12:12:35 | [Germany men's national floorball team](https://en.wikipedia.org/wiki/Germany_men%27s_national_floorball_team) | [Prikryl](https://en.wikipedia.org/wiki/User:Prikryl) | 6,749 |
+| 2026-12-12 12:15:11 | [Now That's What I Call Christmas (disambiguation)](https://en.wikipedia.org/wiki/Now_That%27s_What_I_Call_Christmas_%28disambiguation%29) | [DanTheMusicMan2](https://en.wikipedia.org/wiki/User:DanTheMusicMan2) | 930 |
+| 2026-12-12 12:18:54 | [Nokugu](https://en.wikipedia.org/wiki/Nokugu) | [LeRoc](https://en.wikipedia.org/wiki/User:LeRoc) | 4,188 |
