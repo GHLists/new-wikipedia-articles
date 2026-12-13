@@ -13,54 +13,57 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-13 21:19 UTC](data/en/new-articles-2026-12-13T21-19-08Z.csv) | 22 |
-| Japanese | `ja` | [2026-12-13 21:19 UTC](data/ja/new-articles-2026-12-13T21-19-08Z.csv) | 1 |
-| Chinese | `zh` | [2026-12-13 21:19 UTC](data/zh/new-articles-2026-12-13T21-19-08Z.csv) | 4 |
-| French | `fr` | [2026-12-13 21:19 UTC](data/fr/new-articles-2026-12-13T21-19-08Z.csv) | 11 |
-| German | `de` | [2026-12-13 21:19 UTC](data/de/new-articles-2026-12-13T21-19-08Z.csv) | 13 |
-| Russian | `ru` | [2026-12-13 21:19 UTC](data/ru/new-articles-2026-12-13T21-19-08Z.csv) | 8 |
-| Spanish | `es` | [2026-12-13 21:19 UTC](data/es/new-articles-2026-12-13T21-19-08Z.csv) | 11 |
-| Italian | `it` | [2026-12-13 21:19 UTC](data/it/new-articles-2026-12-13T21-19-08Z.csv) | 6 |
-| Portuguese | `pt` | [2026-12-13 21:19 UTC](data/pt/new-articles-2026-12-13T21-19-08Z.csv) | 6 |
-| Polish | `pl` | [2026-12-13 21:19 UTC](data/pl/new-articles-2026-12-13T21-19-08Z.csv) | 11 |
-| Arabic | `ar` | [2026-12-13 21:19 UTC](data/ar/new-articles-2026-12-13T21-19-08Z.csv) | 26 |
-| Persian | `fa` | [2026-12-13 21:19 UTC](data/fa/new-articles-2026-12-13T21-19-08Z.csv) | 3 |
-| Turkish | `tr` | [2026-12-13 21:19 UTC](data/tr/new-articles-2026-12-13T21-19-08Z.csv) | 90 |
-| Hebrew | `he` | [2026-12-13 21:19 UTC](data/he/new-articles-2026-12-13T21-19-08Z.csv) | 3 |
-| Swedish | `sv` | [2026-12-13 21:19 UTC](data/sv/new-articles-2026-12-13T21-19-08Z.csv) | 1 |
-| Dutch | `nl` | [2026-12-13 21:19 UTC](data/nl/new-articles-2026-12-13T21-19-08Z.csv) | 12 |
+| English | `en` | [2026-12-13 22:19 UTC](data/en/new-articles-2026-12-13T22-19-25Z.csv) | 25 |
+| Japanese | `ja` | [2026-12-13 22:19 UTC](data/ja/new-articles-2026-12-13T22-19-25Z.csv) | 2 |
+| Chinese | `zh` | [2026-12-13 22:19 UTC](data/zh/new-articles-2026-12-13T22-19-25Z.csv) | 2 |
+| French | `fr` | [2026-12-13 22:19 UTC](data/fr/new-articles-2026-12-13T22-19-25Z.csv) | 12 |
+| German | `de` | [2026-12-13 22:19 UTC](data/de/new-articles-2026-12-13T22-19-25Z.csv) | 14 |
+| Russian | `ru` | [2026-12-13 22:19 UTC](data/ru/new-articles-2026-12-13T22-19-25Z.csv) | 5 |
+| Spanish | `es` | [2026-12-13 22:19 UTC](data/es/new-articles-2026-12-13T22-19-25Z.csv) | 6 |
+| Italian | `it` | [2026-12-13 22:19 UTC](data/it/new-articles-2026-12-13T22-19-25Z.csv) | 8 |
+| Portuguese | `pt` | [2026-12-13 22:19 UTC](data/pt/new-articles-2026-12-13T22-19-25Z.csv) | 8 |
+| Polish | `pl` | [2026-12-13 22:19 UTC](data/pl/new-articles-2026-12-13T22-19-25Z.csv) | 3 |
+| Arabic | `ar` | [2026-12-13 22:19 UTC](data/ar/new-articles-2026-12-13T22-19-25Z.csv) | 14 |
+| Persian | `fa` | [2026-12-13 22:19 UTC](data/fa/new-articles-2026-12-13T22-19-25Z.csv) | 5 |
+| Turkish | `tr` | [2026-12-13 22:19 UTC](data/tr/new-articles-2026-12-13T22-19-25Z.csv) | 4 |
+| Hebrew | `he` | [2026-12-13 22:19 UTC](data/he/new-articles-2026-12-13T22-19-25Z.csv) | 7 |
+| Swedish | `sv` | [2026-12-13 22:19 UTC](data/sv/new-articles-2026-12-13T22-19-25Z.csv) | 5 |
+| Dutch | `nl` | [2026-12-13 22:19 UTC](data/nl/new-articles-2026-12-13T22-19-25Z.csv) | 11 |
 | Korean | `ko` | [2026-12-13 21:19 UTC](data/ko/new-articles-2026-12-13T21-19-08Z.csv) | 2 |
-| Indonesian | `id` | [2026-12-13 21:19 UTC](data/id/new-articles-2026-12-13T21-19-08Z.csv) | 3 |
-| Ukrainian | `uk` | [2026-12-13 21:19 UTC](data/uk/new-articles-2026-12-13T21-19-08Z.csv) | 13 |
+| Indonesian | `id` | [2026-12-13 22:19 UTC](data/id/new-articles-2026-12-13T22-19-25Z.csv) | 4 |
+| Ukrainian | `uk` | [2026-12-13 22:19 UTC](data/uk/new-articles-2026-12-13T22-19-25Z.csv) | 12 |
 | Vietnamese | `vi` | [2026-12-13 21:19 UTC](data/vi/new-articles-2026-12-13T21-19-08Z.csv) | 2 |
 
-## English (en) — 2026-12-13 21:19 UTC
+## English (en) — 2026-12-13 22:19 UTC
 
-New articles created between 2026-12-13 20:21 UTC and 2026-12-13 21:19 UTC.
+New articles created between 2026-12-13 21:19 UTC and 2026-12-13 22:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-13T21-19-08Z.csv)
+[Full CSV](data/en/new-articles-2026-12-13T22-19-25Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-13 20:24:18 | [List of Banksy sales](https://en.wikipedia.org/wiki/List_of_Banksy_sales) | [Eatgreens2](https://en.wikipedia.org/wiki/User:Eatgreens2) | 40,903 |
-| 2026-12-13 20:24:19 | [Den korsikanske biskopen](https://en.wikipedia.org/wiki/Den_korsikanske_biskopen) | [Zupi](https://en.wikipedia.org/wiki/User:Zupi) | 4,566 |
-| 2026-12-13 20:27:02 | [1978 Tunbridge Wells Borough Council election](https://en.wikipedia.org/wiki/1978_Tunbridge_Wells_Borough_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 5,915 |
-| 2026-12-13 20:29:01 | [Donald Yates](https://en.wikipedia.org/wiki/Donald_Yates) | [Tassedethe](https://en.wikipedia.org/wiki/User:Tassedethe) | 231 |
-| 2026-12-13 20:29:21 | [Melania Fullerton](https://en.wikipedia.org/wiki/Melania_Fullerton) | [Hameltion](https://en.wikipedia.org/wiki/User:Hameltion) | 6,695 |
-| 2026-12-13 20:30:42 | [Sansedoni family](https://en.wikipedia.org/wiki/Sansedoni_family) | [Isimbardo](https://en.wikipedia.org/wiki/User:Isimbardo) | 7,038 |
-| 2026-12-13 20:32:40 | [Charles F. Perdrisat](https://en.wikipedia.org/wiki/Charles_F._Perdrisat) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 2,914 |
-| 2026-12-13 20:34:58 | [2026–27 Navy Midshipmen men's basketball team](https://en.wikipedia.org/wiki/2026%E2%80%9327_Navy_Midshipmen_men%27s_basketball_team) | [Rylesbourne](https://en.wikipedia.org/wiki/User:Rylesbourne) | 20,759 |
-| 2026-12-13 20:38:56 | [1935 National Soccer League season](https://en.wikipedia.org/wiki/1935_National_Soccer_League_season) | [Rscott187](https://en.wikipedia.org/wiki/User:Rscott187) | 10,482 |
-| 2026-12-13 20:40:43 | [Franklin-Wilkins Building](https://en.wikipedia.org/wiki/Franklin-Wilkins_Building) | [RanulfLampard](https://en.wikipedia.org/wiki/User:RanulfLampard) | 3,246 |
-| 2026-12-13 20:43:57 | [Parachorius peninsularis](https://en.wikipedia.org/wiki/Parachorius_peninsularis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,168 |
-| 2026-12-13 20:46:17 | [Aidan Dorgan (disambiguation)](https://en.wikipedia.org/wiki/Aidan_Dorgan_%28disambiguation%29) | [Raskuly](https://en.wikipedia.org/wiki/User:Raskuly) | 208 |
-| 2026-12-13 20:51:28 | [Anna Arnold](https://en.wikipedia.org/wiki/Anna_Arnold) | [Tassedethe](https://en.wikipedia.org/wiki/User:Tassedethe) | 337 |
-| 2026-12-13 20:52:36 | [Caulorhiza umbonata](https://en.wikipedia.org/wiki/Caulorhiza_umbonata) | [Tr3ndyBEAR](https://en.wikipedia.org/wiki/User:Tr3ndyBEAR) | 2,051 |
-| 2026-12-13 20:58:50 | [White Legion (Belarus)](https://en.wikipedia.org/wiki/White_Legion_%28Belarus%29) | [WeaponizingArchitecture](https://en.wikipedia.org/wiki/User:WeaponizingArchitecture) | 3,237 |
-| 2026-12-13 20:59:54 | [1979 Tunbridge Wells Borough Council election](https://en.wikipedia.org/wiki/1979_Tunbridge_Wells_Borough_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 5,994 |
-| 2026-12-13 21:00:38 | [Jamal al-Najjar](https://en.wikipedia.org/wiki/Jamal_al-Najjar) | [علاء](https://en.wikipedia.org/wiki/User:%D8%B9%D9%84%D8%A7%D8%A1) | 2,348 |
-| 2026-12-13 21:01:11 | [Charles Kasibante](https://en.wikipedia.org/wiki/Charles_Kasibante) | [Catherine Amia](https://en.wikipedia.org/wiki/User:Catherine_Amia) | 5,966 |
-| 2026-12-13 21:14:09 | [Bonitto](https://en.wikipedia.org/wiki/Bonitto) | [Miracle Pen](https://en.wikipedia.org/wiki/User:Miracle_Pen) | 243 |
-| 2026-12-13 21:15:16 | [Rain Dogs (film)](https://en.wikipedia.org/wiki/Rain_Dogs_%28film%29) | [Cavarrone](https://en.wikipedia.org/wiki/User:Cavarrone) | 2,389 |
-| 2026-12-13 21:16:04 | [Kristina Georgieva-Tucha](https://en.wikipedia.org/wiki/Kristina_Georgieva-Tucha) | [Боян Жорж Саев](https://en.wikipedia.org/wiki/User:%D0%91%D0%BE%D1%8F%D0%BD_%D0%96%D0%BE%D1%80%D0%B6_%D0%A1%D0%B0%D0%B5%D0%B2) | 5,072 |
-| 2026-12-13 21:18:55 | [Daniel Kuchen](https://en.wikipedia.org/wiki/Daniel_Kuchen) | [RafitaElias23](https://en.wikipedia.org/wiki/User:RafitaElias23) | 3,936 |
+| 2026-12-13 21:22:23 | [2016–17 FC Emmen season](https://en.wikipedia.org/wiki/2016%E2%80%9317_FC_Emmen_season) | [Magawla61](https://en.wikipedia.org/wiki/User:Magawla61) | 32,488 |
+| 2026-12-13 21:28:08 | [2017–18 FC Emmen season](https://en.wikipedia.org/wiki/2017%E2%80%9318_FC_Emmen_season) | [Magawla61](https://en.wikipedia.org/wiki/User:Magawla61) | 31,835 |
+| 2026-12-13 21:29:18 | [IREB2](https://en.wikipedia.org/wiki/IREB2) | [Pabnau](https://en.wikipedia.org/wiki/User:Pabnau) | 2,211 |
+| 2026-12-13 21:30:43 | [Art Johnson (American football)](https://en.wikipedia.org/wiki/Art_Johnson_%28American_football%29) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 3,361 |
+| 2026-12-13 21:32:11 | [Alejandra Ávila](https://en.wikipedia.org/wiki/Alejandra_%C3%81vila) | [Coqui002](https://en.wikipedia.org/wiki/User:Coqui002) | 3,223 |
+| 2026-12-13 21:35:58 | [50th Arkansas General Assembly](https://en.wikipedia.org/wiki/50th_Arkansas_General_Assembly) | [Brandonrush](https://en.wikipedia.org/wiki/User:Brandonrush) | 7,009 |
+| 2026-12-13 21:36:29 | [Brandon Bing (Musician)](https://en.wikipedia.org/wiki/Brandon_Bing_%28Musician%29) | [StigmaWillcross](https://en.wikipedia.org/wiki/User:StigmaWillcross) | 7,584 |
+| 2026-12-13 21:39:34 | [In the Street (poem)](https://en.wikipedia.org/wiki/In_the_Street_%28poem%29) | [Perry Middlemiss](https://en.wikipedia.org/wiki/User:Perry_Middlemiss) | 5,436 |
+| 2026-12-13 21:39:59 | [Belzona](https://en.wikipedia.org/wiki/Belzona) | [Pns-soc](https://en.wikipedia.org/wiki/User:Pns-soc) | 4,071 |
+| 2026-12-13 21:41:18 | [3rd Army Aviation Regiment](https://en.wikipedia.org/wiki/3rd_Army_Aviation_Regiment) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 429 |
+| 2026-12-13 21:43:53 | [Williams Treaties](https://en.wikipedia.org/wiki/Williams_Treaties) | [Theevu](https://en.wikipedia.org/wiki/User:Theevu) | 16,434 |
+| 2026-12-13 21:44:23 | [Brown v. Sanders](https://en.wikipedia.org/wiki/Brown_v._Sanders) | [Lethargilistic](https://en.wikipedia.org/wiki/User:Lethargilistic) | 3,031 |
+| 2026-12-13 21:44:43 | [Miki (musician)](https://en.wikipedia.org/wiki/Miki_%28musician%29) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 4,062 |
+| 2026-12-13 21:46:26 | [2026 Danilovgrad shooting](https://en.wikipedia.org/wiki/2026_Danilovgrad_shooting) | [Dovision](https://en.wikipedia.org/wiki/User:Dovision) | 6,082 |
+| 2026-12-13 21:49:12 | [Hugo José Tomassini Paternò](https://en.wikipedia.org/wiki/Hugo_Jos%C3%A9_Tomassini_Patern%C3%B2) | [Jack Aliu Çelpica](https://en.wikipedia.org/wiki/User:Jack_Aliu_%C3%87elpica) | 26,636 |
+| 2026-12-13 21:50:07 | [Sergey Igorevich Dmitriev (rapper)](https://en.wikipedia.org/wiki/Sergey_Igorevich_Dmitriev_%28rapper%29) | [Unutorwhat](https://en.wikipedia.org/wiki/User:Unutorwhat) | 1,980 |
+| 2026-12-13 21:56:02 | [Violeta Tomova-Katerinska](https://en.wikipedia.org/wiki/Violeta_Tomova-Katerinska) | [Боян Жорж Саев](https://en.wikipedia.org/wiki/User:%D0%91%D0%BE%D1%8F%D0%BD_%D0%96%D0%BE%D1%80%D0%B6_%D0%A1%D0%B0%D0%B5%D0%B2) | 6,406 |
+| 2026-12-13 21:56:48 | [Tim Burt (public relations)](https://en.wikipedia.org/wiki/Tim_Burt_%28public_relations%29) | [Leonstojka](https://en.wikipedia.org/wiki/User:Leonstojka) | 5,810 |
+| 2026-12-13 21:59:07 | [Reuben Owen](https://en.wikipedia.org/wiki/Reuben_Owen) | [ItsShandog](https://en.wikipedia.org/wiki/User:ItsShandog) | 2,979 |
+| 2026-12-13 22:00:51 | [Carlo Galliera](https://en.wikipedia.org/wiki/Carlo_Galliera) | [Fan2football](https://en.wikipedia.org/wiki/User:Fan2football) | 4,011 |
+| 2026-12-13 22:01:00 | [Michał Kamiński (disambiguation)](https://en.wikipedia.org/wiki/Micha%C5%82_Kami%C5%84ski_%28disambiguation%29) | [Rockfighterz M](https://en.wikipedia.org/wiki/User:Rockfighterz_M) | 302 |
+| 2026-12-13 22:13:15 | [PJ Kirby](https://en.wikipedia.org/wiki/PJ_Kirby) | [Sockie16](https://en.wikipedia.org/wiki/User:Sockie16) | 9,868 |
+| 2026-12-13 22:14:07 | [Kokoda people](https://en.wikipedia.org/wiki/Kokoda_people) | [Lavoisier Alvearus](https://en.wikipedia.org/wiki/User:Lavoisier_Alvearus) | 5,136 |
+| 2026-12-13 22:17:38 | [Love, Dishonor, Marry, Die, Cherish, Perish: A Novel](https://en.wikipedia.org/wiki/Love%2C_Dishonor%2C_Marry%2C_Die%2C_Cherish%2C_Perish%3A_A_Novel) | [Afstr](https://en.wikipedia.org/wiki/User:Afstr) | 1,887 |
+| 2026-12-13 22:19:04 | [Piotr Wiesiołowski](https://en.wikipedia.org/wiki/Piotr_Wiesio%C5%82owski) | [Pofka](https://en.wikipedia.org/wiki/User:Pofka) | 2,426 |
