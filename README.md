@@ -13,56 +13,47 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-13 16:22 UTC](data/en/new-articles-2026-12-13T16-22-16Z.csv) | 24 |
-| Japanese | `ja` | [2026-12-13 16:22 UTC](data/ja/new-articles-2026-12-13T16-22-16Z.csv) | 6 |
-| Chinese | `zh` | [2026-12-13 16:22 UTC](data/zh/new-articles-2026-12-13T16-22-16Z.csv) | 9 |
-| French | `fr` | [2026-12-13 16:22 UTC](data/fr/new-articles-2026-12-13T16-22-16Z.csv) | 11 |
-| German | `de` | [2026-12-13 16:22 UTC](data/de/new-articles-2026-12-13T16-22-16Z.csv) | 20 |
-| Russian | `ru` | [2026-12-13 16:22 UTC](data/ru/new-articles-2026-12-13T16-22-16Z.csv) | 16 |
-| Spanish | `es` | [2026-12-13 16:22 UTC](data/es/new-articles-2026-12-13T16-22-16Z.csv) | 10 |
-| Italian | `it` | [2026-12-13 16:22 UTC](data/it/new-articles-2026-12-13T16-22-16Z.csv) | 7 |
-| Portuguese | `pt` | [2026-12-13 16:22 UTC](data/pt/new-articles-2026-12-13T16-22-16Z.csv) | 10 |
-| Polish | `pl` | [2026-12-13 16:22 UTC](data/pl/new-articles-2026-12-13T16-22-16Z.csv) | 4 |
-| Arabic | `ar` | [2026-12-13 16:22 UTC](data/ar/new-articles-2026-12-13T16-22-16Z.csv) | 21 |
-| Persian | `fa` | [2026-12-13 16:22 UTC](data/fa/new-articles-2026-12-13T16-22-16Z.csv) | 6 |
+| English | `en` | [2026-12-13 17:22 UTC](data/en/new-articles-2026-12-13T17-22-01Z.csv) | 15 |
+| Japanese | `ja` | [2026-12-13 17:22 UTC](data/ja/new-articles-2026-12-13T17-22-01Z.csv) | 4 |
+| Chinese | `zh` | [2026-12-13 17:22 UTC](data/zh/new-articles-2026-12-13T17-22-01Z.csv) | 4 |
+| French | `fr` | [2026-12-13 17:22 UTC](data/fr/new-articles-2026-12-13T17-22-01Z.csv) | 13 |
+| German | `de` | [2026-12-13 17:22 UTC](data/de/new-articles-2026-12-13T17-22-01Z.csv) | 25 |
+| Russian | `ru` | [2026-12-13 17:22 UTC](data/ru/new-articles-2026-12-13T17-22-01Z.csv) | 12 |
+| Spanish | `es` | [2026-12-13 17:22 UTC](data/es/new-articles-2026-12-13T17-22-01Z.csv) | 4 |
+| Italian | `it` | [2026-12-13 17:22 UTC](data/it/new-articles-2026-12-13T17-22-01Z.csv) | 8 |
+| Portuguese | `pt` | [2026-12-13 17:22 UTC](data/pt/new-articles-2026-12-13T17-22-01Z.csv) | 8 |
+| Polish | `pl` | [2026-12-13 17:22 UTC](data/pl/new-articles-2026-12-13T17-22-01Z.csv) | 6 |
+| Arabic | `ar` | [2026-12-13 17:22 UTC](data/ar/new-articles-2026-12-13T17-22-01Z.csv) | 14 |
+| Persian | `fa` | [2026-12-13 17:22 UTC](data/fa/new-articles-2026-12-13T17-22-01Z.csv) | 8 |
 | Turkish | `tr` | [2026-12-13 16:22 UTC](data/tr/new-articles-2026-12-13T16-22-16Z.csv) | 4 |
-| Hebrew | `he` | [2026-12-13 16:22 UTC](data/he/new-articles-2026-12-13T16-22-16Z.csv) | 6 |
-| Swedish | `sv` | [2026-12-13 16:22 UTC](data/sv/new-articles-2026-12-13T16-22-16Z.csv) | 8 |
-| Dutch | `nl` | [2026-12-13 16:22 UTC](data/nl/new-articles-2026-12-13T16-22-16Z.csv) | 5 |
-| Korean | `ko` | [2026-12-13 16:22 UTC](data/ko/new-articles-2026-12-13T16-22-16Z.csv) | 6 |
-| Indonesian | `id` | [2026-12-13 16:22 UTC](data/id/new-articles-2026-12-13T16-22-16Z.csv) | 7 |
-| Ukrainian | `uk` | [2026-12-13 16:22 UTC](data/uk/new-articles-2026-12-13T16-22-16Z.csv) | 7 |
-| Vietnamese | `vi` | [2026-12-13 16:22 UTC](data/vi/new-articles-2026-12-13T16-22-16Z.csv) | 2 |
+| Hebrew | `he` | [2026-12-13 17:22 UTC](data/he/new-articles-2026-12-13T17-22-01Z.csv) | 6 |
+| Swedish | `sv` | [2026-12-13 17:22 UTC](data/sv/new-articles-2026-12-13T17-22-01Z.csv) | 4 |
+| Dutch | `nl` | [2026-12-13 17:22 UTC](data/nl/new-articles-2026-12-13T17-22-01Z.csv) | 5 |
+| Korean | `ko` | [2026-12-13 17:22 UTC](data/ko/new-articles-2026-12-13T17-22-01Z.csv) | 2 |
+| Indonesian | `id` | [2026-12-13 17:22 UTC](data/id/new-articles-2026-12-13T17-22-01Z.csv) | 4 |
+| Ukrainian | `uk` | [2026-12-13 17:22 UTC](data/uk/new-articles-2026-12-13T17-22-01Z.csv) | 8 |
+| Vietnamese | `vi` | [2026-12-13 17:22 UTC](data/vi/new-articles-2026-12-13T17-22-01Z.csv) | 3 |
 
-## English (en) — 2026-12-13 16:22 UTC
+## English (en) — 2026-12-13 17:22 UTC
 
-New articles created between 2026-12-13 15:21 UTC and 2026-12-13 16:22 UTC.
+New articles created between 2026-12-13 16:22 UTC and 2026-12-13 17:22 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-13T16-22-16Z.csv)
+[Full CSV](data/en/new-articles-2026-12-13T17-22-01Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-13 15:22:21 | [Hockey5s Asia Cup](https://en.wikipedia.org/wiki/Hockey5s_Asia_Cup) | [SaoTanTeeta](https://en.wikipedia.org/wiki/User:SaoTanTeeta) | 120 |
-| 2026-12-13 15:23:19 | [National Day (Burkina Faso)](https://en.wikipedia.org/wiki/National_Day_%28Burkina_Faso%29) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 7,892 |
-| 2026-12-13 15:28:34 | [U18 Hockey Asia Cup](https://en.wikipedia.org/wiki/U18_Hockey_Asia_Cup) | [SaoTanTeeta](https://en.wikipedia.org/wiki/User:SaoTanTeeta) | 126 |
-| 2026-12-13 15:29:15 | [1915 Northern Arizona Lumberjacks football team](https://en.wikipedia.org/wiki/1915_Northern_Arizona_Lumberjacks_football_team) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 4,818 |
-| 2026-12-13 15:30:16 | [U18 Hockey5s Asia Cup](https://en.wikipedia.org/wiki/U18_Hockey5s_Asia_Cup) | [SaoTanTeeta](https://en.wikipedia.org/wiki/User:SaoTanTeeta) | 134 |
-| 2026-12-13 15:30:48 | [Karen Gordon (photographer)](https://en.wikipedia.org/wiki/Karen_Gordon_%28photographer%29) | [Caspianpunk](https://en.wikipedia.org/wiki/User:Caspianpunk) | 3,406 |
-| 2026-12-13 15:31:48 | [Israeli missile corps proposal](https://en.wikipedia.org/wiki/Israeli_missile_corps_proposal) | [Avigail56](https://en.wikipedia.org/wiki/User:Avigail56) | 1,717 |
-| 2026-12-13 15:33:06 | [2022 WPT Valencia Open](https://en.wikipedia.org/wiki/2022_WPT_Valencia_Open) | [ForçaSLB](https://en.wikipedia.org/wiki/User:For%C3%A7aSLB) | 45,107 |
-| 2026-12-13 15:38:30 | [2027 United States local elections](https://en.wikipedia.org/wiki/2027_United_States_local_elections) | [Miki1234568](https://en.wikipedia.org/wiki/User:Miki1234568) | 20,638 |
-| 2026-12-13 15:40:54 | [2026 Vandalur Zoo tiger escape](https://en.wikipedia.org/wiki/2026_Vandalur_Zoo_tiger_escape) | [Athlour](https://en.wikipedia.org/wiki/User:Athlour) | 12,296 |
-| 2026-12-13 15:41:25 | [Dominador Pangilinan](https://en.wikipedia.org/wiki/Dominador_Pangilinan) | [Hariboneagle927](https://en.wikipedia.org/wiki/User:Hariboneagle927) | 3,545 |
-| 2026-12-13 15:44:52 | [XX Ophiuchi](https://en.wikipedia.org/wiki/XX_Ophiuchi) | [Praemonitus](https://en.wikipedia.org/wiki/User:Praemonitus) | 12,140 |
-| 2026-12-13 15:45:41 | [Maidstone Lake (Vermont)](https://en.wikipedia.org/wiki/Maidstone_Lake_%28Vermont%29) | [Listfixer3000](https://en.wikipedia.org/wiki/User:Listfixer3000) | 6,364 |
-| 2026-12-13 15:46:45 | [Battle of Rokycany](https://en.wikipedia.org/wiki/Battle_of_Rokycany) | [Bedivere.cs](https://en.wikipedia.org/wiki/User:Bedivere.cs) | 9,459 |
-| 2026-12-13 15:49:13 | [List of ambassadors to Haiti](https://en.wikipedia.org/wiki/List_of_ambassadors_to_Haiti) | [Semsûrî](https://en.wikipedia.org/wiki/User:Sems%C3%BBr%C3%AE) | 6,685 |
-| 2026-12-13 15:53:43 | [Belo (Brazilian singer)](https://en.wikipedia.org/wiki/Belo_%28Brazilian_singer%29) | [Wanda.Salles](https://en.wikipedia.org/wiki/User:Wanda.Salles) | 9,880 |
-| 2026-12-13 15:58:48 | [Después del final](https://en.wikipedia.org/wiki/Despu%C3%A9s_del_final) | [Bleff](https://en.wikipedia.org/wiki/User:Bleff) | 15,907 |
-| 2026-12-13 15:59:06 | [Beparwah](https://en.wikipedia.org/wiki/Beparwah) | [Seirahsam](https://en.wikipedia.org/wiki/User:Seirahsam) | 2,380 |
-| 2026-12-13 16:00:15 | [UFC Fight Night 302](https://en.wikipedia.org/wiki/UFC_Fight_Night_302) | [Marty2Hotty](https://en.wikipedia.org/wiki/User:Marty2Hotty) | 2,517 |
-| 2026-12-13 16:00:37 | [Tsiramiramia](https://en.wikipedia.org/wiki/Tsiramiramia) | [Tom Radulovich](https://en.wikipedia.org/wiki/User:Tom_Radulovich) | 2,086 |
-| 2026-12-13 16:08:47 | [NGC 1679](https://en.wikipedia.org/wiki/NGC_1679) | [Prymden](https://en.wikipedia.org/wiki/User:Prymden) | 2,634 |
-| 2026-12-13 16:09:33 | [Gavkhar Rakhimova](https://en.wikipedia.org/wiki/Gavkhar_Rakhimova) | [Nataev](https://en.wikipedia.org/wiki/User:Nataev) | 4,185 |
-| 2026-12-13 16:14:08 | [96th Arkansas General Assembly](https://en.wikipedia.org/wiki/96th_Arkansas_General_Assembly) | [Brandonrush](https://en.wikipedia.org/wiki/User:Brandonrush) | 18,792 |
-| 2026-12-13 16:15:02 | [Lu Xiaoqing (born 1968)](https://en.wikipedia.org/wiki/Lu_Xiaoqing_%28born_1968%29) | [Shwangtianyuan](https://en.wikipedia.org/wiki/User:Shwangtianyuan) | 5,554 |
+| 2026-12-13 16:26:45 | [NGC 1688](https://en.wikipedia.org/wiki/NGC_1688) | [Prymden](https://en.wikipedia.org/wiki/User:Prymden) | 2,078 |
+| 2026-12-13 16:27:28 | [Nodir Abdurazzoqov](https://en.wikipedia.org/wiki/Nodir_Abdurazzoqov) | [Umarxon III](https://en.wikipedia.org/wiki/User:Umarxon_III) | 5,953 |
+| 2026-12-13 16:30:40 | [Helena Gao](https://en.wikipedia.org/wiki/Helena_Gao) | [GiveMeMollusks](https://en.wikipedia.org/wiki/User:GiveMeMollusks) | 6,590 |
+| 2026-12-13 16:34:26 | [Alice in Wonderland (painting)](https://en.wikipedia.org/wiki/Alice_in_Wonderland_%28painting%29) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 1,997 |
+| 2026-12-13 16:40:52 | [Nemophila kirtleyi](https://en.wikipedia.org/wiki/Nemophila_kirtleyi) | [HenryMP02](https://en.wikipedia.org/wiki/User:HenryMP02) | 2,067 |
+| 2026-12-13 16:47:04 | [8 Conlay](https://en.wikipedia.org/wiki/8_Conlay) | [JeyReydar97](https://en.wikipedia.org/wiki/User:JeyReydar97) | 8,096 |
+| 2026-12-13 16:49:53 | [Antònia Roca](https://en.wikipedia.org/wiki/Ant%C3%B2nia_Roca) | [Cilidus](https://en.wikipedia.org/wiki/User:Cilidus) | 2,256 |
+| 2026-12-13 16:54:30 | [Violence against women by country](https://en.wikipedia.org/wiki/Violence_against_women_by_country) | [Ipigott](https://en.wikipedia.org/wiki/User:Ipigott) | 5,726 |
+| 2026-12-13 16:54:38 | [Subsidy Control Act 2022](https://en.wikipedia.org/wiki/Subsidy_Control_Act_2022) | [Hughbe98](https://en.wikipedia.org/wiki/User:Hughbe98) | 7,019 |
+| 2026-12-13 17:03:39 | [Moraea vespertina](https://en.wikipedia.org/wiki/Moraea_vespertina) | [Dwergenpaartje](https://en.wikipedia.org/wiki/User:Dwergenpaartje) | 6,982 |
+| 2026-12-13 17:10:11 | [Pogostuck: Rage With Your Friends](https://en.wikipedia.org/wiki/Pogostuck%3A_Rage_With_Your_Friends) | [LlV2](https://en.wikipedia.org/wiki/User:LlV2) | 4,595 |
+| 2026-12-13 17:13:28 | [Haroldius stevensi](https://en.wikipedia.org/wiki/Haroldius_stevensi) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,067 |
+| 2026-12-13 17:17:27 | [Haroldius heimi](https://en.wikipedia.org/wiki/Haroldius_heimi) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,287 |
+| 2026-12-13 17:20:27 | [Haroldius fleutiauxi](https://en.wikipedia.org/wiki/Haroldius_fleutiauxi) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,976 |
+| 2026-12-13 17:21:42 | [Koorosh Armi](https://en.wikipedia.org/wiki/Koorosh_Armi) | [Cilidus](https://en.wikipedia.org/wiki/User:Cilidus) | 1,647 |
