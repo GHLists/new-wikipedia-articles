@@ -13,50 +13,47 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-13 01:21 UTC](data/en/new-articles-2026-12-13T01-21-57Z.csv) | 18 |
-| Japanese | `ja` | [2026-12-13 01:21 UTC](data/ja/new-articles-2026-12-13T01-21-57Z.csv) | 8 |
-| Chinese | `zh` | [2026-12-13 01:21 UTC](data/zh/new-articles-2026-12-13T01-21-57Z.csv) | 4 |
-| French | `fr` | [2026-12-13 01:21 UTC](data/fr/new-articles-2026-12-13T01-21-57Z.csv) | 4 |
-| German | `de` | [2026-12-13 01:21 UTC](data/de/new-articles-2026-12-13T01-21-57Z.csv) | 6 |
-| Russian | `ru` | [2026-12-13 01:21 UTC](data/ru/new-articles-2026-12-13T01-21-57Z.csv) | 1 |
-| Spanish | `es` | [2026-12-13 01:21 UTC](data/es/new-articles-2026-12-13T01-21-57Z.csv) | 4 |
-| Italian | `it` | [2026-12-13 01:21 UTC](data/it/new-articles-2026-12-13T01-21-57Z.csv) | 4 |
-| Portuguese | `pt` | [2026-12-13 01:21 UTC](data/pt/new-articles-2026-12-13T01-21-57Z.csv) | 3 |
-| Polish | `pl` | [2026-12-13 01:21 UTC](data/pl/new-articles-2026-12-13T01-21-57Z.csv) | 4 |
-| Arabic | `ar` | [2026-12-13 01:21 UTC](data/ar/new-articles-2026-12-13T01-21-57Z.csv) | 17 |
-| Persian | `fa` | [2026-12-13 01:21 UTC](data/fa/new-articles-2026-12-13T01-21-57Z.csv) | 305 |
+| English | `en` | [2026-12-13 02:18 UTC](data/en/new-articles-2026-12-13T02-18-35Z.csv) | 15 |
+| Japanese | `ja` | [2026-12-13 02:18 UTC](data/ja/new-articles-2026-12-13T02-18-35Z.csv) | 13 |
+| Chinese | `zh` | [2026-12-13 02:18 UTC](data/zh/new-articles-2026-12-13T02-18-35Z.csv) | 7 |
+| French | `fr` | [2026-12-13 02:18 UTC](data/fr/new-articles-2026-12-13T02-18-35Z.csv) | 6 |
+| German | `de` | [2026-12-13 02:18 UTC](data/de/new-articles-2026-12-13T02-18-35Z.csv) | 2 |
+| Russian | `ru` | [2026-12-13 02:18 UTC](data/ru/new-articles-2026-12-13T02-18-35Z.csv) | 3 |
+| Spanish | `es` | [2026-12-13 02:18 UTC](data/es/new-articles-2026-12-13T02-18-35Z.csv) | 7 |
+| Italian | `it` | [2026-12-13 02:18 UTC](data/it/new-articles-2026-12-13T02-18-35Z.csv) | 1 |
+| Portuguese | `pt` | [2026-12-13 02:18 UTC](data/pt/new-articles-2026-12-13T02-18-35Z.csv) | 1 |
+| Polish | `pl` | [2026-12-13 02:18 UTC](data/pl/new-articles-2026-12-13T02-18-35Z.csv) | 2 |
+| Arabic | `ar` | [2026-12-13 02:18 UTC](data/ar/new-articles-2026-12-13T02-18-35Z.csv) | 6 |
+| Persian | `fa` | [2026-12-13 02:18 UTC](data/fa/new-articles-2026-12-13T02-18-35Z.csv) | 270 |
 | Turkish | `tr` | [2026-12-13 01:21 UTC](data/tr/new-articles-2026-12-13T01-21-57Z.csv) | 1 |
-| Hebrew | `he` | [2026-12-13 01:21 UTC](data/he/new-articles-2026-12-13T01-21-57Z.csv) | 5 |
-| Swedish | `sv` | [2026-12-13 01:21 UTC](data/sv/new-articles-2026-12-13T01-21-57Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-13 01:21 UTC](data/nl/new-articles-2026-12-13T01-21-57Z.csv) | 4 |
-| Korean | `ko` | [2026-12-13 01:21 UTC](data/ko/new-articles-2026-12-13T01-21-57Z.csv) | 1 |
-| Indonesian | `id` | [2026-12-13 01:21 UTC](data/id/new-articles-2026-12-13T01-21-57Z.csv) | 12 |
-| Ukrainian | `uk` | [2026-12-13 01:21 UTC](data/uk/new-articles-2026-12-13T01-21-57Z.csv) | 4 |
+| Hebrew | `he` | [2026-12-13 02:18 UTC](data/he/new-articles-2026-12-13T02-18-35Z.csv) | 2 |
+| Swedish | `sv` | [2026-12-13 02:18 UTC](data/sv/new-articles-2026-12-13T02-18-35Z.csv) | 5 |
+| Dutch | `nl` | [2026-12-13 02:18 UTC](data/nl/new-articles-2026-12-13T02-18-35Z.csv) | 2 |
+| Korean | `ko` | [2026-12-13 02:18 UTC](data/ko/new-articles-2026-12-13T02-18-35Z.csv) | 14 |
+| Indonesian | `id` | [2026-12-13 02:18 UTC](data/id/new-articles-2026-12-13T02-18-35Z.csv) | 6 |
+| Ukrainian | `uk` | [2026-12-13 02:18 UTC](data/uk/new-articles-2026-12-13T02-18-35Z.csv) | 1 |
 | Vietnamese | `vi` | [2026-12-13 01:21 UTC](data/vi/new-articles-2026-12-13T01-21-57Z.csv) | 1 |
 
-## English (en) — 2026-12-13 01:21 UTC
+## English (en) — 2026-12-13 02:18 UTC
 
-New articles created between 2026-12-13 00:19 UTC and 2026-12-13 01:21 UTC.
+New articles created between 2026-12-13 01:21 UTC and 2026-12-13 02:18 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-13T01-21-57Z.csv)
+[Full CSV](data/en/new-articles-2026-12-13T02-18-35Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-13 00:24:50 | [X Factor (Albanian TV series) season 7](https://en.wikipedia.org/wiki/X_Factor_%28Albanian_TV_series%29_season_7) | [ArsiArmo](https://en.wikipedia.org/wiki/User:ArsiArmo) | 4,813 |
-| 2026-12-13 00:27:28 | [2027 Super2 Series](https://en.wikipedia.org/wiki/2027_Super2_Series) | [SquirrelIAm](https://en.wikipedia.org/wiki/User:SquirrelIAm) | 4,480 |
-| 2026-12-13 00:34:57 | [Brandr Jónsson](https://en.wikipedia.org/wiki/Brandr_J%C3%B3nsson) | [Srnec](https://en.wikipedia.org/wiki/User:Srnec) | 4,958 |
-| 2026-12-13 00:36:47 | [William H. Ittelson](https://en.wikipedia.org/wiki/William_H._Ittelson) | [Rgdboer](https://en.wikipedia.org/wiki/User:Rgdboer) | 6,465 |
-| 2026-12-13 00:37:31 | [Lasioglossum exleyae](https://en.wikipedia.org/wiki/Lasioglossum_exleyae) | [Maias](https://en.wikipedia.org/wiki/User:Maias) | 2,910 |
-| 2026-12-13 00:37:33 | [St. Jude's Episcopal Church](https://en.wikipedia.org/wiki/St._Jude%27s_Episcopal_Church) | [Pppery](https://en.wikipedia.org/wiki/User:Pppery) | 183 |
-| 2026-12-13 00:42:55 | [Rose Square](https://en.wikipedia.org/wiki/Rose_Square) | [RanulfLampard](https://en.wikipedia.org/wiki/User:RanulfLampard) | 6,213 |
-| 2026-12-13 00:45:24 | [Namoz Pirimqulov](https://en.wikipedia.org/wiki/Namoz_Pirimqulov) | [SherlockHolmesFerghana](https://en.wikipedia.org/wiki/User:SherlockHolmesFerghana) | 30,266 |
-| 2026-12-13 00:46:03 | [Teo Hupfauf](https://en.wikipedia.org/wiki/Teo_Hupfauf) | [Das osmnezz](https://en.wikipedia.org/wiki/User:Das_osmnezz) | 5,155 |
-| 2026-12-13 00:53:27 | [Alexander White Gregg Jr.](https://en.wikipedia.org/wiki/Alexander_White_Gregg_Jr.) | [Guerreroast](https://en.wikipedia.org/wiki/User:Guerreroast) | 8,483 |
-| 2026-12-13 00:56:19 | [1906 Indiana State Normal football team](https://en.wikipedia.org/wiki/1906_Indiana_State_Normal_football_team) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 2,999 |
-| 2026-12-13 00:59:50 | [Collector altissimus](https://en.wikipedia.org/wiki/Collector_altissimus) | [Barbalalaika](https://en.wikipedia.org/wiki/User:Barbalalaika) | 1,457 |
-| 2026-12-13 01:03:53 | [Alexander Maclean Mackay (Missionary)](https://en.wikipedia.org/wiki/Alexander_Maclean_Mackay_%28Missionary%29) | [Bobanabanana](https://en.wikipedia.org/wiki/User:Bobanabanana) | 8,488 |
-| 2026-12-13 01:05:07 | [Morikawa Kanichirō](https://en.wikipedia.org/wiki/Morikawa_Kanichir%C5%8D) | [Gryffindor](https://en.wikipedia.org/wiki/User:Gryffindor) | 11,771 |
-| 2026-12-13 01:09:09 | [2027 CA Juventus season](https://en.wikipedia.org/wiki/2027_CA_Juventus_season) | [Danielsamideriba](https://en.wikipedia.org/wiki/User:Danielsamideriba) | 20,282 |
-| 2026-12-13 01:12:01 | [Collector alienus](https://en.wikipedia.org/wiki/Collector_alienus) | [Barbalalaika](https://en.wikipedia.org/wiki/User:Barbalalaika) | 1,507 |
-| 2026-12-13 01:13:01 | [1989 North Dakota Fighting Sioux football team](https://en.wikipedia.org/wiki/1989_North_Dakota_Fighting_Sioux_football_team) | [Patriarca12](https://en.wikipedia.org/wiki/User:Patriarca12) | 7,826 |
-| 2026-12-13 01:16:01 | [Marc Sloan](https://en.wikipedia.org/wiki/Marc_Sloan) | [Strattonsmith](https://en.wikipedia.org/wiki/User:Strattonsmith) | 1,118 |
+| 2026-12-13 01:22:11 | [2026 V-League National Finals](https://en.wikipedia.org/wiki/2026_V-League_National_Finals) | [Triple A2205](https://en.wikipedia.org/wiki/User:Triple_A2205) | 12,550 |
+| 2026-12-13 01:23:35 | [Snobs Creek Falls](https://en.wikipedia.org/wiki/Snobs_Creek_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 3,831 |
+| 2026-12-13 01:25:54 | [Pseudo-Palladius](https://en.wikipedia.org/wiki/Pseudo-Palladius) | [Srnec](https://en.wikipedia.org/wiki/User:Srnec) | 397 |
+| 2026-12-13 01:33:56 | [1987 Ashford Borough Council election](https://en.wikipedia.org/wiki/1987_Ashford_Borough_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 6,876 |
+| 2026-12-13 01:35:38 | [Deming High School](https://en.wikipedia.org/wiki/Deming_High_School) | [Alumittine](https://en.wikipedia.org/wiki/User:Alumittine) | 1,421 |
+| 2026-12-13 01:38:36 | [Solann](https://en.wikipedia.org/wiki/Solann) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 3,497 |
+| 2026-12-13 01:43:04 | [Jilin University School of Law](https://en.wikipedia.org/wiki/Jilin_University_School_of_Law) | [Furnishedflame](https://en.wikipedia.org/wiki/User:Furnishedflame) | 6,100 |
+| 2026-12-13 01:43:34 | [Smedley Falls](https://en.wikipedia.org/wiki/Smedley_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,765 |
+| 2026-12-13 01:48:58 | [1907 Indiana State Normal football team](https://en.wikipedia.org/wiki/1907_Indiana_State_Normal_football_team) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 3,279 |
+| 2026-12-13 01:52:14 | [1990 North Dakota Fighting Sioux football team](https://en.wikipedia.org/wiki/1990_North_Dakota_Fighting_Sioux_football_team) | [Patriarca12](https://en.wikipedia.org/wiki/User:Patriarca12) | 7,203 |
+| 2026-12-13 01:59:10 | [Karen Byrum](https://en.wikipedia.org/wiki/Karen_Byrum) | [David Eppstein](https://en.wikipedia.org/wiki/User:David_Eppstein) | 3,445 |
+| 2026-12-13 02:00:06 | [Snowden Falls](https://en.wikipedia.org/wiki/Snowden_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,600 |
+| 2026-12-13 02:10:56 | [2015–16 FC Emmen season](https://en.wikipedia.org/wiki/2015%E2%80%9316_FC_Emmen_season) | [Magawla61](https://en.wikipedia.org/wiki/User:Magawla61) | 29,010 |
+| 2026-12-13 02:15:53 | [Take Control of the Party](https://en.wikipedia.org/wiki/Take_Control_of_the_Party) | [Wherelovelives](https://en.wikipedia.org/wiki/User:Wherelovelives) | 4,919 |
+| 2026-12-13 02:16:48 | [Dopiewiec railway station](https://en.wikipedia.org/wiki/Dopiewiec_railway_station) | [Fortek67](https://en.wikipedia.org/wiki/User:Fortek67) | 2,670 |
