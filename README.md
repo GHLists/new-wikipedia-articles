@@ -13,47 +13,50 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-13 08:19 UTC](data/en/new-articles-2026-12-13T08-19-36Z.csv) | 15 |
-| Japanese | `ja` | [2026-12-13 08:19 UTC](data/ja/new-articles-2026-12-13T08-19-36Z.csv) | 9 |
-| Chinese | `zh` | [2026-12-13 08:19 UTC](data/zh/new-articles-2026-12-13T08-19-36Z.csv) | 7 |
-| French | `fr` | [2026-12-13 08:19 UTC](data/fr/new-articles-2026-12-13T08-19-36Z.csv) | 3 |
-| German | `de` | [2026-12-13 08:19 UTC](data/de/new-articles-2026-12-13T08-19-36Z.csv) | 7 |
-| Russian | `ru` | [2026-12-13 08:19 UTC](data/ru/new-articles-2026-12-13T08-19-36Z.csv) | 5 |
-| Spanish | `es` | [2026-12-13 08:19 UTC](data/es/new-articles-2026-12-13T08-19-36Z.csv) | 4 |
-| Italian | `it` | [2026-12-13 08:19 UTC](data/it/new-articles-2026-12-13T08-19-36Z.csv) | 3 |
-| Portuguese | `pt` | [2026-12-13 08:19 UTC](data/pt/new-articles-2026-12-13T08-19-36Z.csv) | 71 |
-| Polish | `pl` | [2026-12-13 07:21 UTC](data/pl/new-articles-2026-12-13T07-21-41Z.csv) | 2 |
-| Arabic | `ar` | [2026-12-13 08:19 UTC](data/ar/new-articles-2026-12-13T08-19-36Z.csv) | 7 |
-| Persian | `fa` | [2026-12-13 08:19 UTC](data/fa/new-articles-2026-12-13T08-19-36Z.csv) | 11 |
-| Turkish | `tr` | [2026-12-13 08:19 UTC](data/tr/new-articles-2026-12-13T08-19-36Z.csv) | 1 |
-| Hebrew | `he` | [2026-12-13 08:19 UTC](data/he/new-articles-2026-12-13T08-19-36Z.csv) | 7 |
-| Swedish | `sv` | [2026-12-13 08:19 UTC](data/sv/new-articles-2026-12-13T08-19-36Z.csv) | 7 |
-| Dutch | `nl` | [2026-12-13 08:19 UTC](data/nl/new-articles-2026-12-13T08-19-36Z.csv) | 4 |
-| Korean | `ko` | [2026-12-13 08:19 UTC](data/ko/new-articles-2026-12-13T08-19-36Z.csv) | 3 |
-| Indonesian | `id` | [2026-12-13 08:19 UTC](data/id/new-articles-2026-12-13T08-19-36Z.csv) | 11 |
-| Ukrainian | `uk` | [2026-12-13 08:19 UTC](data/uk/new-articles-2026-12-13T08-19-36Z.csv) | 8 |
-| Vietnamese | `vi` | [2026-12-13 08:19 UTC](data/vi/new-articles-2026-12-13T08-19-36Z.csv) | 14 |
+| English | `en` | [2026-12-13 09:20 UTC](data/en/new-articles-2026-12-13T09-20-21Z.csv) | 18 |
+| Japanese | `ja` | [2026-12-13 09:20 UTC](data/ja/new-articles-2026-12-13T09-20-21Z.csv) | 11 |
+| Chinese | `zh` | [2026-12-13 09:20 UTC](data/zh/new-articles-2026-12-13T09-20-21Z.csv) | 7 |
+| French | `fr` | [2026-12-13 09:20 UTC](data/fr/new-articles-2026-12-13T09-20-21Z.csv) | 7 |
+| German | `de` | [2026-12-13 09:20 UTC](data/de/new-articles-2026-12-13T09-20-21Z.csv) | 9 |
+| Russian | `ru` | [2026-12-13 09:20 UTC](data/ru/new-articles-2026-12-13T09-20-21Z.csv) | 14 |
+| Spanish | `es` | [2026-12-13 09:20 UTC](data/es/new-articles-2026-12-13T09-20-21Z.csv) | 2 |
+| Italian | `it` | [2026-12-13 09:20 UTC](data/it/new-articles-2026-12-13T09-20-21Z.csv) | 5 |
+| Portuguese | `pt` | [2026-12-13 09:20 UTC](data/pt/new-articles-2026-12-13T09-20-21Z.csv) | 4 |
+| Polish | `pl` | [2026-12-13 09:20 UTC](data/pl/new-articles-2026-12-13T09-20-21Z.csv) | 3 |
+| Arabic | `ar` | [2026-12-13 09:20 UTC](data/ar/new-articles-2026-12-13T09-20-21Z.csv) | 11 |
+| Persian | `fa` | [2026-12-13 09:20 UTC](data/fa/new-articles-2026-12-13T09-20-21Z.csv) | 15 |
+| Turkish | `tr` | [2026-12-13 09:20 UTC](data/tr/new-articles-2026-12-13T09-20-21Z.csv) | 1 |
+| Hebrew | `he` | [2026-12-13 09:20 UTC](data/he/new-articles-2026-12-13T09-20-21Z.csv) | 5 |
+| Swedish | `sv` | [2026-12-13 09:20 UTC](data/sv/new-articles-2026-12-13T09-20-21Z.csv) | 5 |
+| Dutch | `nl` | [2026-12-13 09:20 UTC](data/nl/new-articles-2026-12-13T09-20-21Z.csv) | 4 |
+| Korean | `ko` | [2026-12-13 09:20 UTC](data/ko/new-articles-2026-12-13T09-20-21Z.csv) | 5 |
+| Indonesian | `id` | [2026-12-13 09:20 UTC](data/id/new-articles-2026-12-13T09-20-21Z.csv) | 6 |
+| Ukrainian | `uk` | [2026-12-13 09:20 UTC](data/uk/new-articles-2026-12-13T09-20-21Z.csv) | 8 |
+| Vietnamese | `vi` | [2026-12-13 09:20 UTC](data/vi/new-articles-2026-12-13T09-20-21Z.csv) | 1 |
 
-## English (en) — 2026-12-13 08:19 UTC
+## English (en) — 2026-12-13 09:20 UTC
 
-New articles created between 2026-12-13 07:21 UTC and 2026-12-13 08:19 UTC.
+New articles created between 2026-12-13 08:19 UTC and 2026-12-13 09:20 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-13T08-19-36Z.csv)
+[Full CSV](data/en/new-articles-2026-12-13T09-20-21Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-13 07:23:59 | [Florica Cordescu](https://en.wikipedia.org/wiki/Florica_Cordescu) | [Dahn](https://en.wikipedia.org/wiki/User:Dahn) | 45,463 |
-| 2026-12-13 07:37:42 | [Neckargartach concentration camp](https://en.wikipedia.org/wiki/Neckargartach_concentration_camp) | [Gerau81](https://en.wikipedia.org/wiki/User:Gerau81) | 35,711 |
-| 2026-12-13 07:42:03 | [Olinda Falls](https://en.wikipedia.org/wiki/Olinda_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,952 |
-| 2026-12-13 07:45:28 | [Caprainea](https://en.wikipedia.org/wiki/Caprainea) | [Shirt58](https://en.wikipedia.org/wiki/User:Shirt58) | 491 |
-| 2026-12-13 07:49:45 | [Third Abang Johari cabinet](https://en.wikipedia.org/wiki/Third_Abang_Johari_cabinet) | [Thegreatrebellion](https://en.wikipedia.org/wiki/User:Thegreatrebellion) | 5,889 |
-| 2026-12-13 07:52:22 | [Amel Baccouche](https://en.wikipedia.org/wiki/Amel_Baccouche) | [Larasatim](https://en.wikipedia.org/wiki/User:Larasatim) | 9,648 |
-| 2026-12-13 07:55:19 | [Anguilla Electrica](https://en.wikipedia.org/wiki/Anguilla_Electrica) | [フランベ](https://en.wikipedia.org/wiki/User:%E3%83%95%E3%83%A9%E3%83%B3%E3%83%99) | 8,285 |
-| 2026-12-13 08:00:37 | [20th Sarawak State Legislative Assembly](https://en.wikipedia.org/wiki/20th_Sarawak_State_Legislative_Assembly) | [Thegreatrebellion](https://en.wikipedia.org/wiki/User:Thegreatrebellion) | 6,736 |
-| 2026-12-13 08:03:37 | [Cheikh Mbacke Diop](https://en.wikipedia.org/wiki/Cheikh_Mbacke_Diop) | [Geschichte](https://en.wikipedia.org/wiki/User:Geschichte) | 3,378 |
-| 2026-12-13 08:07:13 | [Matin Hosseini](https://en.wikipedia.org/wiki/Matin_Hosseini) | [Aydin sheikh FC](https://en.wikipedia.org/wiki/User:Aydin_sheikh_FC) | 7,144 |
-| 2026-12-13 08:10:22 | [Death of Small-Town America](https://en.wikipedia.org/wiki/Death_of_Small-Town_America) | [Turtlewithabaseball](https://en.wikipedia.org/wiki/User:Turtlewithabaseball) | 10,204 |
-| 2026-12-13 08:15:31 | [Sloans](https://en.wikipedia.org/wiki/Sloans) | [Mmberney](https://en.wikipedia.org/wiki/User:Mmberney) | 7,564 |
-| 2026-12-13 08:16:32 | [Meridian Gate (Nanjing)](https://en.wikipedia.org/wiki/Meridian_Gate_%28Nanjing%29) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 2,280 |
-| 2026-12-13 08:16:44 | [Aleksander Krasiy](https://en.wikipedia.org/wiki/Aleksander_Krasiy) | [AnkleYears](https://en.wikipedia.org/wiki/User:AnkleYears) | 1,641 |
-| 2026-12-13 08:17:39 | [Mohammadnima Bateni](https://en.wikipedia.org/wiki/Mohammadnima_Bateni) | [Aydin sheikh FC](https://en.wikipedia.org/wiki/User:Aydin_sheikh_FC) | 6,511 |
+| 2026-12-13 08:20:51 | [Zuoye Gate](https://en.wikipedia.org/wiki/Zuoye_Gate) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 1,664 |
+| 2026-12-13 08:22:11 | [2027 Dover mayoral election](https://en.wikipedia.org/wiki/2027_Dover_mayoral_election) | [Raspberry505](https://en.wikipedia.org/wiki/User:Raspberry505) | 1,090 |
+| 2026-12-13 08:23:03 | [Great Western Railway (2026-)](https://en.wikipedia.org/wiki/Great_Western_Railway_%282026-%29) | [Busandtrainfannorthwestgeography](https://en.wikipedia.org/wiki/User:Busandtrainfannorthwestgeography) | 716 |
+| 2026-12-13 08:23:48 | [Minnehaha Falls (Australia)](https://en.wikipedia.org/wiki/Minnehaha_Falls_%28Australia%29) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 3,489 |
+| 2026-12-13 08:28:18 | [Catio (disambiguation)](https://en.wikipedia.org/wiki/Catio_%28disambiguation%29) | [A bit iffy](https://en.wikipedia.org/wiki/User:A_bit_iffy) | 302 |
+| 2026-12-13 08:31:13 | [Youye Gate](https://en.wikipedia.org/wiki/Youye_Gate) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 1,541 |
+| 2026-12-13 08:42:24 | [Ted Kamel](https://en.wikipedia.org/wiki/Ted_Kamel) | [Koala15](https://en.wikipedia.org/wiki/User:Koala15) | 1,171 |
+| 2026-12-13 08:45:21 | [ESO 444-72](https://en.wikipedia.org/wiki/ESO_444-72) | [Galaxybeing](https://en.wikipedia.org/wiki/User:Galaxybeing) | 9,407 |
+| 2026-12-13 08:54:02 | [Caprainea marginata](https://en.wikipedia.org/wiki/Caprainea_marginata) | [Shirt58](https://en.wikipedia.org/wiki/User:Shirt58) | 779 |
+| 2026-12-13 08:55:15 | [Brook's Mill, Epworth](https://en.wikipedia.org/wiki/Brook%27s_Mill%2C_Epworth) | [Mjroots](https://en.wikipedia.org/wiki/User:Mjroots) | 5,106 |
+| 2026-12-13 08:58:22 | [Young-woo](https://en.wikipedia.org/wiki/Young-woo) | [NelsonLee20042020](https://en.wikipedia.org/wiki/User:NelsonLee20042020) | 1,188 |
+| 2026-12-13 09:06:52 | [Vénantie Bisimwa](https://en.wikipedia.org/wiki/V%C3%A9nantie_Bisimwa) | [JulDer](https://en.wikipedia.org/wiki/User:JulDer) | 3,666 |
+| 2026-12-13 09:08:46 | [Donghua Gate (Nanjing)](https://en.wikipedia.org/wiki/Donghua_Gate_%28Nanjing%29) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 2,485 |
+| 2026-12-13 09:12:52 | [Ugar people](https://en.wikipedia.org/wiki/Ugar_people) | [Lavoisier Alvearus](https://en.wikipedia.org/wiki/User:Lavoisier_Alvearus) | 4,161 |
+| 2026-12-13 09:13:53 | [Moraea knersvlaktensis](https://en.wikipedia.org/wiki/Moraea_knersvlaktensis) | [505noscope](https://en.wikipedia.org/wiki/User:505noscope) | 1,196 |
+| 2026-12-13 09:14:45 | [Jacobus Hermanus Schuurmans Stekhoven Jr.](https://en.wikipedia.org/wiki/Jacobus_Hermanus_Schuurmans_Stekhoven_Jr.) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 128 |
+| 2026-12-13 09:14:59 | [History of peanut cultivation](https://en.wikipedia.org/wiki/History_of_peanut_cultivation) | [Chiswick Chap](https://en.wikipedia.org/wiki/User:Chiswick_Chap) | 14,061 |
+| 2026-12-13 09:16:13 | [Xihua Gate (Nanjing)](https://en.wikipedia.org/wiki/Xihua_Gate_%28Nanjing%29) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 2,328 |
