@@ -13,54 +13,52 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-13 18:18 UTC](data/en/new-articles-2026-12-13T18-18-41Z.csv) | 22 |
+| English | `en` | [2026-12-13 19:19 UTC](data/en/new-articles-2026-12-13T19-19-53Z.csv) | 20 |
 | Japanese | `ja` | [2026-12-13 18:18 UTC](data/ja/new-articles-2026-12-13T18-18-41Z.csv) | 3 |
-| Chinese | `zh` | [2026-12-13 18:18 UTC](data/zh/new-articles-2026-12-13T18-18-41Z.csv) | 5 |
-| French | `fr` | [2026-12-13 18:18 UTC](data/fr/new-articles-2026-12-13T18-18-41Z.csv) | 14 |
-| German | `de` | [2026-12-13 18:18 UTC](data/de/new-articles-2026-12-13T18-18-41Z.csv) | 12 |
-| Russian | `ru` | [2026-12-13 18:18 UTC](data/ru/new-articles-2026-12-13T18-18-41Z.csv) | 8 |
-| Spanish | `es` | [2026-12-13 18:18 UTC](data/es/new-articles-2026-12-13T18-18-41Z.csv) | 8 |
-| Italian | `it` | [2026-12-13 18:18 UTC](data/it/new-articles-2026-12-13T18-18-41Z.csv) | 13 |
-| Portuguese | `pt` | [2026-12-13 18:18 UTC](data/pt/new-articles-2026-12-13T18-18-41Z.csv) | 12 |
-| Polish | `pl` | [2026-12-13 18:18 UTC](data/pl/new-articles-2026-12-13T18-18-41Z.csv) | 4 |
-| Arabic | `ar` | [2026-12-13 18:18 UTC](data/ar/new-articles-2026-12-13T18-18-41Z.csv) | 12 |
-| Persian | `fa` | [2026-12-13 18:18 UTC](data/fa/new-articles-2026-12-13T18-18-41Z.csv) | 6 |
-| Turkish | `tr` | [2026-12-13 18:18 UTC](data/tr/new-articles-2026-12-13T18-18-41Z.csv) | 108 |
-| Hebrew | `he` | [2026-12-13 18:18 UTC](data/he/new-articles-2026-12-13T18-18-41Z.csv) | 1 |
-| Swedish | `sv` | [2026-12-13 18:18 UTC](data/sv/new-articles-2026-12-13T18-18-41Z.csv) | 9 |
-| Dutch | `nl` | [2026-12-13 18:18 UTC](data/nl/new-articles-2026-12-13T18-18-41Z.csv) | 3 |
-| Korean | `ko` | [2026-12-13 18:18 UTC](data/ko/new-articles-2026-12-13T18-18-41Z.csv) | 2 |
-| Indonesian | `id` | [2026-12-13 18:18 UTC](data/id/new-articles-2026-12-13T18-18-41Z.csv) | 1 |
-| Ukrainian | `uk` | [2026-12-13 18:18 UTC](data/uk/new-articles-2026-12-13T18-18-41Z.csv) | 19 |
-| Vietnamese | `vi` | [2026-12-13 18:18 UTC](data/vi/new-articles-2026-12-13T18-18-41Z.csv) | 1 |
+| Chinese | `zh` | [2026-12-13 19:19 UTC](data/zh/new-articles-2026-12-13T19-19-53Z.csv) | 6 |
+| French | `fr` | [2026-12-13 19:19 UTC](data/fr/new-articles-2026-12-13T19-19-53Z.csv) | 8 |
+| German | `de` | [2026-12-13 19:19 UTC](data/de/new-articles-2026-12-13T19-19-53Z.csv) | 15 |
+| Russian | `ru` | [2026-12-13 19:19 UTC](data/ru/new-articles-2026-12-13T19-19-53Z.csv) | 13 |
+| Spanish | `es` | [2026-12-13 19:19 UTC](data/es/new-articles-2026-12-13T19-19-53Z.csv) | 12 |
+| Italian | `it` | [2026-12-13 19:19 UTC](data/it/new-articles-2026-12-13T19-19-53Z.csv) | 10 |
+| Portuguese | `pt` | [2026-12-13 19:19 UTC](data/pt/new-articles-2026-12-13T19-19-53Z.csv) | 3 |
+| Polish | `pl` | [2026-12-13 19:19 UTC](data/pl/new-articles-2026-12-13T19-19-53Z.csv) | 14 |
+| Arabic | `ar` | [2026-12-13 19:19 UTC](data/ar/new-articles-2026-12-13T19-19-53Z.csv) | 15 |
+| Persian | `fa` | [2026-12-13 19:19 UTC](data/fa/new-articles-2026-12-13T19-19-53Z.csv) | 9 |
+| Turkish | `tr` | [2026-12-13 19:19 UTC](data/tr/new-articles-2026-12-13T19-19-53Z.csv) | 239 |
+| Hebrew | `he` | [2026-12-13 19:19 UTC](data/he/new-articles-2026-12-13T19-19-53Z.csv) | 5 |
+| Swedish | `sv` | [2026-12-13 19:19 UTC](data/sv/new-articles-2026-12-13T19-19-53Z.csv) | 6 |
+| Dutch | `nl` | [2026-12-13 19:19 UTC](data/nl/new-articles-2026-12-13T19-19-53Z.csv) | 7 |
+| Korean | `ko` | [2026-12-13 19:19 UTC](data/ko/new-articles-2026-12-13T19-19-53Z.csv) | 5 |
+| Indonesian | `id` | [2026-12-13 19:19 UTC](data/id/new-articles-2026-12-13T19-19-53Z.csv) | 3 |
+| Ukrainian | `uk` | [2026-12-13 19:19 UTC](data/uk/new-articles-2026-12-13T19-19-53Z.csv) | 16 |
+| Vietnamese | `vi` | [2026-12-13 19:19 UTC](data/vi/new-articles-2026-12-13T19-19-53Z.csv) | 2 |
 
-## English (en) — 2026-12-13 18:18 UTC
+## English (en) — 2026-12-13 19:19 UTC
 
-New articles created between 2026-12-13 17:22 UTC and 2026-12-13 18:18 UTC.
+New articles created between 2026-12-13 18:18 UTC and 2026-12-13 19:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-13T18-18-41Z.csv)
+[Full CSV](data/en/new-articles-2026-12-13T19-19-53Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-13 17:29:15 | [Lee Ki](https://en.wikipedia.org/wiki/Lee_Ki) | [CalDoesIt](https://en.wikipedia.org/wiki/User:CalDoesIt) | 4,709 |
-| 2026-12-13 17:29:24 | [Sam Koza](https://en.wikipedia.org/wiki/Sam_Koza) | [Mark O'Keeffe](https://en.wikipedia.org/wiki/User:Mark_O%27Keeffe) | 5,364 |
-| 2026-12-13 17:31:19 | [Tina Romero (filmmaker)](https://en.wikipedia.org/wiki/Tina_Romero_%28filmmaker%29) | [Hyliad](https://en.wikipedia.org/wiki/User:Hyliad) | 3,653 |
-| 2026-12-13 17:35:44 | [Taso Abashidze](https://en.wikipedia.org/wiki/Taso_Abashidze) | [Arkistointi](https://en.wikipedia.org/wiki/User:Arkistointi) | 2,941 |
-| 2026-12-13 17:35:44 | [Ritar Power](https://en.wikipedia.org/wiki/Ritar_Power) | [Kofgk](https://en.wikipedia.org/wiki/User:Kofgk) | 13,913 |
-| 2026-12-13 17:37:11 | [New England Revolution Stadium](https://en.wikipedia.org/wiki/New_England_Revolution_Stadium) | [HalfOfAnOrange](https://en.wikipedia.org/wiki/User:HalfOfAnOrange) | 26,288 |
-| 2026-12-13 17:40:08 | [Jennifer H. Wu](https://en.wikipedia.org/wiki/Jennifer_H._Wu) | [Phibeatrice](https://en.wikipedia.org/wiki/User:Phibeatrice) | 4,005 |
-| 2026-12-13 17:45:44 | [Xueguang Zhou](https://en.wikipedia.org/wiki/Xueguang_Zhou) | [许岚珊](https://en.wikipedia.org/wiki/User:%E8%AE%B8%E5%B2%9A%E7%8F%8A) | 7,467 |
-| 2026-12-13 17:45:51 | [Cameron Ferguson](https://en.wikipedia.org/wiki/Cameron_Ferguson) | [POTH94](https://en.wikipedia.org/wiki/User:POTH94) | 8,646 |
-| 2026-12-13 17:57:03 | [Yusei Horimoto](https://en.wikipedia.org/wiki/Yusei_Horimoto) | [MadjarKB](https://en.wikipedia.org/wiki/User:MadjarKB) | 8,390 |
-| 2026-12-13 17:58:41 | [Lleyton Davids](https://en.wikipedia.org/wiki/Lleyton_Davids) | [Rugbyfan22](https://en.wikipedia.org/wiki/User:Rugbyfan22) | 4,899 |
-| 2026-12-13 17:59:53 | [Donald Pollock](https://en.wikipedia.org/wiki/Donald_Pollock) | [Tassedethe](https://en.wikipedia.org/wiki/User:Tassedethe) | 308 |
-| 2026-12-13 17:59:59 | [MyTOWN Shopping Centre](https://en.wikipedia.org/wiki/MyTOWN_Shopping_Centre) | [Baffebake](https://en.wikipedia.org/wiki/User:Baffebake) | 5,208 |
-| 2026-12-13 18:03:48 | [1934 National Soccer League season](https://en.wikipedia.org/wiki/1934_National_Soccer_League_season) | [Rscott187](https://en.wikipedia.org/wiki/User:Rscott187) | 9,902 |
-| 2026-12-13 18:07:55 | [2026 Kulti coal mine disaster](https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster) | [4-RAZOR 01](https://en.wikipedia.org/wiki/User:4-RAZOR_01) | 2,578 |
-| 2026-12-13 18:08:09 | [Polyextremotolerance](https://en.wikipedia.org/wiki/Polyextremotolerance) | [RAMC1999](https://en.wikipedia.org/wiki/User:RAMC1999) | 1,079 |
-| 2026-12-13 18:09:01 | [2026 6 Hours of Monza](https://en.wikipedia.org/wiki/2026_6_Hours_of_Monza) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 28,815 |
-| 2026-12-13 18:09:53 | [Montaldo Torinese Castle](https://en.wikipedia.org/wiki/Montaldo_Torinese_Castle) | [Plumbago Capensis](https://en.wikipedia.org/wiki/User:Plumbago_Capensis) | 3,669 |
-| 2026-12-13 18:12:59 | [Toppen Shopping Centre](https://en.wikipedia.org/wiki/Toppen_Shopping_Centre) | [Baffebake](https://en.wikipedia.org/wiki/User:Baffebake) | 3,592 |
-| 2026-12-13 18:14:16 | [Nadd Hessa](https://en.wikipedia.org/wiki/Nadd_Hessa) | [AT0fishIul](https://en.wikipedia.org/wiki/User:AT0fishIul) | 1,777 |
-| 2026-12-13 18:14:39 | [Joseph Kehren](https://en.wikipedia.org/wiki/Joseph_Kehren) | [WQUlrich](https://en.wikipedia.org/wiki/User:WQUlrich) | 4,436 |
-| 2026-12-13 18:15:18 | [John M. Wills](https://en.wikipedia.org/wiki/John_M._Wills) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 2,483 |
+| 2026-12-13 18:25:52 | [1989 Kilkenny Intermediate Hurling Championship](https://en.wikipedia.org/wiki/1989_Kilkenny_Intermediate_Hurling_Championship) | [CorkMan](https://en.wikipedia.org/wiki/User:CorkMan) | 2,624 |
+| 2026-12-13 18:26:29 | [Gennady Mitrofanov](https://en.wikipedia.org/wiki/Gennady_Mitrofanov) | [Nurken](https://en.wikipedia.org/wiki/User:Nurken) | 3,550 |
+| 2026-12-13 18:32:46 | [Larhodius](https://en.wikipedia.org/wiki/Larhodius) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,387 |
+| 2026-12-13 18:32:48 | [3 Damansara](https://en.wikipedia.org/wiki/3_Damansara) | [Baffebake](https://en.wikipedia.org/wiki/User:Baffebake) | 1,679 |
+| 2026-12-13 18:34:41 | [Larhodius calcaratus](https://en.wikipedia.org/wiki/Larhodius_calcaratus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,956 |
+| 2026-12-13 18:38:19 | [1990 Kilkenny Intermediate Hurling Championship](https://en.wikipedia.org/wiki/1990_Kilkenny_Intermediate_Hurling_Championship) | [CorkMan](https://en.wikipedia.org/wiki/User:CorkMan) | 2,658 |
+| 2026-12-13 18:41:12 | [Parachorius nudus](https://en.wikipedia.org/wiki/Parachorius_nudus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,121 |
+| 2026-12-13 18:41:47 | [1973 Tunbridge Wells Borough Council election](https://en.wikipedia.org/wiki/1973_Tunbridge_Wells_Borough_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 6,170 |
+| 2026-12-13 18:43:25 | [Lot 1 (Johor Bahru)](https://en.wikipedia.org/wiki/Lot_1_%28Johor_Bahru%29) | [Baffebake](https://en.wikipedia.org/wiki/User:Baffebake) | 3,874 |
+| 2026-12-13 18:43:42 | [1989 Canadian Senior Curling Championships](https://en.wikipedia.org/wiki/1989_Canadian_Senior_Curling_Championships) | [Earl Andrew](https://en.wikipedia.org/wiki/User:Earl_Andrew) | 8,269 |
+| 2026-12-13 18:47:59 | [Plaza Utama](https://en.wikipedia.org/wiki/Plaza_Utama) | [Baffebake](https://en.wikipedia.org/wiki/User:Baffebake) | 1,107 |
+| 2026-12-13 18:49:34 | [Here for Blood](https://en.wikipedia.org/wiki/Here_for_Blood) | [DollarX](https://en.wikipedia.org/wiki/User:DollarX) | 25,652 |
+| 2026-12-13 18:52:16 | [List of presidential trips made by John F. Kennedy (1962)](https://en.wikipedia.org/wiki/List_of_presidential_trips_made_by_John_F._Kennedy_%281962%29) | [Reschultzed](https://en.wikipedia.org/wiki/User:Reschultzed) | 22,166 |
+| 2026-12-13 19:03:44 | [Wavy (record label)](https://en.wikipedia.org/wiki/Wavy_%28record_label%29) | [ReVeluv02](https://en.wikipedia.org/wiki/User:ReVeluv02) | 14,845 |
+| 2026-12-13 19:03:45 | [Jade Baraldo](https://en.wikipedia.org/wiki/Jade_Baraldo) | [Wanda.Salles](https://en.wikipedia.org/wiki/User:Wanda.Salles) | 6,843 |
+| 2026-12-13 19:04:02 | [M2 (Bulgarian TV channel)](https://en.wikipedia.org/wiki/M2_%28Bulgarian_TV_channel%29) | [RumenDoesWiki2012](https://en.wikipedia.org/wiki/User:RumenDoesWiki2012) | 975 |
+| 2026-12-13 19:07:00 | [Kanal 3 (2023)](https://en.wikipedia.org/wiki/Kanal_3_%282023%29) | [RumenDoesWiki2012](https://en.wikipedia.org/wiki/User:RumenDoesWiki2012) | 1,844 |
+| 2026-12-13 19:09:01 | [Take-Out Trophy](https://en.wikipedia.org/wiki/Take-Out_Trophy) | [TracyFleuryFan](https://en.wikipedia.org/wiki/User:TracyFleuryFan) | 5,265 |
+| 2026-12-13 19:13:54 | [1976 Tunbridge Wells Borough Council election](https://en.wikipedia.org/wiki/1976_Tunbridge_Wells_Borough_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 5,015 |
+| 2026-12-13 19:19:15 | [Laka, Bornova](https://en.wikipedia.org/wiki/Laka%2C_Bornova) | [Ahmetlii](https://en.wikipedia.org/wiki/User:Ahmetlii) | 2,521 |
