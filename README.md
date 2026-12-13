@@ -13,58 +13,53 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-13 03:20 UTC](data/en/new-articles-2026-12-13T03-20-47Z.csv) | 26 |
-| Japanese | `ja` | [2026-12-13 03:20 UTC](data/ja/new-articles-2026-12-13T03-20-47Z.csv) | 17 |
-| Chinese | `zh` | [2026-12-13 03:20 UTC](data/zh/new-articles-2026-12-13T03-20-47Z.csv) | 5 |
-| French | `fr` | [2026-12-13 03:20 UTC](data/fr/new-articles-2026-12-13T03-20-47Z.csv) | 5 |
+| English | `en` | [2026-12-13 04:22 UTC](data/en/new-articles-2026-12-13T04-22-18Z.csv) | 21 |
+| Japanese | `ja` | [2026-12-13 04:22 UTC](data/ja/new-articles-2026-12-13T04-22-18Z.csv) | 11 |
+| Chinese | `zh` | [2026-12-13 04:22 UTC](data/zh/new-articles-2026-12-13T04-22-18Z.csv) | 6 |
+| French | `fr` | [2026-12-13 04:22 UTC](data/fr/new-articles-2026-12-13T04-22-18Z.csv) | 2 |
 | German | `de` | [2026-12-13 02:18 UTC](data/de/new-articles-2026-12-13T02-18-35Z.csv) | 2 |
-| Russian | `ru` | [2026-12-13 03:20 UTC](data/ru/new-articles-2026-12-13T03-20-47Z.csv) | 4 |
-| Spanish | `es` | [2026-12-13 03:20 UTC](data/es/new-articles-2026-12-13T03-20-47Z.csv) | 9 |
-| Italian | `it` | [2026-12-13 03:20 UTC](data/it/new-articles-2026-12-13T03-20-47Z.csv) | 2 |
-| Portuguese | `pt` | [2026-12-13 03:20 UTC](data/pt/new-articles-2026-12-13T03-20-47Z.csv) | 5 |
+| Russian | `ru` | [2026-12-13 04:22 UTC](data/ru/new-articles-2026-12-13T04-22-18Z.csv) | 3 |
+| Spanish | `es` | [2026-12-13 04:22 UTC](data/es/new-articles-2026-12-13T04-22-18Z.csv) | 9 |
+| Italian | `it` | [2026-12-13 04:22 UTC](data/it/new-articles-2026-12-13T04-22-18Z.csv) | 1 |
+| Portuguese | `pt` | [2026-12-13 04:22 UTC](data/pt/new-articles-2026-12-13T04-22-18Z.csv) | 7 |
 | Polish | `pl` | [2026-12-13 03:20 UTC](data/pl/new-articles-2026-12-13T03-20-47Z.csv) | 4 |
-| Arabic | `ar` | [2026-12-13 03:20 UTC](data/ar/new-articles-2026-12-13T03-20-47Z.csv) | 4 |
-| Persian | `fa` | [2026-12-13 03:20 UTC](data/fa/new-articles-2026-12-13T03-20-47Z.csv) | 291 |
+| Arabic | `ar` | [2026-12-13 04:22 UTC](data/ar/new-articles-2026-12-13T04-22-18Z.csv) | 5 |
+| Persian | `fa` | [2026-12-13 04:22 UTC](data/fa/new-articles-2026-12-13T04-22-18Z.csv) | 2 |
 | Turkish | `tr` | [2026-12-13 01:21 UTC](data/tr/new-articles-2026-12-13T01-21-57Z.csv) | 1 |
-| Hebrew | `he` | [2026-12-13 03:20 UTC](data/he/new-articles-2026-12-13T03-20-47Z.csv) | 1 |
-| Swedish | `sv` | [2026-12-13 03:20 UTC](data/sv/new-articles-2026-12-13T03-20-47Z.csv) | 2 |
+| Hebrew | `he` | [2026-12-13 04:22 UTC](data/he/new-articles-2026-12-13T04-22-18Z.csv) | 1 |
+| Swedish | `sv` | [2026-12-13 04:22 UTC](data/sv/new-articles-2026-12-13T04-22-18Z.csv) | 2 |
 | Dutch | `nl` | [2026-12-13 02:18 UTC](data/nl/new-articles-2026-12-13T02-18-35Z.csv) | 2 |
-| Korean | `ko` | [2026-12-13 03:20 UTC](data/ko/new-articles-2026-12-13T03-20-47Z.csv) | 1 |
-| Indonesian | `id` | [2026-12-13 03:20 UTC](data/id/new-articles-2026-12-13T03-20-47Z.csv) | 7 |
+| Korean | `ko` | [2026-12-13 04:22 UTC](data/ko/new-articles-2026-12-13T04-22-18Z.csv) | 2 |
+| Indonesian | `id` | [2026-12-13 04:22 UTC](data/id/new-articles-2026-12-13T04-22-18Z.csv) | 8 |
 | Ukrainian | `uk` | [2026-12-13 03:20 UTC](data/uk/new-articles-2026-12-13T03-20-47Z.csv) | 1 |
 | Vietnamese | `vi` | [2026-12-13 03:20 UTC](data/vi/new-articles-2026-12-13T03-20-47Z.csv) | 2 |
 
-## English (en) — 2026-12-13 03:20 UTC
+## English (en) — 2026-12-13 04:22 UTC
 
-New articles created between 2026-12-13 02:18 UTC and 2026-12-13 03:20 UTC.
+New articles created between 2026-12-13 03:20 UTC and 2026-12-13 04:22 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-13T03-20-47Z.csv)
+[Full CSV](data/en/new-articles-2026-12-13T04-22-18Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-13 02:19:28 | [Xinjizhou National Wetland Park](https://en.wikipedia.org/wiki/Xinjizhou_National_Wetland_Park) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 4,253 |
-| 2026-12-13 02:19:35 | [Collector (gastropod)](https://en.wikipedia.org/wiki/Collector_%28gastropod%29) | [Significa liberdade](https://en.wikipedia.org/wiki/User:Significa_liberdade) | 1,367 |
-| 2026-12-13 02:21:39 | [Sylvia Creek Falls](https://en.wikipedia.org/wiki/Sylvia_Creek_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,744 |
-| 2026-12-13 02:26:20 | [Sanctioned public art](https://en.wikipedia.org/wiki/Sanctioned_public_art) | [Eatgreens2](https://en.wikipedia.org/wiki/User:Eatgreens2) | 89,358 |
-| 2026-12-13 02:27:28 | [1893 Colorado State Normal football team](https://en.wikipedia.org/wiki/1893_Colorado_State_Normal_football_team) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 2,001 |
-| 2026-12-13 02:28:06 | [Ganesh: Dust to Stardust](https://en.wikipedia.org/wiki/Ganesh%3A_Dust_to_Stardust) | [Capitals00](https://en.wikipedia.org/wiki/User:Capitals00) | 1,838 |
-| 2026-12-13 02:28:28 | [Nanjing Yangtze Finless Porpoise Nature Reserve](https://en.wikipedia.org/wiki/Nanjing_Yangtze_Finless_Porpoise_Nature_Reserve) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 3,643 |
-| 2026-12-13 02:35:17 | [1895 Colorado State Normal football team](https://en.wikipedia.org/wiki/1895_Colorado_State_Normal_football_team) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 1,803 |
-| 2026-12-13 02:36:35 | [Nap Nap Marra](https://en.wikipedia.org/wiki/Nap_Nap_Marra) | [Shirt58](https://en.wikipedia.org/wiki/User:Shirt58) | 515 |
-| 2026-12-13 02:40:06 | [Brodnica Południowa railway station](https://en.wikipedia.org/wiki/Brodnica_Po%C5%82udniowa_railway_station) | [Fortek67](https://en.wikipedia.org/wiki/User:Fortek67) | 2,492 |
-| 2026-12-13 02:40:42 | [1896 Colorado State Normal football team](https://en.wikipedia.org/wiki/1896_Colorado_State_Normal_football_team) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 1,791 |
-| 2026-12-13 02:42:48 | [Tarago Falls](https://en.wikipedia.org/wiki/Tarago_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,376 |
-| 2026-12-13 02:46:32 | [Nanjing Science and Technology Museum](https://en.wikipedia.org/wiki/Nanjing_Science_and_Technology_Museum) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 2,936 |
-| 2026-12-13 02:58:46 | [1899 Colorado State Normal football team](https://en.wikipedia.org/wiki/1899_Colorado_State_Normal_football_team) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 1,981 |
-| 2026-12-13 03:02:13 | [Verhofstadt Government](https://en.wikipedia.org/wiki/Verhofstadt_Government) | [Family27390](https://en.wikipedia.org/wiki/User:Family27390) | 156 |
-| 2026-12-13 03:03:37 | [Nakło nad Notecią Zachodnie railway station](https://en.wikipedia.org/wiki/Nak%C5%82o_nad_Noteci%C4%85_Zachodnie_railway_station) | [Fortek67](https://en.wikipedia.org/wiki/User:Fortek67) | 2,361 |
-| 2026-12-13 03:03:44 | [1992 North Dakota Fighting Sioux football team](https://en.wikipedia.org/wiki/1992_North_Dakota_Fighting_Sioux_football_team) | [Patriarca12](https://en.wikipedia.org/wiki/User:Patriarca12) | 8,252 |
-| 2026-12-13 03:04:40 | [Reid Creek Falls](https://en.wikipedia.org/wiki/Reid_Creek_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,393 |
-| 2026-12-13 03:05:14 | [Pamela Douglas (Q95470386)](https://en.wikipedia.org/wiki/Pamela_Douglas_%28Q95470386%29) | [Weoutside183842](https://en.wikipedia.org/wiki/User:Weoutside183842) | 4,019 |
-| 2026-12-13 03:07:25 | [Swintonia acuta](https://en.wikipedia.org/wiki/Swintonia_acuta) | [Declangi](https://en.wikipedia.org/wiki/User:Declangi) | 3,520 |
-| 2026-12-13 03:08:09 | [Leterme Government](https://en.wikipedia.org/wiki/Leterme_Government) | [Family27390](https://en.wikipedia.org/wiki/User:Family27390) | 114 |
-| 2026-12-13 03:12:11 | [1991 Ashford Borough Council election](https://en.wikipedia.org/wiki/1991_Ashford_Borough_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 6,384 |
-| 2026-12-13 03:12:18 | [Nanjing Eye Pedestrian Bridge](https://en.wikipedia.org/wiki/Nanjing_Eye_Pedestrian_Bridge) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 3,237 |
-| 2026-12-13 03:12:32 | [1900 Colorado State Normal football team](https://en.wikipedia.org/wiki/1900_Colorado_State_Normal_football_team) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 2,459 |
-| 2026-12-13 03:14:46 | [Keppel Falls](https://en.wikipedia.org/wiki/Keppel_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,919 |
-| 2026-12-13 03:19:52 | [Emily Piggford](https://en.wikipedia.org/wiki/Emily_Piggford) | [Rusted AutoParts](https://en.wikipedia.org/wiki/User:Rusted_AutoParts) | 9,405 |
+| 2026-12-13 03:20:49 | [Psycho (rapper)](https://en.wikipedia.org/wiki/Psycho_%28rapper%29) | [Tommyda3rd](https://en.wikipedia.org/wiki/User:Tommyda3rd) | 695 |
+| 2026-12-13 03:24:04 | [Purple Mountain Laboratories](https://en.wikipedia.org/wiki/Purple_Mountain_Laboratories) | [Taiwanwilderness](https://en.wikipedia.org/wiki/User:Taiwanwilderness) | 4,289 |
+| 2026-12-13 03:28:07 | [2026 Roblox](https://en.wikipedia.org/wiki/2026_Roblox) | [Cydfrerick](https://en.wikipedia.org/wiki/User:Cydfrerick) | 52 |
+| 2026-12-13 03:29:45 | [2026–27 Georgia State Panthers men's basketball team](https://en.wikipedia.org/wiki/2026%E2%80%9327_Georgia_State_Panthers_men%27s_basketball_team) | [RedSox39](https://en.wikipedia.org/wiki/User:RedSox39) | 29,605 |
+| 2026-12-13 03:32:46 | [Kings Waterfall](https://en.wikipedia.org/wiki/Kings_Waterfall) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,869 |
+| 2026-12-13 03:35:37 | [Street Level Records (Record Label)](https://en.wikipedia.org/wiki/Street_Level_Records_%28Record_Label%29) | [Tommyda3rd](https://en.wikipedia.org/wiki/User:Tommyda3rd) | 443 |
+| 2026-12-13 03:36:05 | [Somebody Prayed (Forrest Frank song)](https://en.wikipedia.org/wiki/Somebody_Prayed_%28Forrest_Frank_song%29) | [Javajourney](https://en.wikipedia.org/wiki/User:Javajourney) | 10,650 |
+| 2026-12-13 03:38:35 | [Gauss's law (disambiguation)](https://en.wikipedia.org/wiki/Gauss%27s_law_%28disambiguation%29) | [Fgnievinski](https://en.wikipedia.org/wiki/User:Fgnievinski) | 154 |
+| 2026-12-13 03:41:24 | [Jadon Simiyu](https://en.wikipedia.org/wiki/Jadon_Simiyu) | [GeorgeMHall](https://en.wikipedia.org/wiki/User:GeorgeMHall) | 1,866 |
+| 2026-12-13 03:42:25 | [Fort Washington (horse)](https://en.wikipedia.org/wiki/Fort_Washington_%28horse%29) | [CaliPharoah6615](https://en.wikipedia.org/wiki/User:CaliPharoah6615) | 11,311 |
+| 2026-12-13 03:52:10 | [Howells Falls](https://en.wikipedia.org/wiki/Howells_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,533 |
+| 2026-12-13 03:52:40 | [Omer J. Dames](https://en.wikipedia.org/wiki/Omer_J._Dames) | [Guerreroast](https://en.wikipedia.org/wiki/User:Guerreroast) | 4,057 |
+| 2026-12-13 03:52:44 | [Oligostomis reticulata](https://en.wikipedia.org/wiki/Oligostomis_reticulata) | [Marshy60000](https://en.wikipedia.org/wiki/User:Marshy60000) | 707 |
+| 2026-12-13 04:00:34 | [Sunshine Girls (tv series)](https://en.wikipedia.org/wiki/Sunshine_Girls_%28tv_series%29) | [Independent26](https://en.wikipedia.org/wiki/User:Independent26) | 3,391 |
+| 2026-12-13 04:07:18 | [Cancel Me (I'm Tired)](https://en.wikipedia.org/wiki/Cancel_Me_%28I%27m_Tired%29) | [Rylesbourne](https://en.wikipedia.org/wiki/User:Rylesbourne) | 17,129 |
+| 2026-12-13 04:07:58 | [Lasioglossum brevicornutum](https://en.wikipedia.org/wiki/Lasioglossum_brevicornutum) | [Maias](https://en.wikipedia.org/wiki/User:Maias) | 2,790 |
+| 2026-12-13 04:11:30 | [Oligostomis soochowica](https://en.wikipedia.org/wiki/Oligostomis_soochowica) | [Marshy60000](https://en.wikipedia.org/wiki/User:Marshy60000) | 996 |
+| 2026-12-13 04:12:23 | [Mohammad Valizadeh](https://en.wikipedia.org/wiki/Mohammad_Valizadeh) | [Aydin sheikh FC](https://en.wikipedia.org/wiki/User:Aydin_sheikh_FC) | 4,704 |
+| 2026-12-13 04:12:41 | [Mitchells Falls](https://en.wikipedia.org/wiki/Mitchells_Falls) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 2,780 |
+| 2026-12-13 04:13:11 | [Bosvark (SPAAG)](https://en.wikipedia.org/wiki/Bosvark_%28SPAAG%29) | [Masterchief6865](https://en.wikipedia.org/wiki/User:Masterchief6865) | 5,337 |
+| 2026-12-13 04:16:01 | [Emmanuel Jiménez García](https://en.wikipedia.org/wiki/Emmanuel_Jim%C3%A9nez_Garc%C3%ADa) | [GeorgeMHall](https://en.wikipedia.org/wiki/User:GeorgeMHall) | 2,244 |
