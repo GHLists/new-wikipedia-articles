@@ -13,43 +13,54 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-14 09:19 UTC](data/en/new-articles-2026-12-14T09-19-32Z.csv) | 11 |
-| Japanese | `ja` | [2026-12-14 09:19 UTC](data/ja/new-articles-2026-12-14T09-19-32Z.csv) | 10 |
-| Chinese | `zh` | [2026-12-14 09:19 UTC](data/zh/new-articles-2026-12-14T09-19-32Z.csv) | 9 |
-| French | `fr` | [2026-12-14 09:19 UTC](data/fr/new-articles-2026-12-14T09-19-32Z.csv) | 5 |
-| German | `de` | [2026-12-14 09:19 UTC](data/de/new-articles-2026-12-14T09-19-32Z.csv) | 6 |
-| Russian | `ru` | [2026-12-14 09:19 UTC](data/ru/new-articles-2026-12-14T09-19-32Z.csv) | 6 |
-| Spanish | `es` | [2026-12-14 09:19 UTC](data/es/new-articles-2026-12-14T09-19-32Z.csv) | 6 |
-| Italian | `it` | [2026-12-14 09:19 UTC](data/it/new-articles-2026-12-14T09-19-32Z.csv) | 11 |
+| English | `en` | [2026-12-14 10:18 UTC](data/en/new-articles-2026-12-14T10-18-47Z.csv) | 22 |
+| Japanese | `ja` | [2026-12-14 10:18 UTC](data/ja/new-articles-2026-12-14T10-18-47Z.csv) | 11 |
+| Chinese | `zh` | [2026-12-14 10:18 UTC](data/zh/new-articles-2026-12-14T10-18-47Z.csv) | 14 |
+| French | `fr` | [2026-12-14 10:18 UTC](data/fr/new-articles-2026-12-14T10-18-47Z.csv) | 3 |
+| German | `de` | [2026-12-14 10:18 UTC](data/de/new-articles-2026-12-14T10-18-47Z.csv) | 6 |
+| Russian | `ru` | [2026-12-14 10:18 UTC](data/ru/new-articles-2026-12-14T10-18-47Z.csv) | 15 |
+| Spanish | `es` | [2026-12-14 10:18 UTC](data/es/new-articles-2026-12-14T10-18-47Z.csv) | 7 |
+| Italian | `it` | [2026-12-14 10:18 UTC](data/it/new-articles-2026-12-14T10-18-47Z.csv) | 5 |
 | Portuguese | `pt` | [2026-12-14 08:20 UTC](data/pt/new-articles-2026-12-14T08-20-36Z.csv) | 1 |
-| Polish | `pl` | [2026-12-14 09:19 UTC](data/pl/new-articles-2026-12-14T09-19-32Z.csv) | 5 |
-| Arabic | `ar` | [2026-12-14 09:19 UTC](data/ar/new-articles-2026-12-14T09-19-32Z.csv) | 9 |
-| Persian | `fa` | [2026-12-14 09:19 UTC](data/fa/new-articles-2026-12-14T09-19-32Z.csv) | 286 |
-| Turkish | `tr` | [2026-12-14 09:19 UTC](data/tr/new-articles-2026-12-14T09-19-32Z.csv) | 3 |
-| Hebrew | `he` | [2026-12-14 09:19 UTC](data/he/new-articles-2026-12-14T09-19-32Z.csv) | 3 |
-| Swedish | `sv` | [2026-12-14 09:19 UTC](data/sv/new-articles-2026-12-14T09-19-32Z.csv) | 2 |
-| Dutch | `nl` | [2026-12-14 09:19 UTC](data/nl/new-articles-2026-12-14T09-19-32Z.csv) | 8 |
-| Korean | `ko` | [2026-12-14 09:19 UTC](data/ko/new-articles-2026-12-14T09-19-32Z.csv) | 5 |
-| Indonesian | `id` | [2026-12-14 09:19 UTC](data/id/new-articles-2026-12-14T09-19-32Z.csv) | 7 |
-| Ukrainian | `uk` | [2026-12-14 09:19 UTC](data/uk/new-articles-2026-12-14T09-19-32Z.csv) | 11 |
-| Vietnamese | `vi` | [2026-12-14 09:19 UTC](data/vi/new-articles-2026-12-14T09-19-32Z.csv) | 4 |
+| Polish | `pl` | [2026-12-14 10:18 UTC](data/pl/new-articles-2026-12-14T10-18-47Z.csv) | 4 |
+| Arabic | `ar` | [2026-12-14 10:18 UTC](data/ar/new-articles-2026-12-14T10-18-47Z.csv) | 21 |
+| Persian | `fa` | [2026-12-14 10:18 UTC](data/fa/new-articles-2026-12-14T10-18-47Z.csv) | 296 |
+| Turkish | `tr` | [2026-12-14 10:18 UTC](data/tr/new-articles-2026-12-14T10-18-47Z.csv) | 14 |
+| Hebrew | `he` | [2026-12-14 10:18 UTC](data/he/new-articles-2026-12-14T10-18-47Z.csv) | 6 |
+| Swedish | `sv` | [2026-12-14 10:18 UTC](data/sv/new-articles-2026-12-14T10-18-47Z.csv) | 8 |
+| Dutch | `nl` | [2026-12-14 10:18 UTC](data/nl/new-articles-2026-12-14T10-18-47Z.csv) | 5 |
+| Korean | `ko` | [2026-12-14 10:18 UTC](data/ko/new-articles-2026-12-14T10-18-47Z.csv) | 7 |
+| Indonesian | `id` | [2026-12-14 10:18 UTC](data/id/new-articles-2026-12-14T10-18-47Z.csv) | 5 |
+| Ukrainian | `uk` | [2026-12-14 10:18 UTC](data/uk/new-articles-2026-12-14T10-18-47Z.csv) | 11 |
+| Vietnamese | `vi` | [2026-12-14 10:18 UTC](data/vi/new-articles-2026-12-14T10-18-47Z.csv) | 1 |
 
-## English (en) — 2026-12-14 09:19 UTC
+## English (en) — 2026-12-14 10:18 UTC
 
-New articles created between 2026-12-14 08:20 UTC and 2026-12-14 09:19 UTC.
+New articles created between 2026-12-14 09:19 UTC and 2026-12-14 10:18 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-14T09-19-32Z.csv)
+[Full CSV](data/en/new-articles-2026-12-14T10-18-47Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-14 08:30:57 | [Bobrynets urban hromada](https://en.wikipedia.org/wiki/Bobrynets_urban_hromada) | [Almanbet Janışev](https://en.wikipedia.org/wiki/User:Almanbet_Jan%C4%B1%C5%9Fev) | 3,266 |
-| 2026-12-14 08:34:19 | [Parachorius javanus](https://en.wikipedia.org/wiki/Parachorius_javanus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,103 |
-| 2026-12-14 08:34:22 | [Văn Như Cương](https://en.wikipedia.org/wiki/V%C4%83n_Nh%C6%B0_C%C6%B0%C6%A1ng) | [Shuutaa](https://en.wikipedia.org/wiki/User:Shuutaa) | 9,041 |
-| 2026-12-14 08:36:22 | [Chip Staniswalis](https://en.wikipedia.org/wiki/Chip_Staniswalis) | [Koala15](https://en.wikipedia.org/wiki/User:Koala15) | 1,408 |
-| 2026-12-14 08:37:22 | [Villa Lago Rivadavia](https://en.wikipedia.org/wiki/Villa_Lago_Rivadavia) | [Lulasaurius](https://en.wikipedia.org/wiki/User:Lulasaurius) | 3,582 |
-| 2026-12-14 08:39:45 | [2027 HFX Wanderers FC season](https://en.wikipedia.org/wiki/2027_HFX_Wanderers_FC_season) | [Cristane](https://en.wikipedia.org/wiki/User:Cristane) | 9,880 |
-| 2026-12-14 08:51:59 | [MEPC](https://en.wikipedia.org/wiki/MEPC) | [Angusta](https://en.wikipedia.org/wiki/User:Angusta) | 363 |
-| 2026-12-14 09:05:42 | [Hikaru Katō](https://en.wikipedia.org/wiki/Hikaru_Kat%C5%8D) | [Jake11223344](https://en.wikipedia.org/wiki/User:Jake11223344) | 6,990 |
-| 2026-12-14 09:05:51 | [Invasion of Bretislav I to Poland](https://en.wikipedia.org/wiki/Invasion_of_Bretislav_I_to_Poland) | [Bedivere.cs](https://en.wikipedia.org/wiki/User:Bedivere.cs) | 9,476 |
-| 2026-12-14 09:08:00 | [Panelus](https://en.wikipedia.org/wiki/Panelus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 3,800 |
-| 2026-12-14 09:17:08 | [Moraea bolusii](https://en.wikipedia.org/wiki/Moraea_bolusii) | [505noscope](https://en.wikipedia.org/wiki/User:505noscope) | 1,080 |
+| 2026-12-14 09:20:59 | [Panelus sumatranus](https://en.wikipedia.org/wiki/Panelus_sumatranus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,008 |
+| 2026-12-14 09:23:18 | [Moraea demissa](https://en.wikipedia.org/wiki/Moraea_demissa) | [505noscope](https://en.wikipedia.org/wiki/User:505noscope) | 1,124 |
+| 2026-12-14 09:26:24 | [Dynamite Collective Junior Championship](https://en.wikipedia.org/wiki/Dynamite_Collective_Junior_Championship) | [GamerFan223](https://en.wikipedia.org/wiki/User:GamerFan223) | 827 |
+| 2026-12-14 09:26:46 | [Panelus minutus](https://en.wikipedia.org/wiki/Panelus_minutus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,920 |
+| 2026-12-14 09:32:12 | [Maw's Mill, Epworth](https://en.wikipedia.org/wiki/Maw%27s_Mill%2C_Epworth) | [Mjroots](https://en.wikipedia.org/wiki/User:Mjroots) | 3,972 |
+| 2026-12-14 09:37:29 | [Moraea reflexa](https://en.wikipedia.org/wiki/Moraea_reflexa) | [505noscope](https://en.wikipedia.org/wiki/User:505noscope) | 1,010 |
+| 2026-12-14 09:41:41 | [Parachorius asymmetricus](https://en.wikipedia.org/wiki/Parachorius_asymmetricus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,003 |
+| 2026-12-14 09:44:29 | [Moraea marlothii](https://en.wikipedia.org/wiki/Moraea_marlothii) | [505noscope](https://en.wikipedia.org/wiki/User:505noscope) | 1,156 |
+| 2026-12-14 09:48:11 | [Nadhiman Lake](https://en.wikipedia.org/wiki/Nadhiman_Lake) | [Pustam.EGR](https://en.wikipedia.org/wiki/User:Pustam.EGR) | 5,784 |
+| 2026-12-14 09:50:04 | [Parachorius bolavensis](https://en.wikipedia.org/wiki/Parachorius_bolavensis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,922 |
+| 2026-12-14 09:53:41 | [Kanjeng Pangeran Haryo](https://en.wikipedia.org/wiki/Kanjeng_Pangeran_Haryo) | [Founderoftheppp](https://en.wikipedia.org/wiki/User:Founderoftheppp) | 664 |
+| 2026-12-14 09:54:18 | [Parachorius fungorum](https://en.wikipedia.org/wiki/Parachorius_fungorum) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,917 |
+| 2026-12-14 09:55:55 | [Moraea vallisbelli](https://en.wikipedia.org/wiki/Moraea_vallisbelli) | [505noscope](https://en.wikipedia.org/wiki/User:505noscope) | 1,326 |
+| 2026-12-14 09:57:23 | [Parachorius globosus](https://en.wikipedia.org/wiki/Parachorius_globosus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,946 |
+| 2026-12-14 09:59:05 | [Parachorius hookeri](https://en.wikipedia.org/wiki/Parachorius_hookeri) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,867 |
+| 2026-12-14 10:00:44 | [DubuYo](https://en.wikipedia.org/wiki/DubuYo) | [Baffebake](https://en.wikipedia.org/wiki/User:Baffebake) | 8,229 |
+| 2026-12-14 10:01:26 | [Moraea thomsonii](https://en.wikipedia.org/wiki/Moraea_thomsonii) | [505noscope](https://en.wikipedia.org/wiki/User:505noscope) | 1,058 |
+| 2026-12-14 10:02:08 | [Parachorius gotoi](https://en.wikipedia.org/wiki/Parachorius_gotoi) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,839 |
+| 2026-12-14 10:08:55 | [Parachorius longipenis](https://en.wikipedia.org/wiki/Parachorius_longipenis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,072 |
+| 2026-12-14 10:13:13 | [Parachorius newthayerae](https://en.wikipedia.org/wiki/Parachorius_newthayerae) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,973 |
+| 2026-12-14 10:17:35 | [Dragon machine](https://en.wikipedia.org/wiki/Dragon_machine) | [The Chaudhary](https://en.wikipedia.org/wiki/User:The_Chaudhary) | 925 |
+| 2026-12-14 10:17:58 | [IOI Mall Damansara](https://en.wikipedia.org/wiki/IOI_Mall_Damansara) | [Baffebake](https://en.wikipedia.org/wiki/User:Baffebake) | 5,556 |
