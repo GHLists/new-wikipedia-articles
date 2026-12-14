@@ -13,55 +13,54 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-14 04:20 UTC](data/en/new-articles-2026-12-14T04-20-25Z.csv) | 23 |
-| Japanese | `ja` | [2026-12-14 04:20 UTC](data/ja/new-articles-2026-12-14T04-20-25Z.csv) | 7 |
-| Chinese | `zh` | [2026-12-14 04:20 UTC](data/zh/new-articles-2026-12-14T04-20-25Z.csv) | 10 |
-| French | `fr` | [2026-12-14 02:20 UTC](data/fr/new-articles-2026-12-14T02-20-34Z.csv) | 1 |
+| English | `en` | [2026-12-14 05:20 UTC](data/en/new-articles-2026-12-14T05-20-15Z.csv) | 22 |
+| Japanese | `ja` | [2026-12-14 05:20 UTC](data/ja/new-articles-2026-12-14T05-20-15Z.csv) | 10 |
+| Chinese | `zh` | [2026-12-14 05:20 UTC](data/zh/new-articles-2026-12-14T05-20-15Z.csv) | 12 |
+| French | `fr` | [2026-12-14 05:20 UTC](data/fr/new-articles-2026-12-14T05-20-15Z.csv) | 2 |
 | German | `de` | [2026-12-14 04:20 UTC](data/de/new-articles-2026-12-14T04-20-25Z.csv) | 2 |
-| Russian | `ru` | [2026-12-14 04:20 UTC](data/ru/new-articles-2026-12-14T04-20-25Z.csv) | 2 |
-| Spanish | `es` | [2026-12-14 04:20 UTC](data/es/new-articles-2026-12-14T04-20-25Z.csv) | 5 |
+| Russian | `ru` | [2026-12-14 05:20 UTC](data/ru/new-articles-2026-12-14T05-20-15Z.csv) | 6 |
+| Spanish | `es` | [2026-12-14 05:20 UTC](data/es/new-articles-2026-12-14T05-20-15Z.csv) | 10 |
 | Italian | `it` | [2026-12-14 04:20 UTC](data/it/new-articles-2026-12-14T04-20-25Z.csv) | 3 |
-| Portuguese | `pt` | [2026-12-14 04:20 UTC](data/pt/new-articles-2026-12-14T04-20-25Z.csv) | 10 |
-| Polish | `pl` | [2026-12-14 03:19 UTC](data/pl/new-articles-2026-12-14T03-19-07Z.csv) | 1 |
-| Arabic | `ar` | [2026-12-14 04:20 UTC](data/ar/new-articles-2026-12-14T04-20-25Z.csv) | 14 |
-| Persian | `fa` | [2026-12-14 04:20 UTC](data/fa/new-articles-2026-12-14T04-20-25Z.csv) | 5 |
+| Portuguese | `pt` | [2026-12-14 05:20 UTC](data/pt/new-articles-2026-12-14T05-20-15Z.csv) | 4 |
+| Polish | `pl` | [2026-12-14 05:20 UTC](data/pl/new-articles-2026-12-14T05-20-15Z.csv) | 2 |
+| Arabic | `ar` | [2026-12-14 05:20 UTC](data/ar/new-articles-2026-12-14T05-20-15Z.csv) | 19 |
+| Persian | `fa` | [2026-12-14 05:20 UTC](data/fa/new-articles-2026-12-14T05-20-15Z.csv) | 2 |
 | Turkish | `tr` | [2026-12-14 02:20 UTC](data/tr/new-articles-2026-12-14T02-20-34Z.csv) | 4 |
-| Hebrew | `he` | [2026-12-13 23:19 UTC](data/he/new-articles-2026-12-13T23-19-12Z.csv) | 3 |
-| Swedish | `sv` | [2026-12-14 04:20 UTC](data/sv/new-articles-2026-12-14T04-20-25Z.csv) | 1 |
-| Dutch | `nl` | [2026-12-14 04:20 UTC](data/nl/new-articles-2026-12-14T04-20-25Z.csv) | 1 |
-| Korean | `ko` | [2026-12-14 04:20 UTC](data/ko/new-articles-2026-12-14T04-20-25Z.csv) | 4 |
-| Indonesian | `id` | [2026-12-14 04:20 UTC](data/id/new-articles-2026-12-14T04-20-25Z.csv) | 7 |
-| Ukrainian | `uk` | [2026-12-14 04:20 UTC](data/uk/new-articles-2026-12-14T04-20-25Z.csv) | 1 |
+| Hebrew | `he` | [2026-12-14 05:20 UTC](data/he/new-articles-2026-12-14T05-20-15Z.csv) | 3 |
+| Swedish | `sv` | [2026-12-14 05:20 UTC](data/sv/new-articles-2026-12-14T05-20-15Z.csv) | 4 |
+| Dutch | `nl` | [2026-12-14 05:20 UTC](data/nl/new-articles-2026-12-14T05-20-15Z.csv) | 1 |
+| Korean | `ko` | [2026-12-14 05:20 UTC](data/ko/new-articles-2026-12-14T05-20-15Z.csv) | 2 |
+| Indonesian | `id` | [2026-12-14 05:20 UTC](data/id/new-articles-2026-12-14T05-20-15Z.csv) | 3 |
+| Ukrainian | `uk` | [2026-12-14 05:20 UTC](data/uk/new-articles-2026-12-14T05-20-15Z.csv) | 5 |
 | Vietnamese | `vi` | [2026-12-14 04:20 UTC](data/vi/new-articles-2026-12-14T04-20-25Z.csv) | 3 |
 
-## English (en) — 2026-12-14 04:20 UTC
+## English (en) — 2026-12-14 05:20 UTC
 
-New articles created between 2026-12-14 03:19 UTC and 2026-12-14 04:20 UTC.
+New articles created between 2026-12-14 04:20 UTC and 2026-12-14 05:20 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-14T04-20-25Z.csv)
+[Full CSV](data/en/new-articles-2026-12-14T05-20-15Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-14 03:22:38 | [Pattern computer](https://en.wikipedia.org/wiki/Pattern_computer) | [Mykola Sazhok](https://en.wikipedia.org/wiki/User:Mykola_Sazhok) | 30,130 |
-| 2026-12-14 03:24:03 | [Ballygilbert, County Down](https://en.wikipedia.org/wiki/Ballygilbert%2C_County_Down) | [Niallh26](https://en.wikipedia.org/wiki/User:Niallh26) | 4,771 |
-| 2026-12-14 03:25:46 | [Im Ministerium der Lügen](https://en.wikipedia.org/wiki/Im_Ministerium_der_L%C3%BCgen) | [Piotrus](https://en.wikipedia.org/wiki/User:Piotrus) | 11,420 |
-| 2026-12-14 03:27:21 | [2003 Youngstown State Penguins football team](https://en.wikipedia.org/wiki/2003_Youngstown_State_Penguins_football_team) | [TheCatalyst31](https://en.wikipedia.org/wiki/User:TheCatalyst31) | 8,385 |
-| 2026-12-14 03:28:10 | [Leadership approval opinion polling for the 2027 Italian general election](https://en.wikipedia.org/wiki/Leadership_approval_opinion_polling_for_the_2027_Italian_general_election) | [Davide King](https://en.wikipedia.org/wiki/User:Davide_King) | 81,889 |
-| 2026-12-14 03:28:21 | [Hypothetical opinion polling for the 2027 Italian general election](https://en.wikipedia.org/wiki/Hypothetical_opinion_polling_for_the_2027_Italian_general_election) | [Davide King](https://en.wikipedia.org/wiki/User:Davide_King) | 128,249 |
-| 2026-12-14 03:30:25 | [1988 Tunbridge Wells Borough Council election](https://en.wikipedia.org/wiki/1988_Tunbridge_Wells_Borough_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 7,002 |
-| 2026-12-14 03:36:52 | [KTCC Mall](https://en.wikipedia.org/wiki/KTCC_Mall) | [Baffebake](https://en.wikipedia.org/wiki/User:Baffebake) | 708 |
-| 2026-12-14 03:41:43 | [Bloomsvale Shopping Gallery](https://en.wikipedia.org/wiki/Bloomsvale_Shopping_Gallery) | [Baffebake](https://en.wikipedia.org/wiki/User:Baffebake) | 1,037 |
-| 2026-12-14 03:45:44 | [Coalfields Retail Park](https://en.wikipedia.org/wiki/Coalfields_Retail_Park) | [Baffebake](https://en.wikipedia.org/wiki/User:Baffebake) | 1,627 |
-| 2026-12-14 03:47:36 | [1993–94 Club Atlético Huracán season](https://en.wikipedia.org/wiki/1993%E2%80%9394_Club_Atl%C3%A9tico_Hurac%C3%A1n_season) | [SeñorFutbol95](https://en.wikipedia.org/wiki/User:Se%C3%B1orFutbol95) | 13,847 |
-| 2026-12-14 03:49:11 | [EkoCheras Mall](https://en.wikipedia.org/wiki/EkoCheras_Mall) | [Baffebake](https://en.wikipedia.org/wiki/User:Baffebake) | 1,848 |
-| 2026-12-14 03:53:11 | [AEON Mall KL Midtown](https://en.wikipedia.org/wiki/AEON_Mall_KL_Midtown) | [Baffebake](https://en.wikipedia.org/wiki/User:Baffebake) | 975 |
-| 2026-12-14 04:01:25 | [Lasioglossum alacarinatum](https://en.wikipedia.org/wiki/Lasioglossum_alacarinatum) | [Maias](https://en.wikipedia.org/wiki/User:Maias) | 3,093 |
-| 2026-12-14 04:03:22 | [Ambrin Buang](https://en.wikipedia.org/wiki/Ambrin_Buang) | [Elfath1421](https://en.wikipedia.org/wiki/User:Elfath1421) | 26,988 |
-| 2026-12-14 04:03:47 | [Ystervark](https://en.wikipedia.org/wiki/Ystervark) | [Masterchief6865](https://en.wikipedia.org/wiki/User:Masterchief6865) | 369 |
-| 2026-12-14 04:03:49 | [1990 Tunbridge Wells Borough Council election](https://en.wikipedia.org/wiki/1990_Tunbridge_Wells_Borough_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 6,724 |
-| 2026-12-14 04:08:42 | [Rey Mysterio's Last Time in Perth](https://en.wikipedia.org/wiki/Rey_Mysterio%27s_Last_Time_in_Perth) | [Mechanical Elephant](https://en.wikipedia.org/wiki/User:Mechanical_Elephant) | 8,307 |
-| 2026-12-14 04:10:08 | [Asareeri](https://en.wikipedia.org/wiki/Asareeri) | [InTeGeR13](https://en.wikipedia.org/wiki/User:InTeGeR13) | 9,458 |
-| 2026-12-14 04:15:49 | [Wu10](https://en.wikipedia.org/wiki/Wu10) | [Trainsskyscrapers](https://en.wikipedia.org/wiki/User:Trainsskyscrapers) | 6,825 |
-| 2026-12-14 04:16:47 | [Ballylig](https://en.wikipedia.org/wiki/Ballylig) | [Niallh26](https://en.wikipedia.org/wiki/User:Niallh26) | 3,460 |
-| 2026-12-14 04:17:44 | [Shiva Fellowship](https://en.wikipedia.org/wiki/Shiva_Fellowship) | [AlyInWikiWonderland](https://en.wikipedia.org/wiki/User:AlyInWikiWonderland) | 10,799 |
-| 2026-12-14 04:18:59 | [Holly Taylor (judge)](https://en.wikipedia.org/wiki/Holly_Taylor_%28judge%29) | [Coqui002](https://en.wikipedia.org/wiki/User:Coqui002) | 2,400 |
+| 2026-12-14 04:20:44 | [Mayor of Jeonnam-Gwangju](https://en.wikipedia.org/wiki/Mayor_of_Jeonnam-Gwangju) | [Lsm4480](https://en.wikipedia.org/wiki/User:Lsm4480) | 2,562 |
+| 2026-12-14 04:22:46 | [Zwijgverzuim](https://en.wikipedia.org/wiki/Zwijgverzuim) | [Rosiestep](https://en.wikipedia.org/wiki/User:Rosiestep) | 5,397 |
+| 2026-12-14 04:23:46 | [Knapton House, Abbeyleix](https://en.wikipedia.org/wiki/Knapton_House%2C_Abbeyleix) | [Amateur History Luke 24](https://en.wikipedia.org/wiki/User:Amateur_History_Luke_24) | 8,828 |
+| 2026-12-14 04:29:03 | [Kuantan City Mall](https://en.wikipedia.org/wiki/Kuantan_City_Mall) | [Baffebake](https://en.wikipedia.org/wiki/User:Baffebake) | 4,110 |
+| 2026-12-14 04:30:40 | [Amawatura](https://en.wikipedia.org/wiki/Amawatura) | [Pintu19](https://en.wikipedia.org/wiki/User:Pintu19) | 12,378 |
+| 2026-12-14 04:34:37 | [Awie (album)](https://en.wikipedia.org/wiki/Awie_%28album%29) | [ArtificialHumanity](https://en.wikipedia.org/wiki/User:ArtificialHumanity) | 6,022 |
+| 2026-12-14 04:44:48 | [Ivo Richard Vesey, 5th Viscount de Vesci](https://en.wikipedia.org/wiki/Ivo_Richard_Vesey%2C_5th_Viscount_de_Vesci) | [Amateur History Luke 24](https://en.wikipedia.org/wiki/User:Amateur_History_Luke_24) | 13,717 |
+| 2026-12-14 04:45:46 | [Muhammad Khalaf Shakar](https://en.wikipedia.org/wiki/Muhammad_Khalaf_Shakar) | [Keylanweylan](https://en.wikipedia.org/wiki/User:Keylanweylan) | 9,271 |
+| 2026-12-14 04:46:31 | [Bukit Kuala Lumpur Retail Park](https://en.wikipedia.org/wiki/Bukit_Kuala_Lumpur_Retail_Park) | [Baffebake](https://en.wikipedia.org/wiki/User:Baffebake) | 1,753 |
+| 2026-12-14 04:50:08 | [2026 Santa Catarina Bell 43/ crash](https://en.wikipedia.org/wiki/2026_Santa_Catarina_Bell_43/_crash) | [Too many atoms](https://en.wikipedia.org/wiki/User:Too_many_atoms) | 25,682 |
+| 2026-12-14 04:50:50 | [Bandar Malaysia–Seri Kembangan Elevated Expressway](https://en.wikipedia.org/wiki/Bandar_Malaysia%E2%80%93Seri_Kembangan_Elevated_Expressway) | [Baffebake](https://en.wikipedia.org/wiki/User:Baffebake) | 2,120 |
+| 2026-12-14 04:53:45 | [Seoul Summit](https://en.wikipedia.org/wiki/Seoul_Summit) | [Gray eyes](https://en.wikipedia.org/wiki/User:Gray_eyes) | 97 |
+| 2026-12-14 04:56:49 | [Gandarillas](https://en.wikipedia.org/wiki/Gandarillas) | [Charles Matthews](https://en.wikipedia.org/wiki/User:Charles_Matthews) | 289 |
+| 2026-12-14 05:02:59 | [A Fearsome Doubt](https://en.wikipedia.org/wiki/A_Fearsome_Doubt) | [Guinness323](https://en.wikipedia.org/wiki/User:Guinness323) | 6,302 |
+| 2026-12-14 05:06:38 | [Victor Abreu](https://en.wikipedia.org/wiki/Victor_Abreu) | [Originalmess](https://en.wikipedia.org/wiki/User:Originalmess) | 1,696 |
+| 2026-12-14 05:09:04 | [St Kilda Hebrew Congregation Synagogue](https://en.wikipedia.org/wiki/St_Kilda_Hebrew_Congregation_Synagogue) | [Rangasyd](https://en.wikipedia.org/wiki/User:Rangasyd) | 11,699 |
+| 2026-12-14 05:12:24 | [Burning of the British Legation in Edo](https://en.wikipedia.org/wiki/Burning_of_the_British_Legation_in_Edo) | [Sekicho](https://en.wikipedia.org/wiki/User:Sekicho) | 1,569 |
+| 2026-12-14 05:12:26 | [John Alaniz](https://en.wikipedia.org/wiki/John_Alaniz) | [Koala15](https://en.wikipedia.org/wiki/User:Koala15) | 1,652 |
+| 2026-12-14 05:12:29 | [USCGC Frederick Mann](https://en.wikipedia.org/wiki/USCGC_Frederick_Mann) | [Zackmann08](https://en.wikipedia.org/wiki/User:Zackmann08) | 7,647 |
+| 2026-12-14 05:14:48 | [Max One (Bulgaria)](https://en.wikipedia.org/wiki/Max_One_%28Bulgaria%29) | [RumenDoesWiki2012](https://en.wikipedia.org/wiki/User:RumenDoesWiki2012) | 1,812 |
+| 2026-12-14 05:15:13 | [Gaz à tous les étages](https://en.wikipedia.org/wiki/Gaz_%C3%A0_tous_les_%C3%A9tages) | [Crunchydillpickle](https://en.wikipedia.org/wiki/User:Crunchydillpickle) | 1,819 |
+| 2026-12-14 05:16:19 | [Andi (title)](https://en.wikipedia.org/wiki/Andi_%28title%29) | [Founderoftheppp](https://en.wikipedia.org/wiki/User:Founderoftheppp) | 4,476 |
