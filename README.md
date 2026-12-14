@@ -13,57 +13,45 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-14 12:18 UTC](data/en/new-articles-2026-12-14T12-18-43Z.csv) | 25 |
-| Japanese | `ja` | [2026-12-14 12:18 UTC](data/ja/new-articles-2026-12-14T12-18-43Z.csv) | 14 |
-| Chinese | `zh` | [2026-12-14 12:18 UTC](data/zh/new-articles-2026-12-14T12-18-43Z.csv) | 8 |
-| French | `fr` | [2026-12-14 12:18 UTC](data/fr/new-articles-2026-12-14T12-18-43Z.csv) | 11 |
-| German | `de` | [2026-12-14 12:18 UTC](data/de/new-articles-2026-12-14T12-18-43Z.csv) | 5 |
-| Russian | `ru` | [2026-12-14 12:18 UTC](data/ru/new-articles-2026-12-14T12-18-43Z.csv) | 8 |
-| Spanish | `es` | [2026-12-14 12:18 UTC](data/es/new-articles-2026-12-14T12-18-43Z.csv) | 7 |
-| Italian | `it` | [2026-12-14 12:18 UTC](data/it/new-articles-2026-12-14T12-18-43Z.csv) | 9 |
-| Portuguese | `pt` | [2026-12-14 12:18 UTC](data/pt/new-articles-2026-12-14T12-18-43Z.csv) | 5 |
-| Polish | `pl` | [2026-12-14 12:18 UTC](data/pl/new-articles-2026-12-14T12-18-43Z.csv) | 8 |
-| Arabic | `ar` | [2026-12-14 12:18 UTC](data/ar/new-articles-2026-12-14T12-18-43Z.csv) | 14 |
-| Persian | `fa` | [2026-12-14 12:18 UTC](data/fa/new-articles-2026-12-14T12-18-43Z.csv) | 265 |
-| Turkish | `tr` | [2026-12-14 12:18 UTC](data/tr/new-articles-2026-12-14T12-18-43Z.csv) | 98 |
-| Hebrew | `he` | [2026-12-14 11:24 UTC](data/he/new-articles-2026-12-14T11-24-14Z.csv) | 4 |
-| Swedish | `sv` | [2026-12-14 12:18 UTC](data/sv/new-articles-2026-12-14T12-18-43Z.csv) | 4 |
-| Dutch | `nl` | [2026-12-14 12:18 UTC](data/nl/new-articles-2026-12-14T12-18-43Z.csv) | 5 |
-| Korean | `ko` | [2026-12-14 12:18 UTC](data/ko/new-articles-2026-12-14T12-18-43Z.csv) | 3 |
-| Indonesian | `id` | [2026-12-14 12:18 UTC](data/id/new-articles-2026-12-14T12-18-43Z.csv) | 1 |
-| Ukrainian | `uk` | [2026-12-14 12:18 UTC](data/uk/new-articles-2026-12-14T12-18-43Z.csv) | 6 |
-| Vietnamese | `vi` | [2026-12-14 11:24 UTC](data/vi/new-articles-2026-12-14T11-24-14Z.csv) | 6 |
+| English | `en` | [2026-12-14 13:21 UTC](data/en/new-articles-2026-12-14T13-21-22Z.csv) | 13 |
+| Japanese | `ja` | [2026-12-14 13:21 UTC](data/ja/new-articles-2026-12-14T13-21-22Z.csv) | 13 |
+| Chinese | `zh` | [2026-12-14 13:21 UTC](data/zh/new-articles-2026-12-14T13-21-22Z.csv) | 14 |
+| French | `fr` | [2026-12-14 13:21 UTC](data/fr/new-articles-2026-12-14T13-21-22Z.csv) | 14 |
+| German | `de` | [2026-12-14 13:21 UTC](data/de/new-articles-2026-12-14T13-21-22Z.csv) | 11 |
+| Russian | `ru` | [2026-12-14 13:21 UTC](data/ru/new-articles-2026-12-14T13-21-22Z.csv) | 14 |
+| Spanish | `es` | [2026-12-14 13:21 UTC](data/es/new-articles-2026-12-14T13-21-22Z.csv) | 18 |
+| Italian | `it` | [2026-12-14 13:21 UTC](data/it/new-articles-2026-12-14T13-21-22Z.csv) | 5 |
+| Portuguese | `pt` | [2026-12-14 13:21 UTC](data/pt/new-articles-2026-12-14T13-21-22Z.csv) | 5 |
+| Polish | `pl` | [2026-12-14 13:21 UTC](data/pl/new-articles-2026-12-14T13-21-22Z.csv) | 5 |
+| Arabic | `ar` | [2026-12-14 13:21 UTC](data/ar/new-articles-2026-12-14T13-21-22Z.csv) | 25 |
+| Persian | `fa` | [2026-12-14 13:21 UTC](data/fa/new-articles-2026-12-14T13-21-22Z.csv) | 308 |
+| Turkish | `tr` | [2026-12-14 13:21 UTC](data/tr/new-articles-2026-12-14T13-21-22Z.csv) | 8 |
+| Hebrew | `he` | [2026-12-14 13:21 UTC](data/he/new-articles-2026-12-14T13-21-22Z.csv) | 1 |
+| Swedish | `sv` | [2026-12-14 13:21 UTC](data/sv/new-articles-2026-12-14T13-21-22Z.csv) | 2 |
+| Dutch | `nl` | [2026-12-14 13:21 UTC](data/nl/new-articles-2026-12-14T13-21-22Z.csv) | 6 |
+| Korean | `ko` | [2026-12-14 13:21 UTC](data/ko/new-articles-2026-12-14T13-21-22Z.csv) | 1 |
+| Indonesian | `id` | [2026-12-14 13:21 UTC](data/id/new-articles-2026-12-14T13-21-22Z.csv) | 5 |
+| Ukrainian | `uk` | [2026-12-14 13:21 UTC](data/uk/new-articles-2026-12-14T13-21-22Z.csv) | 12 |
+| Vietnamese | `vi` | [2026-12-14 13:21 UTC](data/vi/new-articles-2026-12-14T13-21-22Z.csv) | 1 |
 
-## English (en) — 2026-12-14 12:18 UTC
+## English (en) — 2026-12-14 13:21 UTC
 
-New articles created between 2026-12-14 11:24 UTC and 2026-12-14 12:18 UTC.
+New articles created between 2026-12-14 12:18 UTC and 2026-12-14 13:21 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-14T12-18-43Z.csv)
+[Full CSV](data/en/new-articles-2026-12-14T13-21-22Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-14 11:25:06 | [Captain Joseph B. Thomas](https://en.wikipedia.org/wiki/Captain_Joseph_B._Thomas) | [No Swan So Fine](https://en.wikipedia.org/wiki/User:No_Swan_So_Fine) | 3,597 |
-| 2026-12-14 11:27:24 | [Juan Marcus & Vinícius](https://en.wikipedia.org/wiki/Juan_Marcus_%26_Vin%C3%ADcius) | [Wanda.Salles](https://en.wikipedia.org/wiki/User:Wanda.Salles) | 4,668 |
-| 2026-12-14 11:28:51 | [Harold Harlow](https://en.wikipedia.org/wiki/Harold_Harlow) | [Birdlab](https://en.wikipedia.org/wiki/User:Birdlab) | 3,887 |
-| 2026-12-14 11:30:39 | [George Dannatt](https://en.wikipedia.org/wiki/George_Dannatt) | [Paul W](https://en.wikipedia.org/wiki/User:Paul_W) | 3,945 |
-| 2026-12-14 11:33:14 | [Eriocaulon dregei](https://en.wikipedia.org/wiki/Eriocaulon_dregei) | [Maqdisi](https://en.wikipedia.org/wiki/User:Maqdisi) | 1,278 |
-| 2026-12-14 11:36:17 | [Panelus assamensis](https://en.wikipedia.org/wiki/Panelus_assamensis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,009 |
-| 2026-12-14 11:39:13 | [Panelus tonkinensis](https://en.wikipedia.org/wiki/Panelus_tonkinensis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,005 |
-| 2026-12-14 11:40:54 | [Panelus bakeri](https://en.wikipedia.org/wiki/Panelus_bakeri) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,887 |
-| 2026-12-14 11:43:16 | [Panelus puncticollis](https://en.wikipedia.org/wiki/Panelus_puncticollis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,002 |
-| 2026-12-14 11:45:34 | [Panelus setosus](https://en.wikipedia.org/wiki/Panelus_setosus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,068 |
-| 2026-12-14 11:47:27 | [16th Center (FSB](https://en.wikipedia.org/wiki/16th_Center_%28FSB) | [Jgmac1106](https://en.wikipedia.org/wiki/User:Jgmac1106) | 224 |
-| 2026-12-14 11:49:25 | [Kitz](https://en.wikipedia.org/wiki/Kitz) | [RandomMe98](https://en.wikipedia.org/wiki/User:RandomMe98) | 7,085 |
-| 2026-12-14 11:54:12 | [Isabella Guzman](https://en.wikipedia.org/wiki/Isabella_Guzman) | [AdobongPogi](https://en.wikipedia.org/wiki/User:AdobongPogi) | 7,584 |
-| 2026-12-14 11:56:02 | [Banite Municipality](https://en.wikipedia.org/wiki/Banite_Municipality) | [Gligan](https://en.wikipedia.org/wiki/User:Gligan) | 8,043 |
-| 2026-12-14 12:02:53 | [2026 Tamil Nadu library scam](https://en.wikipedia.org/wiki/2026_Tamil_Nadu_library_scam) | [Athlour](https://en.wikipedia.org/wiki/User:Athlour) | 14,940 |
-| 2026-12-14 12:04:55 | [St Kilda Bowling Club](https://en.wikipedia.org/wiki/St_Kilda_Bowling_Club) | [Rangasyd](https://en.wikipedia.org/wiki/User:Rangasyd) | 8,737 |
-| 2026-12-14 12:06:31 | [Adar Tarhan](https://en.wikipedia.org/wiki/Adar_Tarhan) | [Anon0004](https://en.wikipedia.org/wiki/User:Anon0004) | 2,025 |
-| 2026-12-14 12:07:33 | [Carl Christianson](https://en.wikipedia.org/wiki/Carl_Christianson) | [Birdlab](https://en.wikipedia.org/wiki/User:Birdlab) | 3,021 |
-| 2026-12-14 12:09:19 | [Bermuda Triangle (horse)](https://en.wikipedia.org/wiki/Bermuda_Triangle_%28horse%29) | [WeiHorse](https://en.wikipedia.org/wiki/User:WeiHorse) | 8,759 |
-| 2026-12-14 12:10:38 | [Antoine Azzolin](https://en.wikipedia.org/wiki/Antoine_Azzolin) | [BurningBlaze05](https://en.wikipedia.org/wiki/User:BurningBlaze05) | 8,986 |
-| 2026-12-14 12:11:16 | [Panelus jinilli](https://en.wikipedia.org/wiki/Panelus_jinilli) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,539 |
-| 2026-12-14 12:14:54 | [No somos parte del mundo](https://en.wikipedia.org/wiki/No_somos_parte_del_mundo) | [Asqueladd](https://en.wikipedia.org/wiki/User:Asqueladd) | 5,467 |
-| 2026-12-14 12:15:08 | [Liebherr LTM series](https://en.wikipedia.org/wiki/Liebherr_LTM_series) | [Nulldayo](https://en.wikipedia.org/wiki/User:Nulldayo) | 2,433 |
-| 2026-12-14 12:15:11 | [Panelus virginalis](https://en.wikipedia.org/wiki/Panelus_virginalis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,566 |
-| 2026-12-14 12:17:40 | [1969–70 Preston North End F.C. season](https://en.wikipedia.org/wiki/1969%E2%80%9370_Preston_North_End_F.C._season) | [CptGrez](https://en.wikipedia.org/wiki/User:CptGrez) | 12,368 |
+| 2026-12-14 12:25:29 | [Panelus rufulus](https://en.wikipedia.org/wiki/Panelus_rufulus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,918 |
+| 2026-12-14 12:26:50 | [Isabel Urrutia](https://en.wikipedia.org/wiki/Isabel_Urrutia) | [TheRichic](https://en.wikipedia.org/wiki/User:TheRichic) | 6,364 |
+| 2026-12-14 12:26:52 | [List of Bulgarian football transfers winter 2026–27](https://en.wikipedia.org/wiki/List_of_Bulgarian_football_transfers_winter_2026%E2%80%9327) | [Simao23](https://en.wikipedia.org/wiki/User:Simao23) | 6,496 |
+| 2026-12-14 12:31:34 | [Pasiphaë (sculpture)](https://en.wikipedia.org/wiki/Pasipha%C3%AB_%28sculpture%29) | [Choucas](https://en.wikipedia.org/wiki/User:Choucas) | 3,102 |
+| 2026-12-14 12:36:52 | [Adrian Muwonge](https://en.wikipedia.org/wiki/Adrian_Muwonge) | [Sisterian](https://en.wikipedia.org/wiki/User:Sisterian) | 33,257 |
+| 2026-12-14 12:39:23 | [Panelus ovatus](https://en.wikipedia.org/wiki/Panelus_ovatus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,957 |
+| 2026-12-14 12:40:44 | [Casimcea Wind Farm](https://en.wikipedia.org/wiki/Casimcea_Wind_Farm) | [Silviubr](https://en.wikipedia.org/wiki/User:Silviubr) | 3,583 |
+| 2026-12-14 12:51:23 | [Kohgiluyeh province (Safavid Iran)](https://en.wikipedia.org/wiki/Kohgiluyeh_province_%28Safavid_Iran%29) | [Duke of liang](https://en.wikipedia.org/wiki/User:Duke_of_liang) | 2,305 |
+| 2026-12-14 13:03:01 | [2017–18 ŠK Slovan Bratislava season](https://en.wikipedia.org/wiki/2017%E2%80%9318_%C5%A0K_Slovan_Bratislava_season) | [Penepi](https://en.wikipedia.org/wiki/User:Penepi) | 200,862 |
+| 2026-12-14 13:10:14 | [Very Special Love Songs](https://en.wikipedia.org/wiki/Very_Special_Love_Songs) | [Caro7200](https://en.wikipedia.org/wiki/User:Caro7200) | 4,202 |
+| 2026-12-14 13:14:42 | [Filipe Claudino Tenório Nóbrega](https://en.wikipedia.org/wiki/Filipe_Claudino_Ten%C3%B3rio_N%C3%B3brega) | [BrazilianDude70](https://en.wikipedia.org/wiki/User:BrazilianDude70) | 7,807 |
+| 2026-12-14 13:14:52 | [Cyclops-class paddle frigate](https://en.wikipedia.org/wiki/Cyclops-class_paddle_frigate) | [Sturmvogel 66](https://en.wikipedia.org/wiki/User:Sturmvogel_66) | 2,697 |
+| 2026-12-14 13:15:41 | [Bayko sisters](https://en.wikipedia.org/wiki/Bayko_sisters) | [Skoropadsky](https://en.wikipedia.org/wiki/User:Skoropadsky) | 4,339 |
