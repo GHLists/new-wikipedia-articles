@@ -13,54 +13,45 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-14 05:20 UTC](data/en/new-articles-2026-12-14T05-20-15Z.csv) | 22 |
-| Japanese | `ja` | [2026-12-14 05:20 UTC](data/ja/new-articles-2026-12-14T05-20-15Z.csv) | 10 |
-| Chinese | `zh` | [2026-12-14 05:20 UTC](data/zh/new-articles-2026-12-14T05-20-15Z.csv) | 12 |
-| French | `fr` | [2026-12-14 05:20 UTC](data/fr/new-articles-2026-12-14T05-20-15Z.csv) | 2 |
-| German | `de` | [2026-12-14 04:20 UTC](data/de/new-articles-2026-12-14T04-20-25Z.csv) | 2 |
-| Russian | `ru` | [2026-12-14 05:20 UTC](data/ru/new-articles-2026-12-14T05-20-15Z.csv) | 6 |
-| Spanish | `es` | [2026-12-14 05:20 UTC](data/es/new-articles-2026-12-14T05-20-15Z.csv) | 10 |
-| Italian | `it` | [2026-12-14 04:20 UTC](data/it/new-articles-2026-12-14T04-20-25Z.csv) | 3 |
-| Portuguese | `pt` | [2026-12-14 05:20 UTC](data/pt/new-articles-2026-12-14T05-20-15Z.csv) | 4 |
-| Polish | `pl` | [2026-12-14 05:20 UTC](data/pl/new-articles-2026-12-14T05-20-15Z.csv) | 2 |
-| Arabic | `ar` | [2026-12-14 05:20 UTC](data/ar/new-articles-2026-12-14T05-20-15Z.csv) | 19 |
-| Persian | `fa` | [2026-12-14 05:20 UTC](data/fa/new-articles-2026-12-14T05-20-15Z.csv) | 2 |
-| Turkish | `tr` | [2026-12-14 02:20 UTC](data/tr/new-articles-2026-12-14T02-20-34Z.csv) | 4 |
-| Hebrew | `he` | [2026-12-14 05:20 UTC](data/he/new-articles-2026-12-14T05-20-15Z.csv) | 3 |
-| Swedish | `sv` | [2026-12-14 05:20 UTC](data/sv/new-articles-2026-12-14T05-20-15Z.csv) | 4 |
+| English | `en` | [2026-12-14 06:19 UTC](data/en/new-articles-2026-12-14T06-19-06Z.csv) | 13 |
+| Japanese | `ja` | [2026-12-14 06:19 UTC](data/ja/new-articles-2026-12-14T06-19-06Z.csv) | 19 |
+| Chinese | `zh` | [2026-12-14 06:19 UTC](data/zh/new-articles-2026-12-14T06-19-06Z.csv) | 13 |
+| French | `fr` | [2026-12-14 06:19 UTC](data/fr/new-articles-2026-12-14T06-19-06Z.csv) | 1 |
+| German | `de` | [2026-12-14 06:19 UTC](data/de/new-articles-2026-12-14T06-19-06Z.csv) | 4 |
+| Russian | `ru` | [2026-12-14 06:19 UTC](data/ru/new-articles-2026-12-14T06-19-06Z.csv) | 9 |
+| Spanish | `es` | [2026-12-14 06:19 UTC](data/es/new-articles-2026-12-14T06-19-06Z.csv) | 3 |
+| Italian | `it` | [2026-12-14 06:19 UTC](data/it/new-articles-2026-12-14T06-19-06Z.csv) | 1 |
+| Portuguese | `pt` | [2026-12-14 06:19 UTC](data/pt/new-articles-2026-12-14T06-19-06Z.csv) | 1 |
+| Polish | `pl` | [2026-12-14 06:19 UTC](data/pl/new-articles-2026-12-14T06-19-06Z.csv) | 1 |
+| Arabic | `ar` | [2026-12-14 06:19 UTC](data/ar/new-articles-2026-12-14T06-19-06Z.csv) | 5 |
+| Persian | `fa` | [2026-12-14 06:19 UTC](data/fa/new-articles-2026-12-14T06-19-06Z.csv) | 287 |
+| Turkish | `tr` | [2026-12-14 06:19 UTC](data/tr/new-articles-2026-12-14T06-19-06Z.csv) | 1 |
+| Hebrew | `he` | [2026-12-14 06:19 UTC](data/he/new-articles-2026-12-14T06-19-06Z.csv) | 1 |
+| Swedish | `sv` | [2026-12-14 06:19 UTC](data/sv/new-articles-2026-12-14T06-19-06Z.csv) | 3 |
 | Dutch | `nl` | [2026-12-14 05:20 UTC](data/nl/new-articles-2026-12-14T05-20-15Z.csv) | 1 |
-| Korean | `ko` | [2026-12-14 05:20 UTC](data/ko/new-articles-2026-12-14T05-20-15Z.csv) | 2 |
-| Indonesian | `id` | [2026-12-14 05:20 UTC](data/id/new-articles-2026-12-14T05-20-15Z.csv) | 3 |
-| Ukrainian | `uk` | [2026-12-14 05:20 UTC](data/uk/new-articles-2026-12-14T05-20-15Z.csv) | 5 |
-| Vietnamese | `vi` | [2026-12-14 04:20 UTC](data/vi/new-articles-2026-12-14T04-20-25Z.csv) | 3 |
+| Korean | `ko` | [2026-12-14 06:19 UTC](data/ko/new-articles-2026-12-14T06-19-06Z.csv) | 3 |
+| Indonesian | `id` | [2026-12-14 06:19 UTC](data/id/new-articles-2026-12-14T06-19-06Z.csv) | 3 |
+| Ukrainian | `uk` | [2026-12-14 06:19 UTC](data/uk/new-articles-2026-12-14T06-19-06Z.csv) | 2 |
+| Vietnamese | `vi` | [2026-12-14 06:19 UTC](data/vi/new-articles-2026-12-14T06-19-06Z.csv) | 2 |
 
-## English (en) — 2026-12-14 05:20 UTC
+## English (en) — 2026-12-14 06:19 UTC
 
-New articles created between 2026-12-14 04:20 UTC and 2026-12-14 05:20 UTC.
+New articles created between 2026-12-14 05:20 UTC and 2026-12-14 06:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-14T05-20-15Z.csv)
+[Full CSV](data/en/new-articles-2026-12-14T06-19-06Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-14 04:20:44 | [Mayor of Jeonnam-Gwangju](https://en.wikipedia.org/wiki/Mayor_of_Jeonnam-Gwangju) | [Lsm4480](https://en.wikipedia.org/wiki/User:Lsm4480) | 2,562 |
-| 2026-12-14 04:22:46 | [Zwijgverzuim](https://en.wikipedia.org/wiki/Zwijgverzuim) | [Rosiestep](https://en.wikipedia.org/wiki/User:Rosiestep) | 5,397 |
-| 2026-12-14 04:23:46 | [Knapton House, Abbeyleix](https://en.wikipedia.org/wiki/Knapton_House%2C_Abbeyleix) | [Amateur History Luke 24](https://en.wikipedia.org/wiki/User:Amateur_History_Luke_24) | 8,828 |
-| 2026-12-14 04:29:03 | [Kuantan City Mall](https://en.wikipedia.org/wiki/Kuantan_City_Mall) | [Baffebake](https://en.wikipedia.org/wiki/User:Baffebake) | 4,110 |
-| 2026-12-14 04:30:40 | [Amawatura](https://en.wikipedia.org/wiki/Amawatura) | [Pintu19](https://en.wikipedia.org/wiki/User:Pintu19) | 12,378 |
-| 2026-12-14 04:34:37 | [Awie (album)](https://en.wikipedia.org/wiki/Awie_%28album%29) | [ArtificialHumanity](https://en.wikipedia.org/wiki/User:ArtificialHumanity) | 6,022 |
-| 2026-12-14 04:44:48 | [Ivo Richard Vesey, 5th Viscount de Vesci](https://en.wikipedia.org/wiki/Ivo_Richard_Vesey%2C_5th_Viscount_de_Vesci) | [Amateur History Luke 24](https://en.wikipedia.org/wiki/User:Amateur_History_Luke_24) | 13,717 |
-| 2026-12-14 04:45:46 | [Muhammad Khalaf Shakar](https://en.wikipedia.org/wiki/Muhammad_Khalaf_Shakar) | [Keylanweylan](https://en.wikipedia.org/wiki/User:Keylanweylan) | 9,271 |
-| 2026-12-14 04:46:31 | [Bukit Kuala Lumpur Retail Park](https://en.wikipedia.org/wiki/Bukit_Kuala_Lumpur_Retail_Park) | [Baffebake](https://en.wikipedia.org/wiki/User:Baffebake) | 1,753 |
-| 2026-12-14 04:50:08 | [2026 Santa Catarina Bell 43/ crash](https://en.wikipedia.org/wiki/2026_Santa_Catarina_Bell_43/_crash) | [Too many atoms](https://en.wikipedia.org/wiki/User:Too_many_atoms) | 25,682 |
-| 2026-12-14 04:50:50 | [Bandar Malaysia–Seri Kembangan Elevated Expressway](https://en.wikipedia.org/wiki/Bandar_Malaysia%E2%80%93Seri_Kembangan_Elevated_Expressway) | [Baffebake](https://en.wikipedia.org/wiki/User:Baffebake) | 2,120 |
-| 2026-12-14 04:53:45 | [Seoul Summit](https://en.wikipedia.org/wiki/Seoul_Summit) | [Gray eyes](https://en.wikipedia.org/wiki/User:Gray_eyes) | 97 |
-| 2026-12-14 04:56:49 | [Gandarillas](https://en.wikipedia.org/wiki/Gandarillas) | [Charles Matthews](https://en.wikipedia.org/wiki/User:Charles_Matthews) | 289 |
-| 2026-12-14 05:02:59 | [A Fearsome Doubt](https://en.wikipedia.org/wiki/A_Fearsome_Doubt) | [Guinness323](https://en.wikipedia.org/wiki/User:Guinness323) | 6,302 |
-| 2026-12-14 05:06:38 | [Victor Abreu](https://en.wikipedia.org/wiki/Victor_Abreu) | [Originalmess](https://en.wikipedia.org/wiki/User:Originalmess) | 1,696 |
-| 2026-12-14 05:09:04 | [St Kilda Hebrew Congregation Synagogue](https://en.wikipedia.org/wiki/St_Kilda_Hebrew_Congregation_Synagogue) | [Rangasyd](https://en.wikipedia.org/wiki/User:Rangasyd) | 11,699 |
-| 2026-12-14 05:12:24 | [Burning of the British Legation in Edo](https://en.wikipedia.org/wiki/Burning_of_the_British_Legation_in_Edo) | [Sekicho](https://en.wikipedia.org/wiki/User:Sekicho) | 1,569 |
-| 2026-12-14 05:12:26 | [John Alaniz](https://en.wikipedia.org/wiki/John_Alaniz) | [Koala15](https://en.wikipedia.org/wiki/User:Koala15) | 1,652 |
-| 2026-12-14 05:12:29 | [USCGC Frederick Mann](https://en.wikipedia.org/wiki/USCGC_Frederick_Mann) | [Zackmann08](https://en.wikipedia.org/wiki/User:Zackmann08) | 7,647 |
-| 2026-12-14 05:14:48 | [Max One (Bulgaria)](https://en.wikipedia.org/wiki/Max_One_%28Bulgaria%29) | [RumenDoesWiki2012](https://en.wikipedia.org/wiki/User:RumenDoesWiki2012) | 1,812 |
-| 2026-12-14 05:15:13 | [Gaz à tous les étages](https://en.wikipedia.org/wiki/Gaz_%C3%A0_tous_les_%C3%A9tages) | [Crunchydillpickle](https://en.wikipedia.org/wiki/User:Crunchydillpickle) | 1,819 |
-| 2026-12-14 05:16:19 | [Andi (title)](https://en.wikipedia.org/wiki/Andi_%28title%29) | [Founderoftheppp](https://en.wikipedia.org/wiki/User:Founderoftheppp) | 4,476 |
+| 2026-12-14 05:22:45 | [Mustelavus](https://en.wikipedia.org/wiki/Mustelavus) | [NGPezz](https://en.wikipedia.org/wiki/User:NGPezz) | 6,047 |
+| 2026-12-14 05:24:50 | [MultiPail](https://en.wikipedia.org/wiki/MultiPail) | [Ye9CYNMD](https://en.wikipedia.org/wiki/User:Ye9CYNMD) | 2,179 |
+| 2026-12-14 05:25:42 | [Vivien Allen](https://en.wikipedia.org/wiki/Vivien_Allen) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 2,894 |
+| 2026-12-14 05:28:29 | [Leanne Liddle](https://en.wikipedia.org/wiki/Leanne_Liddle) | [Laterthanyouthink](https://en.wikipedia.org/wiki/User:Laterthanyouthink) | 10,770 |
+| 2026-12-14 05:42:36 | [Chinesenviertel](https://en.wikipedia.org/wiki/Chinesenviertel) | [Pscmaczilhca](https://en.wikipedia.org/wiki/User:Pscmaczilhca) | 21,972 |
+| 2026-12-14 05:49:18 | [Maljeveq](https://en.wikipedia.org/wiki/Maljeveq) | [Heeheemalu](https://en.wikipedia.org/wiki/User:Heeheemalu) | 4,790 |
+| 2026-12-14 05:55:10 | [Zeal Chua](https://en.wikipedia.org/wiki/Zeal_Chua) | [Zealc](https://en.wikipedia.org/wiki/User:Zealc) | 5,468 |
+| 2026-12-14 05:58:06 | [Narayan Chandra Chowdhuri](https://en.wikipedia.org/wiki/Narayan_Chandra_Chowdhuri) | [Davidindia](https://en.wikipedia.org/wiki/User:Davidindia) | 3,085 |
+| 2026-12-14 05:58:40 | [List of presidential trips made by John F. Kennedy (1961)](https://en.wikipedia.org/wiki/List_of_presidential_trips_made_by_John_F._Kennedy_%281961%29) | [Reschultzed](https://en.wikipedia.org/wiki/User:Reschultzed) | 11,182 |
+| 2026-12-14 05:59:38 | [Blake Fiechter](https://en.wikipedia.org/wiki/Blake_Fiechter) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 1,243 |
+| 2026-12-14 06:02:22 | [Arif Md Yeasin Jwadder vs State of Assam & Ors](https://en.wikipedia.org/wiki/Arif_Md_Yeasin_Jwadder_vs_State_of_Assam_%26_Ors) | [InspireTheWorld1](https://en.wikipedia.org/wiki/User:InspireTheWorld1) | 357 |
+| 2026-12-14 06:03:47 | [CITIZEN the artist](https://en.wikipedia.org/wiki/CITIZEN_the_artist) | [Nsray speaks](https://en.wikipedia.org/wiki/User:Nsray_speaks) | 3,920 |
+| 2026-12-14 06:18:11 | [Sunway Pymarid](https://en.wikipedia.org/wiki/Sunway_Pymarid) | [Baffebake](https://en.wikipedia.org/wiki/User:Baffebake) | 3,698 |
