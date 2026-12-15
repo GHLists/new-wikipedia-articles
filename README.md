@@ -13,42 +13,47 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-15 08:22 UTC](data/en/new-articles-2026-12-15T08-22-12Z.csv) | 10 |
-| Japanese | `ja` | [2026-12-15 08:22 UTC](data/ja/new-articles-2026-12-15T08-22-12Z.csv) | 7 |
-| Chinese | `zh` | [2026-12-15 08:22 UTC](data/zh/new-articles-2026-12-15T08-22-12Z.csv) | 3 |
-| French | `fr` | [2026-12-15 08:22 UTC](data/fr/new-articles-2026-12-15T08-22-12Z.csv) | 6 |
-| German | `de` | [2026-12-15 08:22 UTC](data/de/new-articles-2026-12-15T08-22-12Z.csv) | 11 |
-| Russian | `ru` | [2026-12-15 08:22 UTC](data/ru/new-articles-2026-12-15T08-22-12Z.csv) | 8 |
-| Spanish | `es` | [2026-12-15 08:22 UTC](data/es/new-articles-2026-12-15T08-22-12Z.csv) | 2 |
-| Italian | `it` | [2026-12-15 08:22 UTC](data/it/new-articles-2026-12-15T08-22-12Z.csv) | 11 |
-| Portuguese | `pt` | [2026-12-15 08:22 UTC](data/pt/new-articles-2026-12-15T08-22-12Z.csv) | 1 |
-| Polish | `pl` | [2026-12-15 08:22 UTC](data/pl/new-articles-2026-12-15T08-22-12Z.csv) | 5 |
-| Arabic | `ar` | [2026-12-15 08:22 UTC](data/ar/new-articles-2026-12-15T08-22-12Z.csv) | 15 |
-| Persian | `fa` | [2026-12-15 08:22 UTC](data/fa/new-articles-2026-12-15T08-22-12Z.csv) | 3 |
-| Turkish | `tr` | [2026-12-15 08:22 UTC](data/tr/new-articles-2026-12-15T08-22-12Z.csv) | 4 |
-| Hebrew | `he` | [2026-12-15 08:22 UTC](data/he/new-articles-2026-12-15T08-22-12Z.csv) | 6 |
-| Swedish | `sv` | [2026-12-15 07:20 UTC](data/sv/new-articles-2026-12-15T07-20-54Z.csv) | 1 |
-| Dutch | `nl` | [2026-12-15 08:22 UTC](data/nl/new-articles-2026-12-15T08-22-12Z.csv) | 2 |
-| Korean | `ko` | [2026-12-15 08:22 UTC](data/ko/new-articles-2026-12-15T08-22-12Z.csv) | 1 |
-| Indonesian | `id` | [2026-12-15 08:22 UTC](data/id/new-articles-2026-12-15T08-22-12Z.csv) | 4 |
-| Ukrainian | `uk` | [2026-12-15 08:22 UTC](data/uk/new-articles-2026-12-15T08-22-12Z.csv) | 8 |
-| Vietnamese | `vi` | [2026-12-15 08:22 UTC](data/vi/new-articles-2026-12-15T08-22-12Z.csv) | 4 |
+| English | `en` | [2026-12-15 09:20 UTC](data/en/new-articles-2026-12-15T09-20-42Z.csv) | 15 |
+| Japanese | `ja` | [2026-12-15 09:20 UTC](data/ja/new-articles-2026-12-15T09-20-42Z.csv) | 12 |
+| Chinese | `zh` | [2026-12-15 09:20 UTC](data/zh/new-articles-2026-12-15T09-20-42Z.csv) | 10 |
+| French | `fr` | [2026-12-15 09:20 UTC](data/fr/new-articles-2026-12-15T09-20-42Z.csv) | 3 |
+| German | `de` | [2026-12-15 09:20 UTC](data/de/new-articles-2026-12-15T09-20-42Z.csv) | 10 |
+| Russian | `ru` | [2026-12-15 09:20 UTC](data/ru/new-articles-2026-12-15T09-20-42Z.csv) | 22 |
+| Spanish | `es` | [2026-12-15 09:20 UTC](data/es/new-articles-2026-12-15T09-20-42Z.csv) | 3 |
+| Italian | `it` | [2026-12-15 09:20 UTC](data/it/new-articles-2026-12-15T09-20-42Z.csv) | 6 |
+| Portuguese | `pt` | [2026-12-15 09:20 UTC](data/pt/new-articles-2026-12-15T09-20-42Z.csv) | 1 |
+| Polish | `pl` | [2026-12-15 09:20 UTC](data/pl/new-articles-2026-12-15T09-20-42Z.csv) | 3 |
+| Arabic | `ar` | [2026-12-15 09:20 UTC](data/ar/new-articles-2026-12-15T09-20-42Z.csv) | 17 |
+| Persian | `fa` | [2026-12-15 09:20 UTC](data/fa/new-articles-2026-12-15T09-20-42Z.csv) | 6 |
+| Turkish | `tr` | [2026-12-15 09:20 UTC](data/tr/new-articles-2026-12-15T09-20-42Z.csv) | 6 |
+| Hebrew | `he` | [2026-12-15 09:20 UTC](data/he/new-articles-2026-12-15T09-20-42Z.csv) | 3 |
+| Swedish | `sv` | [2026-12-15 09:20 UTC](data/sv/new-articles-2026-12-15T09-20-42Z.csv) | 3 |
+| Dutch | `nl` | [2026-12-15 09:20 UTC](data/nl/new-articles-2026-12-15T09-20-42Z.csv) | 1 |
+| Korean | `ko` | [2026-12-15 09:20 UTC](data/ko/new-articles-2026-12-15T09-20-42Z.csv) | 2 |
+| Indonesian | `id` | [2026-12-15 09:20 UTC](data/id/new-articles-2026-12-15T09-20-42Z.csv) | 7 |
+| Ukrainian | `uk` | [2026-12-15 09:20 UTC](data/uk/new-articles-2026-12-15T09-20-42Z.csv) | 13 |
+| Vietnamese | `vi` | [2026-12-15 09:20 UTC](data/vi/new-articles-2026-12-15T09-20-42Z.csv) | 4 |
 
-## English (en) — 2026-12-15 08:22 UTC
+## English (en) — 2026-12-15 09:20 UTC
 
-New articles created between 2026-12-15 07:20 UTC and 2026-12-15 08:22 UTC.
+New articles created between 2026-12-15 08:22 UTC and 2026-12-15 09:20 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-15T08-22-12Z.csv)
+[Full CSV](data/en/new-articles-2026-12-15T09-20-42Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-15 07:23:13 | [Businú](https://en.wikipedia.org/wiki/Busin%C3%BA) | [Danielyepezgarces](https://en.wikipedia.org/wiki/User:Danielyepezgarces) | 11,475 |
-| 2026-12-15 07:23:41 | [2027 European Mixed Team Badminton Championships](https://en.wikipedia.org/wiki/2027_European_Mixed_Team_Badminton_Championships) | [Harmoniwan](https://en.wikipedia.org/wiki/User:Harmoniwan) | 17,117 |
-| 2026-12-15 07:40:29 | [Execution of Mohammad Masoum Shahi and Hamed Validi](https://en.wikipedia.org/wiki/Execution_of_Mohammad_Masoum_Shahi_and_Hamed_Validi) | [Eternal Plaine](https://en.wikipedia.org/wiki/User:Eternal_Plaine) | 3,050 |
-| 2026-12-15 07:41:05 | [Dolynska urban hromada](https://en.wikipedia.org/wiki/Dolynska_urban_hromada) | [Almanbet Janışev](https://en.wikipedia.org/wiki/User:Almanbet_Jan%C4%B1%C5%9Fev) | 6,832 |
-| 2026-12-15 07:47:10 | [Shenzhou 25](https://en.wikipedia.org/wiki/Shenzhou_25) | [Asamboi](https://en.wikipedia.org/wiki/User:Asamboi) | 3,322 |
-| 2026-12-15 07:48:53 | [Kim Sokyuth](https://en.wikipedia.org/wiki/Kim_Sokyuth) | [Camboeditor](https://en.wikipedia.org/wiki/User:Camboeditor) | 2,166 |
-| 2026-12-15 07:58:46 | [Charles Street Bridge](https://en.wikipedia.org/wiki/Charles_Street_Bridge) | [1Ink](https://en.wikipedia.org/wiki/User:1Ink) | 2,622 |
-| 2026-12-15 08:08:08 | [Phat Sokha](https://en.wikipedia.org/wiki/Phat_Sokha) | [Camboeditor](https://en.wikipedia.org/wiki/User:Camboeditor) | 1,936 |
-| 2026-12-15 08:14:59 | [Chea Sokmeng](https://en.wikipedia.org/wiki/Chea_Sokmeng) | [Camboeditor](https://en.wikipedia.org/wiki/User:Camboeditor) | 1,974 |
-| 2026-12-15 08:20:47 | [Kim Daniel (singer)](https://en.wikipedia.org/wiki/Kim_Daniel_%28singer%29) | [ReVeluv02](https://en.wikipedia.org/wiki/User:ReVeluv02) | 19,672 |
+| 2026-12-15 08:33:50 | [Exatlón Estados Unidos season 9](https://en.wikipedia.org/wiki/Exatl%C3%B3n_Estados_Unidos_season_9) | [Telenovelafan215](https://en.wikipedia.org/wiki/User:Telenovelafan215) | 19,973 |
+| 2026-12-15 08:35:00 | [Pycnopanelus](https://en.wikipedia.org/wiki/Pycnopanelus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,442 |
+| 2026-12-15 08:36:29 | [Calum Leslie](https://en.wikipedia.org/wiki/Calum_Leslie) | [Abdullahi Mohamed 103](https://en.wikipedia.org/wiki/User:Abdullahi_Mohamed_103) | 2,799 |
+| 2026-12-15 08:38:12 | [What If They Ate the Baby?](https://en.wikipedia.org/wiki/What_If_They_Ate_the_Baby%3F) | [Del Alon](https://en.wikipedia.org/wiki/User:Del_Alon) | 6,212 |
+| 2026-12-15 08:38:27 | [Pycnopanelus rotundus](https://en.wikipedia.org/wiki/Pycnopanelus_rotundus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,079 |
+| 2026-12-15 08:45:01 | [Sing Lit Station](https://en.wikipedia.org/wiki/Sing_Lit_Station) | [Robertsky](https://en.wikipedia.org/wiki/User:Robertsky) | 3,804 |
+| 2026-12-15 08:50:14 | [Thompson's Mill, Epworth](https://en.wikipedia.org/wiki/Thompson%27s_Mill%2C_Epworth) | [Mjroots](https://en.wikipedia.org/wiki/User:Mjroots) | 4,657 |
+| 2026-12-15 08:50:28 | [Epactoidini](https://en.wikipedia.org/wiki/Epactoidini) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,457 |
+| 2026-12-15 08:58:50 | [Owen Kalinga](https://en.wikipedia.org/wiki/Owen_Kalinga) | [Victuallers](https://en.wikipedia.org/wiki/User:Victuallers) | 4,451 |
+| 2026-12-15 09:11:21 | [Ochicanthon dytiscoides](https://en.wikipedia.org/wiki/Ochicanthon_dytiscoides) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,755 |
+| 2026-12-15 09:13:08 | [Kozma Ahačič](https://en.wikipedia.org/wiki/Kozma_Aha%C4%8Di%C4%8D) | [Doncsecz~enwiki](https://en.wikipedia.org/wiki/User:Doncsecz~enwiki) | 4,228 |
+| 2026-12-15 09:14:37 | [Edward McMillan](https://en.wikipedia.org/wiki/Edward_McMillan) | [Bagumba](https://en.wikipedia.org/wiki/User:Bagumba) | 231 |
+| 2026-12-15 09:14:57 | [Ochicanthon edmondsi](https://en.wikipedia.org/wiki/Ochicanthon_edmondsi) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,042 |
+| 2026-12-15 09:15:16 | [This Means War! (video game)](https://en.wikipedia.org/wiki/This_Means_War%21_%28video_game%29) | [Timur9008](https://en.wikipedia.org/wiki/User:Timur9008) | 3,110 |
+| 2026-12-15 09:19:01 | [Achnatherum paradoxum](https://en.wikipedia.org/wiki/Achnatherum_paradoxum) | [Dillonjoe](https://en.wikipedia.org/wiki/User:Dillonjoe) | 1,875 |
