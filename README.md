@@ -13,51 +13,63 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-15 16:22 UTC](data/en/new-articles-2026-12-15T16-22-13Z.csv) | 19 |
-| Japanese | `ja` | [2026-12-15 16:22 UTC](data/ja/new-articles-2026-12-15T16-22-13Z.csv) | 9 |
+| English | `en` | [2026-12-15 17:18 UTC](data/en/new-articles-2026-12-15T17-18-48Z.csv) | 31 |
+| Japanese | `ja` | [2026-12-15 17:18 UTC](data/ja/new-articles-2026-12-15T17-18-48Z.csv) | 3 |
 | Chinese | `zh` | [2026-12-15 16:22 UTC](data/zh/new-articles-2026-12-15T16-22-13Z.csv) | 15 |
-| French | `fr` | [2026-12-15 16:22 UTC](data/fr/new-articles-2026-12-15T16-22-13Z.csv) | 10 |
-| German | `de` | [2026-12-15 16:22 UTC](data/de/new-articles-2026-12-15T16-22-13Z.csv) | 12 |
-| Russian | `ru` | [2026-12-15 16:22 UTC](data/ru/new-articles-2026-12-15T16-22-13Z.csv) | 13 |
-| Spanish | `es` | [2026-12-15 16:22 UTC](data/es/new-articles-2026-12-15T16-22-13Z.csv) | 3 |
-| Italian | `it` | [2026-12-15 16:22 UTC](data/it/new-articles-2026-12-15T16-22-13Z.csv) | 8 |
-| Portuguese | `pt` | [2026-12-15 16:22 UTC](data/pt/new-articles-2026-12-15T16-22-13Z.csv) | 13 |
-| Polish | `pl` | [2026-12-15 16:22 UTC](data/pl/new-articles-2026-12-15T16-22-13Z.csv) | 4 |
-| Arabic | `ar` | [2026-12-15 16:22 UTC](data/ar/new-articles-2026-12-15T16-22-13Z.csv) | 15 |
-| Persian | `fa` | [2026-12-15 16:22 UTC](data/fa/new-articles-2026-12-15T16-22-13Z.csv) | 4 |
-| Turkish | `tr` | [2026-12-15 16:22 UTC](data/tr/new-articles-2026-12-15T16-22-13Z.csv) | 182 |
+| French | `fr` | [2026-12-15 17:18 UTC](data/fr/new-articles-2026-12-15T17-18-48Z.csv) | 3 |
+| German | `de` | [2026-12-15 17:18 UTC](data/de/new-articles-2026-12-15T17-18-48Z.csv) | 5 |
+| Russian | `ru` | [2026-12-15 17:18 UTC](data/ru/new-articles-2026-12-15T17-18-48Z.csv) | 11 |
+| Spanish | `es` | [2026-12-15 17:18 UTC](data/es/new-articles-2026-12-15T17-18-48Z.csv) | 12 |
+| Italian | `it` | [2026-12-15 17:18 UTC](data/it/new-articles-2026-12-15T17-18-48Z.csv) | 7 |
+| Portuguese | `pt` | [2026-12-15 17:18 UTC](data/pt/new-articles-2026-12-15T17-18-48Z.csv) | 16 |
+| Polish | `pl` | [2026-12-15 17:18 UTC](data/pl/new-articles-2026-12-15T17-18-48Z.csv) | 6 |
+| Arabic | `ar` | [2026-12-15 17:18 UTC](data/ar/new-articles-2026-12-15T17-18-48Z.csv) | 17 |
+| Persian | `fa` | [2026-12-15 17:18 UTC](data/fa/new-articles-2026-12-15T17-18-48Z.csv) | 3 |
+| Turkish | `tr` | [2026-12-15 17:18 UTC](data/tr/new-articles-2026-12-15T17-18-48Z.csv) | 72 |
 | Hebrew | `he` | [2026-12-15 16:22 UTC](data/he/new-articles-2026-12-15T16-22-13Z.csv) | 4 |
-| Swedish | `sv` | [2026-12-15 16:22 UTC](data/sv/new-articles-2026-12-15T16-22-13Z.csv) | 2 |
-| Dutch | `nl` | [2026-12-15 16:22 UTC](data/nl/new-articles-2026-12-15T16-22-13Z.csv) | 6 |
-| Korean | `ko` | [2026-12-15 16:22 UTC](data/ko/new-articles-2026-12-15T16-22-13Z.csv) | 1 |
-| Indonesian | `id` | [2026-12-15 16:22 UTC](data/id/new-articles-2026-12-15T16-22-13Z.csv) | 2 |
-| Ukrainian | `uk` | [2026-12-15 16:22 UTC](data/uk/new-articles-2026-12-15T16-22-13Z.csv) | 18 |
+| Swedish | `sv` | [2026-12-15 17:18 UTC](data/sv/new-articles-2026-12-15T17-18-48Z.csv) | 5 |
+| Dutch | `nl` | [2026-12-15 17:18 UTC](data/nl/new-articles-2026-12-15T17-18-48Z.csv) | 8 |
+| Korean | `ko` | [2026-12-15 17:18 UTC](data/ko/new-articles-2026-12-15T17-18-48Z.csv) | 3 |
+| Indonesian | `id` | [2026-12-15 17:18 UTC](data/id/new-articles-2026-12-15T17-18-48Z.csv) | 1 |
+| Ukrainian | `uk` | [2026-12-15 17:18 UTC](data/uk/new-articles-2026-12-15T17-18-48Z.csv) | 12 |
 | Vietnamese | `vi` | [2026-12-15 16:22 UTC](data/vi/new-articles-2026-12-15T16-22-13Z.csv) | 4 |
 
-## English (en) — 2026-12-15 16:22 UTC
+## English (en) — 2026-12-15 17:18 UTC
 
-New articles created between 2026-12-15 15:21 UTC and 2026-12-15 16:22 UTC.
+New articles created between 2026-12-15 16:22 UTC and 2026-12-15 17:18 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-15T16-22-13Z.csv)
+[Full CSV](data/en/new-articles-2026-12-15T17-18-48Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-15 15:24:08 | [John Griest](https://en.wikipedia.org/wiki/John_Griest) | [Wikijohnword](https://en.wikipedia.org/wiki/User:Wikijohnword) | 3,348 |
-| 2026-12-15 15:24:19 | [Haivoron urban hromada](https://en.wikipedia.org/wiki/Haivoron_urban_hromada) | [Almanbet Janışev](https://en.wikipedia.org/wiki/User:Almanbet_Jan%C4%B1%C5%9Fev) | 4,277 |
-| 2026-12-15 15:25:27 | [Ochicanthon okudai](https://en.wikipedia.org/wiki/Ochicanthon_okudai) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,101 |
-| 2026-12-15 15:26:22 | [Cherleria sedoides](https://en.wikipedia.org/wiki/Cherleria_sedoides) | [Iangpark](https://en.wikipedia.org/wiki/User:Iangpark) | 1,093 |
-| 2026-12-15 15:28:52 | [Conner Moore](https://en.wikipedia.org/wiki/Conner_Moore) | [Butters.From.SouthPark](https://en.wikipedia.org/wiki/User:Butters.From.SouthPark) | 4,904 |
-| 2026-12-15 15:29:34 | [MV Galicia](https://en.wikipedia.org/wiki/MV_Galicia) | [Witold Niezłomny](https://en.wikipedia.org/wiki/User:Witold_Niez%C5%82omny) | 2,513 |
-| 2026-12-15 15:33:10 | [Pine Village football](https://en.wikipedia.org/wiki/Pine_Village_football) | [Cbl62](https://en.wikipedia.org/wiki/User:Cbl62) | 4,161 |
-| 2026-12-15 15:40:32 | [Belz Factory Outlet (disambiguation)](https://en.wikipedia.org/wiki/Belz_Factory_Outlet_%28disambiguation%29) | [Aspifi2](https://en.wikipedia.org/wiki/User:Aspifi2) | 421 |
-| 2026-12-15 15:41:23 | [2026 FIVB Volleyball Men's Club World Championship](https://en.wikipedia.org/wiki/2026_FIVB_Volleyball_Men%27s_Club_World_Championship) | [Jonas kam](https://en.wikipedia.org/wiki/User:Jonas_kam) | 12,813 |
-| 2026-12-15 15:43:05 | [Denilson Muñoz](https://en.wikipedia.org/wiki/Denilson_Mu%C3%B1oz) | [Intruder007](https://en.wikipedia.org/wiki/User:Intruder007) | 6,343 |
-| 2026-12-15 15:44:39 | [Athulya K.V.](https://en.wikipedia.org/wiki/Athulya_K.V.) | [Lakshmikanta Manna](https://en.wikipedia.org/wiki/User:Lakshmikanta_Manna) | 4,897 |
-| 2026-12-15 15:47:01 | [Osmow's Shawarma](https://en.wikipedia.org/wiki/Osmow%27s_Shawarma) | [ArminMczat](https://en.wikipedia.org/wiki/User:ArminMczat) | 11,016 |
-| 2026-12-15 16:02:34 | [Luria pelouaensis](https://en.wikipedia.org/wiki/Luria_pelouaensis) | [JoJan](https://en.wikipedia.org/wiki/User:JoJan) | 1,521 |
-| 2026-12-15 16:04:43 | [List of 2026–27 PWHL Player of the Week Awards](https://en.wikipedia.org/wiki/List_of_2026%E2%80%9327_PWHL_Player_of_the_Week_Awards) | [Uncleben85](https://en.wikipedia.org/wiki/User:Uncleben85) | 1,837 |
-| 2026-12-15 16:06:52 | [Christine Fang spy case](https://en.wikipedia.org/wiki/Christine_Fang_spy_case) | [The Account 2](https://en.wikipedia.org/wiki/User:The_Account_2) | 29,162 |
-| 2026-12-15 16:07:11 | [Yevgeny Blokhin](https://en.wikipedia.org/wiki/Yevgeny_Blokhin) | [Jmanlucas](https://en.wikipedia.org/wiki/User:Jmanlucas) | 2,092 |
-| 2026-12-15 16:09:53 | [Luria pseudotalpa](https://en.wikipedia.org/wiki/Luria_pseudotalpa) | [JoJan](https://en.wikipedia.org/wiki/User:JoJan) | 1,303 |
-| 2026-12-15 16:19:41 | [2027 Pacific FC season](https://en.wikipedia.org/wiki/2027_Pacific_FC_season) | [Cristane](https://en.wikipedia.org/wiki/User:Cristane) | 10,363 |
-| 2026-12-15 16:19:46 | [Ty Linger](https://en.wikipedia.org/wiki/Ty_Linger) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 1,446 |
+| 2026-12-15 16:24:41 | [Alois Přibyl](https://en.wikipedia.org/wiki/Alois_P%C5%99ibyl) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
+| 2026-12-15 16:25:22 | [Fovi Katakou](https://en.wikipedia.org/wiki/Fovi_Katakou) | [Jmanlucas](https://en.wikipedia.org/wiki/User:Jmanlucas) | 3,865 |
+| 2026-12-15 16:26:10 | [Oxytropis halleri](https://en.wikipedia.org/wiki/Oxytropis_halleri) | [Iangpark](https://en.wikipedia.org/wiki/User:Iangpark) | 2,239 |
+| 2026-12-15 16:26:13 | [Margaret Mitchell (American politician)](https://en.wikipedia.org/wiki/Margaret_Mitchell_%28American_politician%29) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 1,440 |
+| 2026-12-15 16:29:25 | [Stray Dogs (2026 album)](https://en.wikipedia.org/wiki/Stray_Dogs_%282026_album%29) | [Botbuster1](https://en.wikipedia.org/wiki/User:Botbuster1) | 277 |
+| 2026-12-15 16:31:31 | [Lada Nikolaevna Repina](https://en.wikipedia.org/wiki/Lada_Nikolaevna_Repina) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
+| 2026-12-15 16:32:34 | [Lauren Whelan](https://en.wikipedia.org/wiki/Lauren_Whelan) | [Sockie16](https://en.wikipedia.org/wiki/User:Sockie16) | 9,698 |
+| 2026-12-15 16:33:30 | [Chris Rindal](https://en.wikipedia.org/wiki/Chris_Rindal) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 1,394 |
+| 2026-12-15 16:35:41 | [Central House, London](https://en.wikipedia.org/wiki/Central_House%2C_London) | [RanulfLampard](https://en.wikipedia.org/wiki/User:RanulfLampard) | 2,412 |
+| 2026-12-15 16:40:52 | [Rio Roland](https://en.wikipedia.org/wiki/Rio_Roland) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 1,451 |
+| 2026-12-15 16:43:13 | [Randy Chamberlin](https://en.wikipedia.org/wiki/Randy_Chamberlin) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 1,486 |
+| 2026-12-15 16:44:53 | [Moussa Mahamat Dago](https://en.wikipedia.org/wiki/Moussa_Mahamat_Dago) | [Jmanlucas](https://en.wikipedia.org/wiki/User:Jmanlucas) | 3,977 |
+| 2026-12-15 16:45:59 | [Trish Schreiber](https://en.wikipedia.org/wiki/Trish_Schreiber) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 1,477 |
+| 2026-12-15 16:49:05 | [Desertoniscus](https://en.wikipedia.org/wiki/Desertoniscus) | [MarrissaM](https://en.wikipedia.org/wiki/User:MarrissaM) | 6,565 |
+| 2026-12-15 16:51:45 | [Matt Gile](https://en.wikipedia.org/wiki/Matt_Gile) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 1,548 |
+| 2026-12-15 16:53:05 | [Dalian Radio and Television Station](https://en.wikipedia.org/wiki/Dalian_Radio_and_Television_Station) | [RandomMe98](https://en.wikipedia.org/wiki/User:RandomMe98) | 12,338 |
+| 2026-12-15 16:53:19 | [AI Strategy](https://en.wikipedia.org/wiki/AI_Strategy) | [BethMWiki](https://en.wikipedia.org/wiki/User:BethMWiki) | 14,912 |
+| 2026-12-15 16:55:42 | [Kamran Faridi](https://en.wikipedia.org/wiki/Kamran_Faridi) | [WickSand](https://en.wikipedia.org/wiki/User:WickSand) | 12,703 |
+| 2026-12-15 16:58:20 | [Bonsignori family](https://en.wikipedia.org/wiki/Bonsignori_family) | [Isimbardo](https://en.wikipedia.org/wiki/User:Isimbardo) | 7,859 |
+| 2026-12-15 17:03:23 | [Isabelle Razavet](https://en.wikipedia.org/wiki/Isabelle_Razavet) | [Jmanlucas](https://en.wikipedia.org/wiki/User:Jmanlucas) | 3,285 |
+| 2026-12-15 17:03:55 | [1967–68 Preston North End F.C. season](https://en.wikipedia.org/wiki/1967%E2%80%9368_Preston_North_End_F.C._season) | [CptGrez](https://en.wikipedia.org/wiki/User:CptGrez) | 12,966 |
+| 2026-12-15 17:04:16 | [State Commission of Inquiry into the October 7, 2023, Massacre](https://en.wikipedia.org/wiki/State_Commission_of_Inquiry_into_the_October_7%2C_2023%2C_Massacre) | [Thriley](https://en.wikipedia.org/wiki/User:Thriley) | 385 |
+| 2026-12-15 17:06:06 | [A Year Without Love (Book)](https://en.wikipedia.org/wiki/A_Year_Without_Love_%28Book%29) | [Filognegna](https://en.wikipedia.org/wiki/User:Filognegna) | 6,725 |
+| 2026-12-15 17:07:52 | [1987 Louisiana State Senate election](https://en.wikipedia.org/wiki/1987_Louisiana_State_Senate_election) | [Longestview](https://en.wikipedia.org/wiki/User:Longestview) | 47,877 |
+| 2026-12-15 17:08:11 | [Dee Gish](https://en.wikipedia.org/wiki/Dee_Gish) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 1,745 |
+| 2026-12-15 17:09:33 | [H. B. Narase Gowd](https://en.wikipedia.org/wiki/H._B._Narase_Gowd) | [Davidindia](https://en.wikipedia.org/wiki/User:Davidindia) | 1,365 |
+| 2026-12-15 17:09:48 | [Vasya Oblomov](https://en.wikipedia.org/wiki/Vasya_Oblomov) | [BleuBlancRougeScribe](https://en.wikipedia.org/wiki/User:BleuBlancRougeScribe) | 2,897 |
+| 2026-12-15 17:11:10 | [Lauren Morando Rhim](https://en.wikipedia.org/wiki/Lauren_Morando_Rhim) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 1,682 |
+| 2026-12-15 17:11:23 | [NGC 5813](https://en.wikipedia.org/wiki/NGC_5813) | [Praemonitus](https://en.wikipedia.org/wiki/User:Praemonitus) | 16,309 |
+| 2026-12-15 17:12:26 | [HexVets and Magic Pets](https://en.wikipedia.org/wiki/HexVets_and_Magic_Pets) | [Tony1173](https://en.wikipedia.org/wiki/User:Tony1173) | 2,756 |
+| 2026-12-15 17:17:03 | [Swanny Enit Vargas](https://en.wikipedia.org/wiki/Swanny_Enit_Vargas) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 1,768 |
