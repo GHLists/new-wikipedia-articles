@@ -13,52 +13,61 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-15 14:22 UTC](data/en/new-articles-2026-12-15T14-22-01Z.csv) | 20 |
-| Japanese | `ja` | [2026-12-15 14:22 UTC](data/ja/new-articles-2026-12-15T14-22-01Z.csv) | 18 |
-| Chinese | `zh` | [2026-12-15 14:22 UTC](data/zh/new-articles-2026-12-15T14-22-01Z.csv) | 11 |
-| French | `fr` | [2026-12-15 14:22 UTC](data/fr/new-articles-2026-12-15T14-22-01Z.csv) | 8 |
-| German | `de` | [2026-12-15 14:22 UTC](data/de/new-articles-2026-12-15T14-22-01Z.csv) | 14 |
-| Russian | `ru` | [2026-12-15 14:22 UTC](data/ru/new-articles-2026-12-15T14-22-01Z.csv) | 16 |
-| Spanish | `es` | [2026-12-15 14:22 UTC](data/es/new-articles-2026-12-15T14-22-01Z.csv) | 13 |
-| Italian | `it` | [2026-12-15 14:22 UTC](data/it/new-articles-2026-12-15T14-22-01Z.csv) | 11 |
-| Portuguese | `pt` | [2026-12-15 14:22 UTC](data/pt/new-articles-2026-12-15T14-22-01Z.csv) | 45 |
-| Polish | `pl` | [2026-12-15 14:22 UTC](data/pl/new-articles-2026-12-15T14-22-01Z.csv) | 6 |
-| Arabic | `ar` | [2026-12-15 14:22 UTC](data/ar/new-articles-2026-12-15T14-22-01Z.csv) | 19 |
-| Persian | `fa` | [2026-12-15 14:22 UTC](data/fa/new-articles-2026-12-15T14-22-01Z.csv) | 7 |
-| Turkish | `tr` | [2026-12-15 14:22 UTC](data/tr/new-articles-2026-12-15T14-22-01Z.csv) | 9 |
-| Hebrew | `he` | [2026-12-15 14:22 UTC](data/he/new-articles-2026-12-15T14-22-01Z.csv) | 2 |
-| Swedish | `sv` | [2026-12-15 14:22 UTC](data/sv/new-articles-2026-12-15T14-22-01Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-15 14:22 UTC](data/nl/new-articles-2026-12-15T14-22-01Z.csv) | 5 |
-| Korean | `ko` | [2026-12-15 14:22 UTC](data/ko/new-articles-2026-12-15T14-22-01Z.csv) | 6 |
-| Indonesian | `id` | [2026-12-15 14:22 UTC](data/id/new-articles-2026-12-15T14-22-01Z.csv) | 5 |
-| Ukrainian | `uk` | [2026-12-15 14:22 UTC](data/uk/new-articles-2026-12-15T14-22-01Z.csv) | 16 |
-| Vietnamese | `vi` | [2026-12-15 14:22 UTC](data/vi/new-articles-2026-12-15T14-22-01Z.csv) | 1 |
+| English | `en` | [2026-12-15 15:21 UTC](data/en/new-articles-2026-12-15T15-21-21Z.csv) | 29 |
+| Japanese | `ja` | [2026-12-15 15:21 UTC](data/ja/new-articles-2026-12-15T15-21-21Z.csv) | 10 |
+| Chinese | `zh` | [2026-12-15 15:21 UTC](data/zh/new-articles-2026-12-15T15-21-21Z.csv) | 9 |
+| French | `fr` | [2026-12-15 15:21 UTC](data/fr/new-articles-2026-12-15T15-21-21Z.csv) | 12 |
+| German | `de` | [2026-12-15 15:21 UTC](data/de/new-articles-2026-12-15T15-21-21Z.csv) | 12 |
+| Russian | `ru` | [2026-12-15 15:21 UTC](data/ru/new-articles-2026-12-15T15-21-21Z.csv) | 6 |
+| Spanish | `es` | [2026-12-15 15:21 UTC](data/es/new-articles-2026-12-15T15-21-21Z.csv) | 3 |
+| Italian | `it` | [2026-12-15 15:21 UTC](data/it/new-articles-2026-12-15T15-21-21Z.csv) | 7 |
+| Portuguese | `pt` | [2026-12-15 15:21 UTC](data/pt/new-articles-2026-12-15T15-21-21Z.csv) | 15 |
+| Polish | `pl` | [2026-12-15 15:21 UTC](data/pl/new-articles-2026-12-15T15-21-21Z.csv) | 3 |
+| Arabic | `ar` | [2026-12-15 15:21 UTC](data/ar/new-articles-2026-12-15T15-21-21Z.csv) | 10 |
+| Persian | `fa` | [2026-12-15 15:21 UTC](data/fa/new-articles-2026-12-15T15-21-21Z.csv) | 7 |
+| Turkish | `tr` | [2026-12-15 15:21 UTC](data/tr/new-articles-2026-12-15T15-21-21Z.csv) | 6 |
+| Hebrew | `he` | [2026-12-15 15:21 UTC](data/he/new-articles-2026-12-15T15-21-21Z.csv) | 3 |
+| Swedish | `sv` | [2026-12-15 15:21 UTC](data/sv/new-articles-2026-12-15T15-21-21Z.csv) | 4 |
+| Dutch | `nl` | [2026-12-15 15:21 UTC](data/nl/new-articles-2026-12-15T15-21-21Z.csv) | 8 |
+| Korean | `ko` | [2026-12-15 15:21 UTC](data/ko/new-articles-2026-12-15T15-21-21Z.csv) | 9 |
+| Indonesian | `id` | [2026-12-15 15:21 UTC](data/id/new-articles-2026-12-15T15-21-21Z.csv) | 2 |
+| Ukrainian | `uk` | [2026-12-15 15:21 UTC](data/uk/new-articles-2026-12-15T15-21-21Z.csv) | 8 |
+| Vietnamese | `vi` | [2026-12-15 15:21 UTC](data/vi/new-articles-2026-12-15T15-21-21Z.csv) | 4 |
 
-## English (en) — 2026-12-15 14:22 UTC
+## English (en) — 2026-12-15 15:21 UTC
 
-New articles created between 2026-12-15 13:20 UTC and 2026-12-15 14:22 UTC.
+New articles created between 2026-12-15 14:22 UTC and 2026-12-15 15:21 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-15T14-22-01Z.csv)
+[Full CSV](data/en/new-articles-2026-12-15T15-21-21Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-15 13:32:34 | [Ochicanthon devagiriensis](https://en.wikipedia.org/wiki/Ochicanthon_devagiriensis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,043 |
-| 2026-12-15 13:33:57 | [Diego Avilés](https://en.wikipedia.org/wiki/Diego_Avil%C3%A9s) | [Cilidus](https://en.wikipedia.org/wiki/User:Cilidus) | 1,920 |
-| 2026-12-15 13:34:30 | [Ochicanthon ernei](https://en.wikipedia.org/wiki/Ochicanthon_ernei) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,963 |
-| 2026-12-15 13:40:18 | [Xiao Hong (businessman)](https://en.wikipedia.org/wiki/Xiao_Hong_%28businessman%29) | [The Account 2](https://en.wikipedia.org/wiki/User:The_Account_2) | 4,493 |
-| 2026-12-15 13:42:41 | [Ochicanthon gauricola](https://en.wikipedia.org/wiki/Ochicanthon_gauricola) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,057 |
-| 2026-12-15 13:45:41 | [Luria tessellata](https://en.wikipedia.org/wiki/Luria_tessellata) | [JoJan](https://en.wikipedia.org/wiki/User:JoJan) | 1,648 |
-| 2026-12-15 13:51:09 | [2026–27 Turan Tovuz season](https://en.wikipedia.org/wiki/2026%E2%80%9327_Turan_Tovuz_season) | [Klio654](https://en.wikipedia.org/wiki/User:Klio654) | 39,414 |
-| 2026-12-15 13:52:35 | [Ji Yichao](https://en.wikipedia.org/wiki/Ji_Yichao) | [The Account 2](https://en.wikipedia.org/wiki/User:The_Account_2) | 8,298 |
-| 2026-12-15 13:58:00 | [Jacqueline Buchanan](https://en.wikipedia.org/wiki/Jacqueline_Buchanan) | [JoeyDirigo](https://en.wikipedia.org/wiki/User:JoeyDirigo) | 1,757 |
-| 2026-12-15 14:00:23 | [Ochicanthon laetus](https://en.wikipedia.org/wiki/Ochicanthon_laetus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,044 |
-| 2026-12-15 14:00:42 | [Everything's Fine (Willard Grant Conspiracy album)](https://en.wikipedia.org/wiki/Everything%27s_Fine_%28Willard_Grant_Conspiracy_album%29) | [Caro7200](https://en.wikipedia.org/wiki/User:Caro7200) | 4,509 |
-| 2026-12-15 14:02:52 | [Ochicanthon loebli](https://en.wikipedia.org/wiki/Ochicanthon_loebli) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,952 |
-| 2026-12-15 14:06:35 | [1999 Shepway District Council election](https://en.wikipedia.org/wiki/1999_Shepway_District_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 7,487 |
-| 2026-12-15 14:11:07 | [Ringvägen station](https://en.wikipedia.org/wiki/Ringv%C3%A4gen_station) | [Chris j wood](https://en.wikipedia.org/wiki/User:Chris_j_wood) | 246 |
-| 2026-12-15 14:11:50 | [Lucas ivkovic](https://en.wikipedia.org/wiki/Lucas_ivkovic) | [JoshuaGarzxxnc](https://en.wikipedia.org/wiki/User:JoshuaGarzxxnc) | 794 |
-| 2026-12-15 14:14:36 | [2027 FAI Cup](https://en.wikipedia.org/wiki/2027_FAI_Cup) | [Supersaints2014](https://en.wikipedia.org/wiki/User:Supersaints2014) | 6,126 |
-| 2026-12-15 14:14:45 | [Arnold Tsang](https://en.wikipedia.org/wiki/Arnold_Tsang) | [Kung Fu Man](https://en.wikipedia.org/wiki/User:Kung_Fu_Man) | 13,942 |
-| 2026-12-15 14:15:05 | [Dragon-class paddle frigate](https://en.wikipedia.org/wiki/Dragon-class_paddle_frigate) | [Sturmvogel 66](https://en.wikipedia.org/wiki/User:Sturmvogel_66) | 5,041 |
-| 2026-12-15 14:17:31 | [Pymetrics](https://en.wikipedia.org/wiki/Pymetrics) | [Lucacevrv151](https://en.wikipedia.org/wiki/User:Lucacevrv151) | 6,575 |
-| 2026-12-15 14:19:37 | [Stefan Ebner](https://en.wikipedia.org/wiki/Stefan_Ebner) | [Cilidus](https://en.wikipedia.org/wiki/User:Cilidus) | 1,713 |
+| 2026-12-15 14:23:13 | [Shahenda Maklad](https://en.wikipedia.org/wiki/Shahenda_Maklad) | [Wikiwiep](https://en.wikipedia.org/wiki/User:Wikiwiep) | 164 |
+| 2026-12-15 14:23:19 | [Ochicanthon murthyi](https://en.wikipedia.org/wiki/Ochicanthon_murthyi) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,003 |
+| 2026-12-15 14:27:16 | [Ochicanthon mussardi](https://en.wikipedia.org/wiki/Ochicanthon_mussardi) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,915 |
+| 2026-12-15 14:30:24 | [Luria cahuzaci](https://en.wikipedia.org/wiki/Luria_cahuzaci) | [JoJan](https://en.wikipedia.org/wiki/User:JoJan) | 1,399 |
+| 2026-12-15 14:32:01 | [James Brownlee](https://en.wikipedia.org/wiki/James_Brownlee) | [MealycupSage](https://en.wikipedia.org/wiki/User:MealycupSage) | 3,497 |
+| 2026-12-15 14:33:50 | [Ochicanthon nitidus](https://en.wikipedia.org/wiki/Ochicanthon_nitidus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,960 |
+| 2026-12-15 14:34:34 | [Stena Estelle](https://en.wikipedia.org/wiki/Stena_Estelle) | [Witold Niezłomny](https://en.wikipedia.org/wiki/User:Witold_Niez%C5%82omny) | 2,410 |
+| 2026-12-15 14:36:23 | [Ochicanthon tristis](https://en.wikipedia.org/wiki/Ochicanthon_tristis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,973 |
+| 2026-12-15 14:38:56 | [Jean Pagés](https://en.wikipedia.org/wiki/Jean_Pag%C3%A9s) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
+| 2026-12-15 14:39:16 | [Mikhail Chernichenko](https://en.wikipedia.org/wiki/Mikhail_Chernichenko) | [Jmanlucas](https://en.wikipedia.org/wiki/User:Jmanlucas) | 2,310 |
+| 2026-12-15 14:39:42 | [Ochicanthon tristoides](https://en.wikipedia.org/wiki/Ochicanthon_tristoides) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,929 |
+| 2026-12-15 14:42:50 | [Ochicanthon fernandoi](https://en.wikipedia.org/wiki/Ochicanthon_fernandoi) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,021 |
+| 2026-12-15 14:43:26 | [Semire Dauti](https://en.wikipedia.org/wiki/Semire_Dauti) | [Skaterlight2013](https://en.wikipedia.org/wiki/User:Skaterlight2013) | 4,120 |
+| 2026-12-15 14:46:10 | [Luria castinea](https://en.wikipedia.org/wiki/Luria_castinea) | [JoJan](https://en.wikipedia.org/wiki/User:JoJan) | 1,426 |
+| 2026-12-15 14:46:20 | [Greist Manufacturing Company](https://en.wikipedia.org/wiki/Greist_Manufacturing_Company) | [Wikijohnword](https://en.wikipedia.org/wiki/User:Wikijohnword) | 3,003 |
+| 2026-12-15 14:48:04 | [Ochicanthon vazdemelloi](https://en.wikipedia.org/wiki/Ochicanthon_vazdemelloi) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,014 |
+| 2026-12-15 14:51:37 | [Stena Ebba](https://en.wikipedia.org/wiki/Stena_Ebba) | [Witold Niezłomny](https://en.wikipedia.org/wiki/User:Witold_Niez%C5%82omny) | 2,357 |
+| 2026-12-15 14:53:49 | [Luria chattica](https://en.wikipedia.org/wiki/Luria_chattica) | [JoJan](https://en.wikipedia.org/wiki/User:JoJan) | 1,425 |
+| 2026-12-15 14:55:39 | [John Milton Greist](https://en.wikipedia.org/wiki/John_Milton_Greist) | [Wikijohnword](https://en.wikipedia.org/wiki/User:Wikijohnword) | 3,578 |
+| 2026-12-15 14:59:47 | [Larry Jordan (American football)](https://en.wikipedia.org/wiki/Larry_Jordan_%28American_football%29) | [WikiOriginal-9](https://en.wikipedia.org/wiki/User:WikiOriginal-9) | 10,274 |
+| 2026-12-15 15:00:43 | [Ochicanthon obscurus](https://en.wikipedia.org/wiki/Ochicanthon_obscurus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,164 |
+| 2026-12-15 15:01:56 | [Albert Mann](https://en.wikipedia.org/wiki/Albert_Mann) | [Mike Christie](https://en.wikipedia.org/wiki/User:Mike_Christie) | 2,292 |
+| 2026-12-15 15:07:29 | [Ochicanthon oharai](https://en.wikipedia.org/wiki/Ochicanthon_oharai) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,227 |
+| 2026-12-15 15:08:02 | [Ah-hyeon](https://en.wikipedia.org/wiki/Ah-hyeon) | [NelsonLee20042020](https://en.wikipedia.org/wiki/User:NelsonLee20042020) | 1,102 |
+| 2026-12-15 15:08:11 | [Michael Buonocore](https://en.wikipedia.org/wiki/Michael_Buonocore) | [MClinDent](https://en.wikipedia.org/wiki/User:MClinDent) | 5,574 |
+| 2026-12-15 15:10:59 | [Ochicanthon takakui](https://en.wikipedia.org/wiki/Ochicanthon_takakui) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,191 |
+| 2026-12-15 15:14:27 | [Ochicanthon uedai](https://en.wikipedia.org/wiki/Ochicanthon_uedai) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,188 |
+| 2026-12-15 15:15:51 | [Enrico Grabau](https://en.wikipedia.org/wiki/Enrico_Grabau) | [Alienautic](https://en.wikipedia.org/wiki/User:Alienautic) | 2,211 |
+| 2026-12-15 15:20:43 | [Ochicanthon niinoii](https://en.wikipedia.org/wiki/Ochicanthon_niinoii) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,231 |
