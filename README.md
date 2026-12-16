@@ -13,42 +13,46 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-16 19:20 UTC](data/en/new-articles-2026-12-16T19-20-14Z.csv) | 10 |
-| Japanese | `ja` | [2026-12-16 18:18 UTC](data/ja/new-articles-2026-12-16T18-18-47Z.csv) | 2 |
-| Chinese | `zh` | [2026-12-16 19:20 UTC](data/zh/new-articles-2026-12-16T19-20-14Z.csv) | 4 |
-| French | `fr` | [2026-12-16 19:20 UTC](data/fr/new-articles-2026-12-16T19-20-14Z.csv) | 7 |
-| German | `de` | [2026-12-16 19:20 UTC](data/de/new-articles-2026-12-16T19-20-14Z.csv) | 9 |
-| Russian | `ru` | [2026-12-16 19:20 UTC](data/ru/new-articles-2026-12-16T19-20-14Z.csv) | 44 |
-| Spanish | `es` | [2026-12-16 19:20 UTC](data/es/new-articles-2026-12-16T19-20-14Z.csv) | 8 |
-| Italian | `it` | [2026-12-16 19:20 UTC](data/it/new-articles-2026-12-16T19-20-14Z.csv) | 9 |
-| Portuguese | `pt` | [2026-12-16 19:20 UTC](data/pt/new-articles-2026-12-16T19-20-14Z.csv) | 7 |
-| Polish | `pl` | [2026-12-16 19:20 UTC](data/pl/new-articles-2026-12-16T19-20-14Z.csv) | 10 |
-| Arabic | `ar` | [2026-12-16 19:20 UTC](data/ar/new-articles-2026-12-16T19-20-14Z.csv) | 15 |
-| Persian | `fa` | [2026-12-16 19:20 UTC](data/fa/new-articles-2026-12-16T19-20-14Z.csv) | 9 |
-| Turkish | `tr` | [2026-12-16 19:20 UTC](data/tr/new-articles-2026-12-16T19-20-14Z.csv) | 2 |
-| Hebrew | `he` | [2026-12-16 19:20 UTC](data/he/new-articles-2026-12-16T19-20-14Z.csv) | 6 |
-| Swedish | `sv` | [2026-12-16 19:20 UTC](data/sv/new-articles-2026-12-16T19-20-14Z.csv) | 4 |
-| Dutch | `nl` | [2026-12-16 19:20 UTC](data/nl/new-articles-2026-12-16T19-20-14Z.csv) | 9 |
+| English | `en` | [2026-12-16 20:19 UTC](data/en/new-articles-2026-12-16T20-19-29Z.csv) | 14 |
+| Japanese | `ja` | [2026-12-16 20:19 UTC](data/ja/new-articles-2026-12-16T20-19-29Z.csv) | 2 |
+| Chinese | `zh` | [2026-12-16 20:19 UTC](data/zh/new-articles-2026-12-16T20-19-29Z.csv) | 2 |
+| French | `fr` | [2026-12-16 20:19 UTC](data/fr/new-articles-2026-12-16T20-19-29Z.csv) | 7 |
+| German | `de` | [2026-12-16 20:19 UTC](data/de/new-articles-2026-12-16T20-19-29Z.csv) | 4 |
+| Russian | `ru` | [2026-12-16 20:19 UTC](data/ru/new-articles-2026-12-16T20-19-29Z.csv) | 15 |
+| Spanish | `es` | [2026-12-16 20:19 UTC](data/es/new-articles-2026-12-16T20-19-29Z.csv) | 11 |
+| Italian | `it` | [2026-12-16 20:19 UTC](data/it/new-articles-2026-12-16T20-19-29Z.csv) | 15 |
+| Portuguese | `pt` | [2026-12-16 20:19 UTC](data/pt/new-articles-2026-12-16T20-19-29Z.csv) | 5 |
+| Polish | `pl` | [2026-12-16 20:19 UTC](data/pl/new-articles-2026-12-16T20-19-29Z.csv) | 9 |
+| Arabic | `ar` | [2026-12-16 20:19 UTC](data/ar/new-articles-2026-12-16T20-19-29Z.csv) | 16 |
+| Persian | `fa` | [2026-12-16 20:19 UTC](data/fa/new-articles-2026-12-16T20-19-29Z.csv) | 5 |
+| Turkish | `tr` | [2026-12-16 20:19 UTC](data/tr/new-articles-2026-12-16T20-19-29Z.csv) | 13 |
+| Hebrew | `he` | [2026-12-16 20:19 UTC](data/he/new-articles-2026-12-16T20-19-29Z.csv) | 7 |
+| Swedish | `sv` | [2026-12-16 20:19 UTC](data/sv/new-articles-2026-12-16T20-19-29Z.csv) | 1 |
+| Dutch | `nl` | [2026-12-16 20:19 UTC](data/nl/new-articles-2026-12-16T20-19-29Z.csv) | 5 |
 | Korean | `ko` | [2026-12-16 17:21 UTC](data/ko/new-articles-2026-12-16T17-21-06Z.csv) | 1 |
 | Indonesian | `id` | [2026-12-16 18:18 UTC](data/id/new-articles-2026-12-16T18-18-47Z.csv) | 1 |
-| Ukrainian | `uk` | [2026-12-16 19:20 UTC](data/uk/new-articles-2026-12-16T19-20-14Z.csv) | 8 |
+| Ukrainian | `uk` | [2026-12-16 20:19 UTC](data/uk/new-articles-2026-12-16T20-19-29Z.csv) | 5 |
 | Vietnamese | `vi` | [2026-12-16 19:20 UTC](data/vi/new-articles-2026-12-16T19-20-14Z.csv) | 2 |
 
-## English (en) — 2026-12-16 19:20 UTC
+## English (en) — 2026-12-16 20:19 UTC
 
-New articles created between 2026-12-16 18:18 UTC and 2026-12-16 19:20 UTC.
+New articles created between 2026-12-16 19:20 UTC and 2026-12-16 20:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-16T19-20-14Z.csv)
+[Full CSV](data/en/new-articles-2026-12-16T20-19-29Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-16 18:36:59 | [Jean Bousquet (politician)](https://en.wikipedia.org/wiki/Jean_Bousquet_%28politician%29) | [Jmanlucas](https://en.wikipedia.org/wiki/User:Jmanlucas) | 7,291 |
-| 2026-12-16 18:37:29 | [2016 Connecticut elections](https://en.wikipedia.org/wiki/2016_Connecticut_elections) | [The EDM Gug](https://en.wikipedia.org/wiki/User:The_EDM_Gug) | 2,214 |
-| 2026-12-16 18:46:03 | [Hudson Wilson House](https://en.wikipedia.org/wiki/Hudson_Wilson_House) | [McGhiever](https://en.wikipedia.org/wiki/User:McGhiever) | 2,338 |
-| 2026-12-16 18:52:33 | [87–88 St James's Street](https://en.wikipedia.org/wiki/87%E2%80%9388_St_James%27s_Street) | [RanulfLampard](https://en.wikipedia.org/wiki/User:RanulfLampard) | 3,155 |
-| 2026-12-16 18:53:00 | [Michel Bedetti](https://en.wikipedia.org/wiki/Michel_Bedetti) | [Jmanlucas](https://en.wikipedia.org/wiki/User:Jmanlucas) | 2,354 |
-| 2026-12-16 19:02:47 | [M. A. Ameer](https://en.wikipedia.org/wiki/M._A._Ameer) | [APQF11](https://en.wikipedia.org/wiki/User:APQF11) | 5,483 |
-| 2026-12-16 19:05:30 | [Trifolium amabile](https://en.wikipedia.org/wiki/Trifolium_amabile) | [Gaiacoyote](https://en.wikipedia.org/wiki/User:Gaiacoyote) | 13,092 |
-| 2026-12-16 19:07:21 | [1–2 St James's Street](https://en.wikipedia.org/wiki/1%E2%80%932_St_James%27s_Street) | [RanulfLampard](https://en.wikipedia.org/wiki/User:RanulfLampard) | 2,668 |
-| 2026-12-16 19:09:18 | [Un jardín al fondo de la noche](https://en.wikipedia.org/wiki/Un_jard%C3%ADn_al_fondo_de_la_noche) | [Dizzycheekchewer](https://en.wikipedia.org/wiki/User:Dizzycheekchewer) | 7,001 |
-| 2026-12-16 19:14:46 | [Massacre of nearly 100 local Loyalists](https://en.wikipedia.org/wiki/Massacre_of_nearly_100_local_Loyalists) | [IrishHistoryEditior](https://en.wikipedia.org/wiki/User:IrishHistoryEditior) | 3,179 |
+| 2026-12-16 19:23:55 | [Galib Gassanoff](https://en.wikipedia.org/wiki/Galib_Gassanoff) | [CocoaMuse](https://en.wikipedia.org/wiki/User:CocoaMuse) | 9,155 |
+| 2026-12-16 19:24:41 | [Lucía Etcheverry](https://en.wikipedia.org/wiki/Luc%C3%ADa_Etcheverry) | [Alsor97](https://en.wikipedia.org/wiki/User:Alsor97) | 6,087 |
+| 2026-12-16 19:26:26 | [Jean-Luc Lavrille](https://en.wikipedia.org/wiki/Jean-Luc_Lavrille) | [Jmanlucas](https://en.wikipedia.org/wiki/User:Jmanlucas) | 2,766 |
+| 2026-12-16 19:29:22 | [2003 Lewes District Council election](https://en.wikipedia.org/wiki/2003_Lewes_District_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 5,990 |
+| 2026-12-16 19:30:52 | [1886-87 Illawarra miners' strike](https://en.wikipedia.org/wiki/1886-87_Illawarra_miners%27_strike) | [Ikeshut2](https://en.wikipedia.org/wiki/User:Ikeshut2) | 58,151 |
+| 2026-12-16 19:33:12 | [Paraphytus doriae](https://en.wikipedia.org/wiki/Paraphytus_doriae) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,925 |
+| 2026-12-16 19:36:30 | [Paraphytus foveatus](https://en.wikipedia.org/wiki/Paraphytus_foveatus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,996 |
+| 2026-12-16 19:39:22 | [Abu Jummayza's uprising](https://en.wikipedia.org/wiki/Abu_Jummayza%27s_uprising) | [Guillaume Chequespierre](https://en.wikipedia.org/wiki/User:Guillaume_Chequespierre) | 25,427 |
+| 2026-12-16 19:43:45 | [Mourmelon disappearances case](https://en.wikipedia.org/wiki/Mourmelon_disappearances_case) | [Bastobasto](https://en.wikipedia.org/wiki/User:Bastobasto) | 19,704 |
+| 2026-12-16 19:44:47 | [Gu Liping](https://en.wikipedia.org/wiki/Gu_Liping) | [The Account 2](https://en.wikipedia.org/wiki/User:The_Account_2) | 8,174 |
+| 2026-12-16 20:01:41 | [Ding Shumiao](https://en.wikipedia.org/wiki/Ding_Shumiao) | [The Account 2](https://en.wikipedia.org/wiki/User:The_Account_2) | 5,201 |
+| 2026-12-16 20:06:20 | [2007 Lewes District Council election](https://en.wikipedia.org/wiki/2007_Lewes_District_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 6,212 |
+| 2026-12-16 20:17:12 | [Palazzo Pannocchieschi d'Elci](https://en.wikipedia.org/wiki/Palazzo_Pannocchieschi_d%27Elci) | [Isimbardo](https://en.wikipedia.org/wiki/User:Isimbardo) | 3,973 |
+| 2026-12-16 20:18:38 | [Jhimma 3](https://en.wikipedia.org/wiki/Jhimma_3) | [Morekar](https://en.wikipedia.org/wiki/User:Morekar) | 3,546 |
