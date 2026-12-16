@@ -13,49 +13,50 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-16 21:20 UTC](data/en/new-articles-2026-12-16T21-20-19Z.csv) | 17 |
-| Japanese | `ja` | [2026-12-16 21:20 UTC](data/ja/new-articles-2026-12-16T21-20-19Z.csv) | 1 |
-| Chinese | `zh` | [2026-12-16 21:20 UTC](data/zh/new-articles-2026-12-16T21-20-19Z.csv) | 1 |
-| French | `fr` | [2026-12-16 21:20 UTC](data/fr/new-articles-2026-12-16T21-20-19Z.csv) | 10 |
-| German | `de` | [2026-12-16 21:20 UTC](data/de/new-articles-2026-12-16T21-20-19Z.csv) | 10 |
-| Russian | `ru` | [2026-12-16 21:20 UTC](data/ru/new-articles-2026-12-16T21-20-19Z.csv) | 9 |
-| Spanish | `es` | [2026-12-16 21:20 UTC](data/es/new-articles-2026-12-16T21-20-19Z.csv) | 5 |
-| Italian | `it` | [2026-12-16 21:20 UTC](data/it/new-articles-2026-12-16T21-20-19Z.csv) | 14 |
-| Portuguese | `pt` | [2026-12-16 21:20 UTC](data/pt/new-articles-2026-12-16T21-20-19Z.csv) | 6 |
-| Polish | `pl` | [2026-12-16 21:20 UTC](data/pl/new-articles-2026-12-16T21-20-19Z.csv) | 8 |
-| Arabic | `ar` | [2026-12-16 21:20 UTC](data/ar/new-articles-2026-12-16T21-20-19Z.csv) | 12 |
-| Persian | `fa` | [2026-12-16 21:20 UTC](data/fa/new-articles-2026-12-16T21-20-19Z.csv) | 8 |
+| English | `en` | [2026-12-16 22:19 UTC](data/en/new-articles-2026-12-16T22-19-15Z.csv) | 18 |
+| Japanese | `ja` | [2026-12-16 22:19 UTC](data/ja/new-articles-2026-12-16T22-19-15Z.csv) | 1 |
+| Chinese | `zh` | [2026-12-16 22:19 UTC](data/zh/new-articles-2026-12-16T22-19-15Z.csv) | 3 |
+| French | `fr` | [2026-12-16 22:19 UTC](data/fr/new-articles-2026-12-16T22-19-15Z.csv) | 4 |
+| German | `de` | [2026-12-16 22:19 UTC](data/de/new-articles-2026-12-16T22-19-15Z.csv) | 8 |
+| Russian | `ru` | [2026-12-16 22:19 UTC](data/ru/new-articles-2026-12-16T22-19-15Z.csv) | 7 |
+| Spanish | `es` | [2026-12-16 22:19 UTC](data/es/new-articles-2026-12-16T22-19-15Z.csv) | 16 |
+| Italian | `it` | [2026-12-16 22:19 UTC](data/it/new-articles-2026-12-16T22-19-15Z.csv) | 16 |
+| Portuguese | `pt` | [2026-12-16 22:19 UTC](data/pt/new-articles-2026-12-16T22-19-15Z.csv) | 7 |
+| Polish | `pl` | [2026-12-16 22:19 UTC](data/pl/new-articles-2026-12-16T22-19-15Z.csv) | 9 |
+| Arabic | `ar` | [2026-12-16 22:19 UTC](data/ar/new-articles-2026-12-16T22-19-15Z.csv) | 9 |
+| Persian | `fa` | [2026-12-16 22:19 UTC](data/fa/new-articles-2026-12-16T22-19-15Z.csv) | 4 |
 | Turkish | `tr` | [2026-12-16 21:20 UTC](data/tr/new-articles-2026-12-16T21-20-19Z.csv) | 9 |
-| Hebrew | `he` | [2026-12-16 21:20 UTC](data/he/new-articles-2026-12-16T21-20-19Z.csv) | 2 |
-| Swedish | `sv` | [2026-12-16 21:20 UTC](data/sv/new-articles-2026-12-16T21-20-19Z.csv) | 5 |
-| Dutch | `nl` | [2026-12-16 21:20 UTC](data/nl/new-articles-2026-12-16T21-20-19Z.csv) | 5 |
-| Korean | `ko` | [2026-12-16 21:20 UTC](data/ko/new-articles-2026-12-16T21-20-19Z.csv) | 4 |
-| Indonesian | `id` | [2026-12-16 18:18 UTC](data/id/new-articles-2026-12-16T18-18-47Z.csv) | 1 |
-| Ukrainian | `uk` | [2026-12-16 21:20 UTC](data/uk/new-articles-2026-12-16T21-20-19Z.csv) | 7 |
+| Hebrew | `he` | [2026-12-16 22:19 UTC](data/he/new-articles-2026-12-16T22-19-15Z.csv) | 3 |
+| Swedish | `sv` | [2026-12-16 22:19 UTC](data/sv/new-articles-2026-12-16T22-19-15Z.csv) | 2 |
+| Dutch | `nl` | [2026-12-16 22:19 UTC](data/nl/new-articles-2026-12-16T22-19-15Z.csv) | 4 |
+| Korean | `ko` | [2026-12-16 22:19 UTC](data/ko/new-articles-2026-12-16T22-19-15Z.csv) | 1 |
+| Indonesian | `id` | [2026-12-16 22:19 UTC](data/id/new-articles-2026-12-16T22-19-15Z.csv) | 1 |
+| Ukrainian | `uk` | [2026-12-16 22:19 UTC](data/uk/new-articles-2026-12-16T22-19-15Z.csv) | 5 |
 | Vietnamese | `vi` | [2026-12-16 21:20 UTC](data/vi/new-articles-2026-12-16T21-20-19Z.csv) | 1 |
 
-## English (en) — 2026-12-16 21:20 UTC
+## English (en) — 2026-12-16 22:19 UTC
 
-New articles created between 2026-12-16 20:19 UTC and 2026-12-16 21:20 UTC.
+New articles created between 2026-12-16 21:20 UTC and 2026-12-16 22:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-16T21-20-19Z.csv)
+[Full CSV](data/en/new-articles-2026-12-16T22-19-15Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-16 20:22:59 | [Viktor Klingsell](https://en.wikipedia.org/wiki/Viktor_Klingsell) | [Ho-ju-96](https://en.wikipedia.org/wiki/User:Ho-ju-96) | 1,497 |
-| 2026-12-16 20:26:33 | [David M. Delo](https://en.wikipedia.org/wiki/David_M._Delo) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
-| 2026-12-16 20:31:05 | [Nina Vasilevna Pokrovskaya](https://en.wikipedia.org/wiki/Nina_Vasilevna_Pokrovskaya) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
-| 2026-12-16 20:36:15 | [2011 Lewes District Council election](https://en.wikipedia.org/wiki/2011_Lewes_District_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 6,484 |
-| 2026-12-16 20:37:24 | [Shamil Dasni](https://en.wikipedia.org/wiki/Shamil_Dasni) | [Nobedarê Dunav](https://en.wikipedia.org/wiki/User:Nobedar%C3%AA_Dunav) | 7,109 |
-| 2026-12-16 20:46:21 | [Skinner (band)](https://en.wikipedia.org/wiki/Skinner_%28band%29) | [Geschichte](https://en.wikipedia.org/wiki/User:Geschichte) | 7,242 |
-| 2026-12-16 20:47:13 | [Paraphytus harmandi](https://en.wikipedia.org/wiki/Paraphytus_harmandi) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,886 |
-| 2026-12-16 20:48:32 | [Raymond A. Belliotti](https://en.wikipedia.org/wiki/Raymond_A._Belliotti) | [Livi Kell](https://en.wikipedia.org/wiki/User:Livi_Kell) | 2,448 |
-| 2026-12-16 20:50:21 | [Zentrum (Leipzig)](https://en.wikipedia.org/wiki/Zentrum_%28Leipzig%29) | [Andreas Wolf 01](https://en.wikipedia.org/wiki/User:Andreas_Wolf_01) | 18,022 |
-| 2026-12-16 20:53:14 | [Coliseo Miguel Happy Lora](https://en.wikipedia.org/wiki/Coliseo_Miguel_Happy_Lora) | [Danielyepezgarces](https://en.wikipedia.org/wiki/User:Danielyepezgarces) | 3,278 |
-| 2026-12-16 20:54:23 | [GoodShort](https://en.wikipedia.org/wiki/GoodShort) | [YuelinLee1959](https://en.wikipedia.org/wiki/User:YuelinLee1959) | 2,362 |
-| 2026-12-16 21:04:46 | [Tel Nami](https://en.wikipedia.org/wiki/Tel_Nami) | [Ploversegg](https://en.wikipedia.org/wiki/User:Ploversegg) | 11,219 |
-| 2026-12-16 21:05:24 | [Siege of Hradec nad Moravicí](https://en.wikipedia.org/wiki/Siege_of_Hradec_nad_Moravic%C3%AD) | [Bedivere.cs](https://en.wikipedia.org/wiki/User:Bedivere.cs) | 6,759 |
-| 2026-12-16 21:12:09 | [Barquinha](https://en.wikipedia.org/wiki/Barquinha) | [AlyInWikiWonderland](https://en.wikipedia.org/wiki/User:AlyInWikiWonderland) | 4,029 |
-| 2026-12-16 21:13:15 | [Óscar González Campos](https://en.wikipedia.org/wiki/%C3%93scar_Gonz%C3%A1lez_Campos) | [BrazilianDude70](https://en.wikipedia.org/wiki/User:BrazilianDude70) | 5,995 |
-| 2026-12-16 21:16:10 | [Bram Stoker's Dracula (soundtrack)](https://en.wikipedia.org/wiki/Bram_Stoker%27s_Dracula_%28soundtrack%29) | [Tomer T](https://en.wikipedia.org/wiki/User:Tomer_T) | 16,916 |
-| 2026-12-16 21:19:54 | [Echobeatz](https://en.wikipedia.org/wiki/Echobeatz) | [In Vitrio](https://en.wikipedia.org/wiki/User:In_Vitrio) | 4,096 |
+| 2026-12-16 21:25:58 | [Wayne Alderson](https://en.wikipedia.org/wiki/Wayne_Alderson) | [Chaser](https://en.wikipedia.org/wiki/User:Chaser) | 1,734 |
+| 2026-12-16 21:26:10 | [1973 Hastings Borough Council election](https://en.wikipedia.org/wiki/1973_Hastings_Borough_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 6,237 |
+| 2026-12-16 21:28:42 | [Aspalathus spicata](https://en.wikipedia.org/wiki/Aspalathus_spicata) | [505noscope](https://en.wikipedia.org/wiki/User:505noscope) | 1,733 |
+| 2026-12-16 21:29:35 | ['s Raachermannel](https://en.wikipedia.org/wiki/%27s_Raachermannel) | [Toohak113](https://en.wikipedia.org/wiki/User:Toohak113) | 2,422 |
+| 2026-12-16 21:29:41 | [Apes of the State](https://en.wikipedia.org/wiki/Apes_of_the_State) | [TariffedSparrow](https://en.wikipedia.org/wiki/User:TariffedSparrow) | 8,843 |
+| 2026-12-16 21:36:07 | [Last Night of the Proms (Inside No. 9 episode)](https://en.wikipedia.org/wiki/Last_Night_of_the_Proms_%28Inside_No._9_episode%29) | [Rockboy421](https://en.wikipedia.org/wiki/User:Rockboy421) | 9,690 |
+| 2026-12-16 21:42:28 | [Aspalathus recurva](https://en.wikipedia.org/wiki/Aspalathus_recurva) | [505noscope](https://en.wikipedia.org/wiki/User:505noscope) | 1,266 |
+| 2026-12-16 21:51:07 | [Elizabeth Lim](https://en.wikipedia.org/wiki/Elizabeth_Lim) | [SerotoninAdrenaline](https://en.wikipedia.org/wiki/User:SerotoninAdrenaline) | 15,629 |
+| 2026-12-16 21:55:40 | [Schoolgirls Hastening](https://en.wikipedia.org/wiki/Schoolgirls_Hastening) | [Perry Middlemiss](https://en.wikipedia.org/wiki/User:Perry_Middlemiss) | 9,375 |
+| 2026-12-16 22:00:07 | [Robert Mann Gallery](https://en.wikipedia.org/wiki/Robert_Mann_Gallery) | [BettyImages](https://en.wikipedia.org/wiki/User:BettyImages) | 6,106 |
+| 2026-12-16 22:00:31 | [David Muffett](https://en.wikipedia.org/wiki/David_Muffett) | [Ollieisanerd](https://en.wikipedia.org/wiki/User:Ollieisanerd) | 8,701 |
+| 2026-12-16 22:02:20 | [Ded Arkhimed](https://en.wikipedia.org/wiki/Ded_Arkhimed) | [BleuBlancRougeScribe](https://en.wikipedia.org/wiki/User:BleuBlancRougeScribe) | 298 |
+| 2026-12-16 22:02:37 | [AVSD (disambiguation)](https://en.wikipedia.org/wiki/AVSD_%28disambiguation%29) | [Aerrapc](https://en.wikipedia.org/wiki/User:Aerrapc) | 120 |
+| 2026-12-16 22:05:03 | [Mensa'e](https://en.wikipedia.org/wiki/Mensa%27e) | [Bbeshir](https://en.wikipedia.org/wiki/User:Bbeshir) | 6,892 |
+| 2026-12-16 22:07:32 | [Settimo Vittone Castle](https://en.wikipedia.org/wiki/Settimo_Vittone_Castle) | [Plumbago Capensis](https://en.wikipedia.org/wiki/User:Plumbago_Capensis) | 2,981 |
+| 2026-12-16 22:08:17 | [PKP class SD80](https://en.wikipedia.org/wiki/PKP_class_SD80) | [120Hz USB type C HDMI cable cord](https://en.wikipedia.org/wiki/User:120Hz_USB_type_C_HDMI_cable_cord) | 12,411 |
+| 2026-12-16 22:16:28 | [Sebastes kiyomatsui](https://en.wikipedia.org/wiki/Sebastes_kiyomatsui) | [Strokesfan42](https://en.wikipedia.org/wiki/User:Strokesfan42) | 1,586 |
+| 2026-12-16 22:18:06 | [2026 South American U18 Championships in Athletics](https://en.wikipedia.org/wiki/2026_South_American_U18_Championships_in_Athletics) | [Pietaster](https://en.wikipedia.org/wiki/User:Pietaster) | 2,757 |
