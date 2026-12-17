@@ -13,58 +13,59 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-17 15:21 UTC](data/en/new-articles-2026-12-17T15-21-28Z.csv) | 26 |
-| Japanese | `ja` | [2026-12-17 15:21 UTC](data/ja/new-articles-2026-12-17T15-21-28Z.csv) | 5 |
-| Chinese | `zh` | [2026-12-17 15:21 UTC](data/zh/new-articles-2026-12-17T15-21-28Z.csv) | 14 |
-| French | `fr` | [2026-12-17 15:21 UTC](data/fr/new-articles-2026-12-17T15-21-28Z.csv) | 7 |
-| German | `de` | [2026-12-17 15:21 UTC](data/de/new-articles-2026-12-17T15-21-28Z.csv) | 10 |
-| Russian | `ru` | [2026-12-17 15:21 UTC](data/ru/new-articles-2026-12-17T15-21-28Z.csv) | 9 |
-| Spanish | `es` | [2026-12-17 15:21 UTC](data/es/new-articles-2026-12-17T15-21-28Z.csv) | 9 |
-| Italian | `it` | [2026-12-17 15:21 UTC](data/it/new-articles-2026-12-17T15-21-28Z.csv) | 16 |
-| Portuguese | `pt` | [2026-12-17 15:21 UTC](data/pt/new-articles-2026-12-17T15-21-28Z.csv) | 7 |
-| Polish | `pl` | [2026-12-17 15:21 UTC](data/pl/new-articles-2026-12-17T15-21-28Z.csv) | 5 |
-| Arabic | `ar` | [2026-12-17 15:21 UTC](data/ar/new-articles-2026-12-17T15-21-28Z.csv) | 12 |
-| Persian | `fa` | [2026-12-17 15:21 UTC](data/fa/new-articles-2026-12-17T15-21-28Z.csv) | 12 |
-| Turkish | `tr` | [2026-12-17 15:21 UTC](data/tr/new-articles-2026-12-17T15-21-28Z.csv) | 1 |
-| Hebrew | `he` | [2026-12-17 15:21 UTC](data/he/new-articles-2026-12-17T15-21-28Z.csv) | 4 |
-| Swedish | `sv` | [2026-12-17 15:21 UTC](data/sv/new-articles-2026-12-17T15-21-28Z.csv) | 6 |
-| Dutch | `nl` | [2026-12-17 15:21 UTC](data/nl/new-articles-2026-12-17T15-21-28Z.csv) | 28 |
-| Korean | `ko` | [2026-12-17 15:21 UTC](data/ko/new-articles-2026-12-17T15-21-28Z.csv) | 1 |
-| Indonesian | `id` | [2026-12-17 15:21 UTC](data/id/new-articles-2026-12-17T15-21-28Z.csv) | 7 |
-| Ukrainian | `uk` | [2026-12-17 15:21 UTC](data/uk/new-articles-2026-12-17T15-21-28Z.csv) | 16 |
-| Vietnamese | `vi` | [2026-12-17 15:21 UTC](data/vi/new-articles-2026-12-17T15-21-28Z.csv) | 1 |
+| English | `en` | [2026-12-17 16:23 UTC](data/en/new-articles-2026-12-17T16-23-38Z.csv) | 27 |
+| Japanese | `ja` | [2026-12-17 16:23 UTC](data/ja/new-articles-2026-12-17T16-23-38Z.csv) | 5 |
+| Chinese | `zh` | [2026-12-17 16:23 UTC](data/zh/new-articles-2026-12-17T16-23-38Z.csv) | 10 |
+| French | `fr` | [2026-12-17 16:23 UTC](data/fr/new-articles-2026-12-17T16-23-38Z.csv) | 9 |
+| German | `de` | [2026-12-17 16:23 UTC](data/de/new-articles-2026-12-17T16-23-38Z.csv) | 11 |
+| Russian | `ru` | [2026-12-17 16:23 UTC](data/ru/new-articles-2026-12-17T16-23-38Z.csv) | 17 |
+| Spanish | `es` | [2026-12-17 16:23 UTC](data/es/new-articles-2026-12-17T16-23-38Z.csv) | 9 |
+| Italian | `it` | [2026-12-17 16:23 UTC](data/it/new-articles-2026-12-17T16-23-38Z.csv) | 14 |
+| Portuguese | `pt` | [2026-12-17 16:23 UTC](data/pt/new-articles-2026-12-17T16-23-38Z.csv) | 5 |
+| Polish | `pl` | [2026-12-17 16:23 UTC](data/pl/new-articles-2026-12-17T16-23-38Z.csv) | 4 |
+| Arabic | `ar` | [2026-12-17 16:23 UTC](data/ar/new-articles-2026-12-17T16-23-38Z.csv) | 11 |
+| Persian | `fa` | [2026-12-17 16:23 UTC](data/fa/new-articles-2026-12-17T16-23-38Z.csv) | 25 |
+| Turkish | `tr` | [2026-12-17 16:23 UTC](data/tr/new-articles-2026-12-17T16-23-38Z.csv) | 4 |
+| Hebrew | `he` | [2026-12-17 16:23 UTC](data/he/new-articles-2026-12-17T16-23-38Z.csv) | 2 |
+| Swedish | `sv` | [2026-12-17 16:23 UTC](data/sv/new-articles-2026-12-17T16-23-38Z.csv) | 5 |
+| Dutch | `nl` | [2026-12-17 16:23 UTC](data/nl/new-articles-2026-12-17T16-23-38Z.csv) | 38 |
+| Korean | `ko` | [2026-12-17 16:23 UTC](data/ko/new-articles-2026-12-17T16-23-38Z.csv) | 1 |
+| Indonesian | `id` | [2026-12-17 16:23 UTC](data/id/new-articles-2026-12-17T16-23-38Z.csv) | 2 |
+| Ukrainian | `uk` | [2026-12-17 16:23 UTC](data/uk/new-articles-2026-12-17T16-23-38Z.csv) | 16 |
+| Vietnamese | `vi` | [2026-12-17 16:23 UTC](data/vi/new-articles-2026-12-17T16-23-38Z.csv) | 1 |
 
-## English (en) — 2026-12-17 15:21 UTC
+## English (en) — 2026-12-17 16:23 UTC
 
-New articles created between 2026-12-17 14:19 UTC and 2026-12-17 15:21 UTC.
+New articles created between 2026-12-17 15:21 UTC and 2026-12-17 16:23 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-17T15-21-28Z.csv)
+[Full CSV](data/en/new-articles-2026-12-17T16-23-38Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-17 14:21:01 | [2026 Ferris State Bulldogs football team](https://en.wikipedia.org/wiki/2026_Ferris_State_Bulldogs_football_team) | [Cbl62](https://en.wikipedia.org/wiki/User:Cbl62) | 2,038 |
-| 2026-12-17 14:27:39 | [Xoliswa](https://en.wikipedia.org/wiki/Xoliswa) | [Axxter99](https://en.wikipedia.org/wiki/User:Axxter99) | 689 |
-| 2026-12-17 14:27:59 | [Joaquim Utgés Almeda](https://en.wikipedia.org/wiki/Joaquim_Utg%C3%A9s_Almeda) | [BrazilianDude70](https://en.wikipedia.org/wiki/User:BrazilianDude70) | 5,025 |
-| 2026-12-17 14:29:22 | [Bathyberthella antarctica](https://en.wikipedia.org/wiki/Bathyberthella_antarctica) | [JoJan](https://en.wikipedia.org/wiki/User:JoJan) | 1,466 |
-| 2026-12-17 14:37:25 | [Synapsis punctatus](https://en.wikipedia.org/wiki/Synapsis_punctatus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,284 |
-| 2026-12-17 14:39:34 | [Lee Kang-du](https://en.wikipedia.org/wiki/Lee_Kang-du) | [Jmanlucas](https://en.wikipedia.org/wiki/User:Jmanlucas) | 2,073 |
-| 2026-12-17 14:41:46 | [Synapsis vietnamicus](https://en.wikipedia.org/wiki/Synapsis_vietnamicus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,101 |
-| 2026-12-17 14:43:37 | [Jammu–Srinagar Vande Bharat Express](https://en.wikipedia.org/wiki/Jammu%E2%80%93Srinagar_Vande_Bharat_Express) | [Srijan140908](https://en.wikipedia.org/wiki/User:Srijan140908) | 5,099 |
-| 2026-12-17 14:43:44 | [Transkei (House of Assembly of South Africa constituency)](https://en.wikipedia.org/wiki/Transkei_%28House_of_Assembly_of_South_Africa_constituency%29) | [VernalUT](https://en.wikipedia.org/wiki/User:VernalUT) | 3,529 |
-| 2026-12-17 14:47:39 | [Néstor Perl](https://en.wikipedia.org/wiki/N%C3%A9stor_Perl) | [Jmanlucas](https://en.wikipedia.org/wiki/User:Jmanlucas) | 1,895 |
-| 2026-12-17 14:48:01 | [2023 Farm Fresh Foxies season](https://en.wikipedia.org/wiki/2023_Farm_Fresh_Foxies_season) | [MarcusAbacus](https://en.wikipedia.org/wiki/User:MarcusAbacus) | 791 |
-| 2026-12-17 14:48:03 | [2023 Galeries Tower Highrisers season](https://en.wikipedia.org/wiki/2023_Galeries_Tower_Highrisers_season) | [MarcusAbacus](https://en.wikipedia.org/wiki/User:MarcusAbacus) | 729 |
-| 2026-12-17 14:48:04 | [2023 Nxled Chameleons season](https://en.wikipedia.org/wiki/2023_Nxled_Chameleons_season) | [MarcusAbacus](https://en.wikipedia.org/wiki/User:MarcusAbacus) | 681 |
-| 2026-12-17 14:48:35 | [1992 Hastings Borough Council election](https://en.wikipedia.org/wiki/1992_Hastings_Borough_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 6,397 |
-| 2026-12-17 14:49:25 | [Mochica people](https://en.wikipedia.org/wiki/Mochica_people) | [SargassoShearwater](https://en.wikipedia.org/wiki/User:SargassoShearwater) | 4,351 |
-| 2026-12-17 14:55:03 | [Port Elizabeth West (House of Assembly of South Africa constituency)](https://en.wikipedia.org/wiki/Port_Elizabeth_West_%28House_of_Assembly_of_South_Africa_constituency%29) | [VernalUT](https://en.wikipedia.org/wiki/User:VernalUT) | 2,705 |
-| 2026-12-17 14:55:20 | [Bathyberthella zelandiae](https://en.wikipedia.org/wiki/Bathyberthella_zelandiae) | [JoJan](https://en.wikipedia.org/wiki/User:JoJan) | 1,563 |
-| 2026-12-17 14:56:35 | [Synapsis naxiorum](https://en.wikipedia.org/wiki/Synapsis_naxiorum) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,927 |
-| 2026-12-17 15:03:17 | [Fitzgibbon Street](https://en.wikipedia.org/wiki/Fitzgibbon_Street) | [Financefactz](https://en.wikipedia.org/wiki/User:Financefactz) | 4,549 |
-| 2026-12-17 15:04:08 | [Uzbekistan U19 Championship](https://en.wikipedia.org/wiki/Uzbekistan_U19_Championship) | [Umarxon III](https://en.wikipedia.org/wiki/User:Umarxon_III) | 5,946 |
-| 2026-12-17 15:06:07 | [Koneru Nageswara Rao](https://en.wikipedia.org/wiki/Koneru_Nageswara_Rao) | [Davidindia](https://en.wikipedia.org/wiki/User:Davidindia) | 2,910 |
-| 2026-12-17 15:07:34 | [1994 Hastings Borough Council election](https://en.wikipedia.org/wiki/1994_Hastings_Borough_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 6,525 |
-| 2026-12-17 15:08:21 | [List of pro-Palestinian protests in Bulgaria](https://en.wikipedia.org/wiki/List_of_pro-Palestinian_protests_in_Bulgaria) | [Afonso Dimas Martins](https://en.wikipedia.org/wiki/User:Afonso_Dimas_Martins) | 8,229 |
-| 2026-12-17 15:12:54 | [Heliocopris gigas](https://en.wikipedia.org/wiki/Heliocopris_gigas) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,218 |
-| 2026-12-17 15:18:14 | [BaraTrain](https://en.wikipedia.org/wiki/BaraTrain) | [Ezel Osman](https://en.wikipedia.org/wiki/User:Ezel_Osman) | 297 |
-| 2026-12-17 15:20:01 | [Phyllis Nicklin](https://en.wikipedia.org/wiki/Phyllis_Nicklin) | [Pigsonthewing](https://en.wikipedia.org/wiki/User:Pigsonthewing) | 1,005 |
+| 2026-12-17 15:21:39 | [Josef Klíma (basketball, born 1950)](https://en.wikipedia.org/wiki/Josef_Kl%C3%ADma_%28basketball%2C_born_1950%29) | [Jmanlucas](https://en.wikipedia.org/wiki/User:Jmanlucas) | 3,096 |
+| 2026-12-17 15:25:59 | [Bocciarelli](https://en.wikipedia.org/wiki/Bocciarelli) | [Gaux](https://en.wikipedia.org/wiki/User:Gaux) | 317 |
+| 2026-12-17 15:27:59 | [La Roja (film)](https://en.wikipedia.org/wiki/La_Roja_%28film%29) | [Asqueladd](https://en.wikipedia.org/wiki/User:Asqueladd) | 5,163 |
+| 2026-12-17 15:28:55 | [Goodbye, Miss 4th of July](https://en.wikipedia.org/wiki/Goodbye%2C_Miss_4th_of_July) | [CharmingCanyon](https://en.wikipedia.org/wiki/User:CharmingCanyon) | 4,520 |
+| 2026-12-17 15:31:47 | [Mohammad Naserirad](https://en.wikipedia.org/wiki/Mohammad_Naserirad) | [Mohammadnaserirad](https://en.wikipedia.org/wiki/User:Mohammadnaserirad) | 6,240 |
+| 2026-12-17 15:33:47 | [Rocket Shoot](https://en.wikipedia.org/wiki/Rocket_Shoot) | [TrixieDaybreaker](https://en.wikipedia.org/wiki/User:TrixieDaybreaker) | 1,781 |
+| 2026-12-17 15:39:08 | [Senate of the Nations and Regions](https://en.wikipedia.org/wiki/Senate_of_the_Nations_and_Regions) | [No Swan So Fine](https://en.wikipedia.org/wiki/User:No_Swan_So_Fine) | 458 |
+| 2026-12-17 15:39:20 | [SAKSIT North Passage MIX](https://en.wikipedia.org/wiki/SAKSIT_North_Passage_MIX) | [TrixieDaybreaker](https://en.wikipedia.org/wiki/User:TrixieDaybreaker) | 1,784 |
+| 2026-12-17 15:42:09 | [Fossoniscus](https://en.wikipedia.org/wiki/Fossoniscus) | [MarrissaM](https://en.wikipedia.org/wiki/User:MarrissaM) | 3,254 |
+| 2026-12-17 15:44:40 | [Shrangare](https://en.wikipedia.org/wiki/Shrangare) | [Electron230](https://en.wikipedia.org/wiki/User:Electron230) | 132 |
+| 2026-12-17 15:48:00 | [Manikrao](https://en.wikipedia.org/wiki/Manikrao) | [Electron230](https://en.wikipedia.org/wiki/User:Electron230) | 371 |
+| 2026-12-17 15:48:33 | [Layer-Green](https://en.wikipedia.org/wiki/Layer-Green) | [TrixieDaybreaker](https://en.wikipedia.org/wiki/User:TrixieDaybreaker) | 2,146 |
+| 2026-12-17 15:48:34 | [Ashura Clock](https://en.wikipedia.org/wiki/Ashura_Clock) | [TrixieDaybreaker](https://en.wikipedia.org/wiki/User:TrixieDaybreaker) | 2,198 |
+| 2026-12-17 15:55:43 | [Uzbekistan U21 Championship](https://en.wikipedia.org/wiki/Uzbekistan_U21_Championship) | [Umarxon III](https://en.wikipedia.org/wiki/User:Umarxon_III) | 4,575 |
+| 2026-12-17 15:59:59 | [Begonia barsalouxiae](https://en.wikipedia.org/wiki/Begonia_barsalouxiae) | [Maberjay](https://en.wikipedia.org/wiki/User:Maberjay) | 3,267 |
+| 2026-12-17 16:02:05 | [Hardia](https://en.wikipedia.org/wiki/Hardia) | [Sntshkumar750](https://en.wikipedia.org/wiki/User:Sntshkumar750) | 1,569 |
+| 2026-12-17 16:05:17 | [Bahnhofplatz](https://en.wikipedia.org/wiki/Bahnhofplatz) | [Toadspike](https://en.wikipedia.org/wiki/User:Toadspike) | 263 |
+| 2026-12-17 16:08:39 | [Mid-South Monarchs](https://en.wikipedia.org/wiki/Mid-South_Monarchs) | [Vishnuntworkstation](https://en.wikipedia.org/wiki/User:Vishnuntworkstation) | 4,075 |
+| 2026-12-17 16:10:47 | [Bathyberthella orcadensis](https://en.wikipedia.org/wiki/Bathyberthella_orcadensis) | [JoJan](https://en.wikipedia.org/wiki/User:JoJan) | 1,457 |
+| 2026-12-17 16:11:06 | [Dela Mahama](https://en.wikipedia.org/wiki/Dela_Mahama) | [1Kdee22](https://en.wikipedia.org/wiki/User:1Kdee22) | 466 |
+| 2026-12-17 16:12:15 | [Solar electric locomotive](https://en.wikipedia.org/wiki/Solar_electric_locomotive) | [Ezel Osman](https://en.wikipedia.org/wiki/User:Ezel_Osman) | 525 |
+| 2026-12-17 16:12:39 | [Gonzalez v. Crosby](https://en.wikipedia.org/wiki/Gonzalez_v._Crosby) | [Lethargilistic](https://en.wikipedia.org/wiki/User:Lethargilistic) | 2,956 |
+| 2026-12-17 16:13:28 | [Quintin Smith](https://en.wikipedia.org/wiki/Quintin_Smith) | [WikiOriginal-9](https://en.wikipedia.org/wiki/User:WikiOriginal-9) | 4,130 |
+| 2026-12-17 16:15:04 | [PC vs. Mac](https://en.wikipedia.org/wiki/PC_vs._Mac) | [Sbb1413](https://en.wikipedia.org/wiki/User:Sbb1413) | 92 |
+| 2026-12-17 16:15:46 | [Edward Szymański Memorial](https://en.wikipedia.org/wiki/Edward_Szyma%C5%84ski_Memorial) | [Artemis Andromeda](https://en.wikipedia.org/wiki/User:Artemis_Andromeda) | 3,276 |
+| 2026-12-17 16:18:50 | [Bathyberthella tomasi](https://en.wikipedia.org/wiki/Bathyberthella_tomasi) | [JoJan](https://en.wikipedia.org/wiki/User:JoJan) | 1,457 |
+| 2026-12-17 16:22:49 | [Pierre Chatillon](https://en.wikipedia.org/wiki/Pierre_Chatillon) | [Jmanlucas](https://en.wikipedia.org/wiki/User:Jmanlucas) | 4,736 |
