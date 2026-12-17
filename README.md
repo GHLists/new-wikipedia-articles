@@ -13,54 +13,44 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-17 00:21 UTC](data/en/new-articles-2026-12-17T00-21-30Z.csv) | 22 |
-| Japanese | `ja` | [2026-12-17 00:21 UTC](data/ja/new-articles-2026-12-17T00-21-30Z.csv) | 6 |
-| Chinese | `zh` | [2026-12-17 00:21 UTC](data/zh/new-articles-2026-12-17T00-21-30Z.csv) | 1 |
-| French | `fr` | [2026-12-17 00:21 UTC](data/fr/new-articles-2026-12-17T00-21-30Z.csv) | 3 |
-| German | `de` | [2026-12-17 00:21 UTC](data/de/new-articles-2026-12-17T00-21-30Z.csv) | 8 |
-| Russian | `ru` | [2026-12-17 00:21 UTC](data/ru/new-articles-2026-12-17T00-21-30Z.csv) | 2 |
-| Spanish | `es` | [2026-12-17 00:21 UTC](data/es/new-articles-2026-12-17T00-21-30Z.csv) | 14 |
-| Italian | `it` | [2026-12-17 00:21 UTC](data/it/new-articles-2026-12-17T00-21-30Z.csv) | 4 |
-| Portuguese | `pt` | [2026-12-17 00:21 UTC](data/pt/new-articles-2026-12-17T00-21-30Z.csv) | 4 |
-| Polish | `pl` | [2026-12-17 00:21 UTC](data/pl/new-articles-2026-12-17T00-21-30Z.csv) | 4 |
-| Arabic | `ar` | [2026-12-17 00:21 UTC](data/ar/new-articles-2026-12-17T00-21-30Z.csv) | 5 |
-| Persian | `fa` | [2026-12-17 00:21 UTC](data/fa/new-articles-2026-12-17T00-21-30Z.csv) | 3 |
-| Turkish | `tr` | [2026-12-17 00:21 UTC](data/tr/new-articles-2026-12-17T00-21-30Z.csv) | 3 |
-| Hebrew | `he` | [2026-12-17 00:21 UTC](data/he/new-articles-2026-12-17T00-21-30Z.csv) | 1 |
+| English | `en` | [2026-12-17 01:23 UTC](data/en/new-articles-2026-12-17T01-23-19Z.csv) | 12 |
+| Japanese | `ja` | [2026-12-17 01:23 UTC](data/ja/new-articles-2026-12-17T01-23-19Z.csv) | 18 |
+| Chinese | `zh` | [2026-12-17 01:23 UTC](data/zh/new-articles-2026-12-17T01-23-19Z.csv) | 4 |
+| French | `fr` | [2026-12-17 01:23 UTC](data/fr/new-articles-2026-12-17T01-23-19Z.csv) | 2 |
+| German | `de` | [2026-12-17 01:23 UTC](data/de/new-articles-2026-12-17T01-23-19Z.csv) | 4 |
+| Russian | `ru` | [2026-12-17 01:23 UTC](data/ru/new-articles-2026-12-17T01-23-19Z.csv) | 2 |
+| Spanish | `es` | [2026-12-17 01:23 UTC](data/es/new-articles-2026-12-17T01-23-19Z.csv) | 5 |
+| Italian | `it` | [2026-12-17 01:23 UTC](data/it/new-articles-2026-12-17T01-23-19Z.csv) | 2 |
+| Portuguese | `pt` | [2026-12-17 01:23 UTC](data/pt/new-articles-2026-12-17T01-23-19Z.csv) | 11 |
+| Polish | `pl` | [2026-12-17 01:23 UTC](data/pl/new-articles-2026-12-17T01-23-19Z.csv) | 1 |
+| Arabic | `ar` | [2026-12-17 01:23 UTC](data/ar/new-articles-2026-12-17T01-23-19Z.csv) | 8 |
+| Persian | `fa` | [2026-12-17 01:23 UTC](data/fa/new-articles-2026-12-17T01-23-19Z.csv) | 1 |
+| Turkish | `tr` | [2026-12-17 01:23 UTC](data/tr/new-articles-2026-12-17T01-23-19Z.csv) | 2 |
+| Hebrew | `he` | [2026-12-17 01:23 UTC](data/he/new-articles-2026-12-17T01-23-19Z.csv) | 1 |
 | Swedish | `sv` | [2026-12-17 00:21 UTC](data/sv/new-articles-2026-12-17T00-21-30Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-17 00:21 UTC](data/nl/new-articles-2026-12-17T00-21-30Z.csv) | 1 |
-| Korean | `ko` | [2026-12-16 22:19 UTC](data/ko/new-articles-2026-12-16T22-19-15Z.csv) | 1 |
-| Indonesian | `id` | [2026-12-17 00:21 UTC](data/id/new-articles-2026-12-17T00-21-30Z.csv) | 1 |
-| Ukrainian | `uk` | [2026-12-17 00:21 UTC](data/uk/new-articles-2026-12-17T00-21-30Z.csv) | 3 |
-| Vietnamese | `vi` | [2026-12-16 21:20 UTC](data/vi/new-articles-2026-12-16T21-20-19Z.csv) | 1 |
+| Dutch | `nl` | [2026-12-17 01:23 UTC](data/nl/new-articles-2026-12-17T01-23-19Z.csv) | 1 |
+| Korean | `ko` | [2026-12-17 01:23 UTC](data/ko/new-articles-2026-12-17T01-23-19Z.csv) | 2 |
+| Indonesian | `id` | [2026-12-17 01:23 UTC](data/id/new-articles-2026-12-17T01-23-19Z.csv) | 3 |
+| Ukrainian | `uk` | [2026-12-17 01:23 UTC](data/uk/new-articles-2026-12-17T01-23-19Z.csv) | 3 |
+| Vietnamese | `vi` | [2026-12-17 01:23 UTC](data/vi/new-articles-2026-12-17T01-23-19Z.csv) | 2 |
 
-## English (en) — 2026-12-17 00:21 UTC
+## English (en) — 2026-12-17 01:23 UTC
 
-New articles created between 2026-12-16 23:19 UTC and 2026-12-17 00:21 UTC.
+New articles created between 2026-12-17 00:21 UTC and 2026-12-17 01:23 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-17T00-21-30Z.csv)
+[Full CSV](data/en/new-articles-2026-12-17T01-23-19Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-16 23:20:33 | [Reismüller](https://en.wikipedia.org/wiki/Reism%C3%BCller) | [Beta Beta Beta](https://en.wikipedia.org/wiki/User:Beta_Beta_Beta) | 328 |
-| 2026-12-16 23:21:44 | [Florida Film Critics Circle Awards 2026](https://en.wikipedia.org/wiki/Florida_Film_Critics_Circle_Awards_2026) | [JuliánLeiva66](https://en.wikipedia.org/wiki/User:Juli%C3%A1nLeiva66) | 9,954 |
-| 2026-12-16 23:22:23 | [Robert Manson Myers](https://en.wikipedia.org/wiki/Robert_Manson_Myers) | [Golan1911](https://en.wikipedia.org/wiki/User:Golan1911) | 4,900 |
-| 2026-12-16 23:24:51 | [The Shambles, English Channel](https://en.wikipedia.org/wiki/The_Shambles%2C_English_Channel) | [Derek Andrews](https://en.wikipedia.org/wiki/User:Derek_Andrews) | 6,371 |
-| 2026-12-16 23:25:11 | [2005 North Dakota Fighting Sioux football team](https://en.wikipedia.org/wiki/2005_North_Dakota_Fighting_Sioux_football_team) | [Patriarca12](https://en.wikipedia.org/wiki/User:Patriarca12) | 9,166 |
-| 2026-12-16 23:30:47 | [Harold Willocks](https://en.wikipedia.org/wiki/Harold_Willocks) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 2,618 |
-| 2026-12-16 23:31:54 | [Ilhados com a Sogra season 3](https://en.wikipedia.org/wiki/Ilhados_com_a_Sogra_season_3) | [Afr12run](https://en.wikipedia.org/wiki/User:Afr12run) | 7,630 |
-| 2026-12-16 23:34:54 | [Seattle Film Critics Society Award for Best Screenplay](https://en.wikipedia.org/wiki/Seattle_Film_Critics_Society_Award_for_Best_Screenplay) | [Jabberwocky7297](https://en.wikipedia.org/wiki/User:Jabberwocky7297) | 11,752 |
-| 2026-12-16 23:40:34 | [Ilhados com a Sogra season 4](https://en.wikipedia.org/wiki/Ilhados_com_a_Sogra_season_4) | [Afr12run](https://en.wikipedia.org/wiki/User:Afr12run) | 8,919 |
-| 2026-12-16 23:40:34 | [2027 World Rugby Junior World Championship](https://en.wikipedia.org/wiki/2027_World_Rugby_Junior_World_Championship) | [MarioBayo](https://en.wikipedia.org/wiki/User:MarioBayo) | 22,044 |
-| 2026-12-16 23:43:56 | [Memecylon ovatifolium](https://en.wikipedia.org/wiki/Memecylon_ovatifolium) | [Tom Radulovich](https://en.wikipedia.org/wiki/User:Tom_Radulovich) | 1,276 |
-| 2026-12-16 23:46:36 | [Michael Mills (footballer)](https://en.wikipedia.org/wiki/Michael_Mills_%28footballer%29) | [Das osmnezz](https://en.wikipedia.org/wiki/User:Das_osmnezz) | 4,922 |
-| 2026-12-16 23:52:58 | [Heterotheca scelionis](https://en.wikipedia.org/wiki/Heterotheca_scelionis) | [HolyEgg](https://en.wikipedia.org/wiki/User:HolyEgg) | 1,535 |
-| 2026-12-16 23:52:59 | [Oroondates](https://en.wikipedia.org/wiki/Oroondates) | [Auteuil-Passy](https://en.wikipedia.org/wiki/User:Auteuil-Passy) | 234 |
-| 2026-12-16 23:53:19 | [Lasioglossum nefrens](https://en.wikipedia.org/wiki/Lasioglossum_nefrens) | [Maias](https://en.wikipedia.org/wiki/User:Maias) | 2,745 |
-| 2026-12-17 00:02:50 | [Dallas–Fort Worth Film Critics Association Awards 2026](https://en.wikipedia.org/wiki/Dallas%E2%80%93Fort_Worth_Film_Critics_Association_Awards_2026) | [JuliánLeiva66](https://en.wikipedia.org/wiki/User:Juli%C3%A1nLeiva66) | 11,140 |
-| 2026-12-17 00:05:20 | [Operation Clean Sweep (Papua)](https://en.wikipedia.org/wiki/Operation_Clean_Sweep_%28Papua%29) | [Bestiea192](https://en.wikipedia.org/wiki/User:Bestiea192) | 12,285 |
-| 2026-12-17 00:06:30 | [Samuel Gaussen](https://en.wikipedia.org/wiki/Samuel_Gaussen) | [Pickersgill-Cunliffe](https://en.wikipedia.org/wiki/User:Pickersgill-Cunliffe) | 10,510 |
-| 2026-12-17 00:16:13 | [Shisen Hanten](https://en.wikipedia.org/wiki/Shisen_Hanten) | [Another Believer](https://en.wikipedia.org/wiki/User:Another_Believer) | 2,083 |
-| 2026-12-17 00:19:43 | [2027 in archosaur paleontology](https://en.wikipedia.org/wiki/2027_in_archosaur_paleontology) | [Atlantis536](https://en.wikipedia.org/wiki/User:Atlantis536) | 2,910 |
-| 2026-12-17 00:20:19 | [Ma Xiaohui (born 1966)](https://en.wikipedia.org/wiki/Ma_Xiaohui_%28born_1966%29) | [The Account 2](https://en.wikipedia.org/wiki/User:The_Account_2) | 12,258 |
-| 2026-12-17 00:21:01 | [5th Engineer Regiment](https://en.wikipedia.org/wiki/5th_Engineer_Regiment) | [Mdewman6](https://en.wikipedia.org/wiki/User:Mdewman6) | 341 |
+| 2026-12-17 00:32:18 | [Domestic Three (D3)](https://en.wikipedia.org/wiki/Domestic_Three_%28D3%29) | [Sakib H Hridoy](https://en.wikipedia.org/wiki/User:Sakib_H_Hridoy) | 5,646 |
+| 2026-12-17 00:33:39 | [RebVeil79](https://en.wikipedia.org/wiki/RebVeil79) | [Joedimit](https://en.wikipedia.org/wiki/User:Joedimit) | 1,434 |
+| 2026-12-17 00:38:02 | [Fitterer](https://en.wikipedia.org/wiki/Fitterer) | [Beta Beta Beta](https://en.wikipedia.org/wiki/User:Beta_Beta_Beta) | 364 |
+| 2026-12-17 00:43:38 | [Tenshima](https://en.wikipedia.org/wiki/Tenshima) | [Another Believer](https://en.wikipedia.org/wiki/User:Another_Believer) | 1,863 |
+| 2026-12-17 00:45:34 | [Soul Quest Church of Mother Earth](https://en.wikipedia.org/wiki/Soul_Quest_Church_of_Mother_Earth) | [AlyInWikiWonderland](https://en.wikipedia.org/wiki/User:AlyInWikiWonderland) | 16,307 |
+| 2026-12-17 00:50:00 | [PATE1](https://en.wikipedia.org/wiki/PATE1) | [Rkott](https://en.wikipedia.org/wiki/User:Rkott) | 3,112 |
+| 2026-12-17 00:52:10 | [2027 Tennessee Volunteers football team](https://en.wikipedia.org/wiki/2027_Tennessee_Volunteers_football_team) | [B.holm2093](https://en.wikipedia.org/wiki/User:B.holm2093) | 5,342 |
+| 2026-12-17 00:52:21 | [Conneaut Creek AVA](https://en.wikipedia.org/wiki/Conneaut_Creek_AVA) | [Bf2002](https://en.wikipedia.org/wiki/User:Bf2002) | 16,754 |
+| 2026-12-17 01:06:39 | [Huiling Shang](https://en.wikipedia.org/wiki/Huiling_Shang) | [David Eppstein](https://en.wikipedia.org/wiki/User:David_Eppstein) | 2,859 |
+| 2026-12-17 01:13:25 | [Olivier Schmitz](https://en.wikipedia.org/wiki/Olivier_Schmitz) | [Waltuh Heisenberg](https://en.wikipedia.org/wiki/User:Waltuh_Heisenberg) | 1,346 |
+| 2026-12-17 01:14:23 | [Clete Casper](https://en.wikipedia.org/wiki/Clete_Casper) | [Matt Di Stefana](https://en.wikipedia.org/wiki/User:Matt_Di_Stefana) | 5,152 |
+| 2026-12-17 01:17:54 | [Lasioglossum aquilonium](https://en.wikipedia.org/wiki/Lasioglossum_aquilonium) | [Maias](https://en.wikipedia.org/wiki/User:Maias) | 2,602 |
