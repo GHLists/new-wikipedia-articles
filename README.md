@@ -13,52 +13,47 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-18 09:21 UTC](data/en/new-articles-2026-12-18T09-21-22Z.csv) | 20 |
-| Japanese | `ja` | [2026-12-18 09:21 UTC](data/ja/new-articles-2026-12-18T09-21-22Z.csv) | 19 |
-| Chinese | `zh` | [2026-12-18 09:21 UTC](data/zh/new-articles-2026-12-18T09-21-22Z.csv) | 12 |
-| French | `fr` | [2026-12-18 09:21 UTC](data/fr/new-articles-2026-12-18T09-21-22Z.csv) | 5 |
-| German | `de` | [2026-12-18 09:21 UTC](data/de/new-articles-2026-12-18T09-21-22Z.csv) | 7 |
-| Russian | `ru` | [2026-12-18 09:21 UTC](data/ru/new-articles-2026-12-18T09-21-22Z.csv) | 14 |
-| Spanish | `es` | [2026-12-18 09:21 UTC](data/es/new-articles-2026-12-18T09-21-22Z.csv) | 9 |
-| Italian | `it` | [2026-12-18 09:21 UTC](data/it/new-articles-2026-12-18T09-21-22Z.csv) | 10 |
-| Portuguese | `pt` | [2026-12-18 08:18 UTC](data/pt/new-articles-2026-12-18T08-18-51Z.csv) | 1 |
-| Polish | `pl` | [2026-12-18 09:21 UTC](data/pl/new-articles-2026-12-18T09-21-22Z.csv) | 3 |
-| Arabic | `ar` | [2026-12-18 09:21 UTC](data/ar/new-articles-2026-12-18T09-21-22Z.csv) | 7 |
-| Persian | `fa` | [2026-12-18 09:21 UTC](data/fa/new-articles-2026-12-18T09-21-22Z.csv) | 22 |
-| Turkish | `tr` | [2026-12-18 09:21 UTC](data/tr/new-articles-2026-12-18T09-21-22Z.csv) | 1 |
-| Hebrew | `he` | [2026-12-18 09:21 UTC](data/he/new-articles-2026-12-18T09-21-22Z.csv) | 5 |
-| Swedish | `sv` | [2026-12-18 09:21 UTC](data/sv/new-articles-2026-12-18T09-21-22Z.csv) | 7 |
-| Dutch | `nl` | [2026-12-18 09:21 UTC](data/nl/new-articles-2026-12-18T09-21-22Z.csv) | 3 |
-| Korean | `ko` | [2026-12-18 08:18 UTC](data/ko/new-articles-2026-12-18T08-18-51Z.csv) | 3 |
-| Indonesian | `id` | [2026-12-18 09:21 UTC](data/id/new-articles-2026-12-18T09-21-22Z.csv) | 2 |
-| Ukrainian | `uk` | [2026-12-18 09:21 UTC](data/uk/new-articles-2026-12-18T09-21-22Z.csv) | 9 |
-| Vietnamese | `vi` | [2026-12-18 09:21 UTC](data/vi/new-articles-2026-12-18T09-21-22Z.csv) | 2 |
+| English | `en` | [2026-12-18 10:19 UTC](data/en/new-articles-2026-12-18T10-19-44Z.csv) | 15 |
+| Japanese | `ja` | [2026-12-18 10:19 UTC](data/ja/new-articles-2026-12-18T10-19-44Z.csv) | 13 |
+| Chinese | `zh` | [2026-12-18 10:19 UTC](data/zh/new-articles-2026-12-18T10-19-44Z.csv) | 12 |
+| French | `fr` | [2026-12-18 10:19 UTC](data/fr/new-articles-2026-12-18T10-19-44Z.csv) | 12 |
+| German | `de` | [2026-12-18 10:19 UTC](data/de/new-articles-2026-12-18T10-19-44Z.csv) | 8 |
+| Russian | `ru` | [2026-12-18 10:19 UTC](data/ru/new-articles-2026-12-18T10-19-44Z.csv) | 7 |
+| Spanish | `es` | [2026-12-18 10:19 UTC](data/es/new-articles-2026-12-18T10-19-44Z.csv) | 10 |
+| Italian | `it` | [2026-12-18 10:19 UTC](data/it/new-articles-2026-12-18T10-19-44Z.csv) | 10 |
+| Portuguese | `pt` | [2026-12-18 10:19 UTC](data/pt/new-articles-2026-12-18T10-19-44Z.csv) | 4 |
+| Polish | `pl` | [2026-12-18 10:19 UTC](data/pl/new-articles-2026-12-18T10-19-44Z.csv) | 1 |
+| Arabic | `ar` | [2026-12-18 10:19 UTC](data/ar/new-articles-2026-12-18T10-19-44Z.csv) | 5 |
+| Persian | `fa` | [2026-12-18 10:19 UTC](data/fa/new-articles-2026-12-18T10-19-44Z.csv) | 15 |
+| Turkish | `tr` | [2026-12-18 10:19 UTC](data/tr/new-articles-2026-12-18T10-19-44Z.csv) | 1 |
+| Hebrew | `he` | [2026-12-18 10:19 UTC](data/he/new-articles-2026-12-18T10-19-44Z.csv) | 4 |
+| Swedish | `sv` | [2026-12-18 10:19 UTC](data/sv/new-articles-2026-12-18T10-19-44Z.csv) | 5 |
+| Dutch | `nl` | [2026-12-18 10:19 UTC](data/nl/new-articles-2026-12-18T10-19-44Z.csv) | 4 |
+| Korean | `ko` | [2026-12-18 10:19 UTC](data/ko/new-articles-2026-12-18T10-19-44Z.csv) | 1 |
+| Indonesian | `id` | [2026-12-18 10:19 UTC](data/id/new-articles-2026-12-18T10-19-44Z.csv) | 7 |
+| Ukrainian | `uk` | [2026-12-18 10:19 UTC](data/uk/new-articles-2026-12-18T10-19-44Z.csv) | 8 |
+| Vietnamese | `vi` | [2026-12-18 10:19 UTC](data/vi/new-articles-2026-12-18T10-19-44Z.csv) | 2 |
 
-## English (en) — 2026-12-18 09:21 UTC
+## English (en) — 2026-12-18 10:19 UTC
 
-New articles created between 2026-12-18 08:18 UTC and 2026-12-18 09:21 UTC.
+New articles created between 2026-12-18 09:21 UTC and 2026-12-18 10:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-18T09-21-22Z.csv)
+[Full CSV](data/en/new-articles-2026-12-18T10-19-44Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-18 08:19:17 | [Shahr-e Ziba Metro Station](https://en.wikipedia.org/wiki/Shahr-e_Ziba_Metro_Station) | [The.shahab](https://en.wikipedia.org/wiki/User:The.shahab) | 507 |
-| 2026-12-18 08:19:51 | [2027 Ulsan HD FC season](https://en.wikipedia.org/wiki/2027_Ulsan_HD_FC_season) | [Iancash81](https://en.wikipedia.org/wiki/User:Iancash81) | 17,627 |
-| 2026-12-18 08:22:19 | [List of Azerbaijan football transfers winter 2026–27](https://en.wikipedia.org/wiki/List_of_Azerbaijan_football_transfers_winter_2026%E2%80%9327) | [Klio654](https://en.wikipedia.org/wiki/User:Klio654) | 2,573 |
-| 2026-12-18 08:31:43 | [Ayatollah Kashani Metro Station](https://en.wikipedia.org/wiki/Ayatollah_Kashani_Metro_Station) | [The.shahab](https://en.wikipedia.org/wiki/User:The.shahab) | 1,019 |
-| 2026-12-18 08:31:50 | [1987 UCI Road World Championships – Women's road race](https://en.wikipedia.org/wiki/1987_UCI_Road_World_Championships_%E2%80%93_Women%27s_road_race) | [Kiwipete](https://en.wikipedia.org/wiki/User:Kiwipete) | 10,582 |
-| 2026-12-18 08:32:59 | [Hubert R. Hudson](https://en.wikipedia.org/wiki/Hubert_R._Hudson) | [Koala15](https://en.wikipedia.org/wiki/User:Koala15) | 1,353 |
-| 2026-12-18 08:43:50 | [Shahid Sattari Metro Station](https://en.wikipedia.org/wiki/Shahid_Sattari_Metro_Station) | [The.shahab](https://en.wikipedia.org/wiki/User:The.shahab) | 678 |
-| 2026-12-18 08:46:08 | [Rentap (album)](https://en.wikipedia.org/wiki/Rentap_%28album%29) | [ArtificialHumanity](https://en.wikipedia.org/wiki/User:ArtificialHumanity) | 3,550 |
-| 2026-12-18 08:52:53 | [Historiography of Japanese feudalism](https://en.wikipedia.org/wiki/Historiography_of_Japanese_feudalism) | [Plifal](https://en.wikipedia.org/wiki/User:Plifal) | 51,368 |
-| 2026-12-18 08:57:45 | [Vidur Neeti](https://en.wikipedia.org/wiki/Vidur_Neeti) | [Sntshkumar750](https://en.wikipedia.org/wiki/User:Sntshkumar750) | 1,781 |
-| 2026-12-18 08:57:47 | [Shahid Ashrafi Esfahani Metro Station](https://en.wikipedia.org/wiki/Shahid_Ashrafi_Esfahani_Metro_Station) | [The.shahab](https://en.wikipedia.org/wiki/User:The.shahab) | 639 |
-| 2026-12-18 08:59:03 | [Cliódhna O'Connor (academic)](https://en.wikipedia.org/wiki/Cli%C3%B3dhna_O%27Connor_%28academic%29) | [Jesswade88](https://en.wikipedia.org/wiki/User:Jesswade88) | 6,176 |
-| 2026-12-18 09:03:23 | [Louis Boyd (baseball)](https://en.wikipedia.org/wiki/Louis_Boyd_%28baseball%29) | [HonkBase](https://en.wikipedia.org/wiki/User:HonkBase) | 6,469 |
-| 2026-12-18 09:04:33 | [Andrea Bolaños Vargas](https://en.wikipedia.org/wiki/Andrea_Bola%C3%B1os_Vargas) | [Victuallers](https://en.wikipedia.org/wiki/User:Victuallers) | 3,670 |
-| 2026-12-18 09:06:56 | [Seok-jin](https://en.wikipedia.org/wiki/Seok-jin) | [NelsonLee20042020](https://en.wikipedia.org/wiki/User:NelsonLee20042020) | 842 |
-| 2026-12-18 09:09:02 | [Yadegar-e Emam Metro Station](https://en.wikipedia.org/wiki/Yadegar-e_Emam_Metro_Station) | [The.shahab](https://en.wikipedia.org/wiki/User:The.shahab) | 1,107 |
-| 2026-12-18 09:11:08 | [Yevgeny Dergayev](https://en.wikipedia.org/wiki/Yevgeny_Dergayev) | [Yeahhellyeah](https://en.wikipedia.org/wiki/User:Yeahhellyeah) | 8,036 |
-| 2026-12-18 09:13:12 | [4C 00.46](https://en.wikipedia.org/wiki/4C_00.46) | [Galaxybeing](https://en.wikipedia.org/wiki/User:Galaxybeing) | 8,260 |
-| 2026-12-18 09:18:06 | [Loushui River Bridge](https://en.wikipedia.org/wiki/Loushui_River_Bridge) | [Glabb](https://en.wikipedia.org/wiki/User:Glabb) | 2,867 |
-| 2026-12-18 09:20:29 | [Marzdaran Metro Station](https://en.wikipedia.org/wiki/Marzdaran_Metro_Station) | [The.shahab](https://en.wikipedia.org/wiki/User:The.shahab) | 991 |
+| 2026-12-18 09:21:22 | [Shaam Se Pehley](https://en.wikipedia.org/wiki/Shaam_Se_Pehley) | [Qoeudjsn](https://en.wikipedia.org/wiki/User:Qoeudjsn) | 898 |
+| 2026-12-18 09:27:44 | [Stamp's Mill, Faldingworth](https://en.wikipedia.org/wiki/Stamp%27s_Mill%2C_Faldingworth) | [Mjroots](https://en.wikipedia.org/wiki/User:Mjroots) | 3,205 |
+| 2026-12-18 09:32:39 | [2027 Pohang Steelers season](https://en.wikipedia.org/wiki/2027_Pohang_Steelers_season) | [Iancash81](https://en.wikipedia.org/wiki/User:Iancash81) | 23,484 |
+| 2026-12-18 09:33:40 | [Liam Pettersson](https://en.wikipedia.org/wiki/Liam_Pettersson) | [Ho-ju-96](https://en.wikipedia.org/wiki/User:Ho-ju-96) | 1,762 |
+| 2026-12-18 09:34:50 | [Dresden Peace Prize](https://en.wikipedia.org/wiki/Dresden_Peace_Prize) | [Yadsalohcin](https://en.wikipedia.org/wiki/User:Yadsalohcin) | 7,289 |
+| 2026-12-18 09:34:57 | [2025 term United States Supreme Court opinions of Amy Coney Barrett](https://en.wikipedia.org/wiki/2025_term_United_States_Supreme_Court_opinions_of_Amy_Coney_Barrett) | [Eithersummer](https://en.wikipedia.org/wiki/User:Eithersummer) | 16,821 |
+| 2026-12-18 09:36:17 | [Maito Fujioka](https://en.wikipedia.org/wiki/Maito_Fujioka) | [Turniner](https://en.wikipedia.org/wiki/User:Turniner) | 5,376 |
+| 2026-12-18 09:36:49 | [Shahrak-e Azmayesh Metro Station](https://en.wikipedia.org/wiki/Shahrak-e_Azmayesh_Metro_Station) | [The.shahab](https://en.wikipedia.org/wiki/User:The.shahab) | 241 |
+| 2026-12-18 09:36:57 | [Udaybhan Karwariya](https://en.wikipedia.org/wiki/Udaybhan_Karwariya) | [Ajinkyasingh](https://en.wikipedia.org/wiki/User:Ajinkyasingh) | 3,932 |
+| 2026-12-18 09:48:51 | [Solid IO](https://en.wikipedia.org/wiki/Solid_IO) | [Dodovit](https://en.wikipedia.org/wiki/User:Dodovit) | 9,970 |
+| 2026-12-18 09:52:33 | [Customs Support Group B.V.](https://en.wikipedia.org/wiki/Customs_Support_Group_B.V.) | [Ravlij Hunri](https://en.wikipedia.org/wiki/User:Ravlij_Hunri) | 1,255 |
+| 2026-12-18 09:55:59 | [Ban Nam Chan (Wang Saphung, Loei)](https://en.wikipedia.org/wiki/Ban_Nam_Chan_%28Wang_Saphung%2C_Loei%29) | [Bollardant](https://en.wikipedia.org/wiki/User:Bollardant) | 7,841 |
+| 2026-12-18 09:59:20 | [Devin Haney vs. Liam Paro](https://en.wikipedia.org/wiki/Devin_Haney_vs._Liam_Paro) | [Kasai3243242](https://en.wikipedia.org/wiki/User:Kasai3243242) | 3,769 |
+| 2026-12-18 10:01:31 | [Wumengshan Bridge](https://en.wikipedia.org/wiki/Wumengshan_Bridge) | [Glabb](https://en.wikipedia.org/wiki/User:Glabb) | 3,910 |
+| 2026-12-18 10:05:35 | [Keldysh Current](https://en.wikipedia.org/wiki/Keldysh_Current) | [Beaber](https://en.wikipedia.org/wiki/User:Beaber) | 4,108 |
