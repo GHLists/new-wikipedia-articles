@@ -13,54 +13,55 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-18 15:18 UTC](data/en/new-articles-2026-12-18T15-18-51Z.csv) | 22 |
-| Japanese | `ja` | [2026-12-18 15:18 UTC](data/ja/new-articles-2026-12-18T15-18-51Z.csv) | 11 |
-| Chinese | `zh` | [2026-12-18 15:18 UTC](data/zh/new-articles-2026-12-18T15-18-51Z.csv) | 4 |
-| French | `fr` | [2026-12-18 15:18 UTC](data/fr/new-articles-2026-12-18T15-18-51Z.csv) | 11 |
-| German | `de` | [2026-12-18 15:18 UTC](data/de/new-articles-2026-12-18T15-18-51Z.csv) | 9 |
-| Russian | `ru` | [2026-12-18 15:18 UTC](data/ru/new-articles-2026-12-18T15-18-51Z.csv) | 14 |
-| Spanish | `es` | [2026-12-18 15:18 UTC](data/es/new-articles-2026-12-18T15-18-51Z.csv) | 2 |
-| Italian | `it` | [2026-12-18 15:18 UTC](data/it/new-articles-2026-12-18T15-18-51Z.csv) | 6 |
-| Portuguese | `pt` | [2026-12-18 15:18 UTC](data/pt/new-articles-2026-12-18T15-18-51Z.csv) | 12 |
-| Polish | `pl` | [2026-12-18 15:18 UTC](data/pl/new-articles-2026-12-18T15-18-51Z.csv) | 12 |
-| Arabic | `ar` | [2026-12-18 15:18 UTC](data/ar/new-articles-2026-12-18T15-18-51Z.csv) | 17 |
-| Persian | `fa` | [2026-12-18 15:18 UTC](data/fa/new-articles-2026-12-18T15-18-51Z.csv) | 9 |
-| Turkish | `tr` | [2026-12-18 15:18 UTC](data/tr/new-articles-2026-12-18T15-18-51Z.csv) | 6 |
-| Hebrew | `he` | [2026-12-18 15:18 UTC](data/he/new-articles-2026-12-18T15-18-51Z.csv) | 8 |
-| Swedish | `sv` | [2026-12-18 15:18 UTC](data/sv/new-articles-2026-12-18T15-18-51Z.csv) | 5 |
-| Dutch | `nl` | [2026-12-18 15:18 UTC](data/nl/new-articles-2026-12-18T15-18-51Z.csv) | 51 |
-| Korean | `ko` | [2026-12-18 15:18 UTC](data/ko/new-articles-2026-12-18T15-18-51Z.csv) | 9 |
-| Indonesian | `id` | [2026-12-18 15:18 UTC](data/id/new-articles-2026-12-18T15-18-51Z.csv) | 4 |
-| Ukrainian | `uk` | [2026-12-18 15:18 UTC](data/uk/new-articles-2026-12-18T15-18-51Z.csv) | 5 |
-| Vietnamese | `vi` | [2026-12-18 15:18 UTC](data/vi/new-articles-2026-12-18T15-18-51Z.csv) | 4 |
+| English | `en` | [2026-12-18 16:19 UTC](data/en/new-articles-2026-12-18T16-19-26Z.csv) | 23 |
+| Japanese | `ja` | [2026-12-18 16:19 UTC](data/ja/new-articles-2026-12-18T16-19-26Z.csv) | 11 |
+| Chinese | `zh` | [2026-12-18 16:19 UTC](data/zh/new-articles-2026-12-18T16-19-26Z.csv) | 11 |
+| French | `fr` | [2026-12-18 16:19 UTC](data/fr/new-articles-2026-12-18T16-19-26Z.csv) | 17 |
+| German | `de` | [2026-12-18 16:19 UTC](data/de/new-articles-2026-12-18T16-19-26Z.csv) | 11 |
+| Russian | `ru` | [2026-12-18 16:19 UTC](data/ru/new-articles-2026-12-18T16-19-26Z.csv) | 10 |
+| Spanish | `es` | [2026-12-18 16:19 UTC](data/es/new-articles-2026-12-18T16-19-26Z.csv) | 16 |
+| Italian | `it` | [2026-12-18 16:19 UTC](data/it/new-articles-2026-12-18T16-19-26Z.csv) | 7 |
+| Portuguese | `pt` | [2026-12-18 16:19 UTC](data/pt/new-articles-2026-12-18T16-19-26Z.csv) | 6 |
+| Polish | `pl` | [2026-12-18 16:19 UTC](data/pl/new-articles-2026-12-18T16-19-26Z.csv) | 7 |
+| Arabic | `ar` | [2026-12-18 16:19 UTC](data/ar/new-articles-2026-12-18T16-19-26Z.csv) | 18 |
+| Persian | `fa` | [2026-12-18 16:19 UTC](data/fa/new-articles-2026-12-18T16-19-26Z.csv) | 17 |
+| Turkish | `tr` | [2026-12-18 16:19 UTC](data/tr/new-articles-2026-12-18T16-19-26Z.csv) | 2 |
+| Hebrew | `he` | [2026-12-18 16:19 UTC](data/he/new-articles-2026-12-18T16-19-26Z.csv) | 10 |
+| Swedish | `sv` | [2026-12-18 16:19 UTC](data/sv/new-articles-2026-12-18T16-19-26Z.csv) | 6 |
+| Dutch | `nl` | [2026-12-18 16:19 UTC](data/nl/new-articles-2026-12-18T16-19-26Z.csv) | 47 |
+| Korean | `ko` | [2026-12-18 16:19 UTC](data/ko/new-articles-2026-12-18T16-19-26Z.csv) | 2 |
+| Indonesian | `id` | [2026-12-18 16:19 UTC](data/id/new-articles-2026-12-18T16-19-26Z.csv) | 2 |
+| Ukrainian | `uk` | [2026-12-18 16:19 UTC](data/uk/new-articles-2026-12-18T16-19-26Z.csv) | 11 |
+| Vietnamese | `vi` | [2026-12-18 16:19 UTC](data/vi/new-articles-2026-12-18T16-19-26Z.csv) | 3 |
 
-## English (en) — 2026-12-18 15:18 UTC
+## English (en) — 2026-12-18 16:19 UTC
 
-New articles created between 2026-12-18 14:22 UTC and 2026-12-18 15:18 UTC.
+New articles created between 2026-12-18 15:18 UTC and 2026-12-18 16:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-18T15-18-51Z.csv)
+[Full CSV](data/en/new-articles-2026-12-18T16-19-26Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-18 14:25:46 | [1976 Portsmouth City Council election](https://en.wikipedia.org/wiki/1976_Portsmouth_City_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 5,540 |
-| 2026-12-18 14:27:40 | [Othman Mohamed](https://en.wikipedia.org/wiki/Othman_Mohamed) | [Amino86](https://en.wikipedia.org/wiki/User:Amino86) | 6,314 |
-| 2026-12-18 14:28:33 | [Modafean-e Salamat Metro Station](https://en.wikipedia.org/wiki/Modafean-e_Salamat_Metro_Station) | [The.shahab](https://en.wikipedia.org/wiki/User:The.shahab) | 476 |
-| 2026-12-18 14:35:38 | [Hemilepistoides](https://en.wikipedia.org/wiki/Hemilepistoides) | [MarrissaM](https://en.wikipedia.org/wiki/User:MarrissaM) | 3,708 |
-| 2026-12-18 14:41:26 | [1990–91 Volán FC season](https://en.wikipedia.org/wiki/1990%E2%80%9391_Vol%C3%A1n_FC_season) | [Rakeck](https://en.wikipedia.org/wiki/User:Rakeck) | 3,419 |
-| 2026-12-18 14:44:25 | [Staycation (company)](https://en.wikipedia.org/wiki/Staycation_%28company%29) | [Jean-PierreCL](https://en.wikipedia.org/wiki/User:Jean-PierreCL) | 4,854 |
-| 2026-12-18 14:46:29 | [Aleksandr Kulkov](https://en.wikipedia.org/wiki/Aleksandr_Kulkov) | [Jmanlucas](https://en.wikipedia.org/wiki/User:Jmanlucas) | 2,983 |
-| 2026-12-18 14:49:18 | [Boostan-e Goftegou Metro Station](https://en.wikipedia.org/wiki/Boostan-e_Goftegou_Metro_Station) | [The.shahab](https://en.wikipedia.org/wiki/User:The.shahab) | 270 |
-| 2026-12-18 14:50:13 | [Stan Cherry](https://en.wikipedia.org/wiki/Stan_Cherry) | [WikiOriginal-9](https://en.wikipedia.org/wiki/User:WikiOriginal-9) | 5,745 |
-| 2026-12-18 14:52:34 | [Nicolas Likulia](https://en.wikipedia.org/wiki/Nicolas_Likulia) | [Elopez76](https://en.wikipedia.org/wiki/User:Elopez76) | 7,051 |
-| 2026-12-18 14:52:44 | [Craiova Christmas Market](https://en.wikipedia.org/wiki/Craiova_Christmas_Market) | [V.A. Zerva](https://en.wikipedia.org/wiki/User:V.A._Zerva) | 9,825 |
-| 2026-12-18 14:54:15 | [Qichao](https://en.wikipedia.org/wiki/Qichao) | [Electron230](https://en.wikipedia.org/wiki/User:Electron230) | 147 |
-| 2026-12-18 14:55:43 | [1979 Portsmouth City Council election](https://en.wikipedia.org/wiki/1979_Portsmouth_City_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 6,175 |
-| 2026-12-18 14:56:08 | [Shadow Has Fallen](https://en.wikipedia.org/wiki/Shadow_Has_Fallen) | [Georgekearse](https://en.wikipedia.org/wiki/User:Georgekearse) | 935 |
-| 2026-12-18 14:58:05 | [France Digitale](https://en.wikipedia.org/wiki/France_Digitale) | [Jean-PierreCL](https://en.wikipedia.org/wiki/User:Jean-PierreCL) | 4,547 |
-| 2026-12-18 14:58:13 | [The Kite's Mistake](https://en.wikipedia.org/wiki/The_Kite%27s_Mistake) | [Sevilledade](https://en.wikipedia.org/wiki/User:Sevilledade) | 2,509 |
-| 2026-12-18 14:58:24 | [Paprika (TV series)](https://en.wikipedia.org/wiki/Paprika_%28TV_series%29) | [Hillsilo](https://en.wikipedia.org/wiki/User:Hillsilo) | 61 |
-| 2026-12-18 15:01:08 | [Catharsius platypus](https://en.wikipedia.org/wiki/Catharsius_platypus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,981 |
-| 2026-12-18 15:01:35 | [Shahid Dadman Metro Station](https://en.wikipedia.org/wiki/Shahid_Dadman_Metro_Station) | [The.shahab](https://en.wikipedia.org/wiki/User:The.shahab) | 1,090 |
-| 2026-12-18 15:01:58 | [Dharam Singh Sethi](https://en.wikipedia.org/wiki/Dharam_Singh_Sethi) | [No username 771](https://en.wikipedia.org/wiki/User:No_username_771) | 5,542 |
-| 2026-12-18 15:04:09 | [Catharsius sesostris](https://en.wikipedia.org/wiki/Catharsius_sesostris) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,309 |
-| 2026-12-18 15:14:41 | [Meydan-e Ketab Metro Station](https://en.wikipedia.org/wiki/Meydan-e_Ketab_Metro_Station) | [The.shahab](https://en.wikipedia.org/wiki/User:The.shahab) | 450 |
+| 2026-12-18 15:19:31 | [Lula's lucky tie](https://en.wikipedia.org/wiki/Lula%27s_lucky_tie) | [Ipedecha](https://en.wikipedia.org/wiki/User:Ipedecha) | 28,140 |
+| 2026-12-18 15:23:38 | [Form 5471](https://en.wikipedia.org/wiki/Form_5471) | [Dtd123](https://en.wikipedia.org/wiki/User:Dtd123) | 2,219 |
+| 2026-12-18 15:23:48 | [Edgars Štelmahers](https://en.wikipedia.org/wiki/Edgars_%C5%A0telmahers) | [THeShavidow1](https://en.wikipedia.org/wiki/User:THeShavidow1) | 1,523 |
+| 2026-12-18 15:24:52 | [Pete Velasco (labor leader)](https://en.wikipedia.org/wiki/Pete_Velasco_%28labor_leader%29) | [Elsabeta](https://en.wikipedia.org/wiki/User:Elsabeta) | 3,303 |
+| 2026-12-18 15:29:07 | [1983 Portsmouth City Council election](https://en.wikipedia.org/wiki/1983_Portsmouth_City_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 6,070 |
+| 2026-12-18 15:32:09 | [Catharsius phidias](https://en.wikipedia.org/wiki/Catharsius_phidias) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,989 |
+| 2026-12-18 15:35:46 | [Pete Velasco, Agricultural Workers Organizing Committee](https://en.wikipedia.org/wiki/Pete_Velasco%2C_Agricultural_Workers_Organizing_Committee) | [Elsabeta](https://en.wikipedia.org/wiki/User:Elsabeta) | 3,303 |
+| 2026-12-18 15:41:53 | [Keeley Dockter](https://en.wikipedia.org/wiki/Keeley_Dockter) | [Jagfan71](https://en.wikipedia.org/wiki/User:Jagfan71) | 10,068 |
+| 2026-12-18 15:43:05 | [Pavel Černocký](https://en.wikipedia.org/wiki/Pavel_%C4%8Cernock%C3%BD) | [Thriley](https://en.wikipedia.org/wiki/User:Thriley) | 374 |
+| 2026-12-18 15:44:48 | [St James Church, Swimbridge](https://en.wikipedia.org/wiki/St_James_Church%2C_Swimbridge) | [MauraWen](https://en.wikipedia.org/wiki/User:MauraWen) | 7,387 |
+| 2026-12-18 15:48:39 | [John Robert Dicksee](https://en.wikipedia.org/wiki/John_Robert_Dicksee) | [RanulfLampard](https://en.wikipedia.org/wiki/User:RanulfLampard) | 3,703 |
+| 2026-12-18 15:49:17 | [Digidi Digidi](https://en.wikipedia.org/wiki/Digidi_Digidi) | [Hobit](https://en.wikipedia.org/wiki/User:Hobit) | 3,273 |
+| 2026-12-18 15:50:55 | [1984 Portsmouth City Council election](https://en.wikipedia.org/wiki/1984_Portsmouth_City_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 6,512 |
+| 2026-12-18 15:52:50 | [Kensal E. van Holde](https://en.wikipedia.org/wiki/Kensal_E._van_Holde) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 2,742 |
+| 2026-12-18 15:54:41 | [Ideal Matches](https://en.wikipedia.org/wiki/Ideal_Matches) | [Sevilledade](https://en.wikipedia.org/wiki/User:Sevilledade) | 2,476 |
+| 2026-12-18 15:58:21 | [Dynamic Duo (2028 film)](https://en.wikipedia.org/wiki/Dynamic_Duo_%282028_film%29) | [Nikolai Kurbatov](https://en.wikipedia.org/wiki/User:Nikolai_Kurbatov) | 1,382 |
+| 2026-12-18 16:00:59 | [Roberto Platé](https://en.wikipedia.org/wiki/Roberto_Plat%C3%A9) | [Jmanlucas](https://en.wikipedia.org/wiki/User:Jmanlucas) | 5,210 |
+| 2026-12-18 16:01:18 | [Josefine Engstrand](https://en.wikipedia.org/wiki/Josefine_Engstrand) | [Maniakilljoy97](https://en.wikipedia.org/wiki/User:Maniakilljoy97) | 12,432 |
+| 2026-12-18 16:05:48 | [Bennett G. Galef Jr](https://en.wikipedia.org/wiki/Bennett_G._Galef_Jr) | [Brandonphiledu](https://en.wikipedia.org/wiki/User:Brandonphiledu) | 8,147 |
+| 2026-12-18 16:08:11 | [Jung Won Sun](https://en.wikipedia.org/wiki/Jung_Won_Sun) | [Yunstkd](https://en.wikipedia.org/wiki/User:Yunstkd) | 1,909 |
+| 2026-12-18 16:10:28 | [The Beauty Tech Group](https://en.wikipedia.org/wiki/The_Beauty_Tech_Group) | [Dormskirk](https://en.wikipedia.org/wiki/User:Dormskirk) | 3,432 |
+| 2026-12-18 16:10:38 | [Edmund Leo B. Rico](https://en.wikipedia.org/wiki/Edmund_Leo_B._Rico) | [UtherSRG](https://en.wikipedia.org/wiki/User:UtherSRG) | 88 |
+| 2026-12-18 16:12:31 | [Dilshod Murtozoev](https://en.wikipedia.org/wiki/Dilshod_Murtozoev) | [Umarxon III](https://en.wikipedia.org/wiki/User:Umarxon_III) | 3,855 |
