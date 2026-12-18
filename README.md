@@ -13,44 +13,52 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-18 02:21 UTC](data/en/new-articles-2026-12-18T02-21-22Z.csv) | 12 |
-| Japanese | `ja` | [2026-12-18 02:21 UTC](data/ja/new-articles-2026-12-18T02-21-22Z.csv) | 3 |
-| Chinese | `zh` | [2026-12-18 02:21 UTC](data/zh/new-articles-2026-12-18T02-21-22Z.csv) | 4 |
-| French | `fr` | [2026-12-18 02:21 UTC](data/fr/new-articles-2026-12-18T02-21-22Z.csv) | 4 |
-| German | `de` | [2026-12-18 01:20 UTC](data/de/new-articles-2026-12-18T01-20-05Z.csv) | 5 |
-| Russian | `ru` | [2026-12-18 02:21 UTC](data/ru/new-articles-2026-12-18T02-21-22Z.csv) | 5 |
-| Spanish | `es` | [2026-12-18 02:21 UTC](data/es/new-articles-2026-12-18T02-21-22Z.csv) | 5 |
-| Italian | `it` | [2026-12-18 02:21 UTC](data/it/new-articles-2026-12-18T02-21-22Z.csv) | 1 |
-| Portuguese | `pt` | [2026-12-18 02:21 UTC](data/pt/new-articles-2026-12-18T02-21-22Z.csv) | 14 |
+| English | `en` | [2026-12-18 03:19 UTC](data/en/new-articles-2026-12-18T03-19-03Z.csv) | 20 |
+| Japanese | `ja` | [2026-12-18 03:19 UTC](data/ja/new-articles-2026-12-18T03-19-03Z.csv) | 12 |
+| Chinese | `zh` | [2026-12-18 03:19 UTC](data/zh/new-articles-2026-12-18T03-19-03Z.csv) | 8 |
+| French | `fr` | [2026-12-18 03:19 UTC](data/fr/new-articles-2026-12-18T03-19-03Z.csv) | 2 |
+| German | `de` | [2026-12-18 03:19 UTC](data/de/new-articles-2026-12-18T03-19-03Z.csv) | 1 |
+| Russian | `ru` | [2026-12-18 03:19 UTC](data/ru/new-articles-2026-12-18T03-19-03Z.csv) | 6 |
+| Spanish | `es` | [2026-12-18 03:19 UTC](data/es/new-articles-2026-12-18T03-19-03Z.csv) | 6 |
+| Italian | `it` | [2026-12-18 03:19 UTC](data/it/new-articles-2026-12-18T03-19-03Z.csv) | 2 |
+| Portuguese | `pt` | [2026-12-18 03:19 UTC](data/pt/new-articles-2026-12-18T03-19-03Z.csv) | 6 |
 | Polish | `pl` | [2026-12-18 02:21 UTC](data/pl/new-articles-2026-12-18T02-21-22Z.csv) | 1 |
-| Arabic | `ar` | [2026-12-18 02:21 UTC](data/ar/new-articles-2026-12-18T02-21-22Z.csv) | 4 |
-| Persian | `fa` | [2026-12-18 02:21 UTC](data/fa/new-articles-2026-12-18T02-21-22Z.csv) | 2 |
+| Arabic | `ar` | [2026-12-18 03:19 UTC](data/ar/new-articles-2026-12-18T03-19-03Z.csv) | 1 |
+| Persian | `fa` | [2026-12-18 03:19 UTC](data/fa/new-articles-2026-12-18T03-19-03Z.csv) | 4 |
 | Turkish | `tr` | [2026-12-18 00:18 UTC](data/tr/new-articles-2026-12-18T00-18-57Z.csv) | 6 |
-| Hebrew | `he` | [2026-12-18 02:21 UTC](data/he/new-articles-2026-12-18T02-21-22Z.csv) | 2 |
+| Hebrew | `he` | [2026-12-18 03:19 UTC](data/he/new-articles-2026-12-18T03-19-03Z.csv) | 5 |
 | Swedish | `sv` | [2026-12-18 02:21 UTC](data/sv/new-articles-2026-12-18T02-21-22Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-18 02:21 UTC](data/nl/new-articles-2026-12-18T02-21-22Z.csv) | 1 |
-| Korean | `ko` | [2026-12-18 02:21 UTC](data/ko/new-articles-2026-12-18T02-21-22Z.csv) | 4 |
-| Indonesian | `id` | [2026-12-18 02:21 UTC](data/id/new-articles-2026-12-18T02-21-22Z.csv) | 5 |
+| Dutch | `nl` | [2026-12-18 03:19 UTC](data/nl/new-articles-2026-12-18T03-19-03Z.csv) | 1 |
+| Korean | `ko` | [2026-12-18 03:19 UTC](data/ko/new-articles-2026-12-18T03-19-03Z.csv) | 5 |
+| Indonesian | `id` | [2026-12-18 03:19 UTC](data/id/new-articles-2026-12-18T03-19-03Z.csv) | 10 |
 | Ukrainian | `uk` | [2026-12-18 02:21 UTC](data/uk/new-articles-2026-12-18T02-21-22Z.csv) | 1 |
-| Vietnamese | `vi` | [2026-12-18 02:21 UTC](data/vi/new-articles-2026-12-18T02-21-22Z.csv) | 1 |
+| Vietnamese | `vi` | [2026-12-18 03:19 UTC](data/vi/new-articles-2026-12-18T03-19-03Z.csv) | 2 |
 
-## English (en) — 2026-12-18 02:21 UTC
+## English (en) — 2026-12-18 03:19 UTC
 
-New articles created between 2026-12-18 01:20 UTC and 2026-12-18 02:21 UTC.
+New articles created between 2026-12-18 02:21 UTC and 2026-12-18 03:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-18T02-21-22Z.csv)
+[Full CSV](data/en/new-articles-2026-12-18T03-19-03Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-18 01:25:50 | [Nissi Ogbebor](https://en.wikipedia.org/wiki/Nissi_Ogbebor) | [Yankees10](https://en.wikipedia.org/wiki/User:Yankees10) | 54 |
-| 2026-12-18 01:42:07 | [Dane ortlund](https://en.wikipedia.org/wiki/Dane_ortlund) | [Pastortheologian](https://en.wikipedia.org/wiki/User:Pastortheologian) | 5,331 |
-| 2026-12-18 01:49:33 | [Kevin McCurdy](https://en.wikipedia.org/wiki/Kevin_McCurdy) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 2,222 |
-| 2026-12-18 01:52:43 | [Narayan Ratan Chaudhary](https://en.wikipedia.org/wiki/Narayan_Ratan_Chaudhary) | [Wiki-Expect](https://en.wikipedia.org/wiki/User:Wiki-Expect) | 7,949 |
-| 2026-12-18 01:53:17 | [Tim Tulloch](https://en.wikipedia.org/wiki/Tim_Tulloch) | [Publicwalrus](https://en.wikipedia.org/wiki/User:Publicwalrus) | 11,095 |
-| 2026-12-18 02:01:27 | [Khalid Bueno](https://en.wikipedia.org/wiki/Khalid_Bueno) | [Yankees10](https://en.wikipedia.org/wiki/User:Yankees10) | 50 |
-| 2026-12-18 02:06:41 | [Wayne Wheeler (US Lighthouse Society)](https://en.wikipedia.org/wiki/Wayne_Wheeler_%28US_Lighthouse_Society%29) | [Daxaustin123](https://en.wikipedia.org/wiki/User:Daxaustin123) | 4,205 |
-| 2026-12-18 02:10:21 | [Rangbaaz: Khauf Ka Khel](https://en.wikipedia.org/wiki/Rangbaaz%3A_Khauf_Ka_Khel) | [Filmyworldwiki](https://en.wikipedia.org/wiki/User:Filmyworldwiki) | 7,437 |
-| 2026-12-18 02:17:43 | [Leyvina Rodrigues Barros](https://en.wikipedia.org/wiki/Leyvina_Rodrigues_Barros) | [CUA 27](https://en.wikipedia.org/wiki/User:CUA_27) | 392 |
-| 2026-12-18 02:18:18 | [Solano Benítez](https://en.wikipedia.org/wiki/Solano_Ben%C3%ADtez) | [MuchKanta](https://en.wikipedia.org/wiki/User:MuchKanta) | 7,759 |
-| 2026-12-18 02:19:12 | [2016 Galway United F.C. season](https://en.wikipedia.org/wiki/2016_Galway_United_F.C._season) | [LzerLive](https://en.wikipedia.org/wiki/User:LzerLive) | 50,489 |
-| 2026-12-18 02:20:38 | [Cruce Brookins](https://en.wikipedia.org/wiki/Cruce_Brookins) | [Butters.From.SouthPark](https://en.wikipedia.org/wiki/User:Butters.From.SouthPark) | 1,093 |
+| 2026-12-18 02:22:27 | [A Whip for Van Tromp](https://en.wikipedia.org/wiki/A_Whip_for_Van_Tromp) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 2,713 |
+| 2026-12-18 02:25:34 | [Echinopsis schreiteri](https://en.wikipedia.org/wiki/Echinopsis_schreiteri) | [Betagamma5](https://en.wikipedia.org/wiki/User:Betagamma5) | 4,740 |
+| 2026-12-18 02:34:57 | [Kartik Yadav](https://en.wikipedia.org/wiki/Kartik_Yadav) | [Independent26](https://en.wikipedia.org/wiki/User:Independent26) | 5,818 |
+| 2026-12-18 02:36:58 | [Gang Related (Brownside song)](https://en.wikipedia.org/wiki/Gang_Related_%28Brownside_song%29) | [Thuggedout760](https://en.wikipedia.org/wiki/User:Thuggedout760) | 39 |
+| 2026-12-18 02:39:08 | [Virgin (Theotokos) and Child between Saints Theodore and George](https://en.wikipedia.org/wiki/Virgin_%28Theotokos%29_and_Child_between_Saints_Theodore_and_George) | [Dwarfroe](https://en.wikipedia.org/wiki/User:Dwarfroe) | 4,155 |
+| 2026-12-18 02:39:34 | [Kyran Thompson](https://en.wikipedia.org/wiki/Kyran_Thompson) | [Das osmnezz](https://en.wikipedia.org/wiki/User:Das_osmnezz) | 4,738 |
+| 2026-12-18 02:43:23 | [Frickodactylus](https://en.wikipedia.org/wiki/Frickodactylus) | [SlvrHwk](https://en.wikipedia.org/wiki/User:SlvrHwk) | 3,408 |
+| 2026-12-18 02:43:29 | [Argovidraco](https://en.wikipedia.org/wiki/Argovidraco) | [SlvrHwk](https://en.wikipedia.org/wiki/User:SlvrHwk) | 3,276 |
+| 2026-12-18 02:46:08 | [Carryall (disambiguation)](https://en.wikipedia.org/wiki/Carryall_%28disambiguation%29) | [WaddlesJP13](https://en.wikipedia.org/wiki/User:WaddlesJP13) | 535 |
+| 2026-12-18 02:50:41 | [Rui Vinhas (politician)](https://en.wikipedia.org/wiki/Rui_Vinhas_%28politician%29) | [Kencf0618](https://en.wikipedia.org/wiki/User:Kencf0618) | 914 |
+| 2026-12-18 02:53:17 | [Pacific Pie Company](https://en.wikipedia.org/wiki/Pacific_Pie_Company) | [Another Believer](https://en.wikipedia.org/wiki/User:Another_Believer) | 15,036 |
+| 2026-12-18 02:56:17 | [Into the wikiverse](https://en.wikipedia.org/wiki/Into_the_wikiverse) | [M084MM3D](https://en.wikipedia.org/wiki/User:M084MM3D) | 311 |
+| 2026-12-18 02:58:58 | [Milto (given name)](https://en.wikipedia.org/wiki/Milto_%28given_name%29) | [BD2412](https://en.wikipedia.org/wiki/User:BD2412) | 138 |
+| 2026-12-18 03:03:44 | [Ivan Rybak](https://en.wikipedia.org/wiki/Ivan_Rybak) | [Ivan Milenin](https://en.wikipedia.org/wiki/User:Ivan_Milenin) | 10,231 |
+| 2026-12-18 03:05:20 | [Christ Church, St Kilda](https://en.wikipedia.org/wiki/Christ_Church%2C_St_Kilda) | [Rangasyd](https://en.wikipedia.org/wiki/User:Rangasyd) | 11,274 |
+| 2026-12-18 03:08:56 | [Rui Vinhas (disambiguation)](https://en.wikipedia.org/wiki/Rui_Vinhas_%28disambiguation%29) | [Kencf0618](https://en.wikipedia.org/wiki/User:Kencf0618) | 156 |
+| 2026-12-18 03:13:37 | [Old Serbian Alexander Romance](https://en.wikipedia.org/wiki/Old_Serbian_Alexander_Romance) | [Srnec](https://en.wikipedia.org/wiki/User:Srnec) | 12,589 |
+| 2026-12-18 03:15:50 | [Kincrome](https://en.wikipedia.org/wiki/Kincrome) | [Pidzz](https://en.wikipedia.org/wiki/User:Pidzz) | 1,551 |
+| 2026-12-18 03:17:22 | [Lucky Love (musician)](https://en.wikipedia.org/wiki/Lucky_Love_%28musician%29) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 4,330 |
+| 2026-12-18 03:18:35 | [Fred Sanders](https://en.wikipedia.org/wiki/Fred_Sanders) | [Pastortheologian](https://en.wikipedia.org/wiki/User:Pastortheologian) | 6,876 |
