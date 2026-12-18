@@ -13,48 +13,43 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-18 04:22 UTC](data/en/new-articles-2026-12-18T04-22-42Z.csv) | 16 |
-| Japanese | `ja` | [2026-12-18 04:22 UTC](data/ja/new-articles-2026-12-18T04-22-42Z.csv) | 10 |
-| Chinese | `zh` | [2026-12-18 04:22 UTC](data/zh/new-articles-2026-12-18T04-22-42Z.csv) | 4 |
-| French | `fr` | [2026-12-18 04:22 UTC](data/fr/new-articles-2026-12-18T04-22-42Z.csv) | 1 |
-| German | `de` | [2026-12-18 04:22 UTC](data/de/new-articles-2026-12-18T04-22-42Z.csv) | 3 |
-| Russian | `ru` | [2026-12-18 04:22 UTC](data/ru/new-articles-2026-12-18T04-22-42Z.csv) | 4 |
-| Spanish | `es` | [2026-12-18 04:22 UTC](data/es/new-articles-2026-12-18T04-22-42Z.csv) | 11 |
-| Italian | `it` | [2026-12-18 04:22 UTC](data/it/new-articles-2026-12-18T04-22-42Z.csv) | 2 |
-| Portuguese | `pt` | [2026-12-18 04:22 UTC](data/pt/new-articles-2026-12-18T04-22-42Z.csv) | 8 |
-| Polish | `pl` | [2026-12-18 04:22 UTC](data/pl/new-articles-2026-12-18T04-22-42Z.csv) | 1 |
-| Arabic | `ar` | [2026-12-18 04:22 UTC](data/ar/new-articles-2026-12-18T04-22-42Z.csv) | 4 |
-| Persian | `fa` | [2026-12-18 04:22 UTC](data/fa/new-articles-2026-12-18T04-22-42Z.csv) | 5 |
-| Turkish | `tr` | [2026-12-18 04:22 UTC](data/tr/new-articles-2026-12-18T04-22-42Z.csv) | 1 |
-| Hebrew | `he` | [2026-12-18 04:22 UTC](data/he/new-articles-2026-12-18T04-22-42Z.csv) | 6 |
-| Swedish | `sv` | [2026-12-18 04:22 UTC](data/sv/new-articles-2026-12-18T04-22-42Z.csv) | 2 |
+| English | `en` | [2026-12-18 05:19 UTC](data/en/new-articles-2026-12-18T05-19-39Z.csv) | 11 |
+| Japanese | `ja` | [2026-12-18 05:19 UTC](data/ja/new-articles-2026-12-18T05-19-39Z.csv) | 7 |
+| Chinese | `zh` | [2026-12-18 05:19 UTC](data/zh/new-articles-2026-12-18T05-19-39Z.csv) | 3 |
+| French | `fr` | [2026-12-18 05:19 UTC](data/fr/new-articles-2026-12-18T05-19-39Z.csv) | 4 |
+| German | `de` | [2026-12-18 05:19 UTC](data/de/new-articles-2026-12-18T05-19-39Z.csv) | 2 |
+| Russian | `ru` | [2026-12-18 05:19 UTC](data/ru/new-articles-2026-12-18T05-19-39Z.csv) | 2 |
+| Spanish | `es` | [2026-12-18 05:19 UTC](data/es/new-articles-2026-12-18T05-19-39Z.csv) | 6 |
+| Italian | `it` | [2026-12-18 05:19 UTC](data/it/new-articles-2026-12-18T05-19-39Z.csv) | 2 |
+| Portuguese | `pt` | [2026-12-18 05:19 UTC](data/pt/new-articles-2026-12-18T05-19-39Z.csv) | 2 |
+| Polish | `pl` | [2026-12-18 05:19 UTC](data/pl/new-articles-2026-12-18T05-19-39Z.csv) | 3 |
+| Arabic | `ar` | [2026-12-18 05:19 UTC](data/ar/new-articles-2026-12-18T05-19-39Z.csv) | 5 |
+| Persian | `fa` | [2026-12-18 05:19 UTC](data/fa/new-articles-2026-12-18T05-19-39Z.csv) | 3 |
+| Turkish | `tr` | [2026-12-18 05:19 UTC](data/tr/new-articles-2026-12-18T05-19-39Z.csv) | 3 |
+| Hebrew | `he` | [2026-12-18 05:19 UTC](data/he/new-articles-2026-12-18T05-19-39Z.csv) | 2 |
+| Swedish | `sv` | [2026-12-18 05:19 UTC](data/sv/new-articles-2026-12-18T05-19-39Z.csv) | 1 |
 | Dutch | `nl` | [2026-12-18 04:22 UTC](data/nl/new-articles-2026-12-18T04-22-42Z.csv) | 2 |
-| Korean | `ko` | [2026-12-18 04:22 UTC](data/ko/new-articles-2026-12-18T04-22-42Z.csv) | 3 |
-| Indonesian | `id` | [2026-12-18 04:22 UTC](data/id/new-articles-2026-12-18T04-22-42Z.csv) | 7 |
-| Ukrainian | `uk` | [2026-12-18 04:22 UTC](data/uk/new-articles-2026-12-18T04-22-42Z.csv) | 3 |
-| Vietnamese | `vi` | [2026-12-18 04:22 UTC](data/vi/new-articles-2026-12-18T04-22-42Z.csv) | 5 |
+| Korean | `ko` | [2026-12-18 05:19 UTC](data/ko/new-articles-2026-12-18T05-19-39Z.csv) | 5 |
+| Indonesian | `id` | [2026-12-18 05:19 UTC](data/id/new-articles-2026-12-18T05-19-39Z.csv) | 2 |
+| Ukrainian | `uk` | [2026-12-18 05:19 UTC](data/uk/new-articles-2026-12-18T05-19-39Z.csv) | 3 |
+| Vietnamese | `vi` | [2026-12-18 05:19 UTC](data/vi/new-articles-2026-12-18T05-19-39Z.csv) | 2 |
 
-## English (en) — 2026-12-18 04:22 UTC
+## English (en) — 2026-12-18 05:19 UTC
 
-New articles created between 2026-12-18 03:19 UTC and 2026-12-18 04:22 UTC.
+New articles created between 2026-12-18 04:22 UTC and 2026-12-18 05:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-18T04-22-42Z.csv)
+[Full CSV](data/en/new-articles-2026-12-18T05-19-39Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-18 03:21:55 | [Jigunsan formation](https://en.wikipedia.org/wiki/Jigunsan_formation) | [AlSardine](https://en.wikipedia.org/wiki/User:AlSardine) | 11,421 |
-| 2026-12-18 03:23:20 | [Administrative Measures for Online Payment Business of Non-bank Payment Institutions](https://en.wikipedia.org/wiki/Administrative_Measures_for_Online_Payment_Business_of_Non-bank_Payment_Institutions) | [The Account 2](https://en.wikipedia.org/wiki/User:The_Account_2) | 24,543 |
-| 2026-12-18 03:31:53 | [Copiapoa solaris](https://en.wikipedia.org/wiki/Copiapoa_solaris) | [Betagamma5](https://en.wikipedia.org/wiki/User:Betagamma5) | 7,625 |
-| 2026-12-18 03:35:48 | [Tamga, Issyk-Kul Region](https://en.wikipedia.org/wiki/Tamga%2C_Issyk-Kul_Region) | [Thermokarst](https://en.wikipedia.org/wiki/User:Thermokarst) | 3,017 |
-| 2026-12-18 03:36:35 | [Steven Losoya III](https://en.wikipedia.org/wiki/Steven_Losoya_III) | [WiZDumB87](https://en.wikipedia.org/wiki/User:WiZDumB87) | 7,922 |
-| 2026-12-18 03:38:27 | [Cam Castro](https://en.wikipedia.org/wiki/Cam_Castro) | [Publicwalrus](https://en.wikipedia.org/wiki/User:Publicwalrus) | 3,858 |
-| 2026-12-18 03:44:42 | [Gran Premio Polla de Potrillos (Peru)](https://en.wikipedia.org/wiki/Gran_Premio_Polla_de_Potrillos_%28Peru%29) | [AlejandroFC](https://en.wikipedia.org/wiki/User:AlejandroFC) | 8,341 |
-| 2026-12-18 03:45:15 | [Gran Premio Polla de Potrancas (Peru)](https://en.wikipedia.org/wiki/Gran_Premio_Polla_de_Potrancas_%28Peru%29) | [AlejandroFC](https://en.wikipedia.org/wiki/User:AlejandroFC) | 10,322 |
-| 2026-12-18 03:45:58 | [2024 Botswana local elections](https://en.wikipedia.org/wiki/2024_Botswana_local_elections) | [Aficionado538](https://en.wikipedia.org/wiki/User:Aficionado538) | 125,273 |
-| 2026-12-18 03:52:45 | [Actinoplanes brasiliensis](https://en.wikipedia.org/wiki/Actinoplanes_brasiliensis) | [GuyWhoEditsArticles](https://en.wikipedia.org/wiki/User:GuyWhoEditsArticles) | 251 |
-| 2026-12-18 03:55:25 | [Viktoria Rozhinskaya](https://en.wikipedia.org/wiki/Viktoria_Rozhinskaya) | [Samuelita Lopez Perez Lapuerca](https://en.wikipedia.org/wiki/User:Samuelita_Lopez_Perez_Lapuerca) | 1,357 |
-| 2026-12-18 03:55:39 | [2026–27 Georgia Southern Eagles men's basketball team](https://en.wikipedia.org/wiki/2026%E2%80%9327_Georgia_Southern_Eagles_men%27s_basketball_team) | [RedSox39](https://en.wikipedia.org/wiki/User:RedSox39) | 30,512 |
-| 2026-12-18 04:01:43 | [Mohanlal's unrealized projects](https://en.wikipedia.org/wiki/Mohanlal%27s_unrealized_projects) | [DareshMohan](https://en.wikipedia.org/wiki/User:DareshMohan) | 47,952 |
-| 2026-12-18 04:05:00 | [2011 Men's Ford National Hockey League](https://en.wikipedia.org/wiki/2011_Men%27s_Ford_National_Hockey_League) | [Lachie23](https://en.wikipedia.org/wiki/User:Lachie23) | 13,487 |
-| 2026-12-18 04:13:22 | [An Impromptu Dance](https://en.wikipedia.org/wiki/An_Impromptu_Dance) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 1,780 |
-| 2026-12-18 04:20:07 | [Grusonia marenae](https://en.wikipedia.org/wiki/Grusonia_marenae) | [Betagamma5](https://en.wikipedia.org/wiki/User:Betagamma5) | 7,584 |
+| 2026-12-18 04:22:55 | [Overmorrow (exhibition)](https://en.wikipedia.org/wiki/Overmorrow_%28exhibition%29) | [YochanonBenMat](https://en.wikipedia.org/wiki/User:YochanonBenMat) | 1,228 |
+| 2026-12-18 04:24:57 | [Caste dialect](https://en.wikipedia.org/wiki/Caste_dialect) | [MaplesyrupSushi](https://en.wikipedia.org/wiki/User:MaplesyrupSushi) | 2,325 |
+| 2026-12-18 04:28:00 | [Syrup and the Ultimate Sweet](https://en.wikipedia.org/wiki/Syrup_and_the_Ultimate_Sweet) | [LlV2](https://en.wikipedia.org/wiki/User:LlV2) | 8,889 |
+| 2026-12-18 04:32:57 | [USCGC Aquidneck (WPB-1309)](https://en.wikipedia.org/wiki/USCGC_Aquidneck_%28WPB-1309%29) | [Zackmann08](https://en.wikipedia.org/wiki/User:Zackmann08) | 8,558 |
+| 2026-12-18 04:33:26 | [2013 New Zealand Formula Ford Championship](https://en.wikipedia.org/wiki/2013_New_Zealand_Formula_Ford_Championship) | [SquirrelIAm](https://en.wikipedia.org/wiki/User:SquirrelIAm) | 15,866 |
+| 2026-12-18 04:42:15 | [Reddappagari Rajagopala Reddy](https://en.wikipedia.org/wiki/Reddappagari_Rajagopala_Reddy) | [Davidindia](https://en.wikipedia.org/wiki/User:Davidindia) | 3,885 |
+| 2026-12-18 04:54:07 | [Native Village of Hamilton](https://en.wikipedia.org/wiki/Native_Village_of_Hamilton) | [Yuchitown](https://en.wikipedia.org/wiki/User:Yuchitown) | 5,248 |
+| 2026-12-18 05:11:40 | [The Smittens](https://en.wikipedia.org/wiki/The_Smittens) | [MisterCake](https://en.wikipedia.org/wiki/User:MisterCake) | 771 |
+| 2026-12-18 05:12:05 | [Mauro Rosas](https://en.wikipedia.org/wiki/Mauro_Rosas) | [Koala15](https://en.wikipedia.org/wiki/User:Koala15) | 1,651 |
+| 2026-12-18 05:15:34 | [Brett McCracken](https://en.wikipedia.org/wiki/Brett_McCracken) | [Pastortheologian](https://en.wikipedia.org/wiki/User:Pastortheologian) | 8,495 |
+| 2026-12-18 05:16:44 | [CBLN1](https://en.wikipedia.org/wiki/CBLN1) | [Rkott](https://en.wikipedia.org/wiki/User:Rkott) | 1,034 |
