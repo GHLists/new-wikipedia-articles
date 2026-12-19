@@ -13,45 +13,40 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-19 10:20 UTC](data/en/new-articles-2026-12-19T10-20-19Z.csv) | 13 |
-| Japanese | `ja` | [2026-12-19 10:20 UTC](data/ja/new-articles-2026-12-19T10-20-19Z.csv) | 10 |
-| Chinese | `zh` | [2026-12-19 10:20 UTC](data/zh/new-articles-2026-12-19T10-20-19Z.csv) | 6 |
-| French | `fr` | [2026-12-19 10:20 UTC](data/fr/new-articles-2026-12-19T10-20-19Z.csv) | 8 |
-| German | `de` | [2026-12-19 10:20 UTC](data/de/new-articles-2026-12-19T10-20-19Z.csv) | 9 |
-| Russian | `ru` | [2026-12-19 10:20 UTC](data/ru/new-articles-2026-12-19T10-20-19Z.csv) | 3 |
-| Spanish | `es` | [2026-12-19 10:20 UTC](data/es/new-articles-2026-12-19T10-20-19Z.csv) | 1 |
-| Italian | `it` | [2026-12-19 10:20 UTC](data/it/new-articles-2026-12-19T10-20-19Z.csv) | 32 |
-| Portuguese | `pt` | [2026-12-19 10:20 UTC](data/pt/new-articles-2026-12-19T10-20-19Z.csv) | 3 |
-| Polish | `pl` | [2026-12-19 10:20 UTC](data/pl/new-articles-2026-12-19T10-20-19Z.csv) | 4 |
-| Arabic | `ar` | [2026-12-19 10:20 UTC](data/ar/new-articles-2026-12-19T10-20-19Z.csv) | 24 |
-| Persian | `fa` | [2026-12-19 10:20 UTC](data/fa/new-articles-2026-12-19T10-20-19Z.csv) | 9 |
-| Turkish | `tr` | [2026-12-19 10:20 UTC](data/tr/new-articles-2026-12-19T10-20-19Z.csv) | 5 |
+| English | `en` | [2026-12-19 11:20 UTC](data/en/new-articles-2026-12-19T11-20-02Z.csv) | 8 |
+| Japanese | `ja` | [2026-12-19 11:20 UTC](data/ja/new-articles-2026-12-19T11-20-02Z.csv) | 17 |
+| Chinese | `zh` | [2026-12-19 11:20 UTC](data/zh/new-articles-2026-12-19T11-20-02Z.csv) | 21 |
+| French | `fr` | [2026-12-19 11:20 UTC](data/fr/new-articles-2026-12-19T11-20-02Z.csv) | 8 |
+| German | `de` | [2026-12-19 11:20 UTC](data/de/new-articles-2026-12-19T11-20-02Z.csv) | 16 |
+| Russian | `ru` | [2026-12-19 11:20 UTC](data/ru/new-articles-2026-12-19T11-20-02Z.csv) | 11 |
+| Spanish | `es` | [2026-12-19 11:20 UTC](data/es/new-articles-2026-12-19T11-20-02Z.csv) | 9 |
+| Italian | `it` | [2026-12-19 11:20 UTC](data/it/new-articles-2026-12-19T11-20-02Z.csv) | 10 |
+| Portuguese | `pt` | [2026-12-19 11:20 UTC](data/pt/new-articles-2026-12-19T11-20-02Z.csv) | 1 |
+| Polish | `pl` | [2026-12-19 11:20 UTC](data/pl/new-articles-2026-12-19T11-20-02Z.csv) | 8 |
+| Arabic | `ar` | [2026-12-19 11:20 UTC](data/ar/new-articles-2026-12-19T11-20-02Z.csv) | 37 |
+| Persian | `fa` | [2026-12-19 11:20 UTC](data/fa/new-articles-2026-12-19T11-20-02Z.csv) | 7 |
+| Turkish | `tr` | [2026-12-19 11:20 UTC](data/tr/new-articles-2026-12-19T11-20-02Z.csv) | 5 |
 | Hebrew | `he` | [2026-12-19 10:20 UTC](data/he/new-articles-2026-12-19T10-20-19Z.csv) | 3 |
-| Swedish | `sv` | [2026-12-19 10:20 UTC](data/sv/new-articles-2026-12-19T10-20-19Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-19 10:20 UTC](data/nl/new-articles-2026-12-19T10-20-19Z.csv) | 3 |
-| Korean | `ko` | [2026-12-19 10:20 UTC](data/ko/new-articles-2026-12-19T10-20-19Z.csv) | 5 |
-| Indonesian | `id` | [2026-12-19 10:20 UTC](data/id/new-articles-2026-12-19T10-20-19Z.csv) | 2 |
-| Ukrainian | `uk` | [2026-12-19 10:20 UTC](data/uk/new-articles-2026-12-19T10-20-19Z.csv) | 13 |
-| Vietnamese | `vi` | [2026-12-19 10:20 UTC](data/vi/new-articles-2026-12-19T10-20-19Z.csv) | 8 |
+| Swedish | `sv` | [2026-12-19 11:20 UTC](data/sv/new-articles-2026-12-19T11-20-02Z.csv) | 11 |
+| Dutch | `nl` | [2026-12-19 11:20 UTC](data/nl/new-articles-2026-12-19T11-20-02Z.csv) | 32 |
+| Korean | `ko` | [2026-12-19 11:20 UTC](data/ko/new-articles-2026-12-19T11-20-02Z.csv) | 9 |
+| Indonesian | `id` | [2026-12-19 11:20 UTC](data/id/new-articles-2026-12-19T11-20-02Z.csv) | 8 |
+| Ukrainian | `uk` | [2026-12-19 11:20 UTC](data/uk/new-articles-2026-12-19T11-20-02Z.csv) | 25 |
+| Vietnamese | `vi` | [2026-12-19 11:20 UTC](data/vi/new-articles-2026-12-19T11-20-02Z.csv) | 4 |
 
-## English (en) — 2026-12-19 10:20 UTC
+## English (en) — 2026-12-19 11:20 UTC
 
-New articles created between 2026-12-19 09:20 UTC and 2026-12-19 10:20 UTC.
+New articles created between 2026-12-19 10:20 UTC and 2026-12-19 11:20 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-19T10-20-19Z.csv)
+[Full CSV](data/en/new-articles-2026-12-19T11-20-02Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-19 09:23:59 | [Mari Hino](https://en.wikipedia.org/wiki/Mari_Hino) | [Yuikasuika](https://en.wikipedia.org/wiki/User:Yuikasuika) | 19,616 |
-| 2026-12-19 09:27:08 | [Rahugana](https://en.wikipedia.org/wiki/Rahugana) | [Sntshkumar750](https://en.wikipedia.org/wiki/User:Sntshkumar750) | 1,134 |
-| 2026-12-19 09:27:46 | [Messapicetiformes](https://en.wikipedia.org/wiki/Messapicetiformes) | [Moonheuon](https://en.wikipedia.org/wiki/User:Moonheuon) | 6,573 |
-| 2026-12-19 09:28:24 | [Listed buildings in Heworth Without](https://en.wikipedia.org/wiki/Listed_buildings_in_Heworth_Without) | [Peter I. Vardy](https://en.wikipedia.org/wiki/User:Peter_I._Vardy) | 7,559 |
-| 2026-12-19 09:35:33 | [Paul Denise](https://en.wikipedia.org/wiki/Paul_Denise) | [Stephko](https://en.wikipedia.org/wiki/User:Stephko) | 937 |
-| 2026-12-19 09:38:58 | [Pedro Jacinto Montero](https://en.wikipedia.org/wiki/Pedro_Jacinto_Montero) | [PRDM 9](https://en.wikipedia.org/wiki/User:PRDM_9) | 840 |
-| 2026-12-19 09:53:24 | [The Hole in the Wall, York](https://en.wikipedia.org/wiki/The_Hole_in_the_Wall%2C_York) | [Mmberney](https://en.wikipedia.org/wiki/User:Mmberney) | 4,847 |
-| 2026-12-19 09:54:08 | [Anna Doukaina Komnena](https://en.wikipedia.org/wiki/Anna_Doukaina_Komnena) | [Nauka](https://en.wikipedia.org/wiki/User:Nauka) | 4,735 |
-| 2026-12-19 09:59:01 | [Ed Scott (administrator)](https://en.wikipedia.org/wiki/Ed_Scott_%28administrator%29) | [Azyrii](https://en.wikipedia.org/wiki/User:Azyrii) | 800 |
-| 2026-12-19 10:01:34 | [Monastery of Saint Joseph al-Burj](https://en.wikipedia.org/wiki/Monastery_of_Saint_Joseph_al-Burj) | [Red Phoenician](https://en.wikipedia.org/wiki/User:Red_Phoenician) | 2,681 |
-| 2026-12-19 10:05:13 | [Dirk Werling](https://en.wikipedia.org/wiki/Dirk_Werling) | [Thomas Künzl](https://en.wikipedia.org/wiki/User:Thomas_K%C3%BCnzl) | 2,846 |
-| 2026-12-19 10:12:16 | [Winners' Club Mangalore](https://en.wikipedia.org/wiki/Winners%27_Club_Mangalore) | [Nikmp.wiki](https://en.wikipedia.org/wiki/User:Nikmp.wiki) | 2,915 |
-| 2026-12-19 10:16:13 | [BSFA Award for Best Shorter Fiction](https://en.wikipedia.org/wiki/BSFA_Award_for_Best_Shorter_Fiction) | [Nickpheas](https://en.wikipedia.org/wiki/User:Nickpheas) | 3,868 |
+| 2026-12-19 10:20:21 | [2026–27 Coppin State Eagles men's basketball team](https://en.wikipedia.org/wiki/2026%E2%80%9327_Coppin_State_Eagles_men%27s_basketball_team) | [ThisUserIsTaken](https://en.wikipedia.org/wiki/User:ThisUserIsTaken) | 25,083 |
+| 2026-12-19 10:28:01 | [Rudi Bohn](https://en.wikipedia.org/wiki/Rudi_Bohn) | [HazelAlbertSheriff](https://en.wikipedia.org/wiki/User:HazelAlbertSheriff) | 1,757 |
+| 2026-12-19 10:33:38 | [Million Dollar Secret: Mexico](https://en.wikipedia.org/wiki/Million_Dollar_Secret%3A_Mexico) | [Telenovelafan215](https://en.wikipedia.org/wiki/User:Telenovelafan215) | 14,665 |
+| 2026-12-19 10:34:59 | [Msawawa](https://en.wikipedia.org/wiki/Msawawa) | [KeMang??](https://en.wikipedia.org/wiki/User:KeMang%3F%3F) | 3,818 |
+| 2026-12-19 10:36:44 | [Lifespan of lithium-ion batteries](https://en.wikipedia.org/wiki/Lifespan_of_lithium-ion_batteries) | [Tserton](https://en.wikipedia.org/wiki/User:Tserton) | 33,331 |
+| 2026-12-19 11:09:33 | [Neel Nanda](https://en.wikipedia.org/wiki/Neel_Nanda) | [Coral 2013](https://en.wikipedia.org/wiki/User:Coral_2013) | 421 |
+| 2026-12-19 11:09:47 | [Lochloosa Slough Preserve](https://en.wikipedia.org/wiki/Lochloosa_Slough_Preserve) | [Otr500](https://en.wikipedia.org/wiki/User:Otr500) | 163 |
+| 2026-12-19 11:12:33 | [Girl Beast](https://en.wikipedia.org/wiki/Girl_Beast) | [Semampunya](https://en.wikipedia.org/wiki/User:Semampunya) | 5,091 |
