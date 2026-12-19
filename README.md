@@ -13,49 +13,49 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-19 20:21 UTC](data/en/new-articles-2026-12-19T20-21-55Z.csv) | 17 |
-| Japanese | `ja` | [2026-12-19 20:21 UTC](data/ja/new-articles-2026-12-19T20-21-55Z.csv) | 2 |
+| English | `en` | [2026-12-19 21:20 UTC](data/en/new-articles-2026-12-19T21-20-47Z.csv) | 17 |
+| Japanese | `ja` | [2026-12-19 21:20 UTC](data/ja/new-articles-2026-12-19T21-20-47Z.csv) | 1 |
 | Chinese | `zh` | [2026-12-19 20:21 UTC](data/zh/new-articles-2026-12-19T20-21-55Z.csv) | 2 |
-| French | `fr` | [2026-12-19 20:21 UTC](data/fr/new-articles-2026-12-19T20-21-55Z.csv) | 11 |
-| German | `de` | [2026-12-19 20:21 UTC](data/de/new-articles-2026-12-19T20-21-55Z.csv) | 16 |
-| Russian | `ru` | [2026-12-19 20:21 UTC](data/ru/new-articles-2026-12-19T20-21-55Z.csv) | 16 |
-| Spanish | `es` | [2026-12-19 20:21 UTC](data/es/new-articles-2026-12-19T20-21-55Z.csv) | 55 |
-| Italian | `it` | [2026-12-19 20:21 UTC](data/it/new-articles-2026-12-19T20-21-55Z.csv) | 2 |
-| Portuguese | `pt` | [2026-12-19 20:21 UTC](data/pt/new-articles-2026-12-19T20-21-55Z.csv) | 8 |
-| Polish | `pl` | [2026-12-19 20:21 UTC](data/pl/new-articles-2026-12-19T20-21-55Z.csv) | 9 |
-| Arabic | `ar` | [2026-12-19 20:21 UTC](data/ar/new-articles-2026-12-19T20-21-55Z.csv) | 19 |
-| Persian | `fa` | [2026-12-19 20:21 UTC](data/fa/new-articles-2026-12-19T20-21-55Z.csv) | 3 |
-| Turkish | `tr` | [2026-12-19 20:21 UTC](data/tr/new-articles-2026-12-19T20-21-55Z.csv) | 6 |
-| Hebrew | `he` | [2026-12-19 20:21 UTC](data/he/new-articles-2026-12-19T20-21-55Z.csv) | 6 |
-| Swedish | `sv` | [2026-12-19 20:21 UTC](data/sv/new-articles-2026-12-19T20-21-55Z.csv) | 1 |
-| Dutch | `nl` | [2026-12-19 20:21 UTC](data/nl/new-articles-2026-12-19T20-21-55Z.csv) | 9 |
+| French | `fr` | [2026-12-19 21:20 UTC](data/fr/new-articles-2026-12-19T21-20-47Z.csv) | 16 |
+| German | `de` | [2026-12-19 21:20 UTC](data/de/new-articles-2026-12-19T21-20-47Z.csv) | 9 |
+| Russian | `ru` | [2026-12-19 21:20 UTC](data/ru/new-articles-2026-12-19T21-20-47Z.csv) | 18 |
+| Spanish | `es` | [2026-12-19 21:20 UTC](data/es/new-articles-2026-12-19T21-20-47Z.csv) | 26 |
+| Italian | `it` | [2026-12-19 21:20 UTC](data/it/new-articles-2026-12-19T21-20-47Z.csv) | 10 |
+| Portuguese | `pt` | [2026-12-19 21:20 UTC](data/pt/new-articles-2026-12-19T21-20-47Z.csv) | 14 |
+| Polish | `pl` | [2026-12-19 21:20 UTC](data/pl/new-articles-2026-12-19T21-20-47Z.csv) | 17 |
+| Arabic | `ar` | [2026-12-19 21:20 UTC](data/ar/new-articles-2026-12-19T21-20-47Z.csv) | 14 |
+| Persian | `fa` | [2026-12-19 21:20 UTC](data/fa/new-articles-2026-12-19T21-20-47Z.csv) | 3 |
+| Turkish | `tr` | [2026-12-19 21:20 UTC](data/tr/new-articles-2026-12-19T21-20-47Z.csv) | 4 |
+| Hebrew | `he` | [2026-12-19 21:20 UTC](data/he/new-articles-2026-12-19T21-20-47Z.csv) | 9 |
+| Swedish | `sv` | [2026-12-19 21:20 UTC](data/sv/new-articles-2026-12-19T21-20-47Z.csv) | 3 |
+| Dutch | `nl` | [2026-12-19 21:20 UTC](data/nl/new-articles-2026-12-19T21-20-47Z.csv) | 4 |
 | Korean | `ko` | [2026-12-19 20:21 UTC](data/ko/new-articles-2026-12-19T20-21-55Z.csv) | 1 |
-| Indonesian | `id` | [2026-12-19 19:18 UTC](data/id/new-articles-2026-12-19T19-18-46Z.csv) | 4 |
-| Ukrainian | `uk` | [2026-12-19 20:21 UTC](data/uk/new-articles-2026-12-19T20-21-55Z.csv) | 23 |
-| Vietnamese | `vi` | [2026-12-19 19:18 UTC](data/vi/new-articles-2026-12-19T19-18-46Z.csv) | 1 |
+| Indonesian | `id` | [2026-12-19 21:20 UTC](data/id/new-articles-2026-12-19T21-20-47Z.csv) | 4 |
+| Ukrainian | `uk` | [2026-12-19 21:20 UTC](data/uk/new-articles-2026-12-19T21-20-47Z.csv) | 27 |
+| Vietnamese | `vi` | [2026-12-19 21:20 UTC](data/vi/new-articles-2026-12-19T21-20-47Z.csv) | 1 |
 
-## English (en) — 2026-12-19 20:21 UTC
+## English (en) — 2026-12-19 21:20 UTC
 
-New articles created between 2026-12-19 19:18 UTC and 2026-12-19 20:21 UTC.
+New articles created between 2026-12-19 20:21 UTC and 2026-12-19 21:20 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-19T20-21-55Z.csv)
+[Full CSV](data/en/new-articles-2026-12-19T21-20-47Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-19 19:23:23 | [2026–27 UMass Minutewomen basketball team](https://en.wikipedia.org/wiki/2026%E2%80%9327_UMass_Minutewomen_basketball_team) | [Lucas-4648](https://en.wikipedia.org/wiki/User:Lucas-4648) | 31,651 |
-| 2026-12-19 19:29:26 | [2026 National Junior Sportbike Championship](https://en.wikipedia.org/wiki/2026_National_Junior_Sportbike_Championship) | [TreeRoot6663](https://en.wikipedia.org/wiki/User:TreeRoot6663) | 23,759 |
-| 2026-12-19 19:32:11 | [Salima Naji](https://en.wikipedia.org/wiki/Salima_Naji) | [MuchKanta](https://en.wikipedia.org/wiki/User:MuchKanta) | 10,854 |
-| 2026-12-19 19:34:45 | [Larry Suchy](https://en.wikipedia.org/wiki/Larry_Suchy) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 4,689 |
-| 2026-12-19 19:35:38 | [Cinco Tipos de Medo](https://en.wikipedia.org/wiki/Cinco_Tipos_de_Medo) | [Cassilvwikis](https://en.wikipedia.org/wiki/User:Cassilvwikis) | 7,578 |
-| 2026-12-19 19:38:21 | [1973 Oxford City Council election](https://en.wikipedia.org/wiki/1973_Oxford_City_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 5,767 |
-| 2026-12-19 19:42:53 | [Tulu Paija Pun](https://en.wikipedia.org/wiki/Tulu_Paija_Pun) | [PunsingHKUK](https://en.wikipedia.org/wiki/User:PunsingHKUK) | 6,941 |
-| 2026-12-19 19:47:36 | [AprilTag](https://en.wikipedia.org/wiki/AprilTag) | [Pithon314](https://en.wikipedia.org/wiki/User:Pithon314) | 19,483 |
-| 2026-12-19 19:54:10 | [Jaqaru people](https://en.wikipedia.org/wiki/Jaqaru_people) | [SargassoShearwater](https://en.wikipedia.org/wiki/User:SargassoShearwater) | 3,285 |
-| 2026-12-19 20:01:10 | [Luggage rules in racing](https://en.wikipedia.org/wiki/Luggage_rules_in_racing) | [Sauer202](https://en.wikipedia.org/wiki/User:Sauer202) | 13,944 |
-| 2026-12-19 20:09:22 | [The Heart of Christmas (Cuor' di Natale)](https://en.wikipedia.org/wiki/The_Heart_of_Christmas_%28Cuor%27_di_Natale%29) | [HazelAlbertSheriff](https://en.wikipedia.org/wiki/User:HazelAlbertSheriff) | 12,130 |
-| 2026-12-19 20:09:47 | [2026 Cortland Red Dragons football team](https://en.wikipedia.org/wiki/2026_Cortland_Red_Dragons_football_team) | [Cbl62](https://en.wikipedia.org/wiki/User:Cbl62) | 4,273 |
-| 2026-12-19 20:10:53 | [1976 Oxford City Council election](https://en.wikipedia.org/wiki/1976_Oxford_City_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 5,782 |
-| 2026-12-19 20:12:49 | [Sam McAllister (Irish rebel)](https://en.wikipedia.org/wiki/Sam_McAllister_%28Irish_rebel%29) | [IrishHistoryEditior](https://en.wikipedia.org/wiki/User:IrishHistoryEditior) | 1,255 |
-| 2026-12-19 20:16:34 | [List of place names of Arabic origin in Spain](https://en.wikipedia.org/wiki/List_of_place_names_of_Arabic_origin_in_Spain) | [Fayenatic london](https://en.wikipedia.org/wiki/User:Fayenatic_london) | 112 |
-| 2026-12-19 20:16:48 | [DaSaahn Brame](https://en.wikipedia.org/wiki/DaSaahn_Brame) | [Yankees10](https://en.wikipedia.org/wiki/User:Yankees10) | 76 |
-| 2026-12-19 20:18:23 | [Frank A. Heckler](https://en.wikipedia.org/wiki/Frank_A._Heckler) | [Mark O'Keeffe](https://en.wikipedia.org/wiki/User:Mark_O%27Keeffe) | 4,155 |
+| 2026-12-19 20:22:27 | [Akeem Brown](https://en.wikipedia.org/wiki/Akeem_Brown) | [GeorgeMHall](https://en.wikipedia.org/wiki/User:GeorgeMHall) | 2,490 |
+| 2026-12-19 20:22:42 | [Mel Montalbo](https://en.wikipedia.org/wiki/Mel_Montalbo) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 3,468 |
+| 2026-12-19 20:28:37 | [John Warner (mayor)](https://en.wikipedia.org/wiki/John_Warner_%28mayor%29) | [Patapsco913](https://en.wikipedia.org/wiki/User:Patapsco913) | 5,885 |
+| 2026-12-19 20:31:36 | [Brandon Wald](https://en.wikipedia.org/wiki/Brandon_Wald) | [Flashofaction](https://en.wikipedia.org/wiki/User:Flashofaction) | 3,327 |
+| 2026-12-19 20:32:20 | [List of unreleased songs recorded by Beyoncé](https://en.wikipedia.org/wiki/List_of_unreleased_songs_recorded_by_Beyonc%C3%A9) | [Trainsskyscrapers](https://en.wikipedia.org/wiki/User:Trainsskyscrapers) | 25,790 |
+| 2026-12-19 20:35:33 | [Rick LaChapelle](https://en.wikipedia.org/wiki/Rick_LaChapelle) | [JoeyDirigo](https://en.wikipedia.org/wiki/User:JoeyDirigo) | 1,433 |
+| 2026-12-19 20:46:08 | [Riverhead Correctional Facility](https://en.wikipedia.org/wiki/Riverhead_Correctional_Facility) | [Catharsis222](https://en.wikipedia.org/wiki/User:Catharsis222) | 4,372 |
+| 2026-12-19 20:53:13 | [Latvian Television Building](https://en.wikipedia.org/wiki/Latvian_Television_Building) | [JeyReydar97](https://en.wikipedia.org/wiki/User:JeyReydar97) | 7,461 |
+| 2026-12-19 20:58:48 | [Herbert Temple](https://en.wikipedia.org/wiki/Herbert_Temple) | [Tassedethe](https://en.wikipedia.org/wiki/User:Tassedethe) | 209 |
+| 2026-12-19 21:00:44 | [Papyrus Berlin 13588](https://en.wikipedia.org/wiki/Papyrus_Berlin_13588) | [WatkynBassett](https://en.wikipedia.org/wiki/User:WatkynBassett) | 14,356 |
+| 2026-12-19 21:01:04 | [1979 Oxford City Council election](https://en.wikipedia.org/wiki/1979_Oxford_City_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 5,087 |
+| 2026-12-19 21:07:35 | [Daniel Garber (editor)](https://en.wikipedia.org/wiki/Daniel_Garber_%28editor%29) | [Cinemacriterion](https://en.wikipedia.org/wiki/User:Cinemacriterion) | 4,743 |
+| 2026-12-19 21:09:06 | [Marion Moore](https://en.wikipedia.org/wiki/Marion_Moore) | [Yankees10](https://en.wikipedia.org/wiki/User:Yankees10) | 47 |
+| 2026-12-19 21:09:22 | [Eddie Cavazos](https://en.wikipedia.org/wiki/Eddie_Cavazos) | [Koala15](https://en.wikipedia.org/wiki/User:Koala15) | 1,477 |
+| 2026-12-19 21:12:38 | [Rob McNaughton](https://en.wikipedia.org/wiki/Rob_McNaughton) | [Chief disambiguator](https://en.wikipedia.org/wiki/User:Chief_disambiguator) | 47,971 |
+| 2026-12-19 21:13:59 | [Nick Benedetto](https://en.wikipedia.org/wiki/Nick_Benedetto) | [CrusaderInReverence](https://en.wikipedia.org/wiki/User:CrusaderInReverence) | 3,254 |
+| 2026-12-19 21:18:17 | [CMG 315 Gala](https://en.wikipedia.org/wiki/CMG_315_Gala) | [OrdinariusFingius](https://en.wikipedia.org/wiki/User:OrdinariusFingius) | 2,014 |
