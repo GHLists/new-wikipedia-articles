@@ -13,52 +13,54 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-19 14:24 UTC](data/en/new-articles-2026-12-19T14-24-15Z.csv) | 20 |
-| Japanese | `ja` | [2026-12-19 14:24 UTC](data/ja/new-articles-2026-12-19T14-24-15Z.csv) | 17 |
-| Chinese | `zh` | [2026-12-19 14:24 UTC](data/zh/new-articles-2026-12-19T14-24-15Z.csv) | 10 |
-| French | `fr` | [2026-12-19 14:24 UTC](data/fr/new-articles-2026-12-19T14-24-15Z.csv) | 14 |
-| German | `de` | [2026-12-19 14:24 UTC](data/de/new-articles-2026-12-19T14-24-15Z.csv) | 10 |
-| Russian | `ru` | [2026-12-19 14:24 UTC](data/ru/new-articles-2026-12-19T14-24-15Z.csv) | 7 |
-| Spanish | `es` | [2026-12-19 14:24 UTC](data/es/new-articles-2026-12-19T14-24-15Z.csv) | 7 |
-| Italian | `it` | [2026-12-19 14:24 UTC](data/it/new-articles-2026-12-19T14-24-15Z.csv) | 11 |
-| Portuguese | `pt` | [2026-12-19 14:24 UTC](data/pt/new-articles-2026-12-19T14-24-15Z.csv) | 2 |
-| Polish | `pl` | [2026-12-19 14:24 UTC](data/pl/new-articles-2026-12-19T14-24-15Z.csv) | 8 |
-| Arabic | `ar` | [2026-12-19 14:24 UTC](data/ar/new-articles-2026-12-19T14-24-15Z.csv) | 12 |
-| Persian | `fa` | [2026-12-19 14:24 UTC](data/fa/new-articles-2026-12-19T14-24-15Z.csv) | 30 |
-| Turkish | `tr` | [2026-12-19 14:24 UTC](data/tr/new-articles-2026-12-19T14-24-15Z.csv) | 11 |
-| Hebrew | `he` | [2026-12-19 14:24 UTC](data/he/new-articles-2026-12-19T14-24-15Z.csv) | 3 |
-| Swedish | `sv` | [2026-12-19 14:24 UTC](data/sv/new-articles-2026-12-19T14-24-15Z.csv) | 7 |
-| Dutch | `nl` | [2026-12-19 14:24 UTC](data/nl/new-articles-2026-12-19T14-24-15Z.csv) | 34 |
-| Korean | `ko` | [2026-12-19 14:24 UTC](data/ko/new-articles-2026-12-19T14-24-15Z.csv) | 11 |
-| Indonesian | `id` | [2026-12-19 14:24 UTC](data/id/new-articles-2026-12-19T14-24-15Z.csv) | 3 |
-| Ukrainian | `uk` | [2026-12-19 14:24 UTC](data/uk/new-articles-2026-12-19T14-24-15Z.csv) | 19 |
-| Vietnamese | `vi` | [2026-12-19 14:24 UTC](data/vi/new-articles-2026-12-19T14-24-15Z.csv) | 3 |
+| English | `en` | [2026-12-19 15:19 UTC](data/en/new-articles-2026-12-19T15-19-52Z.csv) | 22 |
+| Japanese | `ja` | [2026-12-19 15:19 UTC](data/ja/new-articles-2026-12-19T15-19-52Z.csv) | 12 |
+| Chinese | `zh` | [2026-12-19 15:19 UTC](data/zh/new-articles-2026-12-19T15-19-52Z.csv) | 12 |
+| French | `fr` | [2026-12-19 15:19 UTC](data/fr/new-articles-2026-12-19T15-19-52Z.csv) | 7 |
+| German | `de` | [2026-12-19 15:19 UTC](data/de/new-articles-2026-12-19T15-19-52Z.csv) | 14 |
+| Russian | `ru` | [2026-12-19 15:19 UTC](data/ru/new-articles-2026-12-19T15-19-52Z.csv) | 18 |
+| Spanish | `es` | [2026-12-19 15:19 UTC](data/es/new-articles-2026-12-19T15-19-52Z.csv) | 3 |
+| Italian | `it` | [2026-12-19 15:19 UTC](data/it/new-articles-2026-12-19T15-19-52Z.csv) | 9 |
+| Portuguese | `pt` | [2026-12-19 15:19 UTC](data/pt/new-articles-2026-12-19T15-19-52Z.csv) | 4 |
+| Polish | `pl` | [2026-12-19 15:19 UTC](data/pl/new-articles-2026-12-19T15-19-52Z.csv) | 8 |
+| Arabic | `ar` | [2026-12-19 15:19 UTC](data/ar/new-articles-2026-12-19T15-19-52Z.csv) | 9 |
+| Persian | `fa` | [2026-12-19 15:19 UTC](data/fa/new-articles-2026-12-19T15-19-52Z.csv) | 58 |
+| Turkish | `tr` | [2026-12-19 15:19 UTC](data/tr/new-articles-2026-12-19T15-19-52Z.csv) | 3 |
+| Hebrew | `he` | [2026-12-19 15:19 UTC](data/he/new-articles-2026-12-19T15-19-52Z.csv) | 11 |
+| Swedish | `sv` | [2026-12-19 15:19 UTC](data/sv/new-articles-2026-12-19T15-19-52Z.csv) | 4 |
+| Dutch | `nl` | [2026-12-19 15:19 UTC](data/nl/new-articles-2026-12-19T15-19-52Z.csv) | 17 |
+| Korean | `ko` | [2026-12-19 15:19 UTC](data/ko/new-articles-2026-12-19T15-19-52Z.csv) | 5 |
+| Indonesian | `id` | [2026-12-19 15:19 UTC](data/id/new-articles-2026-12-19T15-19-52Z.csv) | 8 |
+| Ukrainian | `uk` | [2026-12-19 15:19 UTC](data/uk/new-articles-2026-12-19T15-19-52Z.csv) | 14 |
+| Vietnamese | `vi` | [2026-12-19 15:19 UTC](data/vi/new-articles-2026-12-19T15-19-52Z.csv) | 4 |
 
-## English (en) — 2026-12-19 14:24 UTC
+## English (en) — 2026-12-19 15:19 UTC
 
-New articles created between 2026-12-19 13:21 UTC and 2026-12-19 14:24 UTC.
+New articles created between 2026-12-19 14:24 UTC and 2026-12-19 15:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-19T14-24-15Z.csv)
+[Full CSV](data/en/new-articles-2026-12-19T15-19-52Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-19 13:30:09 | [Zhang Zhiyong (entomologist)](https://en.wikipedia.org/wiki/Zhang_Zhiyong_%28entomologist%29) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 101 |
-| 2026-12-19 13:30:22 | [E. Lea Marsh Jr.](https://en.wikipedia.org/wiki/E._Lea_Marsh_Jr.) | [Birdlab](https://en.wikipedia.org/wiki/User:Birdlab) | 6,571 |
-| 2026-12-19 13:33:56 | [Sigurður Pétursson](https://en.wikipedia.org/wiki/Sigur%C3%B0ur_P%C3%A9tursson) | [Alvaldi](https://en.wikipedia.org/wiki/User:Alvaldi) | 7,861 |
-| 2026-12-19 13:35:23 | [Nicola Wilding](https://en.wikipedia.org/wiki/Nicola_Wilding) | [Chaiten1](https://en.wikipedia.org/wiki/User:Chaiten1) | 3,499 |
-| 2026-12-19 13:35:32 | [Kōhei Sugiyama](https://en.wikipedia.org/wiki/K%C5%8Dhei_Sugiyama) | [Eiga-Kevin2](https://en.wikipedia.org/wiki/User:Eiga-Kevin2) | 5,574 |
-| 2026-12-19 13:37:40 | [Josef Rusek](https://en.wikipedia.org/wiki/Josef_Rusek) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
-| 2026-12-19 13:38:54 | [Gladiators (2027 film)](https://en.wikipedia.org/wiki/Gladiators_%282027_film%29) | [Venky94](https://en.wikipedia.org/wiki/User:Venky94) | 4,862 |
-| 2026-12-19 13:41:54 | [Rong-dong Xie](https://en.wikipedia.org/wiki/Rong-dong_Xie) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
-| 2026-12-19 13:42:34 | [List of video games released in 1980](https://en.wikipedia.org/wiki/List_of_video_games_released_in_1980) | [Andrzejbanas](https://en.wikipedia.org/wiki/User:Andrzejbanas) | 17,347 |
-| 2026-12-19 13:43:37 | [Santai...](https://en.wikipedia.org/wiki/Santai...) | [ArtificialHumanity](https://en.wikipedia.org/wiki/User:ArtificialHumanity) | 3,272 |
-| 2026-12-19 13:47:37 | [1994 Portsmouth City Council election](https://en.wikipedia.org/wiki/1994_Portsmouth_City_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 5,836 |
-| 2026-12-19 13:51:35 | [Ernest C. Bernard](https://en.wikipedia.org/wiki/Ernest_C._Bernard) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
-| 2026-12-19 13:52:38 | [2022 WPT Portugal Open](https://en.wikipedia.org/wiki/2022_WPT_Portugal_Open) | [ForçaSLB](https://en.wikipedia.org/wiki/User:For%C3%A7aSLB) | 43,303 |
-| 2026-12-19 13:53:37 | [Munzur](https://en.wikipedia.org/wiki/Munzur) | [Ahmetlii](https://en.wikipedia.org/wiki/User:Ahmetlii) | 269 |
-| 2026-12-19 14:00:13 | [Federico Bonet Marco](https://en.wikipedia.org/wiki/Federico_Bonet_Marco) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
-| 2026-12-19 14:09:44 | [Karate at the 2026 ASEAN University Games](https://en.wikipedia.org/wiki/Karate_at_the_2026_ASEAN_University_Games) | [Hongqilim](https://en.wikipedia.org/wiki/User:Hongqilim) | 3,525 |
-| 2026-12-19 14:15:22 | [1995 Portsmouth City Council election](https://en.wikipedia.org/wiki/1995_Portsmouth_City_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 6,917 |
-| 2026-12-19 14:17:31 | [Osami Nakamura](https://en.wikipedia.org/wiki/Osami_Nakamura) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
-| 2026-12-19 14:21:01 | [Baptist retrievalism](https://en.wikipedia.org/wiki/Baptist_retrievalism) | [ValtteriLahti12](https://en.wikipedia.org/wiki/User:ValtteriLahti12) | 5,705 |
-| 2026-12-19 14:21:53 | [Chatham University Historic District](https://en.wikipedia.org/wiki/Chatham_University_Historic_District) | [Camerafiend](https://en.wikipedia.org/wiki/User:Camerafiend) | 4,496 |
+| 2026-12-19 14:25:55 | [Jean Marcel Robert Denis](https://en.wikipedia.org/wiki/Jean_Marcel_Robert_Denis) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
+| 2026-12-19 14:27:15 | [Di Ceglie](https://en.wikipedia.org/wiki/Di_Ceglie) | [IvanScrooge98](https://en.wikipedia.org/wiki/User:IvanScrooge98) | 320 |
+| 2026-12-19 14:27:48 | [Konstantin Aleksandrov (co-driver)](https://en.wikipedia.org/wiki/Konstantin_Aleksandrov_%28co-driver%29) | [Unnamelessness](https://en.wikipedia.org/wiki/User:Unnamelessness) | 9,000 |
+| 2026-12-19 14:35:56 | [Bailar o Morir Tour](https://en.wikipedia.org/wiki/Bailar_o_Morir_Tour) | [Swe97](https://en.wikipedia.org/wiki/User:Swe97) | 11,411 |
+| 2026-12-19 14:40:32 | [Uncomfortably Comfortable (film)](https://en.wikipedia.org/wiki/Uncomfortably_Comfortable_%28film%29) | [BikBos66](https://en.wikipedia.org/wiki/User:BikBos66) | 2,894 |
+| 2026-12-19 14:40:47 | [Riozo Yosii](https://en.wikipedia.org/wiki/Riozo_Yosii) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
+| 2026-12-19 14:41:41 | [Psyche Before the Throne of Venus](https://en.wikipedia.org/wiki/Psyche_Before_the_Throne_of_Venus) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 2,281 |
+| 2026-12-19 14:50:00 | [Kengo Takanashi](https://en.wikipedia.org/wiki/Kengo_Takanashi) | [Yuikasuika](https://en.wikipedia.org/wiki/User:Yuikasuika) | 18,007 |
+| 2026-12-19 14:50:44 | [Actress (1948 film)](https://en.wikipedia.org/wiki/Actress_%281948_film%29) | [LivingLife1976](https://en.wikipedia.org/wiki/User:LivingLife1976) | 1,161 |
+| 2026-12-19 14:53:16 | [Diyala Soruji](https://en.wikipedia.org/wiki/Diyala_Soruji) | [Raljidani](https://en.wikipedia.org/wiki/User:Raljidani) | 8,491 |
+| 2026-12-19 14:53:33 | [Metacatharsius nubiensis](https://en.wikipedia.org/wiki/Metacatharsius_nubiensis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,080 |
+| 2026-12-19 14:55:33 | [Abdullah Al Jaber](https://en.wikipedia.org/wiki/Abdullah_Al_Jaber) | [Kalvynox](https://en.wikipedia.org/wiki/User:Kalvynox) | 13,747 |
+| 2026-12-19 14:58:40 | [Philip Newton (rugby union)](https://en.wikipedia.org/wiki/Philip_Newton_%28rugby_union%29) | [Kwib](https://en.wikipedia.org/wiki/User:Kwib) | 13,606 |
+| 2026-12-19 15:01:17 | [William Aumonier Sr.](https://en.wikipedia.org/wiki/William_Aumonier_Sr.) | [RanulfLampard](https://en.wikipedia.org/wiki/User:RanulfLampard) | 3,201 |
+| 2026-12-19 15:02:09 | [Harlow B. Mills](https://en.wikipedia.org/wiki/Harlow_B._Mills) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 108 |
+| 2026-12-19 15:06:58 | [Shalva Mchedlishvili Steet](https://en.wikipedia.org/wiki/Shalva_Mchedlishvili_Steet) | [Learn-n-give](https://en.wikipedia.org/wiki/User:Learn-n-give) | 1,002 |
+| 2026-12-19 15:08:13 | [Adlakka](https://en.wikipedia.org/wiki/Adlakka) | [AbdullahMalik2004](https://en.wikipedia.org/wiki/User:AbdullahMalik2004) | 2,984 |
+| 2026-12-19 15:10:03 | [Mihal A. Ionescu](https://en.wikipedia.org/wiki/Mihal_A._Ionescu) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
+| 2026-12-19 15:13:19 | [Jenna Pickering](https://en.wikipedia.org/wiki/Jenna_Pickering) | [EditDude](https://en.wikipedia.org/wiki/User:EditDude) | 8,680 |
+| 2026-12-19 15:16:25 | [Hemlata Kheria](https://en.wikipedia.org/wiki/Hemlata_Kheria) | [Likuilaws](https://en.wikipedia.org/wiki/User:Likuilaws) | 4,808 |
+| 2026-12-19 15:18:01 | [Aistè Gaižauskaitė](https://en.wikipedia.org/wiki/Aist%C3%A8_Gai%C5%BEauskait%C4%97) | [Wikisteveb4](https://en.wikipedia.org/wiki/User:Wikisteveb4) | 6,102 |
+| 2026-12-19 15:19:28 | [Robert T. Allen](https://en.wikipedia.org/wiki/Robert_T._Allen) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
