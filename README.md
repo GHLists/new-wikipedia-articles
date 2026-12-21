@@ -13,44 +13,44 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-21 09:21 UTC](data/en/new-articles-2026-12-21T09-21-10Z.csv) | 12 |
-| Japanese | `ja` | [2026-12-21 09:21 UTC](data/ja/new-articles-2026-12-21T09-21-10Z.csv) | 17 |
-| Chinese | `zh` | [2026-12-21 09:21 UTC](data/zh/new-articles-2026-12-21T09-21-10Z.csv) | 3 |
-| French | `fr` | [2026-12-21 09:21 UTC](data/fr/new-articles-2026-12-21T09-21-10Z.csv) | 8 |
-| German | `de` | [2026-12-21 09:21 UTC](data/de/new-articles-2026-12-21T09-21-10Z.csv) | 8 |
-| Russian | `ru` | [2026-12-21 09:21 UTC](data/ru/new-articles-2026-12-21T09-21-10Z.csv) | 12 |
-| Spanish | `es` | [2026-12-21 09:21 UTC](data/es/new-articles-2026-12-21T09-21-10Z.csv) | 8 |
-| Italian | `it` | [2026-12-21 09:21 UTC](data/it/new-articles-2026-12-21T09-21-10Z.csv) | 4 |
-| Portuguese | `pt` | [2026-12-21 09:21 UTC](data/pt/new-articles-2026-12-21T09-21-10Z.csv) | 2 |
-| Polish | `pl` | [2026-12-21 09:21 UTC](data/pl/new-articles-2026-12-21T09-21-10Z.csv) | 4 |
-| Arabic | `ar` | [2026-12-21 09:21 UTC](data/ar/new-articles-2026-12-21T09-21-10Z.csv) | 13 |
-| Persian | `fa` | [2026-12-21 09:21 UTC](data/fa/new-articles-2026-12-21T09-21-10Z.csv) | 13 |
-| Turkish | `tr` | [2026-12-21 09:21 UTC](data/tr/new-articles-2026-12-21T09-21-10Z.csv) | 4 |
-| Hebrew | `he` | [2026-12-21 09:21 UTC](data/he/new-articles-2026-12-21T09-21-10Z.csv) | 2 |
-| Swedish | `sv` | [2026-12-21 09:21 UTC](data/sv/new-articles-2026-12-21T09-21-10Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-21 09:21 UTC](data/nl/new-articles-2026-12-21T09-21-10Z.csv) | 3 |
-| Korean | `ko` | [2026-12-21 09:21 UTC](data/ko/new-articles-2026-12-21T09-21-10Z.csv) | 3 |
-| Indonesian | `id` | [2026-12-21 09:21 UTC](data/id/new-articles-2026-12-21T09-21-10Z.csv) | 7 |
-| Ukrainian | `uk` | [2026-12-21 09:21 UTC](data/uk/new-articles-2026-12-21T09-21-10Z.csv) | 21 |
-| Vietnamese | `vi` | [2026-12-21 09:21 UTC](data/vi/new-articles-2026-12-21T09-21-10Z.csv) | 6 |
+| English | `en` | [2026-12-21 10:23 UTC](data/en/new-articles-2026-12-21T10-23-15Z.csv) | 12 |
+| Japanese | `ja` | [2026-12-21 10:23 UTC](data/ja/new-articles-2026-12-21T10-23-15Z.csv) | 14 |
+| Chinese | `zh` | [2026-12-21 10:23 UTC](data/zh/new-articles-2026-12-21T10-23-15Z.csv) | 6 |
+| French | `fr` | [2026-12-21 10:23 UTC](data/fr/new-articles-2026-12-21T10-23-15Z.csv) | 10 |
+| German | `de` | [2026-12-21 10:23 UTC](data/de/new-articles-2026-12-21T10-23-15Z.csv) | 10 |
+| Russian | `ru` | [2026-12-21 10:23 UTC](data/ru/new-articles-2026-12-21T10-23-15Z.csv) | 13 |
+| Spanish | `es` | [2026-12-21 10:23 UTC](data/es/new-articles-2026-12-21T10-23-15Z.csv) | 8 |
+| Italian | `it` | [2026-12-21 10:23 UTC](data/it/new-articles-2026-12-21T10-23-15Z.csv) | 7 |
+| Portuguese | `pt` | [2026-12-21 10:23 UTC](data/pt/new-articles-2026-12-21T10-23-15Z.csv) | 2 |
+| Polish | `pl` | [2026-12-21 10:23 UTC](data/pl/new-articles-2026-12-21T10-23-15Z.csv) | 5 |
+| Arabic | `ar` | [2026-12-21 10:23 UTC](data/ar/new-articles-2026-12-21T10-23-15Z.csv) | 18 |
+| Persian | `fa` | [2026-12-21 10:23 UTC](data/fa/new-articles-2026-12-21T10-23-15Z.csv) | 16 |
+| Turkish | `tr` | [2026-12-21 10:23 UTC](data/tr/new-articles-2026-12-21T10-23-15Z.csv) | 17 |
+| Hebrew | `he` | [2026-12-21 10:23 UTC](data/he/new-articles-2026-12-21T10-23-15Z.csv) | 2 |
+| Swedish | `sv` | [2026-12-21 10:23 UTC](data/sv/new-articles-2026-12-21T10-23-15Z.csv) | 4 |
+| Dutch | `nl` | [2026-12-21 10:23 UTC](data/nl/new-articles-2026-12-21T10-23-15Z.csv) | 26 |
+| Korean | `ko` | [2026-12-21 10:23 UTC](data/ko/new-articles-2026-12-21T10-23-15Z.csv) | 5 |
+| Indonesian | `id` | [2026-12-21 10:23 UTC](data/id/new-articles-2026-12-21T10-23-15Z.csv) | 4 |
+| Ukrainian | `uk` | [2026-12-21 10:23 UTC](data/uk/new-articles-2026-12-21T10-23-15Z.csv) | 4 |
+| Vietnamese | `vi` | [2026-12-21 10:23 UTC](data/vi/new-articles-2026-12-21T10-23-15Z.csv) | 4 |
 
-## English (en) — 2026-12-21 09:21 UTC
+## English (en) — 2026-12-21 10:23 UTC
 
-New articles created between 2026-12-21 08:21 UTC and 2026-12-21 09:21 UTC.
+New articles created between 2026-12-21 09:21 UTC and 2026-12-21 10:23 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-21T09-21-10Z.csv)
+[Full CSV](data/en/new-articles-2026-12-21T10-23-15Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-21 08:25:25 | [Raoulia mammillaris](https://en.wikipedia.org/wiki/Raoulia_mammillaris) | [Alexeyevitch](https://en.wikipedia.org/wiki/User:Alexeyevitch) | 4,589 |
-| 2026-12-21 08:29:19 | [Jubelin](https://en.wikipedia.org/wiki/Jubelin) | [Miracle Pen](https://en.wikipedia.org/wiki/User:Miracle_Pen) | 250 |
-| 2026-12-21 08:33:41 | [List of LSU Tigers starting quarterbacks](https://en.wikipedia.org/wiki/List_of_LSU_Tigers_starting_quarterbacks) | [MisterCake](https://en.wikipedia.org/wiki/User:MisterCake) | 6,120 |
-| 2026-12-21 08:42:30 | [Georges Bay](https://en.wikipedia.org/wiki/Georges_Bay) | [1Ink](https://en.wikipedia.org/wiki/User:1Ink) | 6,277 |
-| 2026-12-21 08:51:23 | [Samant Jakhar](https://en.wikipedia.org/wiki/Samant_Jakhar) | [Ratnadeva](https://en.wikipedia.org/wiki/User:Ratnadeva) | 3,287 |
-| 2026-12-21 09:02:39 | [Siege of San Mateo](https://en.wikipedia.org/wiki/Siege_of_San_Mateo) | [Filiep](https://en.wikipedia.org/wiki/User:Filiep) | 6,209 |
-| 2026-12-21 09:04:37 | [Anjeliersstraat](https://en.wikipedia.org/wiki/Anjeliersstraat) | [Jvhertum](https://en.wikipedia.org/wiki/User:Jvhertum) | 25,326 |
-| 2026-12-21 09:04:50 | [Daniel Coston](https://en.wikipedia.org/wiki/Daniel_Coston) | [Bri Chay](https://en.wikipedia.org/wiki/User:Bri_Chay) | 5,844 |
-| 2026-12-21 09:05:19 | [The Divine Assembly](https://en.wikipedia.org/wiki/The_Divine_Assembly) | [AlyInWikiWonderland](https://en.wikipedia.org/wiki/User:AlyInWikiWonderland) | 15,019 |
-| 2026-12-21 09:12:59 | [Culp Krueger](https://en.wikipedia.org/wiki/Culp_Krueger) | [Koala15](https://en.wikipedia.org/wiki/User:Koala15) | 1,319 |
-| 2026-12-21 09:14:26 | [Gana Dhav Re](https://en.wikipedia.org/wiki/Gana_Dhav_Re) | [Yellowsnowman123](https://en.wikipedia.org/wiki/User:Yellowsnowman123) | 22,160 |
-| 2026-12-21 09:18:45 | [Mandimycin](https://en.wikipedia.org/wiki/Mandimycin) | [Meodipt](https://en.wikipedia.org/wiki/User:Meodipt) | 3,026 |
+| 2026-12-21 09:27:32 | [Hurt People Hurt (album)](https://en.wikipedia.org/wiki/Hurt_People_Hurt_%28album%29) | [Dungeonsynthh](https://en.wikipedia.org/wiki/User:Dungeonsynthh) | 2,121 |
+| 2026-12-21 09:30:04 | [Art House Hamsa](https://en.wikipedia.org/wiki/Art_House_Hamsa) | [Lostinniagarafalls](https://en.wikipedia.org/wiki/User:Lostinniagarafalls) | 4,453 |
+| 2026-12-21 09:37:43 | [List of Launceston suburbs](https://en.wikipedia.org/wiki/List_of_Launceston_suburbs) | [1Ink](https://en.wikipedia.org/wiki/User:1Ink) | 668 |
+| 2026-12-21 09:54:27 | [Β-Acetyldigoxin](https://en.wikipedia.org/wiki/%CE%92-Acetyldigoxin) | [Minihaa](https://en.wikipedia.org/wiki/User:Minihaa) | 2,547 |
+| 2026-12-21 09:54:47 | [Terbutryn](https://en.wikipedia.org/wiki/Terbutryn) | [Minihaa](https://en.wikipedia.org/wiki/User:Minihaa) | 5,253 |
+| 2026-12-21 09:55:07 | [Mecetronium ethyl sulfate](https://en.wikipedia.org/wiki/Mecetronium_ethyl_sulfate) | [Minihaa](https://en.wikipedia.org/wiki/User:Minihaa) | 6,648 |
+| 2026-12-21 09:55:27 | [2-Methyl-4,6-dinitrophenol](https://en.wikipedia.org/wiki/2-Methyl-4%2C6-dinitrophenol) | [Minihaa](https://en.wikipedia.org/wiki/User:Minihaa) | 5,796 |
+| 2026-12-21 09:55:47 | [Chromafenozide](https://en.wikipedia.org/wiki/Chromafenozide) | [Minihaa](https://en.wikipedia.org/wiki/User:Minihaa) | 3,595 |
+| 2026-12-21 09:56:35 | [George River (Tasmania)](https://en.wikipedia.org/wiki/George_River_%28Tasmania%29) | [Shirt58](https://en.wikipedia.org/wiki/User:Shirt58) | 1,170 |
+| 2026-12-21 10:11:34 | [Claude Conjectures](https://en.wikipedia.org/wiki/Claude_Conjectures) | [Htmlzycq](https://en.wikipedia.org/wiki/User:Htmlzycq) | 827 |
+| 2026-12-21 10:12:18 | [Yoshida Lemon Drops](https://en.wikipedia.org/wiki/Yoshida_Lemon_Drops) | [Narutolovehinata5](https://en.wikipedia.org/wiki/User:Narutolovehinata5) | 7,117 |
+| 2026-12-21 10:13:30 | [Sir John Marcus Stewart, 3rd Baronet](https://en.wikipedia.org/wiki/Sir_John_Marcus_Stewart%2C_3rd_Baronet) | [ItsShandog](https://en.wikipedia.org/wiki/User:ItsShandog) | 2,512 |
