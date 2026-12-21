@@ -13,47 +13,44 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-21 05:20 UTC](data/en/new-articles-2026-12-21T05-20-50Z.csv) | 15 |
-| Japanese | `ja` | [2026-12-21 05:20 UTC](data/ja/new-articles-2026-12-21T05-20-50Z.csv) | 10 |
-| Chinese | `zh` | [2026-12-21 05:20 UTC](data/zh/new-articles-2026-12-21T05-20-50Z.csv) | 6 |
-| French | `fr` | [2026-12-21 05:20 UTC](data/fr/new-articles-2026-12-21T05-20-50Z.csv) | 5 |
+| English | `en` | [2026-12-21 06:20 UTC](data/en/new-articles-2026-12-21T06-20-55Z.csv) | 12 |
+| Japanese | `ja` | [2026-12-21 06:20 UTC](data/ja/new-articles-2026-12-21T06-20-55Z.csv) | 13 |
+| Chinese | `zh` | [2026-12-21 06:20 UTC](data/zh/new-articles-2026-12-21T06-20-55Z.csv) | 6 |
+| French | `fr` | [2026-12-21 06:20 UTC](data/fr/new-articles-2026-12-21T06-20-55Z.csv) | 5 |
 | German | `de` | [2026-12-21 05:20 UTC](data/de/new-articles-2026-12-21T05-20-50Z.csv) | 2 |
-| Russian | `ru` | [2026-12-21 05:20 UTC](data/ru/new-articles-2026-12-21T05-20-50Z.csv) | 7 |
-| Spanish | `es` | [2026-12-21 05:20 UTC](data/es/new-articles-2026-12-21T05-20-50Z.csv) | 3 |
+| Russian | `ru` | [2026-12-21 06:20 UTC](data/ru/new-articles-2026-12-21T06-20-55Z.csv) | 5 |
+| Spanish | `es` | [2026-12-21 06:20 UTC](data/es/new-articles-2026-12-21T06-20-55Z.csv) | 4 |
 | Italian | `it` | [2026-12-21 05:20 UTC](data/it/new-articles-2026-12-21T05-20-50Z.csv) | 1 |
-| Portuguese | `pt` | [2026-12-21 05:20 UTC](data/pt/new-articles-2026-12-21T05-20-50Z.csv) | 13 |
-| Polish | `pl` | [2026-12-21 05:20 UTC](data/pl/new-articles-2026-12-21T05-20-50Z.csv) | 4 |
-| Arabic | `ar` | [2026-12-21 05:20 UTC](data/ar/new-articles-2026-12-21T05-20-50Z.csv) | 12 |
-| Persian | `fa` | [2026-12-21 05:20 UTC](data/fa/new-articles-2026-12-21T05-20-50Z.csv) | 5 |
-| Turkish | `tr` | [2026-12-21 05:20 UTC](data/tr/new-articles-2026-12-21T05-20-50Z.csv) | 5 |
-| Hebrew | `he` | [2026-12-21 05:20 UTC](data/he/new-articles-2026-12-21T05-20-50Z.csv) | 3 |
+| Portuguese | `pt` | [2026-12-21 06:20 UTC](data/pt/new-articles-2026-12-21T06-20-55Z.csv) | 21 |
+| Polish | `pl` | [2026-12-21 06:20 UTC](data/pl/new-articles-2026-12-21T06-20-55Z.csv) | 1 |
+| Arabic | `ar` | [2026-12-21 06:20 UTC](data/ar/new-articles-2026-12-21T06-20-55Z.csv) | 21 |
+| Persian | `fa` | [2026-12-21 06:20 UTC](data/fa/new-articles-2026-12-21T06-20-55Z.csv) | 17 |
+| Turkish | `tr` | [2026-12-21 06:20 UTC](data/tr/new-articles-2026-12-21T06-20-55Z.csv) | 6 |
+| Hebrew | `he` | [2026-12-21 06:20 UTC](data/he/new-articles-2026-12-21T06-20-55Z.csv) | 3 |
 | Swedish | `sv` | [2026-12-21 02:21 UTC](data/sv/new-articles-2026-12-21T02-21-38Z.csv) | 3 |
 | Dutch | `nl` | [2026-12-21 05:20 UTC](data/nl/new-articles-2026-12-21T05-20-50Z.csv) | 3 |
-| Korean | `ko` | [2026-12-21 05:20 UTC](data/ko/new-articles-2026-12-21T05-20-50Z.csv) | 1 |
-| Indonesian | `id` | [2026-12-21 05:20 UTC](data/id/new-articles-2026-12-21T05-20-50Z.csv) | 4 |
-| Ukrainian | `uk` | [2026-12-21 05:20 UTC](data/uk/new-articles-2026-12-21T05-20-50Z.csv) | 2 |
+| Korean | `ko` | [2026-12-21 06:20 UTC](data/ko/new-articles-2026-12-21T06-20-55Z.csv) | 6 |
+| Indonesian | `id` | [2026-12-21 06:20 UTC](data/id/new-articles-2026-12-21T06-20-55Z.csv) | 1 |
+| Ukrainian | `uk` | [2026-12-21 06:20 UTC](data/uk/new-articles-2026-12-21T06-20-55Z.csv) | 1 |
 | Vietnamese | `vi` | [2026-12-21 05:20 UTC](data/vi/new-articles-2026-12-21T05-20-50Z.csv) | 1 |
 
-## English (en) — 2026-12-21 05:20 UTC
+## English (en) — 2026-12-21 06:20 UTC
 
-New articles created between 2026-12-21 04:19 UTC and 2026-12-21 05:20 UTC.
+New articles created between 2026-12-21 05:20 UTC and 2026-12-21 06:20 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-21T05-20-50Z.csv)
+[Full CSV](data/en/new-articles-2026-12-21T06-20-55Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-21 04:33:17 | [Arch of Mark Antony](https://en.wikipedia.org/wiki/Arch_of_Mark_Antony) | [Theodore Christopher](https://en.wikipedia.org/wiki/User:Theodore_Christopher) | 6,317 |
-| 2026-12-21 04:34:09 | [Zoe Crawford](https://en.wikipedia.org/wiki/Zoe_Crawford) | [DrThneed](https://en.wikipedia.org/wiki/User:DrThneed) | 5,008 |
-| 2026-12-21 04:34:44 | [Pascal Teixeira da Silva](https://en.wikipedia.org/wiki/Pascal_Teixeira_da_Silva) | [Thriley](https://en.wikipedia.org/wiki/User:Thriley) | 404 |
-| 2026-12-21 04:38:15 | [Subhash Chandra Das](https://en.wikipedia.org/wiki/Subhash_Chandra_Das) | [Davidindia](https://en.wikipedia.org/wiki/User:Davidindia) | 2,719 |
-| 2026-12-21 04:40:39 | [Aya Watanabe](https://en.wikipedia.org/wiki/Aya_Watanabe) | [Jinshi's gf](https://en.wikipedia.org/wiki/User:Jinshi%27s_gf) | 10,275 |
-| 2026-12-21 04:45:10 | [Song of the Siren (1994 film)](https://en.wikipedia.org/wiki/Song_of_the_Siren_%281994_film%29) | [Teatreez](https://en.wikipedia.org/wiki/User:Teatreez) | 8,229 |
-| 2026-12-21 04:58:07 | [Jim Magee](https://en.wikipedia.org/wiki/Jim_Magee) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 3,120 |
-| 2026-12-21 05:03:58 | [Hirobumi (given name)](https://en.wikipedia.org/wiki/Hirobumi_%28given_name%29) | [Duckmather](https://en.wikipedia.org/wiki/User:Duckmather) | 478 |
-| 2026-12-21 05:06:46 | [2027 Mississippi Commissioner of Insurance election](https://en.wikipedia.org/wiki/2027_Mississippi_Commissioner_of_Insurance_election) | [Jimbo218](https://en.wikipedia.org/wiki/User:Jimbo218) | 2,113 |
-| 2026-12-21 05:09:20 | [Dolynske rural hromada, Odesa Oblast](https://en.wikipedia.org/wiki/Dolynske_rural_hromada%2C_Odesa_Oblast) | [Almanbet Janışev](https://en.wikipedia.org/wiki/User:Almanbet_Jan%C4%B1%C5%9Fev) | 3,638 |
-| 2026-12-21 05:11:04 | [Watarai (surname)](https://en.wikipedia.org/wiki/Watarai_%28surname%29) | [Duckmather](https://en.wikipedia.org/wiki/User:Duckmather) | 367 |
-| 2026-12-21 05:12:40 | [Tushar Kanti Bhattacharjee](https://en.wikipedia.org/wiki/Tushar_Kanti_Bhattacharjee) | [Independent26](https://en.wikipedia.org/wiki/User:Independent26) | 3,490 |
-| 2026-12-21 05:14:11 | [List of Virginia Cavaliers starting quarterbacks](https://en.wikipedia.org/wiki/List_of_Virginia_Cavaliers_starting_quarterbacks) | [MisterCake](https://en.wikipedia.org/wiki/User:MisterCake) | 6,592 |
-| 2026-12-21 05:17:17 | [Ducu](https://en.wikipedia.org/wiki/Ducu) | [Duckmather](https://en.wikipedia.org/wiki/User:Duckmather) | 194 |
-| 2026-12-21 05:17:59 | [Sara Tronrud](https://en.wikipedia.org/wiki/Sara_Tronrud) | [PyotrRossetti](https://en.wikipedia.org/wiki/User:PyotrRossetti) | 4,259 |
+| 2026-12-21 05:23:05 | [Catani Gardens](https://en.wikipedia.org/wiki/Catani_Gardens) | [Rangasyd](https://en.wikipedia.org/wiki/User:Rangasyd) | 19,995 |
+| 2026-12-21 05:25:08 | [Pishchana rural hromada](https://en.wikipedia.org/wiki/Pishchana_rural_hromada) | [Almanbet Janışev](https://en.wikipedia.org/wiki/User:Almanbet_Jan%C4%B1%C5%9Fev) | 3,197 |
+| 2026-12-21 05:32:34 | [The marvelous](https://en.wikipedia.org/wiki/The_marvelous) | [Piotrus](https://en.wikipedia.org/wiki/User:Piotrus) | 15,745 |
+| 2026-12-21 05:34:02 | [Arop (name)](https://en.wikipedia.org/wiki/Arop_%28name%29) | [Duckmather](https://en.wikipedia.org/wiki/User:Duckmather) | 411 |
+| 2026-12-21 05:34:53 | [Paravoor Sudheesh](https://en.wikipedia.org/wiki/Paravoor_Sudheesh) | [പറവൂർ സുധീഷ്](https://en.wikipedia.org/wiki/User:%E0%B4%AA%E0%B4%B1%E0%B4%B5%E0%B5%82%E0%B5%BC_%E0%B4%B8%E0%B5%81%E0%B4%A7%E0%B5%80%E0%B4%B7%E0%B5%8D) | 6,002 |
+| 2026-12-21 05:34:54 | [List of Sphaeropteris species](https://en.wikipedia.org/wiki/List_of_Sphaeropteris_species) | [Choess](https://en.wikipedia.org/wiki/User:Choess) | 9,036 |
+| 2026-12-21 05:36:38 | [Arop](https://en.wikipedia.org/wiki/Arop) | [Duckmather](https://en.wikipedia.org/wiki/User:Duckmather) | 338 |
+| 2026-12-21 05:47:14 | [Starlight : 150 Poems](https://en.wikipedia.org/wiki/Starlight_%3A_150_Poems) | [Perry Middlemiss](https://en.wikipedia.org/wiki/User:Perry_Middlemiss) | 7,738 |
+| 2026-12-21 05:53:10 | [It's All Going Very Well…](https://en.wikipedia.org/wiki/It%27s_All_Going_Very_Well%E2%80%A6) | [Semampunya](https://en.wikipedia.org/wiki/User:Semampunya) | 5,410 |
+| 2026-12-21 06:08:34 | [Biplab Kumar Ghosh](https://en.wikipedia.org/wiki/Biplab_Kumar_Ghosh) | [Davidindia](https://en.wikipedia.org/wiki/User:Davidindia) | 3,311 |
+| 2026-12-21 06:09:51 | [Riff wood](https://en.wikipedia.org/wiki/Riff_wood) | [Musicobsessedman6969](https://en.wikipedia.org/wiki/User:Musicobsessedman6969) | 378 |
+| 2026-12-21 06:10:44 | [Ferecetotherium](https://en.wikipedia.org/wiki/Ferecetotherium) | [Moonheuon](https://en.wikipedia.org/wiki/User:Moonheuon) | 6,900 |
