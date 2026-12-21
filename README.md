@@ -13,44 +13,51 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-21 10:23 UTC](data/en/new-articles-2026-12-21T10-23-15Z.csv) | 12 |
-| Japanese | `ja` | [2026-12-21 10:23 UTC](data/ja/new-articles-2026-12-21T10-23-15Z.csv) | 14 |
-| Chinese | `zh` | [2026-12-21 10:23 UTC](data/zh/new-articles-2026-12-21T10-23-15Z.csv) | 6 |
-| French | `fr` | [2026-12-21 10:23 UTC](data/fr/new-articles-2026-12-21T10-23-15Z.csv) | 10 |
-| German | `de` | [2026-12-21 10:23 UTC](data/de/new-articles-2026-12-21T10-23-15Z.csv) | 10 |
-| Russian | `ru` | [2026-12-21 10:23 UTC](data/ru/new-articles-2026-12-21T10-23-15Z.csv) | 13 |
-| Spanish | `es` | [2026-12-21 10:23 UTC](data/es/new-articles-2026-12-21T10-23-15Z.csv) | 8 |
-| Italian | `it` | [2026-12-21 10:23 UTC](data/it/new-articles-2026-12-21T10-23-15Z.csv) | 7 |
-| Portuguese | `pt` | [2026-12-21 10:23 UTC](data/pt/new-articles-2026-12-21T10-23-15Z.csv) | 2 |
-| Polish | `pl` | [2026-12-21 10:23 UTC](data/pl/new-articles-2026-12-21T10-23-15Z.csv) | 5 |
-| Arabic | `ar` | [2026-12-21 10:23 UTC](data/ar/new-articles-2026-12-21T10-23-15Z.csv) | 18 |
-| Persian | `fa` | [2026-12-21 10:23 UTC](data/fa/new-articles-2026-12-21T10-23-15Z.csv) | 16 |
-| Turkish | `tr` | [2026-12-21 10:23 UTC](data/tr/new-articles-2026-12-21T10-23-15Z.csv) | 17 |
-| Hebrew | `he` | [2026-12-21 10:23 UTC](data/he/new-articles-2026-12-21T10-23-15Z.csv) | 2 |
-| Swedish | `sv` | [2026-12-21 10:23 UTC](data/sv/new-articles-2026-12-21T10-23-15Z.csv) | 4 |
-| Dutch | `nl` | [2026-12-21 10:23 UTC](data/nl/new-articles-2026-12-21T10-23-15Z.csv) | 26 |
-| Korean | `ko` | [2026-12-21 10:23 UTC](data/ko/new-articles-2026-12-21T10-23-15Z.csv) | 5 |
-| Indonesian | `id` | [2026-12-21 10:23 UTC](data/id/new-articles-2026-12-21T10-23-15Z.csv) | 4 |
-| Ukrainian | `uk` | [2026-12-21 10:23 UTC](data/uk/new-articles-2026-12-21T10-23-15Z.csv) | 4 |
-| Vietnamese | `vi` | [2026-12-21 10:23 UTC](data/vi/new-articles-2026-12-21T10-23-15Z.csv) | 4 |
+| English | `en` | [2026-12-21 11:21 UTC](data/en/new-articles-2026-12-21T11-21-42Z.csv) | 19 |
+| Japanese | `ja` | [2026-12-21 11:21 UTC](data/ja/new-articles-2026-12-21T11-21-42Z.csv) | 15 |
+| Chinese | `zh` | [2026-12-21 11:21 UTC](data/zh/new-articles-2026-12-21T11-21-42Z.csv) | 6 |
+| French | `fr` | [2026-12-21 11:21 UTC](data/fr/new-articles-2026-12-21T11-21-42Z.csv) | 14 |
+| German | `de` | [2026-12-21 11:21 UTC](data/de/new-articles-2026-12-21T11-21-42Z.csv) | 16 |
+| Russian | `ru` | [2026-12-21 11:21 UTC](data/ru/new-articles-2026-12-21T11-21-42Z.csv) | 10 |
+| Spanish | `es` | [2026-12-21 11:21 UTC](data/es/new-articles-2026-12-21T11-21-42Z.csv) | 8 |
+| Italian | `it` | [2026-12-21 11:21 UTC](data/it/new-articles-2026-12-21T11-21-42Z.csv) | 7 |
+| Portuguese | `pt` | [2026-12-21 11:21 UTC](data/pt/new-articles-2026-12-21T11-21-42Z.csv) | 1 |
+| Polish | `pl` | [2026-12-21 11:21 UTC](data/pl/new-articles-2026-12-21T11-21-42Z.csv) | 9 |
+| Arabic | `ar` | [2026-12-21 11:21 UTC](data/ar/new-articles-2026-12-21T11-21-42Z.csv) | 19 |
+| Persian | `fa` | [2026-12-21 11:21 UTC](data/fa/new-articles-2026-12-21T11-21-42Z.csv) | 7 |
+| Turkish | `tr` | [2026-12-21 11:21 UTC](data/tr/new-articles-2026-12-21T11-21-42Z.csv) | 27 |
+| Hebrew | `he` | [2026-12-21 11:21 UTC](data/he/new-articles-2026-12-21T11-21-42Z.csv) | 4 |
+| Swedish | `sv` | [2026-12-21 11:21 UTC](data/sv/new-articles-2026-12-21T11-21-42Z.csv) | 3 |
+| Dutch | `nl` | [2026-12-21 11:21 UTC](data/nl/new-articles-2026-12-21T11-21-42Z.csv) | 7 |
+| Korean | `ko` | [2026-12-21 11:21 UTC](data/ko/new-articles-2026-12-21T11-21-42Z.csv) | 3 |
+| Indonesian | `id` | [2026-12-21 11:21 UTC](data/id/new-articles-2026-12-21T11-21-42Z.csv) | 4 |
+| Ukrainian | `uk` | [2026-12-21 11:21 UTC](data/uk/new-articles-2026-12-21T11-21-42Z.csv) | 15 |
+| Vietnamese | `vi` | [2026-12-21 11:21 UTC](data/vi/new-articles-2026-12-21T11-21-42Z.csv) | 5 |
 
-## English (en) — 2026-12-21 10:23 UTC
+## English (en) — 2026-12-21 11:21 UTC
 
-New articles created between 2026-12-21 09:21 UTC and 2026-12-21 10:23 UTC.
+New articles created between 2026-12-21 10:23 UTC and 2026-12-21 11:21 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-21T10-23-15Z.csv)
+[Full CSV](data/en/new-articles-2026-12-21T11-21-42Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-21 09:27:32 | [Hurt People Hurt (album)](https://en.wikipedia.org/wiki/Hurt_People_Hurt_%28album%29) | [Dungeonsynthh](https://en.wikipedia.org/wiki/User:Dungeonsynthh) | 2,121 |
-| 2026-12-21 09:30:04 | [Art House Hamsa](https://en.wikipedia.org/wiki/Art_House_Hamsa) | [Lostinniagarafalls](https://en.wikipedia.org/wiki/User:Lostinniagarafalls) | 4,453 |
-| 2026-12-21 09:37:43 | [List of Launceston suburbs](https://en.wikipedia.org/wiki/List_of_Launceston_suburbs) | [1Ink](https://en.wikipedia.org/wiki/User:1Ink) | 668 |
-| 2026-12-21 09:54:27 | [Β-Acetyldigoxin](https://en.wikipedia.org/wiki/%CE%92-Acetyldigoxin) | [Minihaa](https://en.wikipedia.org/wiki/User:Minihaa) | 2,547 |
-| 2026-12-21 09:54:47 | [Terbutryn](https://en.wikipedia.org/wiki/Terbutryn) | [Minihaa](https://en.wikipedia.org/wiki/User:Minihaa) | 5,253 |
-| 2026-12-21 09:55:07 | [Mecetronium ethyl sulfate](https://en.wikipedia.org/wiki/Mecetronium_ethyl_sulfate) | [Minihaa](https://en.wikipedia.org/wiki/User:Minihaa) | 6,648 |
-| 2026-12-21 09:55:27 | [2-Methyl-4,6-dinitrophenol](https://en.wikipedia.org/wiki/2-Methyl-4%2C6-dinitrophenol) | [Minihaa](https://en.wikipedia.org/wiki/User:Minihaa) | 5,796 |
-| 2026-12-21 09:55:47 | [Chromafenozide](https://en.wikipedia.org/wiki/Chromafenozide) | [Minihaa](https://en.wikipedia.org/wiki/User:Minihaa) | 3,595 |
-| 2026-12-21 09:56:35 | [George River (Tasmania)](https://en.wikipedia.org/wiki/George_River_%28Tasmania%29) | [Shirt58](https://en.wikipedia.org/wiki/User:Shirt58) | 1,170 |
-| 2026-12-21 10:11:34 | [Claude Conjectures](https://en.wikipedia.org/wiki/Claude_Conjectures) | [Htmlzycq](https://en.wikipedia.org/wiki/User:Htmlzycq) | 827 |
-| 2026-12-21 10:12:18 | [Yoshida Lemon Drops](https://en.wikipedia.org/wiki/Yoshida_Lemon_Drops) | [Narutolovehinata5](https://en.wikipedia.org/wiki/User:Narutolovehinata5) | 7,117 |
-| 2026-12-21 10:13:30 | [Sir John Marcus Stewart, 3rd Baronet](https://en.wikipedia.org/wiki/Sir_John_Marcus_Stewart%2C_3rd_Baronet) | [ItsShandog](https://en.wikipedia.org/wiki/User:ItsShandog) | 2,512 |
+| 2026-12-21 10:23:22 | [Johan Mahmood Merican](https://en.wikipedia.org/wiki/Johan_Mahmood_Merican) | [Thegreatrebellion](https://en.wikipedia.org/wiki/User:Thegreatrebellion) | 159 |
+| 2026-12-21 10:23:59 | [Tapan Chakraborty](https://en.wikipedia.org/wiki/Tapan_Chakraborty) | [Davidindia](https://en.wikipedia.org/wiki/User:Davidindia) | 2,172 |
+| 2026-12-21 10:24:57 | [Abeer (film)](https://en.wikipedia.org/wiki/Abeer_%28film%29) | [Yellowsnowman123](https://en.wikipedia.org/wiki/User:Yellowsnowman123) | 11,381 |
+| 2026-12-21 10:29:18 | [Atar Sibero](https://en.wikipedia.org/wiki/Atar_Sibero) | [Jeromi Mikhael](https://en.wikipedia.org/wiki/User:Jeromi_Mikhael) | 12,487 |
+| 2026-12-21 10:32:32 | [BSFA Award for Best Fiction for Younger Readers](https://en.wikipedia.org/wiki/BSFA_Award_for_Best_Fiction_for_Younger_Readers) | [Nickpheas](https://en.wikipedia.org/wiki/User:Nickpheas) | 5,756 |
+| 2026-12-21 10:32:53 | [Labor spokespeople portfolios (2026-Present)](https://en.wikipedia.org/wiki/Labor_spokespeople_portfolios_%282026-Present%29) | [Cherriesis69](https://en.wikipedia.org/wiki/User:Cherriesis69) | 6,137 |
+| 2026-12-21 10:35:31 | [Group in the Service of the Republic](https://en.wikipedia.org/wiki/Group_in_the_Service_of_the_Republic) | [Impru20](https://en.wikipedia.org/wiki/User:Impru20) | 2,255 |
+| 2026-12-21 10:37:17 | [G9906 Wuhan Metropolitan Area Ring Expressway](https://en.wikipedia.org/wiki/G9906_Wuhan_Metropolitan_Area_Ring_Expressway) | [Robinsonshaw](https://en.wikipedia.org/wiki/User:Robinsonshaw) | 25,353 |
+| 2026-12-21 10:41:29 | [Javier Martínez-Acha](https://en.wikipedia.org/wiki/Javier_Mart%C3%ADnez-Acha) | [THeShavidow1](https://en.wikipedia.org/wiki/User:THeShavidow1) | 1,835 |
+| 2026-12-21 10:45:34 | [Charlie Young (footballer, born 1958)](https://en.wikipedia.org/wiki/Charlie_Young_%28footballer%2C_born_1958%29) | [Bdfi1](https://en.wikipedia.org/wiki/User:Bdfi1) | 3,006 |
+| 2026-12-21 10:46:08 | [Ing-Marie Holmberg](https://en.wikipedia.org/wiki/Ing-Marie_Holmberg) | [Dwanyewest](https://en.wikipedia.org/wiki/User:Dwanyewest) | 1,282 |
+| 2026-12-21 10:55:20 | [Joseph Gulino (lawyer)](https://en.wikipedia.org/wiki/Joseph_Gulino_%28lawyer%29) | [Drankbook](https://en.wikipedia.org/wiki/User:Drankbook) | 3,236 |
+| 2026-12-21 10:59:09 | [Kismet Healthcare](https://en.wikipedia.org/wiki/Kismet_Healthcare) | [ColHell](https://en.wikipedia.org/wiki/User:ColHell) | 9,300 |
+| 2026-12-21 11:00:26 | [En Abîme (alternate reality game)](https://en.wikipedia.org/wiki/En_Ab%C3%AEme_%28alternate_reality_game%29) | [M622](https://en.wikipedia.org/wiki/User:M622) | 41,468 |
+| 2026-12-21 11:04:14 | [2026 UEFA European Under-19 Championship squads](https://en.wikipedia.org/wiki/2026_UEFA_European_Under-19_Championship_squads) | [Stojan212](https://en.wikipedia.org/wiki/User:Stojan212) | 33,513 |
+| 2026-12-21 11:04:17 | [Liberal Democratic Republican Party](https://en.wikipedia.org/wiki/Liberal_Democratic_Republican_Party) | [Impru20](https://en.wikipedia.org/wiki/User:Impru20) | 2,054 |
+| 2026-12-21 11:06:26 | [The Moving Target (poetry collection)](https://en.wikipedia.org/wiki/The_Moving_Target_%28poetry_collection%29) | [Agus Damanik](https://en.wikipedia.org/wiki/User:Agus_Damanik) | 1,779 |
+| 2026-12-21 11:08:52 | [Justin Entertainment Inc.](https://en.wikipedia.org/wiki/Justin_Entertainment_Inc.) | [Karl Twist](https://en.wikipedia.org/wiki/User:Karl_Twist) | 2,524 |
+| 2026-12-21 11:14:19 | [Catholic Church in Morshyn](https://en.wikipedia.org/wiki/Catholic_Church_in_Morshyn) | [Замішанець](https://en.wikipedia.org/wiki/User:%D0%97%D0%B0%D0%BC%D1%96%D1%88%D0%B0%D0%BD%D0%B5%D1%86%D1%8C) | 8,331 |
