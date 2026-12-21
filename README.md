@@ -13,69 +13,63 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-21 18:20 UTC](data/en/new-articles-2026-12-21T18-20-27Z.csv) | 37 |
-| Japanese | `ja` | [2026-12-21 18:20 UTC](data/ja/new-articles-2026-12-21T18-20-27Z.csv) | 3 |
-| Chinese | `zh` | [2026-12-21 18:20 UTC](data/zh/new-articles-2026-12-21T18-20-27Z.csv) | 5 |
-| French | `fr` | [2026-12-21 18:20 UTC](data/fr/new-articles-2026-12-21T18-20-27Z.csv) | 12 |
-| German | `de` | [2026-12-21 18:20 UTC](data/de/new-articles-2026-12-21T18-20-27Z.csv) | 5 |
-| Russian | `ru` | [2026-12-21 18:20 UTC](data/ru/new-articles-2026-12-21T18-20-27Z.csv) | 15 |
-| Spanish | `es` | [2026-12-21 18:20 UTC](data/es/new-articles-2026-12-21T18-20-27Z.csv) | 10 |
-| Italian | `it` | [2026-12-21 18:20 UTC](data/it/new-articles-2026-12-21T18-20-27Z.csv) | 8 |
-| Portuguese | `pt` | [2026-12-21 18:20 UTC](data/pt/new-articles-2026-12-21T18-20-27Z.csv) | 17 |
-| Polish | `pl` | [2026-12-21 18:20 UTC](data/pl/new-articles-2026-12-21T18-20-27Z.csv) | 7 |
-| Arabic | `ar` | [2026-12-21 18:20 UTC](data/ar/new-articles-2026-12-21T18-20-27Z.csv) | 14 |
-| Persian | `fa` | [2026-12-21 18:20 UTC](data/fa/new-articles-2026-12-21T18-20-27Z.csv) | 4 |
-| Turkish | `tr` | [2026-12-21 18:20 UTC](data/tr/new-articles-2026-12-21T18-20-27Z.csv) | 4 |
-| Hebrew | `he` | [2026-12-21 18:20 UTC](data/he/new-articles-2026-12-21T18-20-27Z.csv) | 4 |
-| Swedish | `sv` | [2026-12-21 18:20 UTC](data/sv/new-articles-2026-12-21T18-20-27Z.csv) | 6 |
-| Dutch | `nl` | [2026-12-21 18:20 UTC](data/nl/new-articles-2026-12-21T18-20-27Z.csv) | 18 |
+| English | `en` | [2026-12-21 19:19 UTC](data/en/new-articles-2026-12-21T19-19-51Z.csv) | 31 |
+| Japanese | `ja` | [2026-12-21 19:19 UTC](data/ja/new-articles-2026-12-21T19-19-51Z.csv) | 1 |
+| Chinese | `zh` | [2026-12-21 19:19 UTC](data/zh/new-articles-2026-12-21T19-19-51Z.csv) | 4 |
+| French | `fr` | [2026-12-21 19:19 UTC](data/fr/new-articles-2026-12-21T19-19-51Z.csv) | 6 |
+| German | `de` | [2026-12-21 19:19 UTC](data/de/new-articles-2026-12-21T19-19-51Z.csv) | 17 |
+| Russian | `ru` | [2026-12-21 19:19 UTC](data/ru/new-articles-2026-12-21T19-19-51Z.csv) | 39 |
+| Spanish | `es` | [2026-12-21 19:19 UTC](data/es/new-articles-2026-12-21T19-19-51Z.csv) | 17 |
+| Italian | `it` | [2026-12-21 19:19 UTC](data/it/new-articles-2026-12-21T19-19-51Z.csv) | 4 |
+| Portuguese | `pt` | [2026-12-21 19:19 UTC](data/pt/new-articles-2026-12-21T19-19-51Z.csv) | 5 |
+| Polish | `pl` | [2026-12-21 19:19 UTC](data/pl/new-articles-2026-12-21T19-19-51Z.csv) | 7 |
+| Arabic | `ar` | [2026-12-21 19:19 UTC](data/ar/new-articles-2026-12-21T19-19-51Z.csv) | 22 |
+| Persian | `fa` | [2026-12-21 19:19 UTC](data/fa/new-articles-2026-12-21T19-19-51Z.csv) | 5 |
+| Turkish | `tr` | [2026-12-21 19:19 UTC](data/tr/new-articles-2026-12-21T19-19-51Z.csv) | 3 |
+| Hebrew | `he` | [2026-12-21 19:19 UTC](data/he/new-articles-2026-12-21T19-19-51Z.csv) | 5 |
+| Swedish | `sv` | [2026-12-21 19:19 UTC](data/sv/new-articles-2026-12-21T19-19-51Z.csv) | 7 |
+| Dutch | `nl` | [2026-12-21 19:19 UTC](data/nl/new-articles-2026-12-21T19-19-51Z.csv) | 2 |
 | Korean | `ko` | [2026-12-21 16:20 UTC](data/ko/new-articles-2026-12-21T16-20-24Z.csv) | 3 |
-| Indonesian | `id` | [2026-12-21 18:20 UTC](data/id/new-articles-2026-12-21T18-20-27Z.csv) | 1 |
-| Ukrainian | `uk` | [2026-12-21 18:20 UTC](data/uk/new-articles-2026-12-21T18-20-27Z.csv) | 14 |
+| Indonesian | `id` | [2026-12-21 19:19 UTC](data/id/new-articles-2026-12-21T19-19-51Z.csv) | 1 |
+| Ukrainian | `uk` | [2026-12-21 19:19 UTC](data/uk/new-articles-2026-12-21T19-19-51Z.csv) | 14 |
 | Vietnamese | `vi` | [2026-12-21 18:20 UTC](data/vi/new-articles-2026-12-21T18-20-27Z.csv) | 1 |
 
-## English (en) — 2026-12-21 18:20 UTC
+## English (en) — 2026-12-21 19:19 UTC
 
-New articles created between 2026-12-21 17:21 UTC and 2026-12-21 18:20 UTC.
+New articles created between 2026-12-21 18:20 UTC and 2026-12-21 19:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-21T18-20-27Z.csv)
+[Full CSV](data/en/new-articles-2026-12-21T19-19-51Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-21 17:21:15 | [John Burke (Kansas politician)](https://en.wikipedia.org/wiki/John_Burke_%28Kansas_politician%29) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 2,085 |
-| 2026-12-21 17:21:37 | [Copris manni](https://en.wikipedia.org/wiki/Copris_manni) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,027 |
-| 2026-12-21 17:23:53 | [Copris zhangi](https://en.wikipedia.org/wiki/Copris_zhangi) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,046 |
-| 2026-12-21 17:24:08 | [4th Battalion, Buffs (East Kent Regiment)](https://en.wikipedia.org/wiki/4th_Battalion%2C_Buffs_%28East_Kent_Regiment%29) | [Rickfive](https://en.wikipedia.org/wiki/User:Rickfive) | 59,023 |
-| 2026-12-21 17:25:30 | [Maktha Mahabubpet](https://en.wikipedia.org/wiki/Maktha_Mahabubpet) | [Spinozaruk](https://en.wikipedia.org/wiki/User:Spinozaruk) | 6,506 |
-| 2026-12-21 17:26:51 | [Brandon Holland](https://en.wikipedia.org/wiki/Brandon_Holland) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 1,939 |
-| 2026-12-21 17:28:49 | [Sinocopris cheni](https://en.wikipedia.org/wiki/Sinocopris_cheni) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,062 |
-| 2026-12-21 17:31:11 | [2027 Ontario Women's Curling Championship](https://en.wikipedia.org/wiki/2027_Ontario_Women%27s_Curling_Championship) | [Earl Andrew](https://en.wikipedia.org/wiki/User:Earl_Andrew) | 9,604 |
-| 2026-12-21 17:32:29 | [Austin Brawley](https://en.wikipedia.org/wiki/Austin_Brawley) | [Butters.From.SouthPark](https://en.wikipedia.org/wiki/User:Butters.From.SouthPark) | 4,544 |
-| 2026-12-21 17:33:51 | [Kelsey Stock](https://en.wikipedia.org/wiki/Kelsey_Stock) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 1,997 |
-| 2026-12-21 17:34:13 | [Kubei rural hromada](https://en.wikipedia.org/wiki/Kubei_rural_hromada) | [Almanbet Janışev](https://en.wikipedia.org/wiki/User:Almanbet_Jan%C4%B1%C5%9Fev) | 3,237 |
-| 2026-12-21 17:34:41 | [2027 United States House of Representatives elections](https://en.wikipedia.org/wiki/2027_United_States_House_of_Representatives_elections) | [DukeOfDelTaco](https://en.wikipedia.org/wiki/User:DukeOfDelTaco) | 4,164 |
-| 2026-12-21 17:35:43 | [Dalton Luka](https://en.wikipedia.org/wiki/Dalton_Luka) | [WALATL](https://en.wikipedia.org/wiki/User:WALATL) | 3,449 |
-| 2026-12-21 17:37:55 | [2028 Swazi general election](https://en.wikipedia.org/wiki/2028_Swazi_general_election) | [TheBritinator](https://en.wikipedia.org/wiki/User:TheBritinator) | 2,564 |
-| 2026-12-21 17:39:13 | [Becca Burnfin](https://en.wikipedia.org/wiki/Becca_Burnfin) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 1,981 |
-| 2026-12-21 17:40:19 | [List of people from Eureka Springs, Arkansas](https://en.wikipedia.org/wiki/List_of_people_from_Eureka_Springs%2C_Arkansas) | [Rublamb](https://en.wikipedia.org/wiki/User:Rublamb) | 9,188 |
-| 2026-12-21 17:42:10 | [Make-Up Artists & Hair Stylists Guild Awards 2026](https://en.wikipedia.org/wiki/Make-Up_Artists_%26_Hair_Stylists_Guild_Awards_2026) | [JuliánLeiva66](https://en.wikipedia.org/wiki/User:Juli%C3%A1nLeiva66) | 19,834 |
-| 2026-12-21 17:44:07 | [Daniel Muter](https://en.wikipedia.org/wiki/Daniel_Muter) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 1,530 |
-| 2026-12-21 17:49:25 | [2028 Djiboutian parliamentary election](https://en.wikipedia.org/wiki/2028_Djiboutian_parliamentary_election) | [TheBritinator](https://en.wikipedia.org/wiki/User:TheBritinator) | 3,168 |
-| 2026-12-21 17:51:15 | [Vladimir J. Lumelsky](https://en.wikipedia.org/wiki/Vladimir_J._Lumelsky) | [IronBaantern](https://en.wikipedia.org/wiki/User:IronBaantern) | 8,196 |
-| 2026-12-21 17:56:56 | [2026 Zaporizhzhia missile strike](https://en.wikipedia.org/wiki/2026_Zaporizhzhia_missile_strike) | [Martinnor](https://en.wikipedia.org/wiki/User:Martinnor) | 152 |
-| 2026-12-21 17:58:23 | [Sinocopris quasilaevigatus](https://en.wikipedia.org/wiki/Sinocopris_quasilaevigatus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,212 |
-| 2026-12-21 18:00:12 | [D. J. Perry](https://en.wikipedia.org/wiki/D._J._Perry) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 1,926 |
-| 2026-12-21 18:00:42 | [The Evangelical Pearl](https://en.wikipedia.org/wiki/The_Evangelical_Pearl) | [Andreas Philopater](https://en.wikipedia.org/wiki/User:Andreas_Philopater) | 1,936 |
-| 2026-12-21 18:01:37 | [2028 Turkmen parliamentary election](https://en.wikipedia.org/wiki/2028_Turkmen_parliamentary_election) | [TheBritinator](https://en.wikipedia.org/wiki/User:TheBritinator) | 2,054 |
-| 2026-12-21 18:02:06 | [Cory Michael Sanchez](https://en.wikipedia.org/wiki/Cory_Michael_Sanchez) | [WALATL](https://en.wikipedia.org/wiki/User:WALATL) | 3,638 |
-| 2026-12-21 18:02:16 | [Gordo Taqueria (EP)](https://en.wikipedia.org/wiki/Gordo_Taqueria_%28EP%29) | [Olimpia Arhire433412345](https://en.wikipedia.org/wiki/User:Olimpia_Arhire433412345) | 138 |
-| 2026-12-21 18:04:44 | [Sinocopris obenbergeri](https://en.wikipedia.org/wiki/Sinocopris_obenbergeri) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,162 |
-| 2026-12-21 18:06:07 | [Ferraria divaricata](https://en.wikipedia.org/wiki/Ferraria_divaricata) | [Dwergenpaartje](https://en.wikipedia.org/wiki/User:Dwergenpaartje) | 8,626 |
-| 2026-12-21 18:07:08 | [Pavlivka rural hromada, Odesa Oblast](https://en.wikipedia.org/wiki/Pavlivka_rural_hromada%2C_Odesa_Oblast) | [Almanbet Janışev](https://en.wikipedia.org/wiki/User:Almanbet_Jan%C4%B1%C5%9Fev) | 3,918 |
-| 2026-12-21 18:07:28 | [1970 Sindh provincial election](https://en.wikipedia.org/wiki/1970_Sindh_provincial_election) | [Heavy cottons](https://en.wikipedia.org/wiki/User:Heavy_cottons) | 473 |
-| 2026-12-21 18:09:17 | [Ministry of Defence (Ivory Coast)](https://en.wikipedia.org/wiki/Ministry_of_Defence_%28Ivory_Coast%29) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 5,196 |
-| 2026-12-21 18:13:24 | [Doug Allen (politician)](https://en.wikipedia.org/wiki/Doug_Allen_%28politician%29) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 1,580 |
-| 2026-12-21 18:13:54 | [De Grote Sinterklaasfilm: Stampij in de bakkerij](https://en.wikipedia.org/wiki/De_Grote_Sinterklaasfilm%3A_Stampij_in_de_bakkerij) | [Simeon](https://en.wikipedia.org/wiki/User:Simeon) | 2,515 |
-| 2026-12-21 18:17:26 | [Marci Laffen](https://en.wikipedia.org/wiki/Marci_Laffen) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 1,958 |
-| 2026-12-21 18:18:57 | [Rupe Thornton](https://en.wikipedia.org/wiki/Rupe_Thornton) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 3,270 |
-| 2026-12-21 18:20:18 | [Laffen](https://en.wikipedia.org/wiki/Laffen) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 134 |
+| 2026-12-21 18:24:19 | [Paula Newell Ellis](https://en.wikipedia.org/wiki/Paula_Newell_Ellis) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 2,108 |
+| 2026-12-21 18:24:57 | [Teplytsia rural hromada](https://en.wikipedia.org/wiki/Teplytsia_rural_hromada) | [Almanbet Janışev](https://en.wikipedia.org/wiki/User:Almanbet_Jan%C4%B1%C5%9Fev) | 4,456 |
+| 2026-12-21 18:29:32 | [Luci Larson](https://en.wikipedia.org/wiki/Luci_Larson) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 2,824 |
+| 2026-12-21 18:29:56 | [Ignacio Perruzzi](https://en.wikipedia.org/wiki/Ignacio_Perruzzi) | [Ligaventura95](https://en.wikipedia.org/wiki/User:Ligaventura95) | 6,005 |
+| 2026-12-21 18:30:22 | [National Gendarmerie (Ivory Coast)](https://en.wikipedia.org/wiki/National_Gendarmerie_%28Ivory_Coast%29) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 8,609 |
+| 2026-12-21 18:35:21 | [Abdallah Ondash](https://en.wikipedia.org/wiki/Abdallah_Ondash) | [Khonda8](https://en.wikipedia.org/wiki/User:Khonda8) | 11,186 |
+| 2026-12-21 18:37:35 | [2022 WPT Amsterdam Open](https://en.wikipedia.org/wiki/2022_WPT_Amsterdam_Open) | [ForçaSLB](https://en.wikipedia.org/wiki/User:For%C3%A7aSLB) | 43,856 |
+| 2026-12-21 18:38:17 | [Law enforcement in Equatorial Guinea](https://en.wikipedia.org/wiki/Law_enforcement_in_Equatorial_Guinea) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 3,335 |
+| 2026-12-21 18:42:32 | [Pyaar Ka Pressure Cooker](https://en.wikipedia.org/wiki/Pyaar_Ka_Pressure_Cooker) | [MaxOP12](https://en.wikipedia.org/wiki/User:MaxOP12) | 265 |
+| 2026-12-21 18:49:32 | [NLM Photonics](https://en.wikipedia.org/wiki/NLM_Photonics) | [Mapleteatina](https://en.wikipedia.org/wiki/User:Mapleteatina) | 7,767 |
+| 2026-12-21 18:51:25 | [Ministry of National Defense (Republic of the Congo)](https://en.wikipedia.org/wiki/Ministry_of_National_Defense_%28Republic_of_the_Congo%29) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 5,699 |
+| 2026-12-21 18:51:44 | [Kitho](https://en.wikipedia.org/wiki/Kitho) | [Antonio Sinoy](https://en.wikipedia.org/wiki/User:Antonio_Sinoy) | 3,391 |
+| 2026-12-21 18:55:25 | [Listed buildings in York (Holgate Ward)](https://en.wikipedia.org/wiki/Listed_buildings_in_York_%28Holgate_Ward%29) | [Peter I. Vardy](https://en.wikipedia.org/wiki/User:Peter_I._Vardy) | 45,450 |
+| 2026-12-21 18:57:59 | [Online age verification laws in the Americas](https://en.wikipedia.org/wiki/Online_age_verification_laws_in_the_Americas) | [Anotheroneoutthere3](https://en.wikipedia.org/wiki/User:Anotheroneoutthere3) | 37,968 |
+| 2026-12-21 18:59:44 | [Bernhard A. Huber](https://en.wikipedia.org/wiki/Bernhard_A._Huber) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
+| 2026-12-21 19:00:09 | [2025 Kawasaki British Superteen Championship](https://en.wikipedia.org/wiki/2025_Kawasaki_British_Superteen_Championship) | [TreeRoot6663](https://en.wikipedia.org/wiki/User:TreeRoot6663) | 21,707 |
+| 2026-12-21 19:01:04 | [Transcendent (film)](https://en.wikipedia.org/wiki/Transcendent_%28film%29) | [Cinemacriterion](https://en.wikipedia.org/wiki/User:Cinemacriterion) | 3,346 |
+| 2026-12-21 19:01:18 | [Tracey Churchill](https://en.wikipedia.org/wiki/Tracey_Churchill) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 107 |
+| 2026-12-21 19:04:19 | [Sharanawa](https://en.wikipedia.org/wiki/Sharanawa) | [SargassoShearwater](https://en.wikipedia.org/wiki/User:SargassoShearwater) | 6,453 |
+| 2026-12-21 19:04:58 | [Love Diptych](https://en.wikipedia.org/wiki/Love_Diptych) | [Martineden83](https://en.wikipedia.org/wiki/User:Martineden83) | 4,245 |
+| 2026-12-21 19:06:26 | [Gleissner](https://en.wikipedia.org/wiki/Gleissner) | [Tutwakhamoe](https://en.wikipedia.org/wiki/User:Tutwakhamoe) | 532 |
+| 2026-12-21 19:09:12 | [Kalaiyarkoil taluk](https://en.wikipedia.org/wiki/Kalaiyarkoil_taluk) | [Selvakumar Pandian](https://en.wikipedia.org/wiki/User:Selvakumar_Pandian) | 1,142 |
+| 2026-12-21 19:09:34 | [Manolis Kountouris](https://en.wikipedia.org/wiki/Manolis_Kountouris) | [BEN917](https://en.wikipedia.org/wiki/User:BEN917) | 5,298 |
+| 2026-12-21 19:10:58 | [Flaminio Pollini](https://en.wikipedia.org/wiki/Flaminio_Pollini) | [Alienautic](https://en.wikipedia.org/wiki/User:Alienautic) | 3,936 |
+| 2026-12-21 19:11:50 | [Tyler Coats](https://en.wikipedia.org/wiki/Tyler_Coats) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 1,909 |
+| 2026-12-21 19:12:04 | [Max Liebers](https://en.wikipedia.org/wiki/Max_Liebers) | [Banana12938](https://en.wikipedia.org/wiki/User:Banana12938) | 13,702 |
+| 2026-12-21 19:12:15 | [1970 Pakistani general election in Sindh](https://en.wikipedia.org/wiki/1970_Pakistani_general_election_in_Sindh) | [Heavy cottons](https://en.wikipedia.org/wiki/User:Heavy_cottons) | 1,588 |
+| 2026-12-21 19:14:00 | [St Mary's Church, Atherington](https://en.wikipedia.org/wiki/St_Mary%27s_Church%2C_Atherington) | [MauraWen](https://en.wikipedia.org/wiki/User:MauraWen) | 9,412 |
+| 2026-12-21 19:15:05 | [Seppo Koponen](https://en.wikipedia.org/wiki/Seppo_Koponen) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
+| 2026-12-21 19:15:49 | [Russel Stukey](https://en.wikipedia.org/wiki/Russel_Stukey) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 1,856 |
+| 2026-12-21 19:16:41 | [2027 United States Men's Curling Championship](https://en.wikipedia.org/wiki/2027_United_States_Men%27s_Curling_Championship) | [Curling67](https://en.wikipedia.org/wiki/User:Curling67) | 3,174 |
