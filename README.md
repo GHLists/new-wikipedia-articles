@@ -13,45 +13,43 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-22 08:22 UTC](data/en/new-articles-2026-12-22T08-22-22Z.csv) | 13 |
-| Japanese | `ja` | [2026-12-22 08:22 UTC](data/ja/new-articles-2026-12-22T08-22-22Z.csv) | 13 |
-| Chinese | `zh` | [2026-12-22 08:22 UTC](data/zh/new-articles-2026-12-22T08-22-22Z.csv) | 7 |
-| French | `fr` | [2026-12-22 08:22 UTC](data/fr/new-articles-2026-12-22T08-22-22Z.csv) | 4 |
-| German | `de` | [2026-12-22 08:22 UTC](data/de/new-articles-2026-12-22T08-22-22Z.csv) | 15 |
-| Russian | `ru` | [2026-12-22 08:22 UTC](data/ru/new-articles-2026-12-22T08-22-22Z.csv) | 13 |
-| Spanish | `es` | [2026-12-22 08:22 UTC](data/es/new-articles-2026-12-22T08-22-22Z.csv) | 2 |
-| Italian | `it` | [2026-12-22 08:22 UTC](data/it/new-articles-2026-12-22T08-22-22Z.csv) | 9 |
+| English | `en` | [2026-12-22 09:20 UTC](data/en/new-articles-2026-12-22T09-20-02Z.csv) | 11 |
+| Japanese | `ja` | [2026-12-22 09:20 UTC](data/ja/new-articles-2026-12-22T09-20-02Z.csv) | 10 |
+| Chinese | `zh` | [2026-12-22 09:20 UTC](data/zh/new-articles-2026-12-22T09-20-02Z.csv) | 14 |
+| French | `fr` | [2026-12-22 09:20 UTC](data/fr/new-articles-2026-12-22T09-20-02Z.csv) | 5 |
+| German | `de` | [2026-12-22 09:20 UTC](data/de/new-articles-2026-12-22T09-20-02Z.csv) | 9 |
+| Russian | `ru` | [2026-12-22 09:20 UTC](data/ru/new-articles-2026-12-22T09-20-02Z.csv) | 19 |
+| Spanish | `es` | [2026-12-22 09:20 UTC](data/es/new-articles-2026-12-22T09-20-02Z.csv) | 3 |
+| Italian | `it` | [2026-12-22 09:20 UTC](data/it/new-articles-2026-12-22T09-20-02Z.csv) | 5 |
 | Portuguese | `pt` | [2026-12-22 07:19 UTC](data/pt/new-articles-2026-12-22T07-19-51Z.csv) | 2 |
-| Polish | `pl` | [2026-12-22 08:22 UTC](data/pl/new-articles-2026-12-22T08-22-22Z.csv) | 3 |
-| Arabic | `ar` | [2026-12-22 08:22 UTC](data/ar/new-articles-2026-12-22T08-22-22Z.csv) | 4 |
-| Persian | `fa` | [2026-12-22 08:22 UTC](data/fa/new-articles-2026-12-22T08-22-22Z.csv) | 2 |
-| Turkish | `tr` | [2026-12-22 08:22 UTC](data/tr/new-articles-2026-12-22T08-22-22Z.csv) | 2 |
-| Hebrew | `he` | [2026-12-22 08:22 UTC](data/he/new-articles-2026-12-22T08-22-22Z.csv) | 5 |
-| Swedish | `sv` | [2026-12-22 08:22 UTC](data/sv/new-articles-2026-12-22T08-22-22Z.csv) | 2 |
-| Dutch | `nl` | [2026-12-22 08:22 UTC](data/nl/new-articles-2026-12-22T08-22-22Z.csv) | 4 |
-| Korean | `ko` | [2026-12-22 08:22 UTC](data/ko/new-articles-2026-12-22T08-22-22Z.csv) | 4 |
-| Indonesian | `id` | [2026-12-22 08:22 UTC](data/id/new-articles-2026-12-22T08-22-22Z.csv) | 8 |
-| Ukrainian | `uk` | [2026-12-22 08:22 UTC](data/uk/new-articles-2026-12-22T08-22-22Z.csv) | 11 |
-| Vietnamese | `vi` | [2026-12-22 08:22 UTC](data/vi/new-articles-2026-12-22T08-22-22Z.csv) | 6 |
+| Polish | `pl` | [2026-12-22 09:20 UTC](data/pl/new-articles-2026-12-22T09-20-02Z.csv) | 9 |
+| Arabic | `ar` | [2026-12-22 09:20 UTC](data/ar/new-articles-2026-12-22T09-20-02Z.csv) | 4 |
+| Persian | `fa` | [2026-12-22 09:20 UTC](data/fa/new-articles-2026-12-22T09-20-02Z.csv) | 1 |
+| Turkish | `tr` | [2026-12-22 09:20 UTC](data/tr/new-articles-2026-12-22T09-20-02Z.csv) | 2 |
+| Hebrew | `he` | [2026-12-22 09:20 UTC](data/he/new-articles-2026-12-22T09-20-02Z.csv) | 1 |
+| Swedish | `sv` | [2026-12-22 09:20 UTC](data/sv/new-articles-2026-12-22T09-20-02Z.csv) | 2 |
+| Dutch | `nl` | [2026-12-22 09:20 UTC](data/nl/new-articles-2026-12-22T09-20-02Z.csv) | 8 |
+| Korean | `ko` | [2026-12-22 09:20 UTC](data/ko/new-articles-2026-12-22T09-20-02Z.csv) | 6 |
+| Indonesian | `id` | [2026-12-22 09:20 UTC](data/id/new-articles-2026-12-22T09-20-02Z.csv) | 7 |
+| Ukrainian | `uk` | [2026-12-22 09:20 UTC](data/uk/new-articles-2026-12-22T09-20-02Z.csv) | 6 |
+| Vietnamese | `vi` | [2026-12-22 09:20 UTC](data/vi/new-articles-2026-12-22T09-20-02Z.csv) | 5 |
 
-## English (en) — 2026-12-22 08:22 UTC
+## English (en) — 2026-12-22 09:20 UTC
 
-New articles created between 2026-12-22 07:19 UTC and 2026-12-22 08:22 UTC.
+New articles created between 2026-12-22 08:22 UTC and 2026-12-22 09:20 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-22T08-22-22Z.csv)
+[Full CSV](data/en/new-articles-2026-12-22T09-20-02Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-22 07:30:03 | [Marichka Paplauskaite](https://en.wikipedia.org/wiki/Marichka_Paplauskaite) | [Aced](https://en.wikipedia.org/wiki/User:Aced) | 11,247 |
-| 2026-12-22 07:32:37 | [Mathileri Kanni](https://en.wikipedia.org/wiki/Mathileri_Kanni) | [Rajputudor](https://en.wikipedia.org/wiki/User:Rajputudor) | 12,937 |
-| 2026-12-22 07:38:35 | [Te Juro Que Volveré](https://en.wikipedia.org/wiki/Te_Juro_Que_Volver%C3%A9) | [VeryLazy1313](https://en.wikipedia.org/wiki/User:VeryLazy1313) | 16,847 |
-| 2026-12-22 07:43:37 | [Robert Gosset Woodthorpe](https://en.wikipedia.org/wiki/Robert_Gosset_Woodthorpe) | [Shyamal](https://en.wikipedia.org/wiki/User:Shyamal) | 2,967 |
-| 2026-12-22 07:47:49 | [The Adelphi, Leeds](https://en.wikipedia.org/wiki/The_Adelphi%2C_Leeds) | [Mmberney](https://en.wikipedia.org/wiki/User:Mmberney) | 5,697 |
-| 2026-12-22 07:49:29 | [Amamori Junna wa Shitsudo ga Takai](https://en.wikipedia.org/wiki/Amamori_Junna_wa_Shitsudo_ga_Takai) | [Narutolovehinata5](https://en.wikipedia.org/wiki/User:Narutolovehinata5) | 6,522 |
-| 2026-12-22 07:54:46 | [The Other Side of Hell](https://en.wikipedia.org/wiki/The_Other_Side_of_Hell) | [Cinemaniac86](https://en.wikipedia.org/wiki/User:Cinemaniac86) | 5,330 |
-| 2026-12-22 07:55:38 | [Mohamed Sifan (politician)](https://en.wikipedia.org/wiki/Mohamed_Sifan_%28politician%29) | [Unilandofma](https://en.wikipedia.org/wiki/User:Unilandofma) | 702 |
-| 2026-12-22 07:56:20 | [2026–27 Green Bay Phoenix men's basketball team](https://en.wikipedia.org/wiki/2026%E2%80%9327_Green_Bay_Phoenix_men%27s_basketball_team) | [Sven's carrots](https://en.wikipedia.org/wiki/User:Sven%27s_carrots) | 38,999 |
-| 2026-12-22 07:59:32 | [Stonor (surname)](https://en.wikipedia.org/wiki/Stonor_%28surname%29) | [Charles Matthews](https://en.wikipedia.org/wiki/User:Charles_Matthews) | 676 |
-| 2026-12-22 08:05:29 | [Dancing on My Own (disambiguation)](https://en.wikipedia.org/wiki/Dancing_on_My_Own_%28disambiguation%29) | [PK2](https://en.wikipedia.org/wiki/User:PK2) | 1,503 |
-| 2026-12-22 08:05:42 | [Sam and Louise Sullivan](https://en.wikipedia.org/wiki/Sam_and_Louise_Sullivan) | [Andise1](https://en.wikipedia.org/wiki/User:Andise1) | 4,475 |
-| 2026-12-22 08:07:22 | [Dancing on Your Own](https://en.wikipedia.org/wiki/Dancing_on_Your_Own) | [PK2](https://en.wikipedia.org/wiki/User:PK2) | 520 |
+| 2026-12-22 08:23:59 | [Moorefield Girls High School](https://en.wikipedia.org/wiki/Moorefield_Girls_High_School) | [Jmik](https://en.wikipedia.org/wiki/User:Jmik) | 12,501 |
+| 2026-12-22 08:24:25 | [2014–15 Middlesbrough F.C. Ladies season](https://en.wikipedia.org/wiki/2014%E2%80%9315_Middlesbrough_F.C._Ladies_season) | [TallPaul91](https://en.wikipedia.org/wiki/User:TallPaul91) | 22,412 |
+| 2026-12-22 08:25:46 | [Valeria Espinoza](https://en.wikipedia.org/wiki/Valeria_Espinoza) | [Zyanya0018](https://en.wikipedia.org/wiki/User:Zyanya0018) | 4,676 |
+| 2026-12-22 08:36:44 | [Muniyammal](https://en.wikipedia.org/wiki/Muniyammal) | [Aquaman6666](https://en.wikipedia.org/wiki/User:Aquaman6666) | 3,075 |
+| 2026-12-22 08:59:46 | [The Merciless Light](https://en.wikipedia.org/wiki/The_Merciless_Light) | [Dungeonsynthh](https://en.wikipedia.org/wiki/User:Dungeonsynthh) | 5,022 |
+| 2026-12-22 09:00:45 | [John Bicknell (disambiguation)](https://en.wikipedia.org/wiki/John_Bicknell_%28disambiguation%29) | [Bagumba](https://en.wikipedia.org/wiki/User:Bagumba) | 421 |
+| 2026-12-22 09:08:50 | [Scott Lipke](https://en.wikipedia.org/wiki/Scott_Lipke) | [Koala15](https://en.wikipedia.org/wiki/User:Koala15) | 1,251 |
+| 2026-12-22 09:09:58 | [Artemest](https://en.wikipedia.org/wiki/Artemest) | [ThreeGannnaLeaf](https://en.wikipedia.org/wiki/User:ThreeGannnaLeaf) | 1,157 |
+| 2026-12-22 09:14:34 | [Pietro Raveggi](https://en.wikipedia.org/wiki/Pietro_Raveggi) | [Alienautic](https://en.wikipedia.org/wiki/User:Alienautic) | 4,375 |
+| 2026-12-22 09:15:06 | [Sinocopris pueli](https://en.wikipedia.org/wiki/Sinocopris_pueli) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,142 |
+| 2026-12-22 09:17:35 | [Sinocopris felschei](https://en.wikipedia.org/wiki/Sinocopris_felschei) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,985 |
