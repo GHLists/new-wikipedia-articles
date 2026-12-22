@@ -13,64 +13,50 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-22 04:19 UTC](data/en/new-articles-2026-12-22T04-19-29Z.csv) | 32 |
-| Japanese | `ja` | [2026-12-22 04:19 UTC](data/ja/new-articles-2026-12-22T04-19-29Z.csv) | 8 |
-| Chinese | `zh` | [2026-12-22 04:19 UTC](data/zh/new-articles-2026-12-22T04-19-29Z.csv) | 4 |
-| French | `fr` | [2026-12-22 04:19 UTC](data/fr/new-articles-2026-12-22T04-19-29Z.csv) | 2 |
-| German | `de` | [2026-12-22 04:19 UTC](data/de/new-articles-2026-12-22T04-19-29Z.csv) | 2 |
-| Russian | `ru` | [2026-12-22 04:19 UTC](data/ru/new-articles-2026-12-22T04-19-29Z.csv) | 2 |
-| Spanish | `es` | [2026-12-22 04:19 UTC](data/es/new-articles-2026-12-22T04-19-29Z.csv) | 9 |
+| English | `en` | [2026-12-22 05:21 UTC](data/en/new-articles-2026-12-22T05-21-58Z.csv) | 18 |
+| Japanese | `ja` | [2026-12-22 05:21 UTC](data/ja/new-articles-2026-12-22T05-21-58Z.csv) | 11 |
+| Chinese | `zh` | [2026-12-22 05:21 UTC](data/zh/new-articles-2026-12-22T05-21-58Z.csv) | 4 |
+| French | `fr` | [2026-12-22 05:21 UTC](data/fr/new-articles-2026-12-22T05-21-58Z.csv) | 6 |
+| German | `de` | [2026-12-22 05:21 UTC](data/de/new-articles-2026-12-22T05-21-58Z.csv) | 1 |
+| Russian | `ru` | [2026-12-22 05:21 UTC](data/ru/new-articles-2026-12-22T05-21-58Z.csv) | 1 |
+| Spanish | `es` | [2026-12-22 05:21 UTC](data/es/new-articles-2026-12-22T05-21-58Z.csv) | 5 |
 | Italian | `it` | [2026-12-22 04:19 UTC](data/it/new-articles-2026-12-22T04-19-29Z.csv) | 2 |
-| Portuguese | `pt` | [2026-12-22 04:19 UTC](data/pt/new-articles-2026-12-22T04-19-29Z.csv) | 11 |
-| Polish | `pl` | [2026-12-22 00:22 UTC](data/pl/new-articles-2026-12-22T00-22-01Z.csv) | 6 |
-| Arabic | `ar` | [2026-12-22 04:19 UTC](data/ar/new-articles-2026-12-22T04-19-29Z.csv) | 7 |
-| Persian | `fa` | [2026-12-22 02:19 UTC](data/fa/new-articles-2026-12-22T02-19-35Z.csv) | 3 |
-| Turkish | `tr` | [2026-12-22 02:19 UTC](data/tr/new-articles-2026-12-22T02-19-35Z.csv) | 2 |
-| Hebrew | `he` | [2026-12-21 23:19 UTC](data/he/new-articles-2026-12-21T23-19-52Z.csv) | 5 |
-| Swedish | `sv` | [2026-12-22 04:19 UTC](data/sv/new-articles-2026-12-22T04-19-29Z.csv) | 1 |
-| Dutch | `nl` | [2026-12-22 04:19 UTC](data/nl/new-articles-2026-12-22T04-19-29Z.csv) | 2 |
-| Korean | `ko` | [2026-12-22 03:20 UTC](data/ko/new-articles-2026-12-22T03-20-13Z.csv) | 1 |
-| Indonesian | `id` | [2026-12-22 04:19 UTC](data/id/new-articles-2026-12-22T04-19-29Z.csv) | 6 |
-| Ukrainian | `uk` | [2026-12-22 04:19 UTC](data/uk/new-articles-2026-12-22T04-19-29Z.csv) | 3 |
-| Vietnamese | `vi` | [2026-12-22 04:19 UTC](data/vi/new-articles-2026-12-22T04-19-29Z.csv) | 1 |
+| Portuguese | `pt` | [2026-12-22 05:21 UTC](data/pt/new-articles-2026-12-22T05-21-58Z.csv) | 3 |
+| Polish | `pl` | [2026-12-22 05:21 UTC](data/pl/new-articles-2026-12-22T05-21-58Z.csv) | 1 |
+| Arabic | `ar` | [2026-12-22 05:21 UTC](data/ar/new-articles-2026-12-22T05-21-58Z.csv) | 8 |
+| Persian | `fa` | [2026-12-22 05:21 UTC](data/fa/new-articles-2026-12-22T05-21-58Z.csv) | 2 |
+| Turkish | `tr` | [2026-12-22 05:21 UTC](data/tr/new-articles-2026-12-22T05-21-58Z.csv) | 1 |
+| Hebrew | `he` | [2026-12-22 05:21 UTC](data/he/new-articles-2026-12-22T05-21-58Z.csv) | 2 |
+| Swedish | `sv` | [2026-12-22 05:21 UTC](data/sv/new-articles-2026-12-22T05-21-58Z.csv) | 2 |
+| Dutch | `nl` | [2026-12-22 05:21 UTC](data/nl/new-articles-2026-12-22T05-21-58Z.csv) | 3 |
+| Korean | `ko` | [2026-12-22 05:21 UTC](data/ko/new-articles-2026-12-22T05-21-58Z.csv) | 3 |
+| Indonesian | `id` | [2026-12-22 05:21 UTC](data/id/new-articles-2026-12-22T05-21-58Z.csv) | 2 |
+| Ukrainian | `uk` | [2026-12-22 05:21 UTC](data/uk/new-articles-2026-12-22T05-21-58Z.csv) | 2 |
+| Vietnamese | `vi` | [2026-12-22 05:21 UTC](data/vi/new-articles-2026-12-22T05-21-58Z.csv) | 3 |
 
-## English (en) — 2026-12-22 04:19 UTC
+## English (en) — 2026-12-22 05:21 UTC
 
-New articles created between 2026-12-22 03:20 UTC and 2026-12-22 04:19 UTC.
+New articles created between 2026-12-22 04:19 UTC and 2026-12-22 05:21 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-22T04-19-29Z.csv)
+[Full CSV](data/en/new-articles-2026-12-22T05-21-58Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-22 03:20:40 | [Jathar](https://en.wikipedia.org/wiki/Jathar) | [Duckmather](https://en.wikipedia.org/wiki/User:Duckmather) | 131 |
-| 2026-12-22 03:21:08 | [Museum of the Ministry of Internal Affairs of the Republic of Belarus](https://en.wikipedia.org/wiki/Museum_of_the_Ministry_of_Internal_Affairs_of_the_Republic_of_Belarus) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 1,943 |
-| 2026-12-22 03:23:23 | [China Financial Certification Authority](https://en.wikipedia.org/wiki/China_Financial_Certification_Authority) | [Cfls](https://en.wikipedia.org/wiki/User:Cfls) | 5,224 |
-| 2026-12-22 03:23:47 | [Futures Basketball League](https://en.wikipedia.org/wiki/Futures_Basketball_League) | [Wil540 art](https://en.wikipedia.org/wiki/User:Wil540_art) | 2,420 |
-| 2026-12-22 03:24:43 | [2020 in West Virginia](https://en.wikipedia.org/wiki/2020_in_West_Virginia) | [JECWV](https://en.wikipedia.org/wiki/User:JECWV) | 6,959 |
-| 2026-12-22 03:25:37 | [Demetrius (Byzantine commander)](https://en.wikipedia.org/wiki/Demetrius_%28Byzantine_commander%29) | [A.Cython](https://en.wikipedia.org/wiki/User:A.Cython) | 5,773 |
-| 2026-12-22 03:25:56 | [Célia Cancan](https://en.wikipedia.org/wiki/C%C3%A9lia_Cancan) | [DetroitFan7](https://en.wikipedia.org/wiki/User:DetroitFan7) | 10,828 |
-| 2026-12-22 03:28:01 | [Sin3 complex](https://en.wikipedia.org/wiki/Sin3_complex) | [Pabnau](https://en.wikipedia.org/wiki/User:Pabnau) | 3,331 |
-| 2026-12-22 03:35:08 | [Mnaytrah](https://en.wikipedia.org/wiki/Mnaytrah) | [Red Phoenician](https://en.wikipedia.org/wiki/User:Red_Phoenician) | 777 |
-| 2026-12-22 03:36:06 | [Jiaqi](https://en.wikipedia.org/wiki/Jiaqi) | [Duckmather](https://en.wikipedia.org/wiki/User:Duckmather) | 1,538 |
-| 2026-12-22 03:40:06 | [History of African Americans in New Orleans](https://en.wikipedia.org/wiki/History_of_African_Americans_in_New_Orleans) | [Eranrexiv](https://en.wikipedia.org/wiki/User:Eranrexiv) | 37,467 |
-| 2026-12-22 03:40:14 | [Jyldyz](https://en.wikipedia.org/wiki/Jyldyz) | [Duckmather](https://en.wikipedia.org/wiki/User:Duckmather) | 214 |
-| 2026-12-22 03:41:32 | [Jardins de Carthage](https://en.wikipedia.org/wiki/Jardins_de_Carthage) | [Theencyclopedian.tn](https://en.wikipedia.org/wiki/User:Theencyclopedian.tn) | 2,695 |
-| 2026-12-22 03:44:48 | [Kanklao Duaysienklao](https://en.wikipedia.org/wiki/Kanklao_Duaysienklao) | [Matchabake](https://en.wikipedia.org/wiki/User:Matchabake) | 28,114 |
-| 2026-12-22 03:46:32 | [Kutin](https://en.wikipedia.org/wiki/Kutin) | [Duckmather](https://en.wikipedia.org/wiki/User:Duckmather) | 249 |
-| 2026-12-22 03:47:25 | [Good Music (Lone Catalysts album)](https://en.wikipedia.org/wiki/Good_Music_%28Lone_Catalysts_album%29) | [Splashmoney15](https://en.wikipedia.org/wiki/User:Splashmoney15) | 4,354 |
-| 2026-12-22 03:47:57 | [Kyu-min](https://en.wikipedia.org/wiki/Kyu-min) | [Duckmather](https://en.wikipedia.org/wiki/User:Duckmather) | 215 |
-| 2026-12-22 03:49:56 | [Aide-de-camp to the President of Nigeria](https://en.wikipedia.org/wiki/Aide-de-camp_to_the_President_of_Nigeria) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 7,617 |
-| 2026-12-22 03:51:13 | [Street in Upper Norwood](https://en.wikipedia.org/wiki/Street_in_Upper_Norwood) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 2,161 |
-| 2026-12-22 03:51:15 | [Rozkvit rural hromada](https://en.wikipedia.org/wiki/Rozkvit_rural_hromada) | [Almanbet Janışev](https://en.wikipedia.org/wiki/User:Almanbet_Jan%C4%B1%C5%9Fev) | 3,472 |
-| 2026-12-22 03:54:29 | [Nayón](https://en.wikipedia.org/wiki/Nay%C3%B3n) | [Tymewalk](https://en.wikipedia.org/wiki/User:Tymewalk) | 2,296 |
-| 2026-12-22 04:04:07 | [Lesotho at the 2028 Summer Olympics](https://en.wikipedia.org/wiki/Lesotho_at_the_2028_Summer_Olympics) | [Amnom Darius](https://en.wikipedia.org/wiki/User:Amnom_Darius) | 2,825 |
-| 2026-12-22 04:05:24 | [2026–27 American Eagles men's basketball team](https://en.wikipedia.org/wiki/2026%E2%80%9327_American_Eagles_men%27s_basketball_team) | [RedSox39](https://en.wikipedia.org/wiki/User:RedSox39) | 21,501 |
-| 2026-12-22 04:07:49 | [Talia Yang](https://en.wikipedia.org/wiki/Talia_Yang) | [Kung Fu Man](https://en.wikipedia.org/wiki/User:Kung_Fu_Man) | 25,939 |
-| 2026-12-22 04:08:49 | [Kuwait at the 2028 Summer Olympics](https://en.wikipedia.org/wiki/Kuwait_at_the_2028_Summer_Olympics) | [Amnom Darius](https://en.wikipedia.org/wiki/User:Amnom_Darius) | 2,651 |
-| 2026-12-22 04:09:20 | [Orders, decorations, and medals of Manchukuo](https://en.wikipedia.org/wiki/Orders%2C_decorations%2C_and_medals_of_Manchukuo) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 7,005 |
-| 2026-12-22 04:10:15 | [United Nations Security Council Resolution 2846](https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_2846) | [Family27390](https://en.wikipedia.org/wiki/User:Family27390) | 1,897 |
-| 2026-12-22 04:10:45 | [Lyapunov orbit](https://en.wikipedia.org/wiki/Lyapunov_orbit) | [RabidTuberculosis](https://en.wikipedia.org/wiki/User:RabidTuberculosis) | 48,242 |
-| 2026-12-22 04:11:23 | [2004 in West Virgina](https://en.wikipedia.org/wiki/2004_in_West_Virgina) | [JECWV](https://en.wikipedia.org/wiki/User:JECWV) | 8,414 |
-| 2026-12-22 04:13:00 | [NGC 3340](https://en.wikipedia.org/wiki/NGC_3340) | [Phantomdj](https://en.wikipedia.org/wiki/User:Phantomdj) | 5,756 |
-| 2026-12-22 04:13:31 | [Kenya at the 2028 Summer Olympics](https://en.wikipedia.org/wiki/Kenya_at_the_2028_Summer_Olympics) | [Amnom Darius](https://en.wikipedia.org/wiki/User:Amnom_Darius) | 3,079 |
-| 2026-12-22 04:15:24 | [4-HO-iPALT](https://en.wikipedia.org/wiki/4-HO-iPALT) | [AlyInWikiWonderland](https://en.wikipedia.org/wiki/User:AlyInWikiWonderland) | 4,497 |
+| 2026-12-22 04:25:59 | [Death of Ryōko Ishida](https://en.wikipedia.org/wiki/Death_of_Ry%C5%8Dko_Ishida) | [Entari](https://en.wikipedia.org/wiki/User:Entari) | 6,113 |
+| 2026-12-22 04:27:36 | [The Carrier of Ladders](https://en.wikipedia.org/wiki/The_Carrier_of_Ladders) | [Agus Damanik](https://en.wikipedia.org/wiki/User:Agus_Damanik) | 2,755 |
+| 2026-12-22 04:28:01 | [Seneca oil](https://en.wikipedia.org/wiki/Seneca_oil) | [Jengod](https://en.wikipedia.org/wiki/User:Jengod) | 1,813 |
+| 2026-12-22 04:28:21 | [Centrifugal force reversal](https://en.wikipedia.org/wiki/Centrifugal_force_reversal) | [Shocksingularity](https://en.wikipedia.org/wiki/User:Shocksingularity) | 9,966 |
+| 2026-12-22 04:30:35 | [Promoting Security and Justice for Victims of Terrorism Act of 2019](https://en.wikipedia.org/wiki/Promoting_Security_and_Justice_for_Victims_of_Terrorism_Act_of_2019) | [LegalTech](https://en.wikipedia.org/wiki/User:LegalTech) | 6,465 |
+| 2026-12-22 04:31:13 | [1990 Oxford City Council election](https://en.wikipedia.org/wiki/1990_Oxford_City_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 23,492 |
+| 2026-12-22 04:34:12 | [John Petlock (actor)](https://en.wikipedia.org/wiki/John_Petlock_%28actor%29) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 3,417 |
+| 2026-12-22 04:38:21 | [Great Midwest Conference Men's Basketball Coach of the Year](https://en.wikipedia.org/wiki/Great_Midwest_Conference_Men%27s_Basketball_Coach_of_the_Year) | [SportsGuy789](https://en.wikipedia.org/wiki/User:SportsGuy789) | 6,700 |
+| 2026-12-22 04:38:25 | [Public inquiries in Hong Kong](https://en.wikipedia.org/wiki/Public_inquiries_in_Hong_Kong) | [Dasze](https://en.wikipedia.org/wiki/User:Dasze) | 4,982 |
+| 2026-12-22 04:47:26 | [Stari Maiaky rural hromada](https://en.wikipedia.org/wiki/Stari_Maiaky_rural_hromada) | [Almanbet Janışev](https://en.wikipedia.org/wiki/User:Almanbet_Jan%C4%B1%C5%9Fev) | 4,295 |
+| 2026-12-22 04:51:10 | [Orders, decorations, and medals of the Maldives](https://en.wikipedia.org/wiki/Orders%2C_decorations%2C_and_medals_of_the_Maldives) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 6,388 |
+| 2026-12-22 05:01:06 | [2026–27 Colgate Raiders men's basketball team](https://en.wikipedia.org/wiki/2026%E2%80%9327_Colgate_Raiders_men%27s_basketball_team) | [RedSox39](https://en.wikipedia.org/wiki/User:RedSox39) | 21,393 |
+| 2026-12-22 05:01:39 | [Ibis Paint](https://en.wikipedia.org/wiki/Ibis_Paint) | [K.O.518](https://en.wikipedia.org/wiki/User:K.O.518) | 3,107 |
+| 2026-12-22 05:02:34 | [Norman Beach](https://en.wikipedia.org/wiki/Norman_Beach) | [1geel0ng1](https://en.wikipedia.org/wiki/User:1geel0ng1) | 3,570 |
+| 2026-12-22 05:03:01 | [Fenagh Cottage](https://en.wikipedia.org/wiki/Fenagh_Cottage) | [Rangasyd](https://en.wikipedia.org/wiki/User:Rangasyd) | 10,153 |
+| 2026-12-22 05:08:44 | [Fugitive (card game)](https://en.wikipedia.org/wiki/Fugitive_%28card_game%29) | [Salem Ander](https://en.wikipedia.org/wiki/User:Salem_Ander) | 5,276 |
+| 2026-12-22 05:09:34 | [Orders, decorations, and medals of Ecuador](https://en.wikipedia.org/wiki/Orders%2C_decorations%2C_and_medals_of_Ecuador) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 5,987 |
+| 2026-12-22 05:11:48 | [Striukove rural hromada](https://en.wikipedia.org/wiki/Striukove_rural_hromada) | [Almanbet Janışev](https://en.wikipedia.org/wiki/User:Almanbet_Jan%C4%B1%C5%9Fev) | 3,791 |
