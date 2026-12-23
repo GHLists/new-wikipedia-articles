@@ -13,54 +13,47 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-23 00:19 UTC](data/en/new-articles-2026-12-23T00-19-25Z.csv) | 22 |
-| Japanese | `ja` | [2026-12-23 00:19 UTC](data/ja/new-articles-2026-12-23T00-19-25Z.csv) | 4 |
-| Chinese | `zh` | [2026-12-22 23:19 UTC](data/zh/new-articles-2026-12-22T23-19-28Z.csv) | 1 |
-| French | `fr` | [2026-12-23 00:19 UTC](data/fr/new-articles-2026-12-23T00-19-25Z.csv) | 9 |
-| German | `de` | [2026-12-23 00:19 UTC](data/de/new-articles-2026-12-23T00-19-25Z.csv) | 5 |
-| Russian | `ru` | [2026-12-23 00:19 UTC](data/ru/new-articles-2026-12-23T00-19-25Z.csv) | 4 |
-| Spanish | `es` | [2026-12-23 00:19 UTC](data/es/new-articles-2026-12-23T00-19-25Z.csv) | 7 |
-| Italian | `it` | [2026-12-23 00:19 UTC](data/it/new-articles-2026-12-23T00-19-25Z.csv) | 3 |
-| Portuguese | `pt` | [2026-12-23 00:19 UTC](data/pt/new-articles-2026-12-23T00-19-25Z.csv) | 6 |
-| Polish | `pl` | [2026-12-23 00:19 UTC](data/pl/new-articles-2026-12-23T00-19-25Z.csv) | 7 |
-| Arabic | `ar` | [2026-12-23 00:19 UTC](data/ar/new-articles-2026-12-23T00-19-25Z.csv) | 33 |
+| English | `en` | [2026-12-23 01:23 UTC](data/en/new-articles-2026-12-23T01-23-50Z.csv) | 15 |
+| Japanese | `ja` | [2026-12-23 01:23 UTC](data/ja/new-articles-2026-12-23T01-23-50Z.csv) | 2 |
+| Chinese | `zh` | [2026-12-23 01:23 UTC](data/zh/new-articles-2026-12-23T01-23-50Z.csv) | 6 |
+| French | `fr` | [2026-12-23 01:23 UTC](data/fr/new-articles-2026-12-23T01-23-50Z.csv) | 3 |
+| German | `de` | [2026-12-23 01:23 UTC](data/de/new-articles-2026-12-23T01-23-50Z.csv) | 4 |
+| Russian | `ru` | [2026-12-23 01:23 UTC](data/ru/new-articles-2026-12-23T01-23-50Z.csv) | 5 |
+| Spanish | `es` | [2026-12-23 01:23 UTC](data/es/new-articles-2026-12-23T01-23-50Z.csv) | 7 |
+| Italian | `it` | [2026-12-23 01:23 UTC](data/it/new-articles-2026-12-23T01-23-50Z.csv) | 1 |
+| Portuguese | `pt` | [2026-12-23 01:23 UTC](data/pt/new-articles-2026-12-23T01-23-50Z.csv) | 7 |
+| Polish | `pl` | [2026-12-23 01:23 UTC](data/pl/new-articles-2026-12-23T01-23-50Z.csv) | 1 |
+| Arabic | `ar` | [2026-12-23 01:23 UTC](data/ar/new-articles-2026-12-23T01-23-50Z.csv) | 21 |
 | Persian | `fa` | [2026-12-22 23:19 UTC](data/fa/new-articles-2026-12-22T23-19-28Z.csv) | 9 |
 | Turkish | `tr` | [2026-12-22 23:19 UTC](data/tr/new-articles-2026-12-22T23-19-28Z.csv) | 2 |
 | Hebrew | `he` | [2026-12-23 00:19 UTC](data/he/new-articles-2026-12-23T00-19-25Z.csv) | 7 |
-| Swedish | `sv` | [2026-12-23 00:19 UTC](data/sv/new-articles-2026-12-23T00-19-25Z.csv) | 2 |
+| Swedish | `sv` | [2026-12-23 01:23 UTC](data/sv/new-articles-2026-12-23T01-23-50Z.csv) | 1 |
 | Dutch | `nl` | [2026-12-23 00:19 UTC](data/nl/new-articles-2026-12-23T00-19-25Z.csv) | 8 |
 | Korean | `ko` | [2026-12-23 00:19 UTC](data/ko/new-articles-2026-12-23T00-19-25Z.csv) | 1 |
-| Indonesian | `id` | [2026-12-22 22:19 UTC](data/id/new-articles-2026-12-22T22-19-28Z.csv) | 1 |
-| Ukrainian | `uk` | [2026-12-23 00:19 UTC](data/uk/new-articles-2026-12-23T00-19-25Z.csv) | 6 |
+| Indonesian | `id` | [2026-12-23 01:23 UTC](data/id/new-articles-2026-12-23T01-23-50Z.csv) | 4 |
+| Ukrainian | `uk` | [2026-12-23 01:23 UTC](data/uk/new-articles-2026-12-23T01-23-50Z.csv) | 4 |
 | Vietnamese | `vi` | [2026-12-22 19:23 UTC](data/vi/new-articles-2026-12-22T19-23-26Z.csv) | 1 |
 
-## English (en) — 2026-12-23 00:19 UTC
+## English (en) — 2026-12-23 01:23 UTC
 
-New articles created between 2026-12-22 23:19 UTC and 2026-12-23 00:19 UTC.
+New articles created between 2026-12-23 00:19 UTC and 2026-12-23 01:23 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-23T00-19-25Z.csv)
+[Full CSV](data/en/new-articles-2026-12-23T01-23-50Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-22 23:23:24 | [Emídio Rangel](https://en.wikipedia.org/wiki/Em%C3%ADdio_Rangel) | [RandomMe98](https://en.wikipedia.org/wiki/User:RandomMe98) | 8,894 |
-| 2026-12-22 23:23:40 | [Ronald M. Sundelin](https://en.wikipedia.org/wiki/Ronald_M._Sundelin) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 2,655 |
-| 2026-12-22 23:26:11 | [Governorship of Ralph Northam](https://en.wikipedia.org/wiki/Governorship_of_Ralph_Northam) | [Codenogo](https://en.wikipedia.org/wiki/User:Codenogo) | 377,558 |
-| 2026-12-22 23:30:21 | [Three Stars (sculpture)](https://en.wikipedia.org/wiki/Three_Stars_%28sculpture%29) | [Artemis Andromeda](https://en.wikipedia.org/wiki/User:Artemis_Andromeda) | 5,343 |
-| 2026-12-22 23:33:34 | [Bungo Stray Dogs: Wan!](https://en.wikipedia.org/wiki/Bungo_Stray_Dogs%3A_Wan%21) | [Xexerss](https://en.wikipedia.org/wiki/User:Xexerss) | 16,321 |
-| 2026-12-22 23:35:03 | [Visitants](https://en.wikipedia.org/wiki/Visitants) | [Perry Middlemiss](https://en.wikipedia.org/wiki/User:Perry_Middlemiss) | 5,987 |
-| 2026-12-22 23:38:46 | [2027 Ocean Contractors Men's Curling Championship](https://en.wikipedia.org/wiki/2027_Ocean_Contractors_Men%27s_Curling_Championship) | [TracyFleuryFan](https://en.wikipedia.org/wiki/User:TracyFleuryFan) | 8,825 |
-| 2026-12-22 23:39:08 | [1905 North Dakota Flickertails football team](https://en.wikipedia.org/wiki/1905_North_Dakota_Flickertails_football_team) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 4,992 |
-| 2026-12-22 23:45:22 | [Euchemotrema hubrichti](https://en.wikipedia.org/wiki/Euchemotrema_hubrichti) | [Bathroomstahl](https://en.wikipedia.org/wiki/User:Bathroomstahl) | 3,153 |
-| 2026-12-22 23:48:48 | [North American bear](https://en.wikipedia.org/wiki/North_American_bear) | [Jengod](https://en.wikipedia.org/wiki/User:Jengod) | 145 |
-| 2026-12-22 23:49:34 | [1994 Oxford City Council election](https://en.wikipedia.org/wiki/1994_Oxford_City_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 27,368 |
-| 2026-12-22 23:51:23 | [St Lawrence's Church, Sigglesthorne](https://en.wikipedia.org/wiki/St_Lawrence%27s_Church%2C_Sigglesthorne) | [Warofdreams](https://en.wikipedia.org/wiki/User:Warofdreams) | 2,827 |
-| 2026-12-22 23:52:01 | [Uroš Mitrović (handballer, born 2004)](https://en.wikipedia.org/wiki/Uro%C5%A1_Mitrovi%C4%87_%28handballer%2C_born_2004%29) | [Zdremon](https://en.wikipedia.org/wiki/User:Zdremon) | 3,512 |
-| 2026-12-22 23:55:49 | [Pyongyang speed](https://en.wikipedia.org/wiki/Pyongyang_speed) | [The Account 2](https://en.wikipedia.org/wiki/User:The_Account_2) | 3,708 |
-| 2026-12-22 23:55:50 | [Rostock Town Hall](https://en.wikipedia.org/wiki/Rostock_Town_Hall) | [Dormskirk](https://en.wikipedia.org/wiki/User:Dormskirk) | 5,788 |
-| 2026-12-22 23:55:57 | [Endemic birds of the Oceanian realm](https://en.wikipedia.org/wiki/Endemic_birds_of_the_Oceanian_realm) | [Birdkeeper1234](https://en.wikipedia.org/wiki/User:Birdkeeper1234) | 33,142 |
-| 2026-12-23 00:03:43 | [Ippolit](https://en.wikipedia.org/wiki/Ippolit) | [Clarityfiend](https://en.wikipedia.org/wiki/User:Clarityfiend) | 1,441 |
-| 2026-12-23 00:07:02 | [Right Formula](https://en.wikipedia.org/wiki/Right_Formula) | [Leonstojka](https://en.wikipedia.org/wiki/User:Leonstojka) | 2,342 |
-| 2026-12-23 00:07:33 | [North American fox](https://en.wikipedia.org/wiki/North_American_fox) | [Jengod](https://en.wikipedia.org/wiki/User:Jengod) | 182 |
-| 2026-12-23 00:08:49 | [Barossa & Light Football Association](https://en.wikipedia.org/wiki/Barossa_%26_Light_Football_Association) | [Mrchikkin](https://en.wikipedia.org/wiki/User:Mrchikkin) | 20,256 |
-| 2026-12-23 00:09:27 | [Prey (The Distillers album)](https://en.wikipedia.org/wiki/Prey_%28The_Distillers_album%29) | [Kart2401real](https://en.wikipedia.org/wiki/User:Kart2401real) | 1,877 |
-| 2026-12-23 00:10:29 | [FoxN](https://en.wikipedia.org/wiki/FoxN) | [Kailash29792](https://en.wikipedia.org/wiki/User:Kailash29792) | 696 |
+| 2026-12-23 00:24:18 | [2027 Australian Open – Day-by-day summaries](https://en.wikipedia.org/wiki/2027_Australian_Open_%E2%80%93_Day-by-day_summaries) | [Tomrtn](https://en.wikipedia.org/wiki/User:Tomrtn) | 4,374 |
+| 2026-12-23 00:25:34 | [6th ALMA Awards (Spain)](https://en.wikipedia.org/wiki/6th_ALMA_Awards_%28Spain%29) | [Asqueladd](https://en.wikipedia.org/wiki/User:Asqueladd) | 5,054 |
+| 2026-12-23 00:26:39 | [Jay'Vion Cole](https://en.wikipedia.org/wiki/Jay%27Vion_Cole) | [Butters.From.SouthPark](https://en.wikipedia.org/wiki/User:Butters.From.SouthPark) | 4,558 |
+| 2026-12-23 00:27:51 | [Christian Pélissier](https://en.wikipedia.org/wiki/Christian_P%C3%A9lissier) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 2,114 |
+| 2026-12-23 00:32:27 | [Condorcet committee](https://en.wikipedia.org/wiki/Condorcet_committee) | [Erel Segal](https://en.wikipedia.org/wiki/User:Erel_Segal) | 5,614 |
+| 2026-12-23 00:33:52 | [Hudson Scipio](https://en.wikipedia.org/wiki/Hudson_Scipio) | [Cheney123](https://en.wikipedia.org/wiki/User:Cheney123) | 3,673 |
+| 2026-12-23 00:35:59 | [Hollywood Boulevard in the 1920s](https://en.wikipedia.org/wiki/Hollywood_Boulevard_in_the_1920s) | [Gb321](https://en.wikipedia.org/wiki/User:Gb321) | 16,985 |
+| 2026-12-23 00:37:31 | [2022 WPT Menorca Open](https://en.wikipedia.org/wiki/2022_WPT_Menorca_Open) | [ForçaSLB](https://en.wikipedia.org/wiki/User:For%C3%A7aSLB) | 44,678 |
+| 2026-12-23 00:41:14 | [Omar Mansoor Ansari](https://en.wikipedia.org/wiki/Omar_Mansoor_Ansari) | [عثمان منصور انصاري](https://en.wikipedia.org/wiki/User:%D8%B9%D8%AB%D9%85%D8%A7%D9%86_%D9%85%D9%86%D8%B5%D9%88%D8%B1_%D8%A7%D9%86%D8%B5%D8%A7%D8%B1%D9%8A) | 13,197 |
+| 2026-12-23 00:45:25 | [Rita Simon (art therapist)](https://en.wikipedia.org/wiki/Rita_Simon_%28art_therapist%29) | [Callisto1313](https://en.wikipedia.org/wiki/User:Callisto1313) | 6,076 |
+| 2026-12-23 01:00:26 | [Raudbergnuten](https://en.wikipedia.org/wiki/Raudbergnuten) | [Jay1279](https://en.wikipedia.org/wiki/User:Jay1279) | 2,470 |
+| 2026-12-23 01:03:19 | [Ferrándiz](https://en.wikipedia.org/wiki/Ferr%C3%A1ndiz) | [Mdnavman](https://en.wikipedia.org/wiki/User:Mdnavman) | 958 |
+| 2026-12-23 01:08:27 | [Jerome Lang](https://en.wikipedia.org/wiki/Jerome_Lang) | [Erel Segal](https://en.wikipedia.org/wiki/User:Erel_Segal) | 8,769 |
+| 2026-12-23 01:08:42 | [T.C. Schmidt](https://en.wikipedia.org/wiki/T.C._Schmidt) | [Pastortheologian](https://en.wikipedia.org/wiki/User:Pastortheologian) | 7,284 |
+| 2026-12-23 01:18:23 | [2027 NCAA Division I women's volleyball tournament](https://en.wikipedia.org/wiki/2027_NCAA_Division_I_women%27s_volleyball_tournament) | [Smuckers](https://en.wikipedia.org/wiki/User:Smuckers) | 11,389 |
