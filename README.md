@@ -13,39 +13,46 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-23 05:22 UTC](data/en/new-articles-2026-12-23T05-22-13Z.csv) | 7 |
-| Japanese | `ja` | [2026-12-23 05:22 UTC](data/ja/new-articles-2026-12-23T05-22-13Z.csv) | 10 |
-| Chinese | `zh` | [2026-12-23 05:22 UTC](data/zh/new-articles-2026-12-23T05-22-13Z.csv) | 13 |
-| French | `fr` | [2026-12-23 03:20 UTC](data/fr/new-articles-2026-12-23T03-20-15Z.csv) | 2 |
-| German | `de` | [2026-12-23 04:21 UTC](data/de/new-articles-2026-12-23T04-21-15Z.csv) | 1 |
-| Russian | `ru` | [2026-12-23 05:22 UTC](data/ru/new-articles-2026-12-23T05-22-13Z.csv) | 3 |
-| Spanish | `es` | [2026-12-23 05:22 UTC](data/es/new-articles-2026-12-23T05-22-13Z.csv) | 6 |
-| Italian | `it` | [2026-12-23 02:22 UTC](data/it/new-articles-2026-12-23T02-22-10Z.csv) | 1 |
-| Portuguese | `pt` | [2026-12-23 05:22 UTC](data/pt/new-articles-2026-12-23T05-22-13Z.csv) | 10 |
-| Polish | `pl` | [2026-12-23 05:22 UTC](data/pl/new-articles-2026-12-23T05-22-13Z.csv) | 3 |
-| Arabic | `ar` | [2026-12-23 05:22 UTC](data/ar/new-articles-2026-12-23T05-22-13Z.csv) | 8 |
-| Persian | `fa` | [2026-12-23 04:21 UTC](data/fa/new-articles-2026-12-23T04-21-15Z.csv) | 1 |
+| English | `en` | [2026-12-23 06:18 UTC](data/en/new-articles-2026-12-23T06-18-47Z.csv) | 14 |
+| Japanese | `ja` | [2026-12-23 06:18 UTC](data/ja/new-articles-2026-12-23T06-18-47Z.csv) | 5 |
+| Chinese | `zh` | [2026-12-23 06:18 UTC](data/zh/new-articles-2026-12-23T06-18-47Z.csv) | 1 |
+| French | `fr` | [2026-12-23 06:18 UTC](data/fr/new-articles-2026-12-23T06-18-47Z.csv) | 3 |
+| German | `de` | [2026-12-23 06:18 UTC](data/de/new-articles-2026-12-23T06-18-47Z.csv) | 6 |
+| Russian | `ru` | [2026-12-23 06:18 UTC](data/ru/new-articles-2026-12-23T06-18-47Z.csv) | 5 |
+| Spanish | `es` | [2026-12-23 06:18 UTC](data/es/new-articles-2026-12-23T06-18-47Z.csv) | 3 |
+| Italian | `it` | [2026-12-23 06:18 UTC](data/it/new-articles-2026-12-23T06-18-47Z.csv) | 6 |
+| Portuguese | `pt` | [2026-12-23 06:18 UTC](data/pt/new-articles-2026-12-23T06-18-47Z.csv) | 3 |
+| Polish | `pl` | [2026-12-23 06:18 UTC](data/pl/new-articles-2026-12-23T06-18-47Z.csv) | 1 |
+| Arabic | `ar` | [2026-12-23 06:18 UTC](data/ar/new-articles-2026-12-23T06-18-47Z.csv) | 8 |
+| Persian | `fa` | [2026-12-23 06:18 UTC](data/fa/new-articles-2026-12-23T06-18-47Z.csv) | 1 |
 | Turkish | `tr` | [2026-12-23 05:22 UTC](data/tr/new-articles-2026-12-23T05-22-13Z.csv) | 1 |
-| Hebrew | `he` | [2026-12-23 05:22 UTC](data/he/new-articles-2026-12-23T05-22-13Z.csv) | 4 |
-| Swedish | `sv` | [2026-12-23 05:22 UTC](data/sv/new-articles-2026-12-23T05-22-13Z.csv) | 2 |
-| Dutch | `nl` | [2026-12-23 05:22 UTC](data/nl/new-articles-2026-12-23T05-22-13Z.csv) | 4 |
-| Korean | `ko` | [2026-12-23 05:22 UTC](data/ko/new-articles-2026-12-23T05-22-13Z.csv) | 6 |
-| Indonesian | `id` | [2026-12-23 05:22 UTC](data/id/new-articles-2026-12-23T05-22-13Z.csv) | 3 |
-| Ukrainian | `uk` | [2026-12-23 05:22 UTC](data/uk/new-articles-2026-12-23T05-22-13Z.csv) | 3 |
-| Vietnamese | `vi` | [2026-12-23 05:22 UTC](data/vi/new-articles-2026-12-23T05-22-13Z.csv) | 3 |
+| Hebrew | `he` | [2026-12-23 06:18 UTC](data/he/new-articles-2026-12-23T06-18-47Z.csv) | 4 |
+| Swedish | `sv` | [2026-12-23 06:18 UTC](data/sv/new-articles-2026-12-23T06-18-47Z.csv) | 1 |
+| Dutch | `nl` | [2026-12-23 06:18 UTC](data/nl/new-articles-2026-12-23T06-18-47Z.csv) | 3 |
+| Korean | `ko` | [2026-12-23 06:18 UTC](data/ko/new-articles-2026-12-23T06-18-47Z.csv) | 4 |
+| Indonesian | `id` | [2026-12-23 06:18 UTC](data/id/new-articles-2026-12-23T06-18-47Z.csv) | 1 |
+| Ukrainian | `uk` | [2026-12-23 06:18 UTC](data/uk/new-articles-2026-12-23T06-18-47Z.csv) | 3 |
+| Vietnamese | `vi` | [2026-12-23 06:18 UTC](data/vi/new-articles-2026-12-23T06-18-47Z.csv) | 4 |
 
-## English (en) — 2026-12-23 05:22 UTC
+## English (en) — 2026-12-23 06:18 UTC
 
-New articles created between 2026-12-23 04:21 UTC and 2026-12-23 05:22 UTC.
+New articles created between 2026-12-23 05:22 UTC and 2026-12-23 06:18 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-23T05-22-13Z.csv)
+[Full CSV](data/en/new-articles-2026-12-23T06-18-47Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-23 04:23:48 | [Lachankera](https://en.wikipedia.org/wiki/Lachankera) | [Amvresh](https://en.wikipedia.org/wiki/User:Amvresh) | 4,605 |
-| 2026-12-23 04:28:11 | [Results of the 2007 Philippine House of Representatives elections](https://en.wikipedia.org/wiki/Results_of_the_2007_Philippine_House_of_Representatives_elections) | [WhiteStar2000](https://en.wikipedia.org/wiki/User:WhiteStar2000) | 80,492 |
-| 2026-12-23 04:29:12 | [Chanamolu Venkata Rao](https://en.wikipedia.org/wiki/Chanamolu_Venkata_Rao) | [Davidindia](https://en.wikipedia.org/wiki/User:Davidindia) | 2,966 |
-| 2026-12-23 04:30:05 | [Salt Lake Lions](https://en.wikipedia.org/wiki/Salt_Lake_Lions) | [Picklated](https://en.wikipedia.org/wiki/User:Picklated) | 5,476 |
-| 2026-12-23 04:35:19 | [2026 Qatar Cup](https://en.wikipedia.org/wiki/2026_Qatar_Cup) | [LajurPustaka](https://en.wikipedia.org/wiki/User:LajurPustaka) | 3,877 |
-| 2026-12-23 04:37:03 | [1960 Seoul Station disaster](https://en.wikipedia.org/wiki/1960_Seoul_Station_disaster) | [Qwexcxewq](https://en.wikipedia.org/wiki/User:Qwexcxewq) | 2,664 |
-| 2026-12-23 04:44:51 | [2027 Quebec Women's Curling Championship](https://en.wikipedia.org/wiki/2027_Quebec_Women%27s_Curling_Championship) | [TracyFleuryFan](https://en.wikipedia.org/wiki/User:TracyFleuryFan) | 7,788 |
+| 2026-12-23 05:27:01 | [2026–27 Eastern Michigan Eagles women's basketball team](https://en.wikipedia.org/wiki/2026%E2%80%9327_Eastern_Michigan_Eagles_women%27s_basketball_team) | [Lucas-4648](https://en.wikipedia.org/wiki/User:Lucas-4648) | 31,751 |
+| 2026-12-23 05:28:05 | [Mantur-Hubballi](https://en.wikipedia.org/wiki/Mantur-Hubballi) | [Amvresh](https://en.wikipedia.org/wiki/User:Amvresh) | 4,859 |
+| 2026-12-23 05:30:42 | [Roman Domon](https://en.wikipedia.org/wiki/Roman_Domon) | [BullDawg2021](https://en.wikipedia.org/wiki/User:BullDawg2021) | 6,526 |
+| 2026-12-23 05:33:59 | [Gottipati Narasaiah](https://en.wikipedia.org/wiki/Gottipati_Narasaiah) | [Davidindia](https://en.wikipedia.org/wiki/User:Davidindia) | 1,839 |
+| 2026-12-23 05:55:30 | [Irreversible (Album)](https://en.wikipedia.org/wiki/Irreversible_%28Album%29) | [WaddleDean](https://en.wikipedia.org/wiki/User:WaddleDean) | 14,188 |
+| 2026-12-23 05:57:46 | [The Future Is Our Way Out](https://en.wikipedia.org/wiki/The_Future_Is_Our_Way_Out) | [WaddleDean](https://en.wikipedia.org/wiki/User:WaddleDean) | 10,710 |
+| 2026-12-23 06:02:26 | [Bernice Ibarra](https://en.wikipedia.org/wiki/Bernice_Ibarra) | [Fixer88](https://en.wikipedia.org/wiki/User:Fixer88) | 7,495 |
+| 2026-12-23 06:03:19 | [Tissarat Laohaphol](https://en.wikipedia.org/wiki/Tissarat_Laohaphol) | [Skaterlight2013](https://en.wikipedia.org/wiki/User:Skaterlight2013) | 6,126 |
+| 2026-12-23 06:06:09 | [Guillaume Mercoiret](https://en.wikipedia.org/wiki/Guillaume_Mercoiret) | [Unnamelessness](https://en.wikipedia.org/wiki/User:Unnamelessness) | 5,672 |
+| 2026-12-23 06:06:50 | [Migration and Citizenship Service (Armenia)](https://en.wikipedia.org/wiki/Migration_and_Citizenship_Service_%28Armenia%29) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 9,725 |
+| 2026-12-23 06:07:34 | [List of Catholic Bishops in South Korea](https://en.wikipedia.org/wiki/List_of_Catholic_Bishops_in_South_Korea) | [CommanderPhoenix](https://en.wikipedia.org/wiki/User:CommanderPhoenix) | 13,005 |
+| 2026-12-23 06:15:05 | [Kathynmarissa](https://en.wikipedia.org/wiki/Kathynmarissa) | [CaliPharoah6615](https://en.wikipedia.org/wiki/User:CaliPharoah6615) | 6,374 |
+| 2026-12-23 06:15:35 | [Thomas Duckett Boyd](https://en.wikipedia.org/wiki/Thomas_Duckett_Boyd) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 3,698 |
+| 2026-12-23 06:17:41 | [Proto-crusades](https://en.wikipedia.org/wiki/Proto-crusades) | [Borsoka](https://en.wikipedia.org/wiki/User:Borsoka) | 3,676 |
