@@ -13,48 +13,50 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-24 20:23 UTC](data/en/new-articles-2026-12-24T20-23-24Z.csv) | 16 |
-| Japanese | `ja` | [2026-12-24 20:23 UTC](data/ja/new-articles-2026-12-24T20-23-24Z.csv) | 4 |
+| English | `en` | [2026-12-24 21:23 UTC](data/en/new-articles-2026-12-24T21-23-41Z.csv) | 18 |
+| Japanese | `ja` | [2026-12-24 21:23 UTC](data/ja/new-articles-2026-12-24T21-23-41Z.csv) | 3 |
 | Chinese | `zh` | [2026-12-24 20:23 UTC](data/zh/new-articles-2026-12-24T20-23-24Z.csv) | 1 |
-| French | `fr` | [2026-12-24 20:23 UTC](data/fr/new-articles-2026-12-24T20-23-24Z.csv) | 11 |
-| German | `de` | [2026-12-24 20:23 UTC](data/de/new-articles-2026-12-24T20-23-24Z.csv) | 9 |
-| Russian | `ru` | [2026-12-24 20:23 UTC](data/ru/new-articles-2026-12-24T20-23-24Z.csv) | 8 |
-| Spanish | `es` | [2026-12-24 20:23 UTC](data/es/new-articles-2026-12-24T20-23-24Z.csv) | 14 |
-| Italian | `it` | [2026-12-24 20:23 UTC](data/it/new-articles-2026-12-24T20-23-24Z.csv) | 5 |
-| Portuguese | `pt` | [2026-12-24 20:23 UTC](data/pt/new-articles-2026-12-24T20-23-24Z.csv) | 8 |
-| Polish | `pl` | [2026-12-24 20:23 UTC](data/pl/new-articles-2026-12-24T20-23-24Z.csv) | 7 |
-| Arabic | `ar` | [2026-12-24 20:23 UTC](data/ar/new-articles-2026-12-24T20-23-24Z.csv) | 24 |
-| Persian | `fa` | [2026-12-24 20:23 UTC](data/fa/new-articles-2026-12-24T20-23-24Z.csv) | 25 |
-| Turkish | `tr` | [2026-12-24 20:23 UTC](data/tr/new-articles-2026-12-24T20-23-24Z.csv) | 6 |
-| Hebrew | `he` | [2026-12-24 20:23 UTC](data/he/new-articles-2026-12-24T20-23-24Z.csv) | 1 |
-| Swedish | `sv` | [2026-12-24 20:23 UTC](data/sv/new-articles-2026-12-24T20-23-24Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-24 20:23 UTC](data/nl/new-articles-2026-12-24T20-23-24Z.csv) | 4 |
+| French | `fr` | [2026-12-24 21:23 UTC](data/fr/new-articles-2026-12-24T21-23-41Z.csv) | 6 |
+| German | `de` | [2026-12-24 21:23 UTC](data/de/new-articles-2026-12-24T21-23-41Z.csv) | 8 |
+| Russian | `ru` | [2026-12-24 21:23 UTC](data/ru/new-articles-2026-12-24T21-23-41Z.csv) | 6 |
+| Spanish | `es` | [2026-12-24 21:23 UTC](data/es/new-articles-2026-12-24T21-23-41Z.csv) | 11 |
+| Italian | `it` | [2026-12-24 21:23 UTC](data/it/new-articles-2026-12-24T21-23-41Z.csv) | 7 |
+| Portuguese | `pt` | [2026-12-24 21:23 UTC](data/pt/new-articles-2026-12-24T21-23-41Z.csv) | 3 |
+| Polish | `pl` | [2026-12-24 21:23 UTC](data/pl/new-articles-2026-12-24T21-23-41Z.csv) | 2 |
+| Arabic | `ar` | [2026-12-24 21:23 UTC](data/ar/new-articles-2026-12-24T21-23-41Z.csv) | 12 |
+| Persian | `fa` | [2026-12-24 21:23 UTC](data/fa/new-articles-2026-12-24T21-23-41Z.csv) | 11 |
+| Turkish | `tr` | [2026-12-24 21:23 UTC](data/tr/new-articles-2026-12-24T21-23-41Z.csv) | 4 |
+| Hebrew | `he` | [2026-12-24 21:23 UTC](data/he/new-articles-2026-12-24T21-23-41Z.csv) | 6 |
+| Swedish | `sv` | [2026-12-24 21:23 UTC](data/sv/new-articles-2026-12-24T21-23-41Z.csv) | 2 |
+| Dutch | `nl` | [2026-12-24 21:23 UTC](data/nl/new-articles-2026-12-24T21-23-41Z.csv) | 4 |
 | Korean | `ko` | [2026-12-24 20:23 UTC](data/ko/new-articles-2026-12-24T20-23-24Z.csv) | 3 |
 | Indonesian | `id` | [2026-12-24 20:23 UTC](data/id/new-articles-2026-12-24T20-23-24Z.csv) | 2 |
-| Ukrainian | `uk` | [2026-12-24 20:23 UTC](data/uk/new-articles-2026-12-24T20-23-24Z.csv) | 21 |
+| Ukrainian | `uk` | [2026-12-24 21:23 UTC](data/uk/new-articles-2026-12-24T21-23-41Z.csv) | 23 |
 | Vietnamese | `vi` | [2026-12-24 17:19 UTC](data/vi/new-articles-2026-12-24T17-19-52Z.csv) | 1 |
 
-## English (en) — 2026-12-24 20:23 UTC
+## English (en) — 2026-12-24 21:23 UTC
 
-New articles created between 2026-12-24 19:21 UTC and 2026-12-24 20:23 UTC.
+New articles created between 2026-12-24 20:23 UTC and 2026-12-24 21:23 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-24T20-23-24Z.csv)
+[Full CSV](data/en/new-articles-2026-12-24T21-23-41Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-24 19:27:22 | [Kassel Town Hall](https://en.wikipedia.org/wiki/Kassel_Town_Hall) | [Dormskirk](https://en.wikipedia.org/wiki/User:Dormskirk) | 7,442 |
-| 2026-12-24 19:28:04 | [2026 Qambar Khel bombing](https://en.wikipedia.org/wiki/2026_Qambar_Khel_bombing) | [PeacockSociety](https://en.wikipedia.org/wiki/User:PeacockSociety) | 978 |
-| 2026-12-24 19:30:23 | [Alice Nilsson (footballer)](https://en.wikipedia.org/wiki/Alice_Nilsson_%28footballer%29) | [Hameltion](https://en.wikipedia.org/wiki/User:Hameltion) | 10,655 |
-| 2026-12-24 19:30:55 | [Allen Smith (Buffalo Bills)](https://en.wikipedia.org/wiki/Allen_Smith_%28Buffalo_Bills%29) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 2,862 |
-| 2026-12-24 19:31:46 | [Bohodukhiv urban hromada](https://en.wikipedia.org/wiki/Bohodukhiv_urban_hromada) | [Almanbet Janışev](https://en.wikipedia.org/wiki/User:Almanbet_Jan%C4%B1%C5%9Fev) | 10,656 |
-| 2026-12-24 19:32:46 | [Andrea Lepidi](https://en.wikipedia.org/wiki/Andrea_Lepidi) | [Alienautic](https://en.wikipedia.org/wiki/User:Alienautic) | 4,214 |
-| 2026-12-24 19:35:14 | [WikiProject Kenyan Circle of Concerned African Women/Minutes/December 8, 2026](https://en.wikipedia.org/wiki/WikiProject_Kenyan_Circle_of_Concerned_African_Women/Minutes/December_8%2C_2026) | [Wikedits2024](https://en.wikipedia.org/wiki/User:Wikedits2024) | 1,465 |
-| 2026-12-24 19:40:44 | [Motherland, My Dear](https://en.wikipedia.org/wiki/Motherland%2C_My_Dear) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 6,655 |
-| 2026-12-24 19:48:07 | [Hamza Salih al-Ghamdi](https://en.wikipedia.org/wiki/Hamza_Salih_al-Ghamdi) | [Keylanweylan](https://en.wikipedia.org/wiki/User:Keylanweylan) | 4,695 |
-| 2026-12-24 19:56:15 | [A Merry Christmas](https://en.wikipedia.org/wiki/A_Merry_Christmas) | [HazelAlbertSheriff](https://en.wikipedia.org/wiki/User:HazelAlbertSheriff) | 12,937 |
-| 2026-12-24 20:02:10 | [Coast Guard Cyber Command](https://en.wikipedia.org/wiki/Coast_Guard_Cyber_Command) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 4,062 |
-| 2026-12-24 20:04:26 | [Mac Stephens](https://en.wikipedia.org/wiki/Mac_Stephens) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 8,541 |
-| 2026-12-24 20:12:48 | [Nirmalya Dey](https://en.wikipedia.org/wiki/Nirmalya_Dey) | [Hekerui](https://en.wikipedia.org/wiki/User:Hekerui) | 3,075 |
-| 2026-12-24 20:12:50 | [Harold Collinson](https://en.wikipedia.org/wiki/Harold_Collinson) | [Mark O'Keeffe](https://en.wikipedia.org/wiki/User:Mark_O%27Keeffe) | 3,413 |
-| 2026-12-24 20:18:56 | [Mitch Dunitz](https://en.wikipedia.org/wiki/Mitch_Dunitz) | [Nicolas.hammond](https://en.wikipedia.org/wiki/User:Nicolas.hammond) | 1,452 |
-| 2026-12-24 20:23:02 | [Belle Boyd House](https://en.wikipedia.org/wiki/Belle_Boyd_House) | [Wobs100](https://en.wikipedia.org/wiki/User:Wobs100) | 3,534 |
+| 2026-12-24 20:31:56 | [Charles K. Marlatt](https://en.wikipedia.org/wiki/Charles_K._Marlatt) | [Penale52](https://en.wikipedia.org/wiki/User:Penale52) | 5,714 |
+| 2026-12-24 20:38:21 | [Marek Marczak](https://en.wikipedia.org/wiki/Marek_Marczak) | [Arts7667](https://en.wikipedia.org/wiki/User:Arts7667) | 3,653 |
+| 2026-12-24 20:47:44 | [2027 Esporte Clube Vitória season](https://en.wikipedia.org/wiki/2027_Esporte_Clube_Vit%C3%B3ria_season) | [Juninho USCF](https://en.wikipedia.org/wiki/User:Juninho_USCF) | 10,279 |
+| 2026-12-24 20:48:02 | [SLAIN1](https://en.wikipedia.org/wiki/SLAIN1) | [Rkott](https://en.wikipedia.org/wiki/User:Rkott) | 886 |
+| 2026-12-24 20:48:51 | [Ahmad Mohamed Salleh Angullia](https://en.wikipedia.org/wiki/Ahmad_Mohamed_Salleh_Angullia) | [Yolia21](https://en.wikipedia.org/wiki/User:Yolia21) | 15,679 |
+| 2026-12-24 20:50:21 | [Andrzej Dziuba (Bishop)](https://en.wikipedia.org/wiki/Andrzej_Dziuba_%28Bishop%29) | [Arts7667](https://en.wikipedia.org/wiki/User:Arts7667) | 5,068 |
+| 2026-12-24 20:53:36 | [SLAIN2](https://en.wikipedia.org/wiki/SLAIN2) | [Rkott](https://en.wikipedia.org/wiki/User:Rkott) | 1,049 |
+| 2026-12-24 20:57:33 | [Cheironitis aiweiae](https://en.wikipedia.org/wiki/Cheironitis_aiweiae) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,228 |
+| 2026-12-24 21:03:46 | [Raccoon (film)](https://en.wikipedia.org/wiki/Raccoon_%28film%29) | [Cinemacriterion](https://en.wikipedia.org/wiki/User:Cinemacriterion) | 3,004 |
+| 2026-12-24 21:04:27 | [List of international presidential trips made by Viktor Yushchenko](https://en.wikipedia.org/wiki/List_of_international_presidential_trips_made_by_Viktor_Yushchenko) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 33,795 |
+| 2026-12-24 21:05:48 | [2027 Rock League season](https://en.wikipedia.org/wiki/2027_Rock_League_season) | [TracyFleuryFan](https://en.wikipedia.org/wiki/User:TracyFleuryFan) | 28,827 |
+| 2026-12-24 21:09:25 | [Smithen](https://en.wikipedia.org/wiki/Smithen) | [Jehnny Jahnsen John](https://en.wikipedia.org/wiki/User:Jehnny_Jahnsen_John) | 344 |
+| 2026-12-24 21:11:24 | [Milan Bomaštar](https://en.wikipedia.org/wiki/Milan_Boma%C5%A1tar) | [Zdremon](https://en.wikipedia.org/wiki/User:Zdremon) | 4,881 |
+| 2026-12-24 21:15:21 | [Jahnsen](https://en.wikipedia.org/wiki/Jahnsen) | [Jehnny Jahnsen John](https://en.wikipedia.org/wiki/User:Jehnny_Jahnsen_John) | 259 |
+| 2026-12-24 21:16:37 | [Brian Smith (filmmaker)](https://en.wikipedia.org/wiki/Brian_Smith_%28filmmaker%29) | [PickleG13](https://en.wikipedia.org/wiki/User:PickleG13) | 7,528 |
+| 2026-12-24 21:17:06 | [Chief of Staff of the Armed Forces (Tunisia)](https://en.wikipedia.org/wiki/Chief_of_Staff_of_the_Armed_Forces_%28Tunisia%29) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 4,787 |
+| 2026-12-24 21:21:23 | [Hudson Moyer](https://en.wikipedia.org/wiki/Hudson_Moyer) | [Koala15](https://en.wikipedia.org/wiki/User:Koala15) | 1,824 |
+| 2026-12-24 21:21:36 | [Antonio Nervi](https://en.wikipedia.org/wiki/Antonio_Nervi) | [Murray Nozick](https://en.wikipedia.org/wiki/User:Murray_Nozick) | 4,918 |
