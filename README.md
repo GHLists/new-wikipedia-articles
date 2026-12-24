@@ -13,51 +13,48 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-24 12:18 UTC](data/en/new-articles-2026-12-24T12-18-47Z.csv) | 19 |
-| Japanese | `ja` | [2026-12-24 12:18 UTC](data/ja/new-articles-2026-12-24T12-18-47Z.csv) | 6 |
-| Chinese | `zh` | [2026-12-24 12:18 UTC](data/zh/new-articles-2026-12-24T12-18-47Z.csv) | 9 |
-| French | `fr` | [2026-12-24 12:18 UTC](data/fr/new-articles-2026-12-24T12-18-47Z.csv) | 14 |
-| German | `de` | [2026-12-24 12:18 UTC](data/de/new-articles-2026-12-24T12-18-47Z.csv) | 11 |
-| Russian | `ru` | [2026-12-24 12:18 UTC](data/ru/new-articles-2026-12-24T12-18-47Z.csv) | 9 |
-| Spanish | `es` | [2026-12-24 12:18 UTC](data/es/new-articles-2026-12-24T12-18-47Z.csv) | 4 |
-| Italian | `it` | [2026-12-24 12:18 UTC](data/it/new-articles-2026-12-24T12-18-47Z.csv) | 9 |
-| Portuguese | `pt` | [2026-12-24 12:18 UTC](data/pt/new-articles-2026-12-24T12-18-47Z.csv) | 1 |
-| Polish | `pl` | [2026-12-24 12:18 UTC](data/pl/new-articles-2026-12-24T12-18-47Z.csv) | 9 |
-| Arabic | `ar` | [2026-12-24 12:18 UTC](data/ar/new-articles-2026-12-24T12-18-47Z.csv) | 11 |
-| Persian | `fa` | [2026-12-24 11:24 UTC](data/fa/new-articles-2026-12-24T11-24-26Z.csv) | 5 |
-| Turkish | `tr` | [2026-12-24 12:18 UTC](data/tr/new-articles-2026-12-24T12-18-47Z.csv) | 5 |
-| Hebrew | `he` | [2026-12-24 12:18 UTC](data/he/new-articles-2026-12-24T12-18-47Z.csv) | 1 |
-| Swedish | `sv` | [2026-12-24 12:18 UTC](data/sv/new-articles-2026-12-24T12-18-47Z.csv) | 2 |
-| Dutch | `nl` | [2026-12-24 12:18 UTC](data/nl/new-articles-2026-12-24T12-18-47Z.csv) | 8 |
-| Korean | `ko` | [2026-12-24 12:18 UTC](data/ko/new-articles-2026-12-24T12-18-47Z.csv) | 2 |
-| Indonesian | `id` | [2026-12-24 12:18 UTC](data/id/new-articles-2026-12-24T12-18-47Z.csv) | 4 |
-| Ukrainian | `uk` | [2026-12-24 12:18 UTC](data/uk/new-articles-2026-12-24T12-18-47Z.csv) | 7 |
-| Vietnamese | `vi` | [2026-12-24 12:18 UTC](data/vi/new-articles-2026-12-24T12-18-47Z.csv) | 1 |
+| English | `en` | [2026-12-24 13:20 UTC](data/en/new-articles-2026-12-24T13-20-20Z.csv) | 16 |
+| Japanese | `ja` | [2026-12-24 13:20 UTC](data/ja/new-articles-2026-12-24T13-20-20Z.csv) | 15 |
+| Chinese | `zh` | [2026-12-24 13:20 UTC](data/zh/new-articles-2026-12-24T13-20-20Z.csv) | 21 |
+| French | `fr` | [2026-12-24 13:20 UTC](data/fr/new-articles-2026-12-24T13-20-20Z.csv) | 16 |
+| German | `de` | [2026-12-24 13:20 UTC](data/de/new-articles-2026-12-24T13-20-20Z.csv) | 15 |
+| Russian | `ru` | [2026-12-24 13:20 UTC](data/ru/new-articles-2026-12-24T13-20-20Z.csv) | 23 |
+| Spanish | `es` | [2026-12-24 13:20 UTC](data/es/new-articles-2026-12-24T13-20-20Z.csv) | 5 |
+| Italian | `it` | [2026-12-24 13:20 UTC](data/it/new-articles-2026-12-24T13-20-20Z.csv) | 7 |
+| Portuguese | `pt` | [2026-12-24 13:20 UTC](data/pt/new-articles-2026-12-24T13-20-20Z.csv) | 3 |
+| Polish | `pl` | [2026-12-24 13:20 UTC](data/pl/new-articles-2026-12-24T13-20-20Z.csv) | 8 |
+| Arabic | `ar` | [2026-12-24 13:20 UTC](data/ar/new-articles-2026-12-24T13-20-20Z.csv) | 11 |
+| Persian | `fa` | [2026-12-24 13:20 UTC](data/fa/new-articles-2026-12-24T13-20-20Z.csv) | 1 |
+| Turkish | `tr` | [2026-12-24 13:20 UTC](data/tr/new-articles-2026-12-24T13-20-20Z.csv) | 7 |
+| Hebrew | `he` | [2026-12-24 13:20 UTC](data/he/new-articles-2026-12-24T13-20-20Z.csv) | 4 |
+| Swedish | `sv` | [2026-12-24 13:20 UTC](data/sv/new-articles-2026-12-24T13-20-20Z.csv) | 4 |
+| Dutch | `nl` | [2026-12-24 13:20 UTC](data/nl/new-articles-2026-12-24T13-20-20Z.csv) | 9 |
+| Korean | `ko` | [2026-12-24 13:20 UTC](data/ko/new-articles-2026-12-24T13-20-20Z.csv) | 7 |
+| Indonesian | `id` | [2026-12-24 13:20 UTC](data/id/new-articles-2026-12-24T13-20-20Z.csv) | 8 |
+| Ukrainian | `uk` | [2026-12-24 13:20 UTC](data/uk/new-articles-2026-12-24T13-20-20Z.csv) | 7 |
+| Vietnamese | `vi` | [2026-12-24 13:20 UTC](data/vi/new-articles-2026-12-24T13-20-20Z.csv) | 3 |
 
-## English (en) — 2026-12-24 12:18 UTC
+## English (en) — 2026-12-24 13:20 UTC
 
-New articles created between 2026-12-24 11:24 UTC and 2026-12-24 12:18 UTC.
+New articles created between 2026-12-24 12:18 UTC and 2026-12-24 13:20 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-24T12-18-47Z.csv)
+[Full CSV](data/en/new-articles-2026-12-24T13-20-20Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-24 11:27:49 | [Souriau](https://en.wikipedia.org/wiki/Souriau) | [Charles Matthews](https://en.wikipedia.org/wiki/User:Charles_Matthews) | 166 |
-| 2026-12-24 11:27:55 | [Mammadiya Mammadov](https://en.wikipedia.org/wiki/Mammadiya_Mammadov) | [BakhtiyarGurbanov](https://en.wikipedia.org/wiki/User:BakhtiyarGurbanov) | 4,306 |
-| 2026-12-24 11:29:28 | [Ma-Chis Lower Creek Indian Tribe of Alabama](https://en.wikipedia.org/wiki/Ma-Chis_Lower_Creek_Indian_Tribe_of_Alabama) | [Bohemian Baltimore](https://en.wikipedia.org/wiki/User:Bohemian_Baltimore) | 5,377 |
-| 2026-12-24 11:30:10 | [Sindhu Pulsirivong](https://en.wikipedia.org/wiki/Sindhu_Pulsirivong) | [Matthewmayer](https://en.wikipedia.org/wiki/User:Matthewmayer) | 4,244 |
-| 2026-12-24 11:30:16 | [2024 Kawasaki British Superteen Championship](https://en.wikipedia.org/wiki/2024_Kawasaki_British_Superteen_Championship) | [TreeRoot6663](https://en.wikipedia.org/wiki/User:TreeRoot6663) | 12,899 |
-| 2026-12-24 11:32:36 | [Cheironitis irroratus](https://en.wikipedia.org/wiki/Cheironitis_irroratus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,596 |
-| 2026-12-24 11:35:31 | [Volkshilfe](https://en.wikipedia.org/wiki/Volkshilfe) | [G13 vs G14](https://en.wikipedia.org/wiki/User:G13_vs_G14) | 10,207 |
-| 2026-12-24 11:35:32 | [Suiheisen no Nella](https://en.wikipedia.org/wiki/Suiheisen_no_Nella) | [Narutolovehinata5](https://en.wikipedia.org/wiki/User:Narutolovehinata5) | 6,074 |
-| 2026-12-24 11:35:40 | [Abdramane Konaté](https://en.wikipedia.org/wiki/Abdramane_Konat%C3%A9) | [Cr7fromTUN](https://en.wikipedia.org/wiki/User:Cr7fromTUN) | 4,544 |
-| 2026-12-24 11:44:40 | [Bolarinwa Abioro](https://en.wikipedia.org/wiki/Bolarinwa_Abioro) | [WheelHelms WS](https://en.wikipedia.org/wiki/User:WheelHelms_WS) | 4,786 |
-| 2026-12-24 11:47:10 | [Liwan people](https://en.wikipedia.org/wiki/Liwan_people) | [Night Lantern](https://en.wikipedia.org/wiki/User:Night_Lantern) | 43,670 |
-| 2026-12-24 11:48:08 | [2026–27 Araz-Naxçıvan PFK season](https://en.wikipedia.org/wiki/2026%E2%80%9327_Araz-Nax%C3%A7%C4%B1van_PFK_season) | [Klio654](https://en.wikipedia.org/wiki/User:Klio654) | 48,544 |
-| 2026-12-24 11:51:53 | [Ravichandran Smaran](https://en.wikipedia.org/wiki/Ravichandran_Smaran) | [Independent26](https://en.wikipedia.org/wiki/User:Independent26) | 6,834 |
-| 2026-12-24 11:51:57 | [Iva Dudova](https://en.wikipedia.org/wiki/Iva_Dudova) | [CeeGee](https://en.wikipedia.org/wiki/User:CeeGee) | 3,699 |
-| 2026-12-24 11:57:57 | [Natal dos Hospitais](https://en.wikipedia.org/wiki/Natal_dos_Hospitais) | [RandomMe98](https://en.wikipedia.org/wiki/User:RandomMe98) | 2,469 |
-| 2026-12-24 12:06:26 | [Ludvig Arvidsson](https://en.wikipedia.org/wiki/Ludvig_Arvidsson) | [Geschichte](https://en.wikipedia.org/wiki/User:Geschichte) | 5,319 |
-| 2026-12-24 12:07:11 | [Moez Hadj Ali](https://en.wikipedia.org/wiki/Moez_Hadj_Ali) | [Cr7fromTUN](https://en.wikipedia.org/wiki/User:Cr7fromTUN) | 4,249 |
-| 2026-12-24 12:14:22 | [Cheironitis pamphilus](https://en.wikipedia.org/wiki/Cheironitis_pamphilus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,511 |
-| 2026-12-24 12:16:55 | [Malloco](https://en.wikipedia.org/wiki/Malloco) | [Angel Mateos González](https://en.wikipedia.org/wiki/User:Angel_Mateos_Gonz%C3%A1lez) | 11,685 |
+| 2026-12-24 12:22:49 | [Eduard Rovira](https://en.wikipedia.org/wiki/Eduard_Rovira) | [Obi2canibe](https://en.wikipedia.org/wiki/User:Obi2canibe) | 7,313 |
+| 2026-12-24 12:23:58 | [Dying to Love (2027 film)](https://en.wikipedia.org/wiki/Dying_to_Love_%282027_film%29) | [Semampunya](https://en.wikipedia.org/wiki/User:Semampunya) | 4,607 |
+| 2026-12-24 12:24:57 | [Ammonium icosanoate](https://en.wikipedia.org/wiki/Ammonium_icosanoate) | [Lamro](https://en.wikipedia.org/wiki/User:Lamro) | 2,650 |
+| 2026-12-24 12:25:57 | [The FTD Brothers](https://en.wikipedia.org/wiki/The_FTD_Brothers) | [ItsShandog](https://en.wikipedia.org/wiki/User:ItsShandog) | 3,528 |
+| 2026-12-24 12:27:44 | [Gunel Huseynli](https://en.wikipedia.org/wiki/Gunel_Huseynli) | [Rzazada1986](https://en.wikipedia.org/wiki/User:Rzazada1986) | 3,226 |
+| 2026-12-24 12:33:32 | [Indian Game Show](https://en.wikipedia.org/wiki/Indian_Game_Show) | [DannyMalhotra](https://en.wikipedia.org/wiki/User:DannyMalhotra) | 2,979 |
+| 2026-12-24 12:37:00 | [Cheironitis eumenes](https://en.wikipedia.org/wiki/Cheironitis_eumenes) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,221 |
+| 2026-12-24 12:42:17 | [Martin Waïngue Bani](https://en.wikipedia.org/wiki/Martin_Wa%C3%AFngue_Bani) | [SiniyaEdita](https://en.wikipedia.org/wiki/User:SiniyaEdita) | 6,502 |
+| 2026-12-24 12:44:44 | [2026 2. deild karla](https://en.wikipedia.org/wiki/2026_2._deild_karla) | [Paddock Pass](https://en.wikipedia.org/wiki/User:Paddock_Pass) | 2,041 |
+| 2026-12-24 12:48:21 | [Cheironitis ungaricus](https://en.wikipedia.org/wiki/Cheironitis_ungaricus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,631 |
+| 2026-12-24 12:52:37 | [HMS Eltham (1736)](https://en.wikipedia.org/wiki/HMS_Eltham_%281736%29) | [Sturmvogel 66](https://en.wikipedia.org/wiki/User:Sturmvogel_66) | 4,178 |
+| 2026-12-24 13:01:54 | [The Chronicles of Myrtana: Archolos](https://en.wikipedia.org/wiki/The_Chronicles_of_Myrtana%3A_Archolos) | [Eopsid](https://en.wikipedia.org/wiki/User:Eopsid) | 4,892 |
+| 2026-12-24 13:04:59 | [Donald De Leon](https://en.wikipedia.org/wiki/Donald_De_Leon) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
+| 2026-12-24 13:06:04 | [Lenze SE](https://en.wikipedia.org/wiki/Lenze_SE) | [Vaxjoer](https://en.wikipedia.org/wiki/User:Vaxjoer) | 10,465 |
+| 2026-12-24 13:11:10 | [Yeonhwagyo and Chilbogyo Bridges](https://en.wikipedia.org/wiki/Yeonhwagyo_and_Chilbogyo_Bridges) | [LandAndTree](https://en.wikipedia.org/wiki/User:LandAndTree) | 2,659 |
+| 2026-12-24 13:15:22 | [HMS Dover (1741)](https://en.wikipedia.org/wiki/HMS_Dover_%281741%29) | [Sturmvogel 66](https://en.wikipedia.org/wiki/User:Sturmvogel_66) | 4,001 |
