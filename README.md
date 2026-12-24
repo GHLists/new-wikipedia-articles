@@ -13,54 +13,53 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-24 04:19 UTC](data/en/new-articles-2026-12-24T04-19-07Z.csv) | 22 |
-| Japanese | `ja` | [2026-12-24 04:19 UTC](data/ja/new-articles-2026-12-24T04-19-07Z.csv) | 10 |
-| Chinese | `zh` | [2026-12-24 04:19 UTC](data/zh/new-articles-2026-12-24T04-19-07Z.csv) | 10 |
-| French | `fr` | [2026-12-24 03:22 UTC](data/fr/new-articles-2026-12-24T03-22-28Z.csv) | 1 |
-| German | `de` | [2026-12-24 04:19 UTC](data/de/new-articles-2026-12-24T04-19-07Z.csv) | 3 |
-| Russian | `ru` | [2026-12-24 04:19 UTC](data/ru/new-articles-2026-12-24T04-19-07Z.csv) | 1 |
-| Spanish | `es` | [2026-12-24 04:19 UTC](data/es/new-articles-2026-12-24T04-19-07Z.csv) | 6 |
-| Italian | `it` | [2026-12-24 04:19 UTC](data/it/new-articles-2026-12-24T04-19-07Z.csv) | 2 |
-| Portuguese | `pt` | [2026-12-24 04:19 UTC](data/pt/new-articles-2026-12-24T04-19-07Z.csv) | 19 |
-| Polish | `pl` | [2026-12-24 04:19 UTC](data/pl/new-articles-2026-12-24T04-19-07Z.csv) | 1 |
-| Arabic | `ar` | [2026-12-24 03:22 UTC](data/ar/new-articles-2026-12-24T03-22-28Z.csv) | 5 |
-| Persian | `fa` | [2026-12-24 04:19 UTC](data/fa/new-articles-2026-12-24T04-19-07Z.csv) | 6 |
-| Turkish | `tr` | [2026-12-24 04:19 UTC](data/tr/new-articles-2026-12-24T04-19-07Z.csv) | 1 |
-| Hebrew | `he` | [2026-12-24 03:22 UTC](data/he/new-articles-2026-12-24T03-22-28Z.csv) | 3 |
+| English | `en` | [2026-12-24 05:19 UTC](data/en/new-articles-2026-12-24T05-19-39Z.csv) | 21 |
+| Japanese | `ja` | [2026-12-24 05:19 UTC](data/ja/new-articles-2026-12-24T05-19-39Z.csv) | 10 |
+| Chinese | `zh` | [2026-12-24 05:19 UTC](data/zh/new-articles-2026-12-24T05-19-39Z.csv) | 5 |
+| French | `fr` | [2026-12-24 05:19 UTC](data/fr/new-articles-2026-12-24T05-19-39Z.csv) | 5 |
+| German | `de` | [2026-12-24 05:19 UTC](data/de/new-articles-2026-12-24T05-19-39Z.csv) | 3 |
+| Russian | `ru` | [2026-12-24 05:19 UTC](data/ru/new-articles-2026-12-24T05-19-39Z.csv) | 4 |
+| Spanish | `es` | [2026-12-24 05:19 UTC](data/es/new-articles-2026-12-24T05-19-39Z.csv) | 6 |
+| Italian | `it` | [2026-12-24 05:19 UTC](data/it/new-articles-2026-12-24T05-19-39Z.csv) | 2 |
+| Portuguese | `pt` | [2026-12-24 05:19 UTC](data/pt/new-articles-2026-12-24T05-19-39Z.csv) | 4 |
+| Polish | `pl` | [2026-12-24 05:19 UTC](data/pl/new-articles-2026-12-24T05-19-39Z.csv) | 3 |
+| Arabic | `ar` | [2026-12-24 05:19 UTC](data/ar/new-articles-2026-12-24T05-19-39Z.csv) | 2 |
+| Persian | `fa` | [2026-12-24 05:19 UTC](data/fa/new-articles-2026-12-24T05-19-39Z.csv) | 5 |
+| Turkish | `tr` | [2026-12-24 05:19 UTC](data/tr/new-articles-2026-12-24T05-19-39Z.csv) | 1 |
+| Hebrew | `he` | [2026-12-24 05:19 UTC](data/he/new-articles-2026-12-24T05-19-39Z.csv) | 4 |
 | Swedish | `sv` | [2026-12-24 03:22 UTC](data/sv/new-articles-2026-12-24T03-22-28Z.csv) | 1 |
-| Dutch | `nl` | [2026-12-24 04:19 UTC](data/nl/new-articles-2026-12-24T04-19-07Z.csv) | 1 |
-| Korean | `ko` | [2026-12-24 04:19 UTC](data/ko/new-articles-2026-12-24T04-19-07Z.csv) | 3 |
-| Indonesian | `id` | [2026-12-24 04:19 UTC](data/id/new-articles-2026-12-24T04-19-07Z.csv) | 7 |
+| Dutch | `nl` | [2026-12-24 05:19 UTC](data/nl/new-articles-2026-12-24T05-19-39Z.csv) | 3 |
+| Korean | `ko` | [2026-12-24 05:19 UTC](data/ko/new-articles-2026-12-24T05-19-39Z.csv) | 8 |
+| Indonesian | `id` | [2026-12-24 05:19 UTC](data/id/new-articles-2026-12-24T05-19-39Z.csv) | 7 |
 | Ukrainian | `uk` | [2026-12-24 04:19 UTC](data/uk/new-articles-2026-12-24T04-19-07Z.csv) | 1 |
 | Vietnamese | `vi` | [2026-12-24 04:19 UTC](data/vi/new-articles-2026-12-24T04-19-07Z.csv) | 1 |
 
-## English (en) — 2026-12-24 04:19 UTC
+## English (en) — 2026-12-24 05:19 UTC
 
-New articles created between 2026-12-24 03:22 UTC and 2026-12-24 04:19 UTC.
+New articles created between 2026-12-24 04:19 UTC and 2026-12-24 05:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-24T04-19-07Z.csv)
+[Full CSV](data/en/new-articles-2026-12-24T05-19-39Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-24 03:23:08 | [Xiaoyu Xiang](https://en.wikipedia.org/wiki/Xiaoyu_Xiang) | [C.no.283](https://en.wikipedia.org/wiki/User:C.no.283) | 6,761 |
-| 2026-12-24 03:24:26 | [Pongsapak Rachaporn](https://en.wikipedia.org/wiki/Pongsapak_Rachaporn) | [Curiosidadetp1](https://en.wikipedia.org/wiki/User:Curiosidadetp1) | 9,572 |
-| 2026-12-24 03:29:52 | [2026 Lembang school stabbing](https://en.wikipedia.org/wiki/2026_Lembang_school_stabbing) | [TheDinkDummyProdutionTV](https://en.wikipedia.org/wiki/User:TheDinkDummyProdutionTV) | 5,757 |
-| 2026-12-24 03:30:30 | [Francesco Cattanei](https://en.wikipedia.org/wiki/Francesco_Cattanei) | [Alienautic](https://en.wikipedia.org/wiki/User:Alienautic) | 3,211 |
-| 2026-12-24 03:45:00 | [Nadia Falkensteiner](https://en.wikipedia.org/wiki/Nadia_Falkensteiner) | [DetroitFan7](https://en.wikipedia.org/wiki/User:DetroitFan7) | 3,954 |
-| 2026-12-24 03:45:45 | [Annalena Huber](https://en.wikipedia.org/wiki/Annalena_Huber) | [DetroitFan7](https://en.wikipedia.org/wiki/User:DetroitFan7) | 3,367 |
-| 2026-12-24 03:48:30 | [SRH-RCB Rivalry](https://en.wikipedia.org/wiki/SRH-RCB_Rivalry) | [Tedcla](https://en.wikipedia.org/wiki/User:Tedcla) | 20,964 |
-| 2026-12-24 03:49:31 | [SAGE1](https://en.wikipedia.org/wiki/SAGE1) | [Rkott](https://en.wikipedia.org/wiki/User:Rkott) | 885 |
-| 2026-12-24 03:49:31 | [Basford and Hartshill (ward)](https://en.wikipedia.org/wiki/Basford_and_Hartshill_%28ward%29) | [Iseethesea123](https://en.wikipedia.org/wiki/User:Iseethesea123) | 6,717 |
-| 2026-12-24 03:52:54 | [Pipeline Troops](https://en.wikipedia.org/wiki/Pipeline_Troops) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 18,641 |
-| 2026-12-24 03:53:01 | [2008 Youngstown State Penguins football team](https://en.wikipedia.org/wiki/2008_Youngstown_State_Penguins_football_team) | [TheCatalyst31](https://en.wikipedia.org/wiki/User:TheCatalyst31) | 8,648 |
-| 2026-12-24 03:54:55 | [If I Let It Quiet](https://en.wikipedia.org/wiki/If_I_Let_It_Quiet) | [Beltsfortheboys](https://en.wikipedia.org/wiki/User:Beltsfortheboys) | 21,885 |
-| 2026-12-24 03:56:40 | [Kettenring](https://en.wikipedia.org/wiki/Kettenring) | [Vycl1994](https://en.wikipedia.org/wiki/User:Vycl1994) | 195 |
-| 2026-12-24 03:57:36 | [José Martín](https://en.wikipedia.org/wiki/Jos%C3%A9_Mart%C3%ADn) | [Intruder007](https://en.wikipedia.org/wiki/User:Intruder007) | 3,819 |
-| 2026-12-24 03:57:47 | [Saint Petersburg Higher Artillery Command School](https://en.wikipedia.org/wiki/Saint_Petersburg_Higher_Artillery_Command_School) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 9,823 |
-| 2026-12-24 04:00:03 | [Deep Night (TV series)](https://en.wikipedia.org/wiki/Deep_Night_%28TV_series%29) | [Curiosidadetp1](https://en.wikipedia.org/wiki/User:Curiosidadetp1) | 7,181 |
-| 2026-12-24 04:03:13 | [BAGE2](https://en.wikipedia.org/wiki/BAGE2) | [Rkott](https://en.wikipedia.org/wiki/User:Rkott) | 693 |
-| 2026-12-24 04:06:17 | [Pyaar Ka Pressure Cooker](https://en.wikipedia.org/wiki/Pyaar_Ka_Pressure_Cooker) | [DannyMalhotra](https://en.wikipedia.org/wiki/User:DannyMalhotra) | 2,892 |
-| 2026-12-24 04:09:00 | [Bataillon des Guides – Chasseurs luxembourgeois](https://en.wikipedia.org/wiki/Bataillon_des_Guides_%E2%80%93_Chasseurs_luxembourgeois) | [JoeyDirigo](https://en.wikipedia.org/wiki/User:JoeyDirigo) | 3,372 |
-| 2026-12-24 04:11:46 | [Saint Petersburg Higher Combined Arms Command School](https://en.wikipedia.org/wiki/Saint_Petersburg_Higher_Combined_Arms_Command_School) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 16,907 |
-| 2026-12-24 04:13:01 | [Charles-Auguste Verminck](https://en.wikipedia.org/wiki/Charles-Auguste_Verminck) | [Shyamal](https://en.wikipedia.org/wiki/User:Shyamal) | 4,440 |
-| 2026-12-24 04:15:08 | [Takanaka (1977)](https://en.wikipedia.org/wiki/Takanaka_%281977%29) | [Communistsam23](https://en.wikipedia.org/wiki/User:Communistsam23) | 4,579 |
+| 2026-12-24 04:20:25 | [Bergman (neo-Nazi group)](https://en.wikipedia.org/wiki/Bergman_%28neo-Nazi_group%29) | [TheTankman](https://en.wikipedia.org/wiki/User:TheTankman) | 5,215 |
+| 2026-12-24 04:24:40 | [1971 USAC Road Racing Championship](https://en.wikipedia.org/wiki/1971_USAC_Road_Racing_Championship) | [MasterAlSpain](https://en.wikipedia.org/wiki/User:MasterAlSpain) | 49,123 |
+| 2026-12-24 04:26:19 | [CSAG1](https://en.wikipedia.org/wiki/CSAG1) | [Rkott](https://en.wikipedia.org/wiki/User:Rkott) | 1,020 |
+| 2026-12-24 04:28:18 | [Seilbek Altynbekov](https://en.wikipedia.org/wiki/Seilbek_Altynbekov) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 7,105 |
+| 2026-12-24 04:31:49 | [B-Friend](https://en.wikipedia.org/wiki/B-Friend) | [Curiosidadetp1](https://en.wikipedia.org/wiki/User:Curiosidadetp1) | 6,271 |
+| 2026-12-24 04:33:34 | [John Clay (businessman)](https://en.wikipedia.org/wiki/John_Clay_%28businessman%29) | [Jengod](https://en.wikipedia.org/wiki/User:Jengod) | 13,545 |
+| 2026-12-24 04:45:38 | [Almaty Academy of the Ministry of Internal Affairs of Kazakhstan](https://en.wikipedia.org/wiki/Almaty_Academy_of_the_Ministry_of_Internal_Affairs_of_Kazakhstan) | [Aaina26](https://en.wikipedia.org/wiki/User:Aaina26) | 9,707 |
+| 2026-12-24 04:48:42 | [Siam Pipatcharoenwong](https://en.wikipedia.org/wiki/Siam_Pipatcharoenwong) | [Curiosidadetp1](https://en.wikipedia.org/wiki/User:Curiosidadetp1) | 8,140 |
+| 2026-12-24 04:48:51 | [2009 Youngstown State Penguins football team](https://en.wikipedia.org/wiki/2009_Youngstown_State_Penguins_football_team) | [TheCatalyst31](https://en.wikipedia.org/wiki/User:TheCatalyst31) | 7,809 |
+| 2026-12-24 04:54:38 | [Anhykenhe](https://en.wikipedia.org/wiki/Anhykenhe) | [SlvrHwk](https://en.wikipedia.org/wiki/User:SlvrHwk) | 2,786 |
+| 2026-12-24 04:55:57 | [2027 Quebec Tankard](https://en.wikipedia.org/wiki/2027_Quebec_Tankard) | [TracyFleuryFan](https://en.wikipedia.org/wiki/User:TracyFleuryFan) | 19,979 |
+| 2026-12-24 04:59:00 | [Wednesday Addams and Enid Sinclair](https://en.wikipedia.org/wiki/Wednesday_Addams_and_Enid_Sinclair) | [HalfHazard98](https://en.wikipedia.org/wiki/User:HalfHazard98) | 33,502 |
+| 2026-12-24 05:02:22 | [USGT](https://en.wikipedia.org/wiki/USGT) | [Arest128](https://en.wikipedia.org/wiki/User:Arest128) | 7,882 |
+| 2026-12-24 05:03:33 | [Bar Laat](https://en.wikipedia.org/wiki/Bar_Laat) | [Salomo81](https://en.wikipedia.org/wiki/User:Salomo81) | 2,309 |
+| 2026-12-24 05:03:55 | [List of D. B. Cooper suspects](https://en.wikipedia.org/wiki/List_of_D._B._Cooper_suspects) | [Gramix13](https://en.wikipedia.org/wiki/User:Gramix13) | 62,684 |
+| 2026-12-24 05:07:04 | [Luke Moga](https://en.wikipedia.org/wiki/Luke_Moga) | [BullDawg2021](https://en.wikipedia.org/wiki/User:BullDawg2021) | 5,864 |
+| 2026-12-24 05:07:51 | [Emanuele Finocchiaro Aprile](https://en.wikipedia.org/wiki/Emanuele_Finocchiaro_Aprile) | [Alienautic](https://en.wikipedia.org/wiki/User:Alienautic) | 2,130 |
+| 2026-12-24 05:11:30 | [TE-2 torpedo](https://en.wikipedia.org/wiki/TE-2_torpedo) | [Arest128](https://en.wikipedia.org/wiki/User:Arest128) | 6,510 |
+| 2026-12-24 05:11:54 | [Merefa urban hromada](https://en.wikipedia.org/wiki/Merefa_urban_hromada) | [Almanbet Janışev](https://en.wikipedia.org/wiki/User:Almanbet_Jan%C4%B1%C5%9Fev) | 3,591 |
+| 2026-12-24 05:15:53 | [Knevel & Van de Brink](https://en.wikipedia.org/wiki/Knevel_%26_Van_de_Brink) | [Salomo81](https://en.wikipedia.org/wiki/User:Salomo81) | 2,464 |
+| 2026-12-24 05:18:56 | [Luciano Layne](https://en.wikipedia.org/wiki/Luciano_Layne) | [Turnsole80](https://en.wikipedia.org/wiki/User:Turnsole80) | 4,417 |
