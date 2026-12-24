@@ -13,47 +13,45 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-24 09:21 UTC](data/en/new-articles-2026-12-24T09-21-03Z.csv) | 15 |
-| Japanese | `ja` | [2026-12-24 09:21 UTC](data/ja/new-articles-2026-12-24T09-21-03Z.csv) | 14 |
-| Chinese | `zh` | [2026-12-24 09:21 UTC](data/zh/new-articles-2026-12-24T09-21-03Z.csv) | 6 |
-| French | `fr` | [2026-12-24 09:21 UTC](data/fr/new-articles-2026-12-24T09-21-03Z.csv) | 10 |
-| German | `de` | [2026-12-24 09:21 UTC](data/de/new-articles-2026-12-24T09-21-03Z.csv) | 9 |
-| Russian | `ru` | [2026-12-24 09:21 UTC](data/ru/new-articles-2026-12-24T09-21-03Z.csv) | 12 |
-| Spanish | `es` | [2026-12-24 09:21 UTC](data/es/new-articles-2026-12-24T09-21-03Z.csv) | 2 |
-| Italian | `it` | [2026-12-24 09:21 UTC](data/it/new-articles-2026-12-24T09-21-03Z.csv) | 3 |
-| Portuguese | `pt` | [2026-12-24 07:21 UTC](data/pt/new-articles-2026-12-24T07-21-01Z.csv) | 1 |
-| Polish | `pl` | [2026-12-24 09:21 UTC](data/pl/new-articles-2026-12-24T09-21-03Z.csv) | 2 |
-| Arabic | `ar` | [2026-12-24 09:21 UTC](data/ar/new-articles-2026-12-24T09-21-03Z.csv) | 3 |
-| Persian | `fa` | [2026-12-24 09:21 UTC](data/fa/new-articles-2026-12-24T09-21-03Z.csv) | 2 |
-| Turkish | `tr` | [2026-12-24 09:21 UTC](data/tr/new-articles-2026-12-24T09-21-03Z.csv) | 2 |
-| Hebrew | `he` | [2026-12-24 09:21 UTC](data/he/new-articles-2026-12-24T09-21-03Z.csv) | 2 |
-| Swedish | `sv` | [2026-12-24 09:21 UTC](data/sv/new-articles-2026-12-24T09-21-03Z.csv) | 1 |
-| Dutch | `nl` | [2026-12-24 09:21 UTC](data/nl/new-articles-2026-12-24T09-21-03Z.csv) | 5 |
-| Korean | `ko` | [2026-12-24 09:21 UTC](data/ko/new-articles-2026-12-24T09-21-03Z.csv) | 5 |
-| Indonesian | `id` | [2026-12-24 09:21 UTC](data/id/new-articles-2026-12-24T09-21-03Z.csv) | 1 |
-| Ukrainian | `uk` | [2026-12-24 09:21 UTC](data/uk/new-articles-2026-12-24T09-21-03Z.csv) | 4 |
-| Vietnamese | `vi` | [2026-12-24 09:21 UTC](data/vi/new-articles-2026-12-24T09-21-03Z.csv) | 2 |
+| English | `en` | [2026-12-24 10:21 UTC](data/en/new-articles-2026-12-24T10-21-38Z.csv) | 13 |
+| Japanese | `ja` | [2026-12-24 10:21 UTC](data/ja/new-articles-2026-12-24T10-21-38Z.csv) | 7 |
+| Chinese | `zh` | [2026-12-24 10:21 UTC](data/zh/new-articles-2026-12-24T10-21-38Z.csv) | 3 |
+| French | `fr` | [2026-12-24 10:21 UTC](data/fr/new-articles-2026-12-24T10-21-38Z.csv) | 11 |
+| German | `de` | [2026-12-24 10:21 UTC](data/de/new-articles-2026-12-24T10-21-38Z.csv) | 14 |
+| Russian | `ru` | [2026-12-24 10:21 UTC](data/ru/new-articles-2026-12-24T10-21-38Z.csv) | 10 |
+| Spanish | `es` | [2026-12-24 10:21 UTC](data/es/new-articles-2026-12-24T10-21-38Z.csv) | 1 |
+| Italian | `it` | [2026-12-24 10:21 UTC](data/it/new-articles-2026-12-24T10-21-38Z.csv) | 6 |
+| Portuguese | `pt` | [2026-12-24 10:21 UTC](data/pt/new-articles-2026-12-24T10-21-38Z.csv) | 1 |
+| Polish | `pl` | [2026-12-24 10:21 UTC](data/pl/new-articles-2026-12-24T10-21-38Z.csv) | 2 |
+| Arabic | `ar` | [2026-12-24 10:21 UTC](data/ar/new-articles-2026-12-24T10-21-38Z.csv) | 24 |
+| Persian | `fa` | [2026-12-24 10:21 UTC](data/fa/new-articles-2026-12-24T10-21-38Z.csv) | 2 |
+| Turkish | `tr` | [2026-12-24 10:21 UTC](data/tr/new-articles-2026-12-24T10-21-38Z.csv) | 4 |
+| Hebrew | `he` | [2026-12-24 10:21 UTC](data/he/new-articles-2026-12-24T10-21-38Z.csv) | 1 |
+| Swedish | `sv` | [2026-12-24 10:21 UTC](data/sv/new-articles-2026-12-24T10-21-38Z.csv) | 7 |
+| Dutch | `nl` | [2026-12-24 10:21 UTC](data/nl/new-articles-2026-12-24T10-21-38Z.csv) | 7 |
+| Korean | `ko` | [2026-12-24 10:21 UTC](data/ko/new-articles-2026-12-24T10-21-38Z.csv) | 1 |
+| Indonesian | `id` | [2026-12-24 10:21 UTC](data/id/new-articles-2026-12-24T10-21-38Z.csv) | 11 |
+| Ukrainian | `uk` | [2026-12-24 10:21 UTC](data/uk/new-articles-2026-12-24T10-21-38Z.csv) | 19 |
+| Vietnamese | `vi` | [2026-12-24 10:21 UTC](data/vi/new-articles-2026-12-24T10-21-38Z.csv) | 2 |
 
-## English (en) — 2026-12-24 09:21 UTC
+## English (en) — 2026-12-24 10:21 UTC
 
-New articles created between 2026-12-24 08:22 UTC and 2026-12-24 09:21 UTC.
+New articles created between 2026-12-24 09:21 UTC and 2026-12-24 10:21 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-24T09-21-03Z.csv)
+[Full CSV](data/en/new-articles-2026-12-24T10-21-38Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-24 08:22:20 | [Pieter van der Wielen](https://en.wikipedia.org/wiki/Pieter_van_der_Wielen) | [Salomo81](https://en.wikipedia.org/wiki/User:Salomo81) | 2,620 |
-| 2026-12-24 08:22:37 | [Sathish Kumar Satz](https://en.wikipedia.org/wiki/Sathish_Kumar_Satz) | [BalajiBalagurusami](https://en.wikipedia.org/wiki/User:BalajiBalagurusami) | 317 |
-| 2026-12-24 08:33:26 | [Bayangan Maut](https://en.wikipedia.org/wiki/Bayangan_Maut) | [ArtificialHumanity](https://en.wikipedia.org/wiki/User:ArtificialHumanity) | 3,772 |
-| 2026-12-24 08:38:28 | [She's Made of Iron, Sir (Yellowjackets)](https://en.wikipedia.org/wiki/She%27s_Made_of_Iron%2C_Sir_%28Yellowjackets%29) | [Spectrallights](https://en.wikipedia.org/wiki/User:Spectrallights) | 7,653 |
-| 2026-12-24 08:38:57 | [Paracopris pedarioides](https://en.wikipedia.org/wiki/Paracopris_pedarioides) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,951 |
-| 2026-12-24 08:40:51 | [Paracopris anomiopseoides](https://en.wikipedia.org/wiki/Paracopris_anomiopseoides) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,016 |
-| 2026-12-24 08:43:44 | [Paracopris ramosiceps](https://en.wikipedia.org/wiki/Paracopris_ramosiceps) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,004 |
-| 2026-12-24 08:57:16 | [Japonilure](https://en.wikipedia.org/wiki/Japonilure) | [RajanD100](https://en.wikipedia.org/wiki/User:RajanD100) | 2,930 |
-| 2026-12-24 08:57:58 | [Vietjet Australia](https://en.wikipedia.org/wiki/Vietjet_Australia) | [Sharontse121](https://en.wikipedia.org/wiki/User:Sharontse121) | 703 |
-| 2026-12-24 09:01:10 | [Jiar Govand](https://en.wikipedia.org/wiki/Jiar_Govand) | [British9000](https://en.wikipedia.org/wiki/User:British9000) | 0 |
-| 2026-12-24 09:01:14 | [Ngozi Pat-Ekeji](https://en.wikipedia.org/wiki/Ngozi_Pat-Ekeji) | [HistorianDele](https://en.wikipedia.org/wiki/User:HistorianDele) | 2,264 |
-| 2026-12-24 09:05:48 | [Botswana-Zimbabwe border](https://en.wikipedia.org/wiki/Botswana-Zimbabwe_border) | [Jordan Kabriel](https://en.wikipedia.org/wiki/User:Jordan_Kabriel) | 2,830 |
-| 2026-12-24 09:09:48 | [WebNovel](https://en.wikipedia.org/wiki/WebNovel) | [NormThe](https://en.wikipedia.org/wiki/User:NormThe) | 4,018 |
-| 2026-12-24 09:14:48 | [Rust en Vrede](https://en.wikipedia.org/wiki/Rust_en_Vrede) | [DrewZAct](https://en.wikipedia.org/wiki/User:DrewZAct) | 2,583 |
-| 2026-12-24 09:15:36 | [Gottipati Hanumantha Rao](https://en.wikipedia.org/wiki/Gottipati_Hanumantha_Rao) | [Davidindia](https://en.wikipedia.org/wiki/User:Davidindia) | 2,842 |
+| 2026-12-24 09:24:19 | [Capernaum Synagogue](https://en.wikipedia.org/wiki/Capernaum_Synagogue) | [Mariamnei](https://en.wikipedia.org/wiki/User:Mariamnei) | 4,314 |
+| 2026-12-24 09:27:40 | [Don Cavness](https://en.wikipedia.org/wiki/Don_Cavness) | [Koala15](https://en.wikipedia.org/wiki/User:Koala15) | 1,799 |
+| 2026-12-24 09:34:41 | [UMGT-1](https://en.wikipedia.org/wiki/UMGT-1) | [Arest128](https://en.wikipedia.org/wiki/User:Arest128) | 5,167 |
+| 2026-12-24 09:39:16 | [Thinopyrum junceiforme](https://en.wikipedia.org/wiki/Thinopyrum_junceiforme) | [E Wusk](https://en.wikipedia.org/wiki/User:E_Wusk) | 14,674 |
+| 2026-12-24 09:42:03 | [Blur (Jisoo album)](https://en.wikipedia.org/wiki/Blur_%28Jisoo_album%29) | [Harbordelsol](https://en.wikipedia.org/wiki/User:Harbordelsol) | 197 |
+| 2026-12-24 09:46:01 | [2026 BKE-CTE bus crash](https://en.wikipedia.org/wiki/2026_BKE-CTE_bus_crash) | [Sculture65](https://en.wikipedia.org/wiki/User:Sculture65) | 9,906 |
+| 2026-12-24 09:55:18 | [Campbellia aurantiaca](https://en.wikipedia.org/wiki/Campbellia_aurantiaca) | [FarEnd2018](https://en.wikipedia.org/wiki/User:FarEnd2018) | 1,885 |
+| 2026-12-24 09:58:08 | [The Man Who Could Have Changed the World](https://en.wikipedia.org/wiki/The_Man_Who_Could_Have_Changed_the_World) | [Semampunya](https://en.wikipedia.org/wiki/User:Semampunya) | 5,339 |
+| 2026-12-24 09:59:08 | [Microcopris reflexus](https://en.wikipedia.org/wiki/Microcopris_reflexus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,342 |
+| 2026-12-24 10:02:53 | [Microcopris propinquus](https://en.wikipedia.org/wiki/Microcopris_propinquus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,151 |
+| 2026-12-24 10:05:44 | [MACS J1115.9+0129 BCG](https://en.wikipedia.org/wiki/MACS_J1115.9%2B0129_BCG) | [Galaxybeing](https://en.wikipedia.org/wiki/User:Galaxybeing) | 10,659 |
+| 2026-12-24 10:16:41 | [Microcopris doriae](https://en.wikipedia.org/wiki/Microcopris_doriae) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,090 |
+| 2026-12-24 10:20:37 | [Microcopris vitalisi](https://en.wikipedia.org/wiki/Microcopris_vitalisi) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,143 |
