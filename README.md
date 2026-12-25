@@ -13,51 +13,43 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-25 04:20 UTC](data/en/new-articles-2026-12-25T04-20-00Z.csv) | 19 |
-| Japanese | `ja` | [2026-12-25 04:20 UTC](data/ja/new-articles-2026-12-25T04-20-00Z.csv) | 9 |
-| Chinese | `zh` | [2026-12-25 04:20 UTC](data/zh/new-articles-2026-12-25T04-20-00Z.csv) | 3 |
-| French | `fr` | [2026-12-25 04:20 UTC](data/fr/new-articles-2026-12-25T04-20-00Z.csv) | 1 |
+| English | `en` | [2026-12-25 05:19 UTC](data/en/new-articles-2026-12-25T05-19-46Z.csv) | 11 |
+| Japanese | `ja` | [2026-12-25 05:19 UTC](data/ja/new-articles-2026-12-25T05-19-46Z.csv) | 8 |
+| Chinese | `zh` | [2026-12-25 05:19 UTC](data/zh/new-articles-2026-12-25T05-19-46Z.csv) | 14 |
+| French | `fr` | [2026-12-25 05:19 UTC](data/fr/new-articles-2026-12-25T05-19-46Z.csv) | 2 |
 | German | `de` | [2026-12-25 04:20 UTC](data/de/new-articles-2026-12-25T04-20-00Z.csv) | 1 |
-| Russian | `ru` | [2026-12-25 04:20 UTC](data/ru/new-articles-2026-12-25T04-20-00Z.csv) | 4 |
+| Russian | `ru` | [2026-12-25 05:19 UTC](data/ru/new-articles-2026-12-25T05-19-46Z.csv) | 5 |
 | Spanish | `es` | [2026-12-25 04:20 UTC](data/es/new-articles-2026-12-25T04-20-00Z.csv) | 4 |
 | Italian | `it` | [2026-12-25 02:20 UTC](data/it/new-articles-2026-12-25T02-20-20Z.csv) | 2 |
-| Portuguese | `pt` | [2026-12-25 04:20 UTC](data/pt/new-articles-2026-12-25T04-20-00Z.csv) | 12 |
-| Polish | `pl` | [2026-12-25 04:20 UTC](data/pl/new-articles-2026-12-25T04-20-00Z.csv) | 1 |
-| Arabic | `ar` | [2026-12-25 04:20 UTC](data/ar/new-articles-2026-12-25T04-20-00Z.csv) | 6 |
-| Persian | `fa` | [2026-12-25 04:20 UTC](data/fa/new-articles-2026-12-25T04-20-00Z.csv) | 3 |
-| Turkish | `tr` | [2026-12-24 22:21 UTC](data/tr/new-articles-2026-12-24T22-21-20Z.csv) | 1 |
-| Hebrew | `he` | [2026-12-25 04:20 UTC](data/he/new-articles-2026-12-25T04-20-00Z.csv) | 4 |
+| Portuguese | `pt` | [2026-12-25 05:19 UTC](data/pt/new-articles-2026-12-25T05-19-46Z.csv) | 25 |
+| Polish | `pl` | [2026-12-25 05:19 UTC](data/pl/new-articles-2026-12-25T05-19-46Z.csv) | 1 |
+| Arabic | `ar` | [2026-12-25 05:19 UTC](data/ar/new-articles-2026-12-25T05-19-46Z.csv) | 1 |
+| Persian | `fa` | [2026-12-25 05:19 UTC](data/fa/new-articles-2026-12-25T05-19-46Z.csv) | 3 |
+| Turkish | `tr` | [2026-12-25 05:19 UTC](data/tr/new-articles-2026-12-25T05-19-46Z.csv) | 1 |
+| Hebrew | `he` | [2026-12-25 05:19 UTC](data/he/new-articles-2026-12-25T05-19-46Z.csv) | 2 |
 | Swedish | `sv` | [2026-12-25 01:19 UTC](data/sv/new-articles-2026-12-25T01-19-23Z.csv) | 1 |
 | Dutch | `nl` | [2026-12-25 02:20 UTC](data/nl/new-articles-2026-12-25T02-20-20Z.csv) | 3 |
-| Korean | `ko` | [2026-12-25 04:20 UTC](data/ko/new-articles-2026-12-25T04-20-00Z.csv) | 5 |
-| Indonesian | `id` | [2026-12-25 04:20 UTC](data/id/new-articles-2026-12-25T04-20-00Z.csv) | 8 |
-| Ukrainian | `uk` | [2026-12-25 04:20 UTC](data/uk/new-articles-2026-12-25T04-20-00Z.csv) | 2 |
-| Vietnamese | `vi` | [2026-12-25 04:20 UTC](data/vi/new-articles-2026-12-25T04-20-00Z.csv) | 2 |
+| Korean | `ko` | [2026-12-25 05:19 UTC](data/ko/new-articles-2026-12-25T05-19-46Z.csv) | 2 |
+| Indonesian | `id` | [2026-12-25 05:19 UTC](data/id/new-articles-2026-12-25T05-19-46Z.csv) | 3 |
+| Ukrainian | `uk` | [2026-12-25 05:19 UTC](data/uk/new-articles-2026-12-25T05-19-46Z.csv) | 2 |
+| Vietnamese | `vi` | [2026-12-25 05:19 UTC](data/vi/new-articles-2026-12-25T05-19-46Z.csv) | 3 |
 
-## English (en) — 2026-12-25 04:20 UTC
+## English (en) — 2026-12-25 05:19 UTC
 
-New articles created between 2026-12-25 03:20 UTC and 2026-12-25 04:20 UTC.
+New articles created between 2026-12-25 04:20 UTC and 2026-12-25 05:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-25T04-20-00Z.csv)
+[Full CSV](data/en/new-articles-2026-12-25T05-19-46Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-25 03:20:22 | [Labor and Equity Party](https://en.wikipedia.org/wiki/Labor_and_Equity_Party) | [Brat Forelli](https://en.wikipedia.org/wiki/User:Brat_Forelli) | 15,468 |
-| 2026-12-25 03:20:49 | [Henderson Wade](https://en.wikipedia.org/wiki/Henderson_Wade) | [Ktkvtsh](https://en.wikipedia.org/wiki/User:Ktkvtsh) | 15,834 |
-| 2026-12-25 03:20:50 | [Francis Waitai](https://en.wikipedia.org/wiki/Francis_Waitai) | [Bennyaha](https://en.wikipedia.org/wiki/User:Bennyaha) | 21,042 |
-| 2026-12-25 03:21:59 | [Tandariáš a Floribella](https://en.wikipedia.org/wiki/Tandari%C3%A1%C5%A1_a_Floribella) | [Srnec](https://en.wikipedia.org/wiki/User:Srnec) | 3,615 |
-| 2026-12-25 03:22:22 | [Salome Dewaels](https://en.wikipedia.org/wiki/Salome_Dewaels) | [V. S. Video](https://en.wikipedia.org/wiki/User:V._S._Video) | 946 |
-| 2026-12-25 03:28:46 | [Calvo (soccer)](https://en.wikipedia.org/wiki/Calvo_%28soccer%29) | [Yeahimaboss413](https://en.wikipedia.org/wiki/User:Yeahimaboss413) | 2,457 |
-| 2026-12-25 03:29:26 | [Berea High School (Greenville, South Carolina)](https://en.wikipedia.org/wiki/Berea_High_School_%28Greenville%2C_South_Carolina%29) | [Mtbh22](https://en.wikipedia.org/wiki/User:Mtbh22) | 5,079 |
-| 2026-12-25 03:29:50 | [Diane Dunn](https://en.wikipedia.org/wiki/Diane_Dunn) | [JoeyDirigo](https://en.wikipedia.org/wiki/User:JoeyDirigo) | 2,453 |
-| 2026-12-25 03:37:12 | [Mass Grave](https://en.wikipedia.org/wiki/Mass_Grave) | [Lofi Gurl](https://en.wikipedia.org/wiki/User:Lofi_Gurl) | 165 |
-| 2026-12-25 03:46:22 | [Lessie (given name)](https://en.wikipedia.org/wiki/Lessie_%28given_name%29) | [Jehnny Jahnsen John](https://en.wikipedia.org/wiki/User:Jehnny_Jahnsen_John) | 477 |
-| 2026-12-25 03:49:26 | [1994 Washington's 5th congressional district election](https://en.wikipedia.org/wiki/1994_Washington%27s_5th_congressional_district_election) | [CSP3945](https://en.wikipedia.org/wiki/User:CSP3945) | 89,891 |
-| 2026-12-25 03:57:28 | [Christine Carrière](https://en.wikipedia.org/wiki/Christine_Carri%C3%A8re) | [V. S. Video](https://en.wikipedia.org/wiki/User:V._S._Video) | 1,916 |
-| 2026-12-25 03:59:20 | [Ashlon](https://en.wikipedia.org/wiki/Ashlon) | [Jehnny Jahnsen John](https://en.wikipedia.org/wiki/User:Jehnny_Jahnsen_John) | 258 |
-| 2026-12-25 04:02:22 | [Dulwich College (painting)](https://en.wikipedia.org/wiki/Dulwich_College_%28painting%29) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 2,143 |
-| 2026-12-25 04:03:55 | [Bulwant Singh](https://en.wikipedia.org/wiki/Bulwant_Singh) | [WikiWhizKid1999](https://en.wikipedia.org/wiki/User:WikiWhizKid1999) | 7,164 |
-| 2026-12-25 04:11:35 | [Duncan MacGillivray (piper)](https://en.wikipedia.org/wiki/Duncan_MacGillivray_%28piper%29) | [Leonstojka](https://en.wikipedia.org/wiki/User:Leonstojka) | 5,120 |
-| 2026-12-25 04:12:07 | [Emily carrera](https://en.wikipedia.org/wiki/Emily_carrera) | [Cydfredrick](https://en.wikipedia.org/wiki/User:Cydfredrick) | 162 |
-| 2026-12-25 04:12:27 | [Chen Demin](https://en.wikipedia.org/wiki/Chen_Demin) | [Lexicon Insight](https://en.wikipedia.org/wiki/User:Lexicon_Insight) | 5,369 |
-| 2026-12-25 04:15:01 | [2026–27 Azerbaijan First Division](https://en.wikipedia.org/wiki/2026%E2%80%9327_Azerbaijan_First_Division) | [LajurPustaka](https://en.wikipedia.org/wiki/User:LajurPustaka) | 3,284 |
+| 2026-12-25 04:24:25 | [Chuck Taylor (Brooklyn Tigers)](https://en.wikipedia.org/wiki/Chuck_Taylor_%28Brooklyn_Tigers%29) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 3,053 |
+| 2026-12-25 04:25:59 | [3-Hydroxymorphinan O-glucuronide](https://en.wikipedia.org/wiki/3-Hydroxymorphinan_O-glucuronide) | [Taz On The Free Encyclopedia](https://en.wikipedia.org/wiki/User:Taz_On_The_Free_Encyclopedia) | 2,366 |
+| 2026-12-25 04:34:21 | [Ross Jenkins (American football)](https://en.wikipedia.org/wiki/Ross_Jenkins_%28American_football%29) | [Centurion Seraph](https://en.wikipedia.org/wiki/User:Centurion_Seraph) | 3,795 |
+| 2026-12-25 04:40:27 | [At Least 115 People Killed in Congo During Days of Flooding in the Capital Kinshasa](https://en.wikipedia.org/wiki/At_Least_115_People_Killed_in_Congo_During_Days_of_Flooding_in_the_Capital_Kinshasa) | [DJGJGHG](https://en.wikipedia.org/wiki/User:DJGJGHG) | 1,069 |
+| 2026-12-25 04:44:16 | [2026–27 Slovak Cup](https://en.wikipedia.org/wiki/2026%E2%80%9327_Slovak_Cup) | [LajurPustaka](https://en.wikipedia.org/wiki/User:LajurPustaka) | 1,751 |
+| 2026-12-25 04:46:53 | [Cut-out (clothing)](https://en.wikipedia.org/wiki/Cut-out_%28clothing%29) | [Monbat](https://en.wikipedia.org/wiki/User:Monbat) | 10,255 |
+| 2026-12-25 04:57:11 | [Viktor Grbić](https://en.wikipedia.org/wiki/Viktor_Grbi%C4%87) | [Jaganjac](https://en.wikipedia.org/wiki/User:Jaganjac) | 2,836 |
+| 2026-12-25 04:57:57 | [DEXTRORPHAN SULFATE](https://en.wikipedia.org/wiki/DEXTRORPHAN_SULFATE) | [Taz On The Free Encyclopedia](https://en.wikipedia.org/wiki/User:Taz_On_The_Free_Encyclopedia) | 1,581 |
+| 2026-12-25 05:00:18 | [Johnny Datto](https://en.wikipedia.org/wiki/Johnny_Datto) | [GOAT Bones231012](https://en.wikipedia.org/wiki/User:GOAT_Bones231012) | 57,043 |
+| 2026-12-25 05:11:13 | [List of Filipino boxing champions](https://en.wikipedia.org/wiki/List_of_Filipino_boxing_champions) | [StanmarshHombre5461](https://en.wikipedia.org/wiki/User:StanmarshHombre5461) | 147,711 |
+| 2026-12-25 05:15:34 | [Dan Murray (American football)](https://en.wikipedia.org/wiki/Dan_Murray_%28American_football%29) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 9,325 |
