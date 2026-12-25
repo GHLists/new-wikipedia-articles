@@ -13,43 +13,44 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-25 16:18 UTC](data/en/new-articles-2026-12-25T16-18-57Z.csv) | 11 |
-| Japanese | `ja` | [2026-12-25 16:18 UTC](data/ja/new-articles-2026-12-25T16-18-57Z.csv) | 4 |
-| Chinese | `zh` | [2026-12-25 16:18 UTC](data/zh/new-articles-2026-12-25T16-18-57Z.csv) | 24 |
-| French | `fr` | [2026-12-25 16:18 UTC](data/fr/new-articles-2026-12-25T16-18-57Z.csv) | 14 |
-| German | `de` | [2026-12-25 16:18 UTC](data/de/new-articles-2026-12-25T16-18-57Z.csv) | 13 |
-| Russian | `ru` | [2026-12-25 16:18 UTC](data/ru/new-articles-2026-12-25T16-18-57Z.csv) | 11 |
-| Spanish | `es` | [2026-12-25 16:18 UTC](data/es/new-articles-2026-12-25T16-18-57Z.csv) | 8 |
-| Italian | `it` | [2026-12-25 16:18 UTC](data/it/new-articles-2026-12-25T16-18-57Z.csv) | 6 |
-| Portuguese | `pt` | [2026-12-25 16:18 UTC](data/pt/new-articles-2026-12-25T16-18-57Z.csv) | 9 |
-| Polish | `pl` | [2026-12-25 16:18 UTC](data/pl/new-articles-2026-12-25T16-18-57Z.csv) | 7 |
-| Arabic | `ar` | [2026-12-25 16:18 UTC](data/ar/new-articles-2026-12-25T16-18-57Z.csv) | 13 |
-| Persian | `fa` | [2026-12-25 16:18 UTC](data/fa/new-articles-2026-12-25T16-18-57Z.csv) | 9 |
-| Turkish | `tr` | [2026-12-25 15:22 UTC](data/tr/new-articles-2026-12-25T15-22-14Z.csv) | 4 |
-| Hebrew | `he` | [2026-12-25 16:18 UTC](data/he/new-articles-2026-12-25T16-18-57Z.csv) | 3 |
-| Swedish | `sv` | [2026-12-25 16:18 UTC](data/sv/new-articles-2026-12-25T16-18-57Z.csv) | 5 |
-| Dutch | `nl` | [2026-12-25 16:18 UTC](data/nl/new-articles-2026-12-25T16-18-57Z.csv) | 22 |
-| Korean | `ko` | [2026-12-25 16:18 UTC](data/ko/new-articles-2026-12-25T16-18-57Z.csv) | 5 |
-| Indonesian | `id` | [2026-12-25 16:18 UTC](data/id/new-articles-2026-12-25T16-18-57Z.csv) | 4 |
-| Ukrainian | `uk` | [2026-12-25 16:18 UTC](data/uk/new-articles-2026-12-25T16-18-57Z.csv) | 15 |
-| Vietnamese | `vi` | [2026-12-25 16:18 UTC](data/vi/new-articles-2026-12-25T16-18-57Z.csv) | 5 |
+| English | `en` | [2026-12-25 17:18 UTC](data/en/new-articles-2026-12-25T17-18-50Z.csv) | 12 |
+| Japanese | `ja` | [2026-12-25 17:18 UTC](data/ja/new-articles-2026-12-25T17-18-50Z.csv) | 6 |
+| Chinese | `zh` | [2026-12-25 17:18 UTC](data/zh/new-articles-2026-12-25T17-18-50Z.csv) | 3 |
+| French | `fr` | [2026-12-25 17:18 UTC](data/fr/new-articles-2026-12-25T17-18-50Z.csv) | 15 |
+| German | `de` | [2026-12-25 17:18 UTC](data/de/new-articles-2026-12-25T17-18-50Z.csv) | 14 |
+| Russian | `ru` | [2026-12-25 17:18 UTC](data/ru/new-articles-2026-12-25T17-18-50Z.csv) | 15 |
+| Spanish | `es` | [2026-12-25 17:18 UTC](data/es/new-articles-2026-12-25T17-18-50Z.csv) | 8 |
+| Italian | `it` | [2026-12-25 17:18 UTC](data/it/new-articles-2026-12-25T17-18-50Z.csv) | 4 |
+| Portuguese | `pt` | [2026-12-25 17:18 UTC](data/pt/new-articles-2026-12-25T17-18-50Z.csv) | 100 |
+| Polish | `pl` | [2026-12-25 17:18 UTC](data/pl/new-articles-2026-12-25T17-18-50Z.csv) | 6 |
+| Arabic | `ar` | [2026-12-25 17:18 UTC](data/ar/new-articles-2026-12-25T17-18-50Z.csv) | 20 |
+| Persian | `fa` | [2026-12-25 17:18 UTC](data/fa/new-articles-2026-12-25T17-18-50Z.csv) | 6 |
+| Turkish | `tr` | [2026-12-25 17:18 UTC](data/tr/new-articles-2026-12-25T17-18-50Z.csv) | 1 |
+| Hebrew | `he` | [2026-12-25 17:18 UTC](data/he/new-articles-2026-12-25T17-18-50Z.csv) | 3 |
+| Swedish | `sv` | [2026-12-25 17:18 UTC](data/sv/new-articles-2026-12-25T17-18-50Z.csv) | 1 |
+| Dutch | `nl` | [2026-12-25 17:18 UTC](data/nl/new-articles-2026-12-25T17-18-50Z.csv) | 2 |
+| Korean | `ko` | [2026-12-25 17:18 UTC](data/ko/new-articles-2026-12-25T17-18-50Z.csv) | 3 |
+| Indonesian | `id` | [2026-12-25 17:18 UTC](data/id/new-articles-2026-12-25T17-18-50Z.csv) | 4 |
+| Ukrainian | `uk` | [2026-12-25 17:18 UTC](data/uk/new-articles-2026-12-25T17-18-50Z.csv) | 16 |
+| Vietnamese | `vi` | [2026-12-25 17:18 UTC](data/vi/new-articles-2026-12-25T17-18-50Z.csv) | 2 |
 
-## English (en) — 2026-12-25 16:18 UTC
+## English (en) — 2026-12-25 17:18 UTC
 
-New articles created between 2026-12-25 15:22 UTC and 2026-12-25 16:18 UTC.
+New articles created between 2026-12-25 16:18 UTC and 2026-12-25 17:18 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-25T16-18-57Z.csv)
+[Full CSV](data/en/new-articles-2026-12-25T17-18-50Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-25 15:23:16 | [NGC 7743](https://en.wikipedia.org/wiki/NGC_7743) | [Praemonitus](https://en.wikipedia.org/wiki/User:Praemonitus) | 9,834 |
-| 2026-12-25 15:25:00 | [1995 Győr trailer deaths](https://en.wikipedia.org/wiki/1995_Gy%C5%91r_trailer_deaths) | [Doncsecz~enwiki](https://en.wikipedia.org/wiki/User:Doncsecz~enwiki) | 4,823 |
-| 2026-12-25 15:25:47 | [2027 World Men's Handball Championship squads](https://en.wikipedia.org/wiki/2027_World_Men%27s_Handball_Championship_squads) | [Kante4](https://en.wikipedia.org/wiki/User:Kante4) | 1,597 |
-| 2026-12-25 15:36:04 | [Nimmaka Gopala Rao](https://en.wikipedia.org/wiki/Nimmaka_Gopala_Rao) | [Davidindia](https://en.wikipedia.org/wiki/User:Davidindia) | 3,873 |
-| 2026-12-25 15:37:29 | [John Evans (basketball)](https://en.wikipedia.org/wiki/John_Evans_%28basketball%29) | [Hirolovesswords](https://en.wikipedia.org/wiki/User:Hirolovesswords) | 4,644 |
-| 2026-12-25 15:41:03 | [Braeden Jackson](https://en.wikipedia.org/wiki/Braeden_Jackson) | [Butters.From.SouthPark](https://en.wikipedia.org/wiki/User:Butters.From.SouthPark) | 3,860 |
-| 2026-12-25 15:44:56 | [El Carme, Valencia](https://en.wikipedia.org/wiki/El_Carme%2C_Valencia) | [Bupasival](https://en.wikipedia.org/wiki/User:Bupasival) | 9,960 |
-| 2026-12-25 15:49:37 | [2026 Umhlali school attack](https://en.wikipedia.org/wiki/2026_Umhlali_school_attack) | [Hermodorus17](https://en.wikipedia.org/wiki/User:Hermodorus17) | 4,040 |
-| 2026-12-25 15:52:09 | [Embassy of Myanmar, Phnom Penh](https://en.wikipedia.org/wiki/Embassy_of_Myanmar%2C_Phnom_Penh) | [Kyaw Myo Aung](https://en.wikipedia.org/wiki/User:Kyaw_Myo_Aung) | 3,577 |
-| 2026-12-25 16:11:36 | [Arone Gadou](https://en.wikipedia.org/wiki/Arone_Gadou) | [Fan2football](https://en.wikipedia.org/wiki/User:Fan2football) | 6,552 |
-| 2026-12-25 16:12:32 | [Kavita Technology](https://en.wikipedia.org/wiki/Kavita_Technology) | [Indiansandeep](https://en.wikipedia.org/wiki/User:Indiansandeep) | 1,799 |
+| 2026-12-25 16:22:29 | [56th International Film Festival Rotterdam](https://en.wikipedia.org/wiki/56th_International_Film_Festival_Rotterdam) | [Cinemacriterion](https://en.wikipedia.org/wiki/User:Cinemacriterion) | 3,357 |
+| 2026-12-25 16:23:47 | [List of presidential trips made by Donald Trump (2027)](https://en.wikipedia.org/wiki/List_of_presidential_trips_made_by_Donald_Trump_%282027%29) | [MrsKoma](https://en.wikipedia.org/wiki/User:MrsKoma) | 3,003 |
+| 2026-12-25 16:26:17 | [Embassy of Myanmar, Kuala Lumpur](https://en.wikipedia.org/wiki/Embassy_of_Myanmar%2C_Kuala_Lumpur) | [Kyaw Myo Aung](https://en.wikipedia.org/wiki/User:Kyaw_Myo_Aung) | 3,177 |
+| 2026-12-25 16:30:56 | [Lars von Kaulbars](https://en.wikipedia.org/wiki/Lars_von_Kaulbars) | [Shernop](https://en.wikipedia.org/wiki/User:Shernop) | 4,985 |
+| 2026-12-25 16:33:01 | [Embassy of France, Asmara](https://en.wikipedia.org/wiki/Embassy_of_France%2C_Asmara) | [Theeverywhereperson](https://en.wikipedia.org/wiki/User:Theeverywhereperson) | 5,546 |
+| 2026-12-25 16:54:27 | [Bathymophila kolobe](https://en.wikipedia.org/wiki/Bathymophila_kolobe) | [JoJan](https://en.wikipedia.org/wiki/User:JoJan) | 886 |
+| 2026-12-25 17:00:03 | [Mina Awad](https://en.wikipedia.org/wiki/Mina_Awad) | [Grokus](https://en.wikipedia.org/wiki/User:Grokus) | 5,301 |
+| 2026-12-25 17:02:18 | [Otis (Conway the Machine album)](https://en.wikipedia.org/wiki/Otis_%28Conway_the_Machine_album%29) | [Vvenom974](https://en.wikipedia.org/wiki/User:Vvenom974) | 6,990 |
+| 2026-12-25 17:05:20 | [Embassy of Myanmar, Jakarta](https://en.wikipedia.org/wiki/Embassy_of_Myanmar%2C_Jakarta) | [Kyaw Myo Aung](https://en.wikipedia.org/wiki/User:Kyaw_Myo_Aung) | 3,587 |
+| 2026-12-25 17:06:59 | [Family Go to the Bad House](https://en.wikipedia.org/wiki/Family_Go_to_the_Bad_House) | [Espngeek](https://en.wikipedia.org/wiki/User:Espngeek) | 1,711 |
+| 2026-12-25 17:12:23 | [Uncle Dags](https://en.wikipedia.org/wiki/Uncle_Dags) | [AdobongPogi](https://en.wikipedia.org/wiki/User:AdobongPogi) | 8,858 |
+| 2026-12-25 17:15:13 | [Sengoku Dynasty](https://en.wikipedia.org/wiki/Sengoku_Dynasty) | [Noobius2](https://en.wikipedia.org/wiki/User:Noobius2) | 10,472 |
