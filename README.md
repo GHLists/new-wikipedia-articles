@@ -13,47 +13,44 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-25 20:18 UTC](data/en/new-articles-2026-12-25T20-18-46Z.csv) | 15 |
-| Japanese | `ja` | [2026-12-25 20:18 UTC](data/ja/new-articles-2026-12-25T20-18-46Z.csv) | 3 |
+| English | `en` | [2026-12-25 21:18 UTC](data/en/new-articles-2026-12-25T21-18-51Z.csv) | 12 |
+| Japanese | `ja` | [2026-12-25 21:18 UTC](data/ja/new-articles-2026-12-25T21-18-51Z.csv) | 4 |
 | Chinese | `zh` | [2026-12-25 20:18 UTC](data/zh/new-articles-2026-12-25T20-18-46Z.csv) | 1 |
-| French | `fr` | [2026-12-25 20:18 UTC](data/fr/new-articles-2026-12-25T20-18-46Z.csv) | 17 |
-| German | `de` | [2026-12-25 20:18 UTC](data/de/new-articles-2026-12-25T20-18-46Z.csv) | 24 |
-| Russian | `ru` | [2026-12-25 20:18 UTC](data/ru/new-articles-2026-12-25T20-18-46Z.csv) | 10 |
-| Spanish | `es` | [2026-12-25 20:18 UTC](data/es/new-articles-2026-12-25T20-18-46Z.csv) | 9 |
-| Italian | `it` | [2026-12-25 20:18 UTC](data/it/new-articles-2026-12-25T20-18-46Z.csv) | 3 |
-| Portuguese | `pt` | [2026-12-25 20:18 UTC](data/pt/new-articles-2026-12-25T20-18-46Z.csv) | 9 |
-| Polish | `pl` | [2026-12-25 20:18 UTC](data/pl/new-articles-2026-12-25T20-18-46Z.csv) | 1 |
-| Arabic | `ar` | [2026-12-25 20:18 UTC](data/ar/new-articles-2026-12-25T20-18-46Z.csv) | 17 |
-| Persian | `fa` | [2026-12-25 20:18 UTC](data/fa/new-articles-2026-12-25T20-18-46Z.csv) | 14 |
-| Turkish | `tr` | [2026-12-25 20:18 UTC](data/tr/new-articles-2026-12-25T20-18-46Z.csv) | 6 |
-| Hebrew | `he` | [2026-12-25 20:18 UTC](data/he/new-articles-2026-12-25T20-18-46Z.csv) | 3 |
-| Swedish | `sv` | [2026-12-25 20:18 UTC](data/sv/new-articles-2026-12-25T20-18-46Z.csv) | 1 |
-| Dutch | `nl` | [2026-12-25 20:18 UTC](data/nl/new-articles-2026-12-25T20-18-46Z.csv) | 5 |
+| French | `fr` | [2026-12-25 21:18 UTC](data/fr/new-articles-2026-12-25T21-18-51Z.csv) | 15 |
+| German | `de` | [2026-12-25 21:18 UTC](data/de/new-articles-2026-12-25T21-18-51Z.csv) | 22 |
+| Russian | `ru` | [2026-12-25 21:18 UTC](data/ru/new-articles-2026-12-25T21-18-51Z.csv) | 6 |
+| Spanish | `es` | [2026-12-25 21:18 UTC](data/es/new-articles-2026-12-25T21-18-51Z.csv) | 16 |
+| Italian | `it` | [2026-12-25 21:18 UTC](data/it/new-articles-2026-12-25T21-18-51Z.csv) | 3 |
+| Portuguese | `pt` | [2026-12-25 21:18 UTC](data/pt/new-articles-2026-12-25T21-18-51Z.csv) | 4 |
+| Polish | `pl` | [2026-12-25 21:18 UTC](data/pl/new-articles-2026-12-25T21-18-51Z.csv) | 5 |
+| Arabic | `ar` | [2026-12-25 21:18 UTC](data/ar/new-articles-2026-12-25T21-18-51Z.csv) | 20 |
+| Persian | `fa` | [2026-12-25 21:18 UTC](data/fa/new-articles-2026-12-25T21-18-51Z.csv) | 3 |
+| Turkish | `tr` | [2026-12-25 21:18 UTC](data/tr/new-articles-2026-12-25T21-18-51Z.csv) | 3 |
+| Hebrew | `he` | [2026-12-25 21:18 UTC](data/he/new-articles-2026-12-25T21-18-51Z.csv) | 7 |
+| Swedish | `sv` | [2026-12-25 21:18 UTC](data/sv/new-articles-2026-12-25T21-18-51Z.csv) | 3 |
+| Dutch | `nl` | [2026-12-25 21:18 UTC](data/nl/new-articles-2026-12-25T21-18-51Z.csv) | 7 |
 | Korean | `ko` | [2026-12-25 20:18 UTC](data/ko/new-articles-2026-12-25T20-18-46Z.csv) | 1 |
-| Indonesian | `id` | [2026-12-25 19:18 UTC](data/id/new-articles-2026-12-25T19-18-51Z.csv) | 1 |
-| Ukrainian | `uk` | [2026-12-25 20:18 UTC](data/uk/new-articles-2026-12-25T20-18-46Z.csv) | 14 |
+| Indonesian | `id` | [2026-12-25 21:18 UTC](data/id/new-articles-2026-12-25T21-18-51Z.csv) | 1 |
+| Ukrainian | `uk` | [2026-12-25 21:18 UTC](data/uk/new-articles-2026-12-25T21-18-51Z.csv) | 21 |
 | Vietnamese | `vi` | [2026-12-25 19:18 UTC](data/vi/new-articles-2026-12-25T19-18-51Z.csv) | 1 |
 
-## English (en) — 2026-12-25 20:18 UTC
+## English (en) — 2026-12-25 21:18 UTC
 
-New articles created between 2026-12-25 19:18 UTC and 2026-12-25 20:18 UTC.
+New articles created between 2026-12-25 20:18 UTC and 2026-12-25 21:18 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-25T20-18-46Z.csv)
+[Full CSV](data/en/new-articles-2026-12-25T21-18-51Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-25 19:22:18 | [Chak Katora Reserve Forest Wildlife Sanctuary](https://en.wikipedia.org/wiki/Chak_Katora_Reserve_Forest_Wildlife_Sanctuary) | [Nitesh Gill](https://en.wikipedia.org/wiki/User:Nitesh_Gill) | 1,315 |
-| 2026-12-25 19:22:22 | [Lleida Pirineus–L'Hospitalet de Llobregat railway line](https://en.wikipedia.org/wiki/Lleida_Pirineus%E2%80%93L%27Hospitalet_de_Llobregat_railway_line) | [Mackensen](https://en.wikipedia.org/wiki/User:Mackensen) | 3,791 |
-| 2026-12-25 19:22:28 | [Rabiu Aliyu Garo](https://en.wikipedia.org/wiki/Rabiu_Aliyu_Garo) | [RehobothX](https://en.wikipedia.org/wiki/User:RehobothX) | 5,526 |
-| 2026-12-25 19:22:28 | [Abbey of Saint-Maixent](https://en.wikipedia.org/wiki/Abbey_of_Saint-Maixent) | [Delqa](https://en.wikipedia.org/wiki/User:Delqa) | 83,156 |
-| 2026-12-25 19:30:00 | [Barisal Central Jail](https://en.wikipedia.org/wiki/Barisal_Central_Jail) | [Vinegarymass911](https://en.wikipedia.org/wiki/User:Vinegarymass911) | 11,660 |
-| 2026-12-25 19:44:08 | [Forestry in Maine](https://en.wikipedia.org/wiki/Forestry_in_Maine) | [JoeyDirigo](https://en.wikipedia.org/wiki/User:JoeyDirigo) | 1,972 |
-| 2026-12-25 19:45:41 | [Alfried Krupp Hospital](https://en.wikipedia.org/wiki/Alfried_Krupp_Hospital) | [Freebirb](https://en.wikipedia.org/wiki/User:Freebirb) | 14,070 |
-| 2026-12-25 19:45:57 | [Lozova urban hromada](https://en.wikipedia.org/wiki/Lozova_urban_hromada) | [Almanbet Janışev](https://en.wikipedia.org/wiki/User:Almanbet_Jan%C4%B1%C5%9Fev) | 16,019 |
-| 2026-12-25 19:48:08 | [Nus Castle](https://en.wikipedia.org/wiki/Nus_Castle) | [Plumbago Capensis](https://en.wikipedia.org/wiki/User:Plumbago_Capensis) | 3,407 |
-| 2026-12-25 19:51:58 | [Conrad Ruf](https://en.wikipedia.org/wiki/Conrad_Ruf) | [Freebirb](https://en.wikipedia.org/wiki/User:Freebirb) | 12,312 |
-| 2026-12-25 19:56:09 | [12th Actors and Actresses Union Awards](https://en.wikipedia.org/wiki/12th_Actors_and_Actresses_Union_Awards) | [Asqueladd](https://en.wikipedia.org/wiki/User:Asqueladd) | 7,316 |
-| 2026-12-25 20:03:55 | [Monangai](https://en.wikipedia.org/wiki/Monangai) | [Jax 0677](https://en.wikipedia.org/wiki/User:Jax_0677) | 201 |
-| 2026-12-25 20:04:50 | [John C. R. Taylor](https://en.wikipedia.org/wiki/John_C._R._Taylor) | [Penale52](https://en.wikipedia.org/wiki/User:Penale52) | 7,508 |
-| 2026-12-25 20:12:44 | [Zlatopil urban hromada](https://en.wikipedia.org/wiki/Zlatopil_urban_hromada) | [Almanbet Janışev](https://en.wikipedia.org/wiki/User:Almanbet_Jan%C4%B1%C5%9Fev) | 4,525 |
-| 2026-12-25 20:14:47 | [Loomis Sanitarium](https://en.wikipedia.org/wiki/Loomis_Sanitarium) | [Rosiestep](https://en.wikipedia.org/wiki/User:Rosiestep) | 6,152 |
+| 2026-12-25 20:21:22 | [Bowkylion](https://en.wikipedia.org/wiki/Bowkylion) | [Donte789](https://en.wikipedia.org/wiki/User:Donte789) | 4,526 |
+| 2026-12-25 20:29:22 | [Yin Bai](https://en.wikipedia.org/wiki/Yin_Bai) | [The Account 2](https://en.wikipedia.org/wiki/User:The_Account_2) | 11,064 |
+| 2026-12-25 20:38:56 | [The Pattern Seekers](https://en.wikipedia.org/wiki/The_Pattern_Seekers) | [Scarfront](https://en.wikipedia.org/wiki/User:Scarfront) | 5,848 |
+| 2026-12-25 20:43:55 | [Ndambi of Ndongo](https://en.wikipedia.org/wiki/Ndambi_of_Ndongo) | [Wareno](https://en.wikipedia.org/wiki/User:Wareno) | 8,467 |
+| 2026-12-25 20:46:55 | [Christmas night (disambiguation)](https://en.wikipedia.org/wiki/Christmas_night_%28disambiguation%29) | [Fgnievinski](https://en.wikipedia.org/wiki/User:Fgnievinski) | 224 |
+| 2026-12-25 20:50:41 | [Woodfill](https://en.wikipedia.org/wiki/Woodfill) | [Jehnny Jahnsen John](https://en.wikipedia.org/wiki/User:Jehnny_Jahnsen_John) | 199 |
+| 2026-12-25 20:55:11 | [Tim Powell (American football)](https://en.wikipedia.org/wiki/Tim_Powell_%28American_football%29) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 3,794 |
+| 2026-12-25 20:56:49 | [Kofi ofori-mensah](https://en.wikipedia.org/wiki/Kofi_ofori-mensah) | [Muktee1494](https://en.wikipedia.org/wiki/User:Muktee1494) | 3,273 |
+| 2026-12-25 20:56:51 | [Rainbow Rodeo](https://en.wikipedia.org/wiki/Rainbow_Rodeo) | [Beltsfortheboys](https://en.wikipedia.org/wiki/User:Beltsfortheboys) | 5,175 |
+| 2026-12-25 21:03:41 | [Amin Ziblim](https://en.wikipedia.org/wiki/Amin_Ziblim) | [DragosTataru](https://en.wikipedia.org/wiki/User:DragosTataru) | 3,950 |
+| 2026-12-25 21:12:36 | [Woodfine](https://en.wikipedia.org/wiki/Woodfine) | [Jehnny Jahnsen John](https://en.wikipedia.org/wiki/User:Jehnny_Jahnsen_John) | 252 |
+| 2026-12-25 21:14:12 | [2027 FIG Rhythmic Gymnastics World Cup series](https://en.wikipedia.org/wiki/2027_FIG_Rhythmic_Gymnastics_World_Cup_series) | [Maniakilljoy97](https://en.wikipedia.org/wiki/User:Maniakilljoy97) | 9,707 |
