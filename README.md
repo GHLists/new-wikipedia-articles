@@ -13,47 +13,52 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-26 15:20 UTC](data/en/new-articles-2026-12-26T15-20-08Z.csv) | 15 |
-| Japanese | `ja` | [2026-12-26 15:20 UTC](data/ja/new-articles-2026-12-26T15-20-08Z.csv) | 48 |
-| Chinese | `zh` | [2026-12-26 15:20 UTC](data/zh/new-articles-2026-12-26T15-20-08Z.csv) | 7 |
-| French | `fr` | [2026-12-26 15:20 UTC](data/fr/new-articles-2026-12-26T15-20-08Z.csv) | 16 |
-| German | `de` | [2026-12-26 15:20 UTC](data/de/new-articles-2026-12-26T15-20-08Z.csv) | 5 |
-| Russian | `ru` | [2026-12-26 15:20 UTC](data/ru/new-articles-2026-12-26T15-20-08Z.csv) | 14 |
-| Spanish | `es` | [2026-12-26 15:20 UTC](data/es/new-articles-2026-12-26T15-20-08Z.csv) | 13 |
-| Italian | `it` | [2026-12-26 15:20 UTC](data/it/new-articles-2026-12-26T15-20-08Z.csv) | 11 |
-| Portuguese | `pt` | [2026-12-26 15:20 UTC](data/pt/new-articles-2026-12-26T15-20-08Z.csv) | 10 |
-| Polish | `pl` | [2026-12-26 15:20 UTC](data/pl/new-articles-2026-12-26T15-20-08Z.csv) | 2 |
-| Arabic | `ar` | [2026-12-26 15:20 UTC](data/ar/new-articles-2026-12-26T15-20-08Z.csv) | 7 |
-| Persian | `fa` | [2026-12-26 15:20 UTC](data/fa/new-articles-2026-12-26T15-20-08Z.csv) | 5 |
-| Turkish | `tr` | [2026-12-26 15:20 UTC](data/tr/new-articles-2026-12-26T15-20-08Z.csv) | 8 |
-| Hebrew | `he` | [2026-12-26 15:20 UTC](data/he/new-articles-2026-12-26T15-20-08Z.csv) | 11 |
-| Swedish | `sv` | [2026-12-26 15:20 UTC](data/sv/new-articles-2026-12-26T15-20-08Z.csv) | 8 |
-| Dutch | `nl` | [2026-12-26 15:20 UTC](data/nl/new-articles-2026-12-26T15-20-08Z.csv) | 11 |
-| Korean | `ko` | [2026-12-26 15:20 UTC](data/ko/new-articles-2026-12-26T15-20-08Z.csv) | 9 |
-| Indonesian | `id` | [2026-12-26 15:20 UTC](data/id/new-articles-2026-12-26T15-20-08Z.csv) | 5 |
-| Ukrainian | `uk` | [2026-12-26 15:20 UTC](data/uk/new-articles-2026-12-26T15-20-08Z.csv) | 8 |
-| Vietnamese | `vi` | [2026-12-26 15:20 UTC](data/vi/new-articles-2026-12-26T15-20-08Z.csv) | 4 |
+| English | `en` | [2026-12-26 16:22 UTC](data/en/new-articles-2026-12-26T16-22-09Z.csv) | 20 |
+| Japanese | `ja` | [2026-12-26 16:22 UTC](data/ja/new-articles-2026-12-26T16-22-09Z.csv) | 22 |
+| Chinese | `zh` | [2026-12-26 16:22 UTC](data/zh/new-articles-2026-12-26T16-22-09Z.csv) | 7 |
+| French | `fr` | [2026-12-26 16:22 UTC](data/fr/new-articles-2026-12-26T16-22-09Z.csv) | 19 |
+| German | `de` | [2026-12-26 16:22 UTC](data/de/new-articles-2026-12-26T16-22-09Z.csv) | 19 |
+| Russian | `ru` | [2026-12-26 16:22 UTC](data/ru/new-articles-2026-12-26T16-22-09Z.csv) | 15 |
+| Spanish | `es` | [2026-12-26 16:22 UTC](data/es/new-articles-2026-12-26T16-22-09Z.csv) | 20 |
+| Italian | `it` | [2026-12-26 16:22 UTC](data/it/new-articles-2026-12-26T16-22-09Z.csv) | 10 |
+| Portuguese | `pt` | [2026-12-26 16:22 UTC](data/pt/new-articles-2026-12-26T16-22-09Z.csv) | 10 |
+| Polish | `pl` | [2026-12-26 16:22 UTC](data/pl/new-articles-2026-12-26T16-22-09Z.csv) | 4 |
+| Arabic | `ar` | [2026-12-26 16:22 UTC](data/ar/new-articles-2026-12-26T16-22-09Z.csv) | 21 |
+| Persian | `fa` | [2026-12-26 16:22 UTC](data/fa/new-articles-2026-12-26T16-22-09Z.csv) | 5 |
+| Turkish | `tr` | [2026-12-26 16:22 UTC](data/tr/new-articles-2026-12-26T16-22-09Z.csv) | 4 |
+| Hebrew | `he` | [2026-12-26 16:22 UTC](data/he/new-articles-2026-12-26T16-22-09Z.csv) | 21 |
+| Swedish | `sv` | [2026-12-26 16:22 UTC](data/sv/new-articles-2026-12-26T16-22-09Z.csv) | 4 |
+| Dutch | `nl` | [2026-12-26 16:22 UTC](data/nl/new-articles-2026-12-26T16-22-09Z.csv) | 9 |
+| Korean | `ko` | [2026-12-26 16:22 UTC](data/ko/new-articles-2026-12-26T16-22-09Z.csv) | 1 |
+| Indonesian | `id` | [2026-12-26 16:22 UTC](data/id/new-articles-2026-12-26T16-22-09Z.csv) | 2 |
+| Ukrainian | `uk` | [2026-12-26 16:22 UTC](data/uk/new-articles-2026-12-26T16-22-09Z.csv) | 10 |
+| Vietnamese | `vi` | [2026-12-26 16:22 UTC](data/vi/new-articles-2026-12-26T16-22-09Z.csv) | 7 |
 
-## English (en) — 2026-12-26 15:20 UTC
+## English (en) — 2026-12-26 16:22 UTC
 
-New articles created between 2026-12-26 14:19 UTC and 2026-12-26 15:20 UTC.
+New articles created between 2026-12-26 15:20 UTC and 2026-12-26 16:22 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-26T15-20-08Z.csv)
+[Full CSV](data/en/new-articles-2026-12-26T16-22-09Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-26 14:25:40 | [Onitis ludekingi](https://en.wikipedia.org/wiki/Onitis_ludekingi) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,885 |
-| 2026-12-26 14:32:05 | [Kalamata Mohana Rao](https://en.wikipedia.org/wiki/Kalamata_Mohana_Rao) | [Davidindia](https://en.wikipedia.org/wiki/User:Davidindia) | 1,486 |
-| 2026-12-26 14:33:10 | [We Are Born Good](https://en.wikipedia.org/wiki/We_Are_Born_Good) | [Prince of Erebor](https://en.wikipedia.org/wiki/User:Prince_of_Erebor) | 41,556 |
-| 2026-12-26 14:33:48 | [Alexander Konstantin Rzepecki](https://en.wikipedia.org/wiki/Alexander_Konstantin_Rzepecki) | [Radziulon](https://en.wikipedia.org/wiki/User:Radziulon) | 5,545 |
-| 2026-12-26 14:34:25 | [Markievicz](https://en.wikipedia.org/wiki/Markievicz) | [Duckmather](https://en.wikipedia.org/wiki/User:Duckmather) | 194 |
-| 2026-12-26 14:48:11 | [Bathymophila bystromphalata](https://en.wikipedia.org/wiki/Bathymophila_bystromphalata) | [JoJan](https://en.wikipedia.org/wiki/User:JoJan) | 1,584 |
-| 2026-12-26 14:48:44 | [Pliciloricus hadalis](https://en.wikipedia.org/wiki/Pliciloricus_hadalis) | [LightningThrower](https://en.wikipedia.org/wiki/User:LightningThrower) | 6,581 |
-| 2026-12-26 14:52:06 | [Phyllodytes gravata](https://en.wikipedia.org/wiki/Phyllodytes_gravata) | [Micromesistius](https://en.wikipedia.org/wiki/User:Micromesistius) | 6,706 |
-| 2026-12-26 14:57:30 | [Miyako River](https://en.wikipedia.org/wiki/Miyako_River) | [Fixer88](https://en.wikipedia.org/wiki/User:Fixer88) | 3,874 |
-| 2026-12-26 15:10:19 | [Bathymophila vitilevensis](https://en.wikipedia.org/wiki/Bathymophila_vitilevensis) | [JoJan](https://en.wikipedia.org/wiki/User:JoJan) | 2,003 |
-| 2026-12-26 15:12:06 | [Galeusca TV](https://en.wikipedia.org/wiki/Galeusca_TV) | [RandomMe98](https://en.wikipedia.org/wiki/User:RandomMe98) | 5,280 |
-| 2026-12-26 15:15:45 | [2026–27 Middle Tennessee Blue Raiders men's basketball team](https://en.wikipedia.org/wiki/2026%E2%80%9327_Middle_Tennessee_Blue_Raiders_men%27s_basketball_team) | [RedSox39](https://en.wikipedia.org/wiki/User:RedSox39) | 25,945 |
-| 2026-12-26 15:18:04 | [Aung Lin](https://en.wikipedia.org/wiki/Aung_Lin) | [UtherSRG](https://en.wikipedia.org/wiki/User:UtherSRG) | 88 |
-| 2026-12-26 15:18:36 | [Nay Myo Win](https://en.wikipedia.org/wiki/Nay_Myo_Win) | [UtherSRG](https://en.wikipedia.org/wiki/User:UtherSRG) | 88 |
-| 2026-12-26 15:19:06 | [Llyod A. Trueblood](https://en.wikipedia.org/wiki/Llyod_A._Trueblood) | [UtherSRG](https://en.wikipedia.org/wiki/User:UtherSRG) | 88 |
+| 2026-12-26 15:24:32 | [Senate Spouses Foundation, Inc.](https://en.wikipedia.org/wiki/Senate_Spouses_Foundation%2C_Inc.) | [Wiki's Slash](https://en.wikipedia.org/wiki/User:Wiki%27s_Slash) | 36,552 |
+| 2026-12-26 15:24:33 | [List of pro-Palestinian protests in Lebanon](https://en.wikipedia.org/wiki/List_of_pro-Palestinian_protests_in_Lebanon) | [Emperorpenguinn](https://en.wikipedia.org/wiki/User:Emperorpenguinn) | 10,005 |
+| 2026-12-26 15:27:20 | [John Howland Snow](https://en.wikipedia.org/wiki/John_Howland_Snow) | [Aboudaqn](https://en.wikipedia.org/wiki/User:Aboudaqn) | 7,227 |
+| 2026-12-26 15:35:40 | [Pakistan International Bulk Terminal Limited](https://en.wikipedia.org/wiki/Pakistan_International_Bulk_Terminal_Limited) | [Anxious Existence](https://en.wikipedia.org/wiki/User:Anxious_Existence) | 3,393 |
+| 2026-12-26 15:37:19 | [Hyacinta Palingana Chikaonda](https://en.wikipedia.org/wiki/Hyacinta_Palingana_Chikaonda) | [Victuallers](https://en.wikipedia.org/wiki/User:Victuallers) | 2,351 |
+| 2026-12-26 15:38:52 | [Seo-young](https://en.wikipedia.org/wiki/Seo-young) | [NelsonLee20042020](https://en.wikipedia.org/wiki/User:NelsonLee20042020) | 1,294 |
+| 2026-12-26 15:49:23 | [General Appropriations Act of 2027](https://en.wikipedia.org/wiki/General_Appropriations_Act_of_2027) | [LionFosset](https://en.wikipedia.org/wiki/User:LionFosset) | 14,182 |
+| 2026-12-26 15:55:25 | [HMS Helmsdale (K253)](https://en.wikipedia.org/wiki/HMS_Helmsdale_%28K253%29) | [TYbloxthegamedev](https://en.wikipedia.org/wiki/User:TYbloxthegamedev) | 4,600 |
+| 2026-12-26 15:58:39 | [1996 Southampton City Council election](https://en.wikipedia.org/wiki/1996_Southampton_City_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 6,535 |
+| 2026-12-26 15:58:49 | [Red Manning](https://en.wikipedia.org/wiki/Red_Manning) | [Hirolovesswords](https://en.wikipedia.org/wiki/User:Hirolovesswords) | 10,008 |
+| 2026-12-26 16:01:49 | [Dave Martin (American football coach)](https://en.wikipedia.org/wiki/Dave_Martin_%28American_football_coach%29) | [Centurion Seraph](https://en.wikipedia.org/wiki/User:Centurion_Seraph) | 4,104 |
+| 2026-12-26 16:01:55 | [2025 Summer Transplant Games](https://en.wikipedia.org/wiki/2025_Summer_Transplant_Games) | [Filiep](https://en.wikipedia.org/wiki/User:Filiep) | 6,200 |
+| 2026-12-26 16:07:33 | [Sholai School](https://en.wikipedia.org/wiki/Sholai_School) | [I'mEaston](https://en.wikipedia.org/wiki/User:I%27mEaston) | 771 |
+| 2026-12-26 16:09:15 | [Ombretta](https://en.wikipedia.org/wiki/Ombretta) | [IvanScrooge98](https://en.wikipedia.org/wiki/User:IvanScrooge98) | 297 |
+| 2026-12-26 16:11:57 | [Tapiete people](https://en.wikipedia.org/wiki/Tapiete_people) | [SargassoShearwater](https://en.wikipedia.org/wiki/User:SargassoShearwater) | 11,352 |
+| 2026-12-26 16:13:34 | [Maipelo Mophuting-Dikoloti](https://en.wikipedia.org/wiki/Maipelo_Mophuting-Dikoloti) | [Aficionado538](https://en.wikipedia.org/wiki/User:Aficionado538) | 4,939 |
+| 2026-12-26 16:13:37 | [Solasta Riverside](https://en.wikipedia.org/wiki/Solasta_Riverside) | [Goodreg3](https://en.wikipedia.org/wiki/User:Goodreg3) | 6,128 |
+| 2026-12-26 16:16:39 | [Va Aladiat Brigade](https://en.wikipedia.org/wiki/Va_Aladiat_Brigade) | [Mach1988](https://en.wikipedia.org/wiki/User:Mach1988) | 1,073 |
+| 2026-12-26 16:21:21 | [Don King (quarterback)](https://en.wikipedia.org/wiki/Don_King_%28quarterback%29) | [Cbl62](https://en.wikipedia.org/wiki/User:Cbl62) | 1,577 |
+| 2026-12-26 16:21:50 | [Stephi Lineburg](https://en.wikipedia.org/wiki/Stephi_Lineburg) | [Beck's](https://en.wikipedia.org/wiki/User:Beck%27s) | 3,818 |
