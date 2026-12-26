@@ -13,40 +13,47 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-26 07:21 UTC](data/en/new-articles-2026-12-26T07-21-50Z.csv) | 8 |
-| Japanese | `ja` | [2026-12-26 07:21 UTC](data/ja/new-articles-2026-12-26T07-21-50Z.csv) | 10 |
-| Chinese | `zh` | [2026-12-26 07:21 UTC](data/zh/new-articles-2026-12-26T07-21-50Z.csv) | 4 |
-| French | `fr` | [2026-12-26 06:21 UTC](data/fr/new-articles-2026-12-26T06-21-03Z.csv) | 1 |
-| German | `de` | [2026-12-26 07:21 UTC](data/de/new-articles-2026-12-26T07-21-50Z.csv) | 6 |
-| Russian | `ru` | [2026-12-26 07:21 UTC](data/ru/new-articles-2026-12-26T07-21-50Z.csv) | 6 |
-| Spanish | `es` | [2026-12-26 07:21 UTC](data/es/new-articles-2026-12-26T07-21-50Z.csv) | 1 |
-| Italian | `it` | [2026-12-26 07:21 UTC](data/it/new-articles-2026-12-26T07-21-50Z.csv) | 3 |
-| Portuguese | `pt` | [2026-12-26 07:21 UTC](data/pt/new-articles-2026-12-26T07-21-50Z.csv) | 1 |
-| Polish | `pl` | [2026-12-26 07:21 UTC](data/pl/new-articles-2026-12-26T07-21-50Z.csv) | 1 |
-| Arabic | `ar` | [2026-12-26 07:21 UTC](data/ar/new-articles-2026-12-26T07-21-50Z.csv) | 1 |
-| Persian | `fa` | [2026-12-26 07:21 UTC](data/fa/new-articles-2026-12-26T07-21-50Z.csv) | 15 |
-| Turkish | `tr` | [2026-12-26 07:21 UTC](data/tr/new-articles-2026-12-26T07-21-50Z.csv) | 1 |
-| Hebrew | `he` | [2026-12-26 07:21 UTC](data/he/new-articles-2026-12-26T07-21-50Z.csv) | 3 |
-| Swedish | `sv` | [2026-12-26 07:21 UTC](data/sv/new-articles-2026-12-26T07-21-50Z.csv) | 1 |
-| Dutch | `nl` | [2026-12-26 07:21 UTC](data/nl/new-articles-2026-12-26T07-21-50Z.csv) | 1 |
-| Korean | `ko` | [2026-12-26 06:21 UTC](data/ko/new-articles-2026-12-26T06-21-03Z.csv) | 4 |
-| Indonesian | `id` | [2026-12-26 07:21 UTC](data/id/new-articles-2026-12-26T07-21-50Z.csv) | 18 |
-| Ukrainian | `uk` | [2026-12-26 07:21 UTC](data/uk/new-articles-2026-12-26T07-21-50Z.csv) | 2 |
-| Vietnamese | `vi` | [2026-12-26 07:21 UTC](data/vi/new-articles-2026-12-26T07-21-50Z.csv) | 3 |
+| English | `en` | [2026-12-26 08:22 UTC](data/en/new-articles-2026-12-26T08-22-51Z.csv) | 15 |
+| Japanese | `ja` | [2026-12-26 08:22 UTC](data/ja/new-articles-2026-12-26T08-22-51Z.csv) | 13 |
+| Chinese | `zh` | [2026-12-26 08:22 UTC](data/zh/new-articles-2026-12-26T08-22-51Z.csv) | 36 |
+| French | `fr` | [2026-12-26 08:22 UTC](data/fr/new-articles-2026-12-26T08-22-51Z.csv) | 2 |
+| German | `de` | [2026-12-26 08:22 UTC](data/de/new-articles-2026-12-26T08-22-51Z.csv) | 10 |
+| Russian | `ru` | [2026-12-26 08:22 UTC](data/ru/new-articles-2026-12-26T08-22-51Z.csv) | 13 |
+| Spanish | `es` | [2026-12-26 08:22 UTC](data/es/new-articles-2026-12-26T08-22-51Z.csv) | 1 |
+| Italian | `it` | [2026-12-26 08:22 UTC](data/it/new-articles-2026-12-26T08-22-51Z.csv) | 2 |
+| Portuguese | `pt` | [2026-12-26 08:22 UTC](data/pt/new-articles-2026-12-26T08-22-51Z.csv) | 2 |
+| Polish | `pl` | [2026-12-26 08:22 UTC](data/pl/new-articles-2026-12-26T08-22-51Z.csv) | 7 |
+| Arabic | `ar` | [2026-12-26 08:22 UTC](data/ar/new-articles-2026-12-26T08-22-51Z.csv) | 3 |
+| Persian | `fa` | [2026-12-26 08:22 UTC](data/fa/new-articles-2026-12-26T08-22-51Z.csv) | 9 |
+| Turkish | `tr` | [2026-12-26 08:22 UTC](data/tr/new-articles-2026-12-26T08-22-51Z.csv) | 5 |
+| Hebrew | `he` | [2026-12-26 08:22 UTC](data/he/new-articles-2026-12-26T08-22-51Z.csv) | 5 |
+| Swedish | `sv` | [2026-12-26 08:22 UTC](data/sv/new-articles-2026-12-26T08-22-51Z.csv) | 3 |
+| Dutch | `nl` | [2026-12-26 08:22 UTC](data/nl/new-articles-2026-12-26T08-22-51Z.csv) | 3 |
+| Korean | `ko` | [2026-12-26 08:22 UTC](data/ko/new-articles-2026-12-26T08-22-51Z.csv) | 4 |
+| Indonesian | `id` | [2026-12-26 08:22 UTC](data/id/new-articles-2026-12-26T08-22-51Z.csv) | 6 |
+| Ukrainian | `uk` | [2026-12-26 08:22 UTC](data/uk/new-articles-2026-12-26T08-22-51Z.csv) | 8 |
+| Vietnamese | `vi` | [2026-12-26 08:22 UTC](data/vi/new-articles-2026-12-26T08-22-51Z.csv) | 2 |
 
-## English (en) — 2026-12-26 07:21 UTC
+## English (en) — 2026-12-26 08:22 UTC
 
-New articles created between 2026-12-26 06:21 UTC and 2026-12-26 07:21 UTC.
+New articles created between 2026-12-26 07:21 UTC and 2026-12-26 08:22 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-26T07-21-50Z.csv)
+[Full CSV](data/en/new-articles-2026-12-26T08-22-51Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-26 06:47:03 | [Maasai shield](https://en.wikipedia.org/wiki/Maasai_shield) | [Moti allu](https://en.wikipedia.org/wiki/User:Moti_allu) | 944 |
-| 2026-12-26 06:47:39 | [Bahir Dar massacre](https://en.wikipedia.org/wiki/Bahir_Dar_massacre) | [Kristos](https://en.wikipedia.org/wiki/User:Kristos) | 35,117 |
-| 2026-12-26 06:53:36 | [Mike Phillips (American football)](https://en.wikipedia.org/wiki/Mike_Phillips_%28American_football%29) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 3,242 |
-| 2026-12-26 06:58:03 | [Suburbs of Nouméa](https://en.wikipedia.org/wiki/Suburbs_of_Noum%C3%A9a) | [Schestos](https://en.wikipedia.org/wiki/User:Schestos) | 820 |
-| 2026-12-26 07:03:53 | [Police and Fire Federal Credit Union](https://en.wikipedia.org/wiki/Police_and_Fire_Federal_Credit_Union) | [ValencianOrange](https://en.wikipedia.org/wiki/User:ValencianOrange) | 2,615 |
-| 2026-12-26 07:06:35 | [List of Casio watches](https://en.wikipedia.org/wiki/List_of_Casio_watches) | [Kiwiz1338](https://en.wikipedia.org/wiki/User:Kiwiz1338) | 36,152 |
-| 2026-12-26 07:08:14 | [1979 UCI Road World Championships – Women's road race](https://en.wikipedia.org/wiki/1979_UCI_Road_World_Championships_%E2%80%93_Women%27s_road_race) | [Kiwipete](https://en.wikipedia.org/wiki/User:Kiwipete) | 7,481 |
-| 2026-12-26 07:12:54 | [Słupsk bear](https://en.wikipedia.org/wiki/S%C5%82upsk_bear) | [AquitaneHungerForce](https://en.wikipedia.org/wiki/User:AquitaneHungerForce) | 6,349 |
+| 2026-12-26 07:23:06 | [Lionel Purcell](https://en.wikipedia.org/wiki/Lionel_Purcell) | [Hirolovesswords](https://en.wikipedia.org/wiki/User:Hirolovesswords) | 5,084 |
+| 2026-12-26 07:37:21 | [Ringwood Drive-In Shopping Centre](https://en.wikipedia.org/wiki/Ringwood_Drive-In_Shopping_Centre) | [Celebrating suburbia](https://en.wikipedia.org/wiki/User:Celebrating_suburbia) | 5,323 |
+| 2026-12-26 07:42:17 | [Normal Sounds](https://en.wikipedia.org/wiki/Normal_Sounds) | [フランベ](https://en.wikipedia.org/wiki/User:%E3%83%95%E3%83%A9%E3%83%B3%E3%83%99) | 9,749 |
+| 2026-12-26 07:42:27 | [Brad Bush](https://en.wikipedia.org/wiki/Brad_Bush) | [Centurion Seraph](https://en.wikipedia.org/wiki/User:Centurion_Seraph) | 4,357 |
+| 2026-12-26 07:50:41 | [México Merece Más](https://en.wikipedia.org/wiki/M%C3%A9xico_Merece_M%C3%A1s) | [52Timer](https://en.wikipedia.org/wiki/User:52Timer) | 178 |
+| 2026-12-26 07:53:14 | [2023 Summer Transplant Games](https://en.wikipedia.org/wiki/2023_Summer_Transplant_Games) | [Filiep](https://en.wikipedia.org/wiki/User:Filiep) | 6,337 |
+| 2026-12-26 08:02:11 | [Earnscleugh Station](https://en.wikipedia.org/wiki/Earnscleugh_Station) | [Traumnovelle](https://en.wikipedia.org/wiki/User:Traumnovelle) | 16,632 |
+| 2026-12-26 08:06:34 | [N,N-Didesmethyldoxylamine](https://en.wikipedia.org/wiki/N%2CN-Didesmethyldoxylamine) | [Taz On The Free Encyclopedia](https://en.wikipedia.org/wiki/User:Taz_On_The_Free_Encyclopedia) | 3,004 |
+| 2026-12-26 08:06:43 | [Yuma Vasuki](https://en.wikipedia.org/wiki/Yuma_Vasuki) | [Ajeeshkumar4u](https://en.wikipedia.org/wiki/User:Ajeeshkumar4u) | 16,712 |
+| 2026-12-26 08:09:18 | [Anse Vata](https://en.wikipedia.org/wiki/Anse_Vata) | [Schestos](https://en.wikipedia.org/wiki/User:Schestos) | 3,197 |
+| 2026-12-26 08:13:30 | [Ernesto Cervantes](https://en.wikipedia.org/wiki/Ernesto_Cervantes) | [SuperSkaterDude45](https://en.wikipedia.org/wiki/User:SuperSkaterDude45) | 4,876 |
+| 2026-12-26 08:14:28 | [Saturday AM: Battle Manga](https://en.wikipedia.org/wiki/Saturday_AM%3A_Battle_Manga) | [Eranrexiv](https://en.wikipedia.org/wiki/User:Eranrexiv) | 2,225 |
+| 2026-12-26 08:14:44 | [Battle of Ōmarunui](https://en.wikipedia.org/wiki/Battle_of_%C5%8Cmarunui) | [Zawed](https://en.wikipedia.org/wiki/User:Zawed) | 21,465 |
+| 2026-12-26 08:18:25 | [Hanover Arcade](https://en.wikipedia.org/wiki/Hanover_Arcade) | [Celebrating suburbia](https://en.wikipedia.org/wiki/User:Celebrating_suburbia) | 3,372 |
+| 2026-12-26 08:21:48 | [Biographies of The Buddha](https://en.wikipedia.org/wiki/Biographies_of_The_Buddha) | [Joshua Jonathan](https://en.wikipedia.org/wiki/User:Joshua_Jonathan) | 60,753 |
