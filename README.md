@@ -13,47 +13,43 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-26 08:22 UTC](data/en/new-articles-2026-12-26T08-22-51Z.csv) | 15 |
-| Japanese | `ja` | [2026-12-26 08:22 UTC](data/ja/new-articles-2026-12-26T08-22-51Z.csv) | 13 |
-| Chinese | `zh` | [2026-12-26 08:22 UTC](data/zh/new-articles-2026-12-26T08-22-51Z.csv) | 36 |
-| French | `fr` | [2026-12-26 08:22 UTC](data/fr/new-articles-2026-12-26T08-22-51Z.csv) | 2 |
-| German | `de` | [2026-12-26 08:22 UTC](data/de/new-articles-2026-12-26T08-22-51Z.csv) | 10 |
-| Russian | `ru` | [2026-12-26 08:22 UTC](data/ru/new-articles-2026-12-26T08-22-51Z.csv) | 13 |
-| Spanish | `es` | [2026-12-26 08:22 UTC](data/es/new-articles-2026-12-26T08-22-51Z.csv) | 1 |
-| Italian | `it` | [2026-12-26 08:22 UTC](data/it/new-articles-2026-12-26T08-22-51Z.csv) | 2 |
-| Portuguese | `pt` | [2026-12-26 08:22 UTC](data/pt/new-articles-2026-12-26T08-22-51Z.csv) | 2 |
-| Polish | `pl` | [2026-12-26 08:22 UTC](data/pl/new-articles-2026-12-26T08-22-51Z.csv) | 7 |
-| Arabic | `ar` | [2026-12-26 08:22 UTC](data/ar/new-articles-2026-12-26T08-22-51Z.csv) | 3 |
-| Persian | `fa` | [2026-12-26 08:22 UTC](data/fa/new-articles-2026-12-26T08-22-51Z.csv) | 9 |
-| Turkish | `tr` | [2026-12-26 08:22 UTC](data/tr/new-articles-2026-12-26T08-22-51Z.csv) | 5 |
-| Hebrew | `he` | [2026-12-26 08:22 UTC](data/he/new-articles-2026-12-26T08-22-51Z.csv) | 5 |
-| Swedish | `sv` | [2026-12-26 08:22 UTC](data/sv/new-articles-2026-12-26T08-22-51Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-26 08:22 UTC](data/nl/new-articles-2026-12-26T08-22-51Z.csv) | 3 |
-| Korean | `ko` | [2026-12-26 08:22 UTC](data/ko/new-articles-2026-12-26T08-22-51Z.csv) | 4 |
-| Indonesian | `id` | [2026-12-26 08:22 UTC](data/id/new-articles-2026-12-26T08-22-51Z.csv) | 6 |
-| Ukrainian | `uk` | [2026-12-26 08:22 UTC](data/uk/new-articles-2026-12-26T08-22-51Z.csv) | 8 |
-| Vietnamese | `vi` | [2026-12-26 08:22 UTC](data/vi/new-articles-2026-12-26T08-22-51Z.csv) | 2 |
+| English | `en` | [2026-12-26 09:19 UTC](data/en/new-articles-2026-12-26T09-19-02Z.csv) | 11 |
+| Japanese | `ja` | [2026-12-26 09:19 UTC](data/ja/new-articles-2026-12-26T09-19-02Z.csv) | 7 |
+| Chinese | `zh` | [2026-12-26 09:19 UTC](data/zh/new-articles-2026-12-26T09-19-02Z.csv) | 12 |
+| French | `fr` | [2026-12-26 09:19 UTC](data/fr/new-articles-2026-12-26T09-19-02Z.csv) | 8 |
+| German | `de` | [2026-12-26 09:19 UTC](data/de/new-articles-2026-12-26T09-19-02Z.csv) | 9 |
+| Russian | `ru` | [2026-12-26 09:19 UTC](data/ru/new-articles-2026-12-26T09-19-02Z.csv) | 11 |
+| Spanish | `es` | [2026-12-26 09:19 UTC](data/es/new-articles-2026-12-26T09-19-02Z.csv) | 9 |
+| Italian | `it` | [2026-12-26 09:19 UTC](data/it/new-articles-2026-12-26T09-19-02Z.csv) | 6 |
+| Portuguese | `pt` | [2026-12-26 09:19 UTC](data/pt/new-articles-2026-12-26T09-19-02Z.csv) | 2 |
+| Polish | `pl` | [2026-12-26 09:19 UTC](data/pl/new-articles-2026-12-26T09-19-02Z.csv) | 4 |
+| Arabic | `ar` | [2026-12-26 09:19 UTC](data/ar/new-articles-2026-12-26T09-19-02Z.csv) | 5 |
+| Persian | `fa` | [2026-12-26 09:19 UTC](data/fa/new-articles-2026-12-26T09-19-02Z.csv) | 7 |
+| Turkish | `tr` | [2026-12-26 09:19 UTC](data/tr/new-articles-2026-12-26T09-19-02Z.csv) | 5 |
+| Hebrew | `he` | [2026-12-26 09:19 UTC](data/he/new-articles-2026-12-26T09-19-02Z.csv) | 6 |
+| Swedish | `sv` | [2026-12-26 09:19 UTC](data/sv/new-articles-2026-12-26T09-19-02Z.csv) | 5 |
+| Dutch | `nl` | [2026-12-26 09:19 UTC](data/nl/new-articles-2026-12-26T09-19-02Z.csv) | 13 |
+| Korean | `ko` | [2026-12-26 09:19 UTC](data/ko/new-articles-2026-12-26T09-19-02Z.csv) | 2 |
+| Indonesian | `id` | [2026-12-26 09:19 UTC](data/id/new-articles-2026-12-26T09-19-02Z.csv) | 4 |
+| Ukrainian | `uk` | [2026-12-26 09:19 UTC](data/uk/new-articles-2026-12-26T09-19-02Z.csv) | 11 |
+| Vietnamese | `vi` | [2026-12-26 09:19 UTC](data/vi/new-articles-2026-12-26T09-19-02Z.csv) | 1 |
 
-## English (en) — 2026-12-26 08:22 UTC
+## English (en) — 2026-12-26 09:19 UTC
 
-New articles created between 2026-12-26 07:21 UTC and 2026-12-26 08:22 UTC.
+New articles created between 2026-12-26 08:22 UTC and 2026-12-26 09:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-26T08-22-51Z.csv)
+[Full CSV](data/en/new-articles-2026-12-26T09-19-02Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-26 07:23:06 | [Lionel Purcell](https://en.wikipedia.org/wiki/Lionel_Purcell) | [Hirolovesswords](https://en.wikipedia.org/wiki/User:Hirolovesswords) | 5,084 |
-| 2026-12-26 07:37:21 | [Ringwood Drive-In Shopping Centre](https://en.wikipedia.org/wiki/Ringwood_Drive-In_Shopping_Centre) | [Celebrating suburbia](https://en.wikipedia.org/wiki/User:Celebrating_suburbia) | 5,323 |
-| 2026-12-26 07:42:17 | [Normal Sounds](https://en.wikipedia.org/wiki/Normal_Sounds) | [フランベ](https://en.wikipedia.org/wiki/User:%E3%83%95%E3%83%A9%E3%83%B3%E3%83%99) | 9,749 |
-| 2026-12-26 07:42:27 | [Brad Bush](https://en.wikipedia.org/wiki/Brad_Bush) | [Centurion Seraph](https://en.wikipedia.org/wiki/User:Centurion_Seraph) | 4,357 |
-| 2026-12-26 07:50:41 | [México Merece Más](https://en.wikipedia.org/wiki/M%C3%A9xico_Merece_M%C3%A1s) | [52Timer](https://en.wikipedia.org/wiki/User:52Timer) | 178 |
-| 2026-12-26 07:53:14 | [2023 Summer Transplant Games](https://en.wikipedia.org/wiki/2023_Summer_Transplant_Games) | [Filiep](https://en.wikipedia.org/wiki/User:Filiep) | 6,337 |
-| 2026-12-26 08:02:11 | [Earnscleugh Station](https://en.wikipedia.org/wiki/Earnscleugh_Station) | [Traumnovelle](https://en.wikipedia.org/wiki/User:Traumnovelle) | 16,632 |
-| 2026-12-26 08:06:34 | [N,N-Didesmethyldoxylamine](https://en.wikipedia.org/wiki/N%2CN-Didesmethyldoxylamine) | [Taz On The Free Encyclopedia](https://en.wikipedia.org/wiki/User:Taz_On_The_Free_Encyclopedia) | 3,004 |
-| 2026-12-26 08:06:43 | [Yuma Vasuki](https://en.wikipedia.org/wiki/Yuma_Vasuki) | [Ajeeshkumar4u](https://en.wikipedia.org/wiki/User:Ajeeshkumar4u) | 16,712 |
-| 2026-12-26 08:09:18 | [Anse Vata](https://en.wikipedia.org/wiki/Anse_Vata) | [Schestos](https://en.wikipedia.org/wiki/User:Schestos) | 3,197 |
-| 2026-12-26 08:13:30 | [Ernesto Cervantes](https://en.wikipedia.org/wiki/Ernesto_Cervantes) | [SuperSkaterDude45](https://en.wikipedia.org/wiki/User:SuperSkaterDude45) | 4,876 |
-| 2026-12-26 08:14:28 | [Saturday AM: Battle Manga](https://en.wikipedia.org/wiki/Saturday_AM%3A_Battle_Manga) | [Eranrexiv](https://en.wikipedia.org/wiki/User:Eranrexiv) | 2,225 |
-| 2026-12-26 08:14:44 | [Battle of Ōmarunui](https://en.wikipedia.org/wiki/Battle_of_%C5%8Cmarunui) | [Zawed](https://en.wikipedia.org/wiki/User:Zawed) | 21,465 |
-| 2026-12-26 08:18:25 | [Hanover Arcade](https://en.wikipedia.org/wiki/Hanover_Arcade) | [Celebrating suburbia](https://en.wikipedia.org/wiki/User:Celebrating_suburbia) | 3,372 |
-| 2026-12-26 08:21:48 | [Biographies of The Buddha](https://en.wikipedia.org/wiki/Biographies_of_The_Buddha) | [Joshua Jonathan](https://en.wikipedia.org/wiki/User:Joshua_Jonathan) | 60,753 |
+| 2026-12-26 08:32:01 | [Siz, Ethiopia](https://en.wikipedia.org/wiki/Siz%2C_Ethiopia) | [Malaalaa](https://en.wikipedia.org/wiki/User:Malaalaa) | 3,243 |
+| 2026-12-26 08:47:50 | [Jack Liam](https://en.wikipedia.org/wiki/Jack_Liam) | [Anne4321](https://en.wikipedia.org/wiki/User:Anne4321) | 5,373 |
+| 2026-12-26 08:50:52 | [Eswatini–Lesotho relations](https://en.wikipedia.org/wiki/Eswatini%E2%80%93Lesotho_relations) | [Spotana Falls](https://en.wikipedia.org/wiki/User:Spotana_Falls) | 9,948 |
+| 2026-12-26 08:51:16 | [Eulachnus alticola](https://en.wikipedia.org/wiki/Eulachnus_alticola) | [Nephila121](https://en.wikipedia.org/wiki/User:Nephila121) | 934 |
+| 2026-12-26 09:00:07 | [Rob Woodward (businessman)](https://en.wikipedia.org/wiki/Rob_Woodward_%28businessman%29) | [Holyisland](https://en.wikipedia.org/wiki/User:Holyisland) | 11,100 |
+| 2026-12-26 09:03:10 | [Push (Jane Remover song)](https://en.wikipedia.org/wiki/Push_%28Jane_Remover_song%29) | [Eggpot](https://en.wikipedia.org/wiki/User:Eggpot) | 1,834 |
+| 2026-12-26 09:06:08 | [List of Billboard Smooth Jazz Airplay number-ones of 2027](https://en.wikipedia.org/wiki/List_of_Billboard_Smooth_Jazz_Airplay_number-ones_of_2027) | [Discographer](https://en.wikipedia.org/wiki/User:Discographer) | 883 |
+| 2026-12-26 09:06:36 | [Eulachnus americanus](https://en.wikipedia.org/wiki/Eulachnus_americanus) | [Nephila121](https://en.wikipedia.org/wiki/User:Nephila121) | 839 |
+| 2026-12-26 09:09:01 | [Star Spot](https://en.wikipedia.org/wiki/Star_Spot) | [Nk clr](https://en.wikipedia.org/wiki/User:Nk_clr) | 9,312 |
+| 2026-12-26 09:09:21 | [Jorian ten Cate](https://en.wikipedia.org/wiki/Jorian_ten_Cate) | [DetroitFan7](https://en.wikipedia.org/wiki/User:DetroitFan7) | 3,236 |
+| 2026-12-26 09:16:58 | [Shoto (VTuber)](https://en.wikipedia.org/wiki/Shoto_%28VTuber%29) | [Jishara](https://en.wikipedia.org/wiki/User:Jishara) | 13,119 |
