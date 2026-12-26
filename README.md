@@ -13,49 +13,43 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-26 10:18 UTC](data/en/new-articles-2026-12-26T10-18-39Z.csv) | 17 |
-| Japanese | `ja` | [2026-12-26 10:18 UTC](data/ja/new-articles-2026-12-26T10-18-39Z.csv) | 5 |
-| Chinese | `zh` | [2026-12-26 10:18 UTC](data/zh/new-articles-2026-12-26T10-18-39Z.csv) | 7 |
-| French | `fr` | [2026-12-26 10:18 UTC](data/fr/new-articles-2026-12-26T10-18-39Z.csv) | 7 |
-| German | `de` | [2026-12-26 10:18 UTC](data/de/new-articles-2026-12-26T10-18-39Z.csv) | 19 |
-| Russian | `ru` | [2026-12-26 10:18 UTC](data/ru/new-articles-2026-12-26T10-18-39Z.csv) | 11 |
-| Spanish | `es` | [2026-12-26 10:18 UTC](data/es/new-articles-2026-12-26T10-18-39Z.csv) | 13 |
-| Italian | `it` | [2026-12-26 10:18 UTC](data/it/new-articles-2026-12-26T10-18-39Z.csv) | 6 |
-| Portuguese | `pt` | [2026-12-26 09:19 UTC](data/pt/new-articles-2026-12-26T09-19-02Z.csv) | 2 |
-| Polish | `pl` | [2026-12-26 10:18 UTC](data/pl/new-articles-2026-12-26T10-18-39Z.csv) | 4 |
-| Arabic | `ar` | [2026-12-26 10:18 UTC](data/ar/new-articles-2026-12-26T10-18-39Z.csv) | 8 |
-| Persian | `fa` | [2026-12-26 10:18 UTC](data/fa/new-articles-2026-12-26T10-18-39Z.csv) | 11 |
-| Turkish | `tr` | [2026-12-26 10:18 UTC](data/tr/new-articles-2026-12-26T10-18-39Z.csv) | 3 |
-| Hebrew | `he` | [2026-12-26 10:18 UTC](data/he/new-articles-2026-12-26T10-18-39Z.csv) | 3 |
-| Swedish | `sv` | [2026-12-26 10:18 UTC](data/sv/new-articles-2026-12-26T10-18-39Z.csv) | 5 |
-| Dutch | `nl` | [2026-12-26 10:18 UTC](data/nl/new-articles-2026-12-26T10-18-39Z.csv) | 17 |
-| Korean | `ko` | [2026-12-26 10:18 UTC](data/ko/new-articles-2026-12-26T10-18-39Z.csv) | 11 |
-| Indonesian | `id` | [2026-12-26 10:18 UTC](data/id/new-articles-2026-12-26T10-18-39Z.csv) | 3 |
-| Ukrainian | `uk` | [2026-12-26 10:18 UTC](data/uk/new-articles-2026-12-26T10-18-39Z.csv) | 26 |
+| English | `en` | [2026-12-26 11:23 UTC](data/en/new-articles-2026-12-26T11-23-29Z.csv) | 11 |
+| Japanese | `ja` | [2026-12-26 11:23 UTC](data/ja/new-articles-2026-12-26T11-23-29Z.csv) | 21 |
+| Chinese | `zh` | [2026-12-26 11:23 UTC](data/zh/new-articles-2026-12-26T11-23-29Z.csv) | 5 |
+| French | `fr` | [2026-12-26 11:23 UTC](data/fr/new-articles-2026-12-26T11-23-29Z.csv) | 8 |
+| German | `de` | [2026-12-26 11:23 UTC](data/de/new-articles-2026-12-26T11-23-29Z.csv) | 22 |
+| Russian | `ru` | [2026-12-26 11:23 UTC](data/ru/new-articles-2026-12-26T11-23-29Z.csv) | 9 |
+| Spanish | `es` | [2026-12-26 11:23 UTC](data/es/new-articles-2026-12-26T11-23-29Z.csv) | 7 |
+| Italian | `it` | [2026-12-26 11:23 UTC](data/it/new-articles-2026-12-26T11-23-29Z.csv) | 10 |
+| Portuguese | `pt` | [2026-12-26 11:23 UTC](data/pt/new-articles-2026-12-26T11-23-29Z.csv) | 5 |
+| Polish | `pl` | [2026-12-26 11:23 UTC](data/pl/new-articles-2026-12-26T11-23-29Z.csv) | 5 |
+| Arabic | `ar` | [2026-12-26 11:23 UTC](data/ar/new-articles-2026-12-26T11-23-29Z.csv) | 16 |
+| Persian | `fa` | [2026-12-26 11:23 UTC](data/fa/new-articles-2026-12-26T11-23-29Z.csv) | 7 |
+| Turkish | `tr` | [2026-12-26 11:23 UTC](data/tr/new-articles-2026-12-26T11-23-29Z.csv) | 3 |
+| Hebrew | `he` | [2026-12-26 11:23 UTC](data/he/new-articles-2026-12-26T11-23-29Z.csv) | 3 |
+| Swedish | `sv` | [2026-12-26 11:23 UTC](data/sv/new-articles-2026-12-26T11-23-29Z.csv) | 4 |
+| Dutch | `nl` | [2026-12-26 11:23 UTC](data/nl/new-articles-2026-12-26T11-23-29Z.csv) | 17 |
+| Korean | `ko` | [2026-12-26 11:23 UTC](data/ko/new-articles-2026-12-26T11-23-29Z.csv) | 25 |
+| Indonesian | `id` | [2026-12-26 11:23 UTC](data/id/new-articles-2026-12-26T11-23-29Z.csv) | 2 |
+| Ukrainian | `uk` | [2026-12-26 11:23 UTC](data/uk/new-articles-2026-12-26T11-23-29Z.csv) | 8 |
 | Vietnamese | `vi` | [2026-12-26 10:18 UTC](data/vi/new-articles-2026-12-26T10-18-39Z.csv) | 3 |
 
-## English (en) — 2026-12-26 10:18 UTC
+## English (en) — 2026-12-26 11:23 UTC
 
-New articles created between 2026-12-26 09:19 UTC and 2026-12-26 10:18 UTC.
+New articles created between 2026-12-26 10:18 UTC and 2026-12-26 11:23 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-26T10-18-39Z.csv)
+[Full CSV](data/en/new-articles-2026-12-26T11-23-29Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-26 09:19:59 | [Eulachnus brevipilosus](https://en.wikipedia.org/wiki/Eulachnus_brevipilosus) | [Nephila121](https://en.wikipedia.org/wiki/User:Nephila121) | 1,227 |
-| 2026-12-26 09:20:19 | [Madison Brooks](https://en.wikipedia.org/wiki/Madison_Brooks) | [Hirolovesswords](https://en.wikipedia.org/wiki/User:Hirolovesswords) | 6,189 |
-| 2026-12-26 09:22:05 | [Ken Pengitore](https://en.wikipedia.org/wiki/Ken_Pengitore) | [Cbl62](https://en.wikipedia.org/wiki/User:Cbl62) | 4,346 |
-| 2026-12-26 09:23:09 | [Iron Music](https://en.wikipedia.org/wiki/Iron_Music) | [Karl Twist](https://en.wikipedia.org/wiki/User:Karl_Twist) | 3,554 |
-| 2026-12-26 09:26:13 | [Santosh Ram](https://en.wikipedia.org/wiki/Santosh_Ram) | [Abm1994](https://en.wikipedia.org/wiki/User:Abm1994) | 8,739 |
-| 2026-12-26 09:33:52 | [Ron Clower](https://en.wikipedia.org/wiki/Ron_Clower) | [Koala15](https://en.wikipedia.org/wiki/User:Koala15) | 1,113 |
-| 2026-12-26 09:47:31 | [Annandale (wine estate)](https://en.wikipedia.org/wiki/Annandale_%28wine_estate%29) | [DrewZAct](https://en.wikipedia.org/wiki/User:DrewZAct) | 3,284 |
-| 2026-12-26 09:50:41 | [Sehzade (horse)](https://en.wikipedia.org/wiki/Sehzade_%28horse%29) | [Lowyat Slyder](https://en.wikipedia.org/wiki/User:Lowyat_Slyder) | 11,712 |
-| 2026-12-26 09:53:08 | [Daria Apakhonchich](https://en.wikipedia.org/wiki/Daria_Apakhonchich) | [Animaliak](https://en.wikipedia.org/wiki/User:Animaliak) | 11,897 |
-| 2026-12-26 09:55:53 | [Cardopatium corymbosum](https://en.wikipedia.org/wiki/Cardopatium_corymbosum) | [PLAKLE](https://en.wikipedia.org/wiki/User:PLAKLE) | 4,776 |
-| 2026-12-26 09:59:57 | [Abū Manṣūr al-Daylamī](https://en.wikipedia.org/wiki/Ab%C5%AB_Man%E1%B9%A3%C5%ABr_al-Daylam%C4%AB) | [DanyMations](https://en.wikipedia.org/wiki/User:DanyMations) | 1,913 |
-| 2026-12-26 10:00:02 | [2024 Porsche Sprint Challenge Australia](https://en.wikipedia.org/wiki/2024_Porsche_Sprint_Challenge_Australia) | [SquirrelIAm](https://en.wikipedia.org/wiki/User:SquirrelIAm) | 47,515 |
-| 2026-12-26 10:00:54 | [2026–27 Cypriot Second Division](https://en.wikipedia.org/wiki/2026%E2%80%9327_Cypriot_Second_Division) | [LajurPustaka](https://en.wikipedia.org/wiki/User:LajurPustaka) | 2,298 |
-| 2026-12-26 10:01:57 | [Rodney Williams (quarterback)](https://en.wikipedia.org/wiki/Rodney_Williams_%28quarterback%29) | [Cbl62](https://en.wikipedia.org/wiki/User:Cbl62) | 2,700 |
-| 2026-12-26 10:15:52 | [Tennis at the 2025 Summer World University Games – Men's singles](https://en.wikipedia.org/wiki/Tennis_at_the_2025_Summer_World_University_Games_%E2%80%93_Men%27s_singles) | [Stojan212](https://en.wikipedia.org/wiki/User:Stojan212) | 30,415 |
-| 2026-12-26 10:17:09 | [Tennis at the 2025 Summer World University Games – Women's singles](https://en.wikipedia.org/wiki/Tennis_at_the_2025_Summer_World_University_Games_%E2%80%93_Women%27s_singles) | [Stojan212](https://en.wikipedia.org/wiki/User:Stojan212) | 28,005 |
-| 2026-12-26 10:18:07 | [Tennis at the 2025 Summer World University Games – Men's doubles](https://en.wikipedia.org/wiki/Tennis_at_the_2025_Summer_World_University_Games_%E2%80%93_Men%27s_doubles) | [Stojan212](https://en.wikipedia.org/wiki/User:Stojan212) | 20,111 |
+| 2026-12-26 10:19:00 | [Tennis at the 2025 Summer World University Games – Women's doubles](https://en.wikipedia.org/wiki/Tennis_at_the_2025_Summer_World_University_Games_%E2%80%93_Women%27s_doubles) | [Stojan212](https://en.wikipedia.org/wiki/User:Stojan212) | 16,968 |
+| 2026-12-26 10:19:48 | [Tennis at the 2025 Summer World University Games – Mixed doubles](https://en.wikipedia.org/wiki/Tennis_at_the_2025_Summer_World_University_Games_%E2%80%93_Mixed_doubles) | [Stojan212](https://en.wikipedia.org/wiki/User:Stojan212) | 20,359 |
+| 2026-12-26 10:30:02 | [Mike Eppley](https://en.wikipedia.org/wiki/Mike_Eppley) | [Cbl62](https://en.wikipedia.org/wiki/User:Cbl62) | 2,713 |
+| 2026-12-26 10:54:41 | [Marion Craig](https://en.wikipedia.org/wiki/Marion_Craig) | [Cbl62](https://en.wikipedia.org/wiki/User:Cbl62) | 1,860 |
+| 2026-12-26 11:01:28 | [Shôzô Ehara](https://en.wikipedia.org/wiki/Sh%C3%B4z%C3%B4_Ehara) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
+| 2026-12-26 11:08:06 | [Robert Johnston (historian)](https://en.wikipedia.org/wiki/Robert_Johnston_%28historian%29) | [Unoquha](https://en.wikipedia.org/wiki/User:Unoquha) | 1,354 |
+| 2026-12-26 11:13:53 | [Dr Bandah Ali Laghari](https://en.wikipedia.org/wiki/Dr_Bandah_Ali_Laghari) | [Drali786](https://en.wikipedia.org/wiki/User:Drali786) | 21 |
+| 2026-12-26 11:14:04 | [Claire Athias-Henriot](https://en.wikipedia.org/wiki/Claire_Athias-Henriot) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 87 |
+| 2026-12-26 11:16:30 | [Thulasi (TV series)](https://en.wikipedia.org/wiki/Thulasi_%28TV_series%29) | [மகிழ்கலைஞன்](https://en.wikipedia.org/wiki/User:%E0%AE%AE%E0%AE%95%E0%AE%BF%E0%AE%B4%E0%AF%8D%E0%AE%95%E0%AE%B2%E0%AF%88%E0%AE%9E%E0%AE%A9%E0%AF%8D) | 6,043 |
+| 2026-12-26 11:17:17 | [List of ambassadors of Spain to Ukraine](https://en.wikipedia.org/wiki/List_of_ambassadors_of_Spain_to_Ukraine) | [TheRichic](https://en.wikipedia.org/wiki/User:TheRichic) | 8,646 |
+| 2026-12-26 11:22:39 | [Chris Morocco (American football)](https://en.wikipedia.org/wiki/Chris_Morocco_%28American_football%29) | [Cbl62](https://en.wikipedia.org/wiki/User:Cbl62) | 2,094 |
