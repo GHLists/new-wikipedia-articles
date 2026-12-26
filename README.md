@@ -13,45 +13,43 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-26 05:19 UTC](data/en/new-articles-2026-12-26T05-19-06Z.csv) | 13 |
-| Japanese | `ja` | [2026-12-26 05:19 UTC](data/ja/new-articles-2026-12-26T05-19-06Z.csv) | 16 |
-| Chinese | `zh` | [2026-12-26 05:19 UTC](data/zh/new-articles-2026-12-26T05-19-06Z.csv) | 3 |
-| French | `fr` | [2026-12-26 05:19 UTC](data/fr/new-articles-2026-12-26T05-19-06Z.csv) | 2 |
-| German | `de` | [2026-12-26 05:19 UTC](data/de/new-articles-2026-12-26T05-19-06Z.csv) | 1 |
-| Russian | `ru` | [2026-12-26 05:19 UTC](data/ru/new-articles-2026-12-26T05-19-06Z.csv) | 5 |
-| Spanish | `es` | [2026-12-26 05:19 UTC](data/es/new-articles-2026-12-26T05-19-06Z.csv) | 5 |
-| Italian | `it` | [2026-12-26 02:21 UTC](data/it/new-articles-2026-12-26T02-21-29Z.csv) | 1 |
-| Portuguese | `pt` | [2026-12-26 05:19 UTC](data/pt/new-articles-2026-12-26T05-19-06Z.csv) | 2 |
-| Polish | `pl` | [2026-12-26 05:19 UTC](data/pl/new-articles-2026-12-26T05-19-06Z.csv) | 2 |
-| Arabic | `ar` | [2026-12-26 05:19 UTC](data/ar/new-articles-2026-12-26T05-19-06Z.csv) | 9 |
-| Persian | `fa` | [2026-12-26 05:19 UTC](data/fa/new-articles-2026-12-26T05-19-06Z.csv) | 2 |
+| English | `en` | [2026-12-26 06:21 UTC](data/en/new-articles-2026-12-26T06-21-03Z.csv) | 11 |
+| Japanese | `ja` | [2026-12-26 06:21 UTC](data/ja/new-articles-2026-12-26T06-21-03Z.csv) | 26 |
+| Chinese | `zh` | [2026-12-26 06:21 UTC](data/zh/new-articles-2026-12-26T06-21-03Z.csv) | 5 |
+| French | `fr` | [2026-12-26 06:21 UTC](data/fr/new-articles-2026-12-26T06-21-03Z.csv) | 1 |
+| German | `de` | [2026-12-26 06:21 UTC](data/de/new-articles-2026-12-26T06-21-03Z.csv) | 2 |
+| Russian | `ru` | [2026-12-26 06:21 UTC](data/ru/new-articles-2026-12-26T06-21-03Z.csv) | 5 |
+| Spanish | `es` | [2026-12-26 06:21 UTC](data/es/new-articles-2026-12-26T06-21-03Z.csv) | 2 |
+| Italian | `it` | [2026-12-26 06:21 UTC](data/it/new-articles-2026-12-26T06-21-03Z.csv) | 1 |
+| Portuguese | `pt` | [2026-12-26 06:21 UTC](data/pt/new-articles-2026-12-26T06-21-03Z.csv) | 9 |
+| Polish | `pl` | [2026-12-26 06:21 UTC](data/pl/new-articles-2026-12-26T06-21-03Z.csv) | 2 |
+| Arabic | `ar` | [2026-12-26 06:21 UTC](data/ar/new-articles-2026-12-26T06-21-03Z.csv) | 4 |
+| Persian | `fa` | [2026-12-26 06:21 UTC](data/fa/new-articles-2026-12-26T06-21-03Z.csv) | 10 |
 | Turkish | `tr` | [2026-12-26 01:22 UTC](data/tr/new-articles-2026-12-26T01-22-06Z.csv) | 1 |
-| Hebrew | `he` | [2026-12-26 05:19 UTC](data/he/new-articles-2026-12-26T05-19-06Z.csv) | 1 |
-| Swedish | `sv` | [2026-12-25 23:18 UTC](data/sv/new-articles-2026-12-25T23-18-52Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-26 05:19 UTC](data/nl/new-articles-2026-12-26T05-19-06Z.csv) | 1 |
-| Korean | `ko` | [2026-12-26 05:19 UTC](data/ko/new-articles-2026-12-26T05-19-06Z.csv) | 3 |
-| Indonesian | `id` | [2026-12-26 05:19 UTC](data/id/new-articles-2026-12-26T05-19-06Z.csv) | 6 |
-| Ukrainian | `uk` | [2026-12-26 05:19 UTC](data/uk/new-articles-2026-12-26T05-19-06Z.csv) | 3 |
+| Hebrew | `he` | [2026-12-26 06:21 UTC](data/he/new-articles-2026-12-26T06-21-03Z.csv) | 1 |
+| Swedish | `sv` | [2026-12-26 06:21 UTC](data/sv/new-articles-2026-12-26T06-21-03Z.csv) | 1 |
+| Dutch | `nl` | [2026-12-26 06:21 UTC](data/nl/new-articles-2026-12-26T06-21-03Z.csv) | 2 |
+| Korean | `ko` | [2026-12-26 06:21 UTC](data/ko/new-articles-2026-12-26T06-21-03Z.csv) | 4 |
+| Indonesian | `id` | [2026-12-26 06:21 UTC](data/id/new-articles-2026-12-26T06-21-03Z.csv) | 1 |
+| Ukrainian | `uk` | [2026-12-26 06:21 UTC](data/uk/new-articles-2026-12-26T06-21-03Z.csv) | 1 |
 | Vietnamese | `vi` | [2026-12-26 05:19 UTC](data/vi/new-articles-2026-12-26T05-19-06Z.csv) | 3 |
 
-## English (en) — 2026-12-26 05:19 UTC
+## English (en) — 2026-12-26 06:21 UTC
 
-New articles created between 2026-12-26 04:21 UTC and 2026-12-26 05:19 UTC.
+New articles created between 2026-12-26 05:19 UTC and 2026-12-26 06:21 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-26T05-19-06Z.csv)
+[Full CSV](data/en/new-articles-2026-12-26T06-21-03Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-26 04:22:26 | [Viktor Venüs](https://en.wikipedia.org/wiki/Viktor_Ven%C3%BCs) | [Red Phoenician](https://en.wikipedia.org/wiki/User:Red_Phoenician) | 3,836 |
-| 2026-12-26 04:38:54 | [2026–27 Montenegrin Second League](https://en.wikipedia.org/wiki/2026%E2%80%9327_Montenegrin_Second_League) | [LajurPustaka](https://en.wikipedia.org/wiki/User:LajurPustaka) | 2,289 |
-| 2026-12-26 04:43:59 | [Kurtziana](https://en.wikipedia.org/wiki/Kurtziana) | [Blucuriosity15](https://en.wikipedia.org/wiki/User:Blucuriosity15) | 4,698 |
-| 2026-12-26 04:44:56 | [Solokha (disambiguation)](https://en.wikipedia.org/wiki/Solokha_%28disambiguation%29) | [Aleksandr Grigoryev](https://en.wikipedia.org/wiki/User:Aleksandr_Grigoryev) | 2,296 |
-| 2026-12-26 04:46:50 | [Arelis](https://en.wikipedia.org/wiki/Arelis) | [Jehnny Jahnsen John](https://en.wikipedia.org/wiki/User:Jehnny_Jahnsen_John) | 298 |
-| 2026-12-26 04:50:07 | [USCGC Chandeleur (WPB-1319)](https://en.wikipedia.org/wiki/USCGC_Chandeleur_%28WPB-1319%29) | [Zackmann08](https://en.wikipedia.org/wiki/User:Zackmann08) | 8,149 |
-| 2026-12-26 04:53:10 | [Tasmanian Rugby](https://en.wikipedia.org/wiki/Tasmanian_Rugby) | [Adnilb](https://en.wikipedia.org/wiki/User:Adnilb) | 304 |
-| 2026-12-26 04:55:32 | [Beth Kokhe](https://en.wikipedia.org/wiki/Beth_Kokhe) | [Logosx127](https://en.wikipedia.org/wiki/User:Logosx127) | 278 |
-| 2026-12-26 04:55:43 | [St Vincent de Paul's Orphanages](https://en.wikipedia.org/wiki/St_Vincent_de_Paul%27s_Orphanages) | [Rangasyd](https://en.wikipedia.org/wiki/User:Rangasyd) | 28,206 |
-| 2026-12-26 04:58:46 | [Lisseth](https://en.wikipedia.org/wiki/Lisseth) | [Jehnny Jahnsen John](https://en.wikipedia.org/wiki/User:Jehnny_Jahnsen_John) | 291 |
-| 2026-12-26 04:59:10 | [1954 Eastern Washington Savages football team](https://en.wikipedia.org/wiki/1954_Eastern_Washington_Savages_football_team) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 7,749 |
-| 2026-12-26 05:04:40 | [Christmas Mutilator](https://en.wikipedia.org/wiki/Christmas_Mutilator) | [Ted DeSantis](https://en.wikipedia.org/wiki/User:Ted_DeSantis) | 6,708 |
-| 2026-12-26 05:18:39 | [Siege of Kayseri (1243)](https://en.wikipedia.org/wiki/Siege_of_Kayseri_%281243%29) | [NorthernShore](https://en.wikipedia.org/wiki/User:NorthernShore) | 2,803 |
+| 2026-12-26 05:24:08 | [Dominic Bruynseels](https://en.wikipedia.org/wiki/Dominic_Bruynseels) | [Holyisland](https://en.wikipedia.org/wiki/User:Holyisland) | 9,048 |
+| 2026-12-26 05:24:28 | [Paris Cafe (film)](https://en.wikipedia.org/wiki/Paris_Cafe_%28film%29) | [Kailash29792](https://en.wikipedia.org/wiki/User:Kailash29792) | 5,086 |
+| 2026-12-26 05:41:17 | [The Bioscope (newspaper)](https://en.wikipedia.org/wiki/The_Bioscope_%28newspaper%29) | [Tobyhoward](https://en.wikipedia.org/wiki/User:Tobyhoward) | 4,269 |
+| 2026-12-26 05:41:26 | [Promise (Eve 6 song)](https://en.wikipedia.org/wiki/Promise_%28Eve_6_song%29) | [Magatta](https://en.wikipedia.org/wiki/User:Magatta) | 7,401 |
+| 2026-12-26 05:45:31 | [Diego Maffia](https://en.wikipedia.org/wiki/Diego_Maffia) | [Robinson322](https://en.wikipedia.org/wiki/User:Robinson322) | 6,641 |
+| 2026-12-26 05:57:05 | [Divya Ganesh](https://en.wikipedia.org/wiki/Divya_Ganesh) | [Oceanreefhuman](https://en.wikipedia.org/wiki/User:Oceanreefhuman) | 9,852 |
+| 2026-12-26 05:59:54 | [Grosvenor Gallery Exhibition of 1890](https://en.wikipedia.org/wiki/Grosvenor_Gallery_Exhibition_of_1890) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 2,006 |
+| 2026-12-26 06:01:30 | [Diplommatina abiesiana](https://en.wikipedia.org/wiki/Diplommatina_abiesiana) | [Chengaustin3](https://en.wikipedia.org/wiki/User:Chengaustin3) | 3,081 |
+| 2026-12-26 06:17:39 | [Ram Kumar (director)](https://en.wikipedia.org/wiki/Ram_Kumar_%28director%29) | [H2226](https://en.wikipedia.org/wiki/User:H2226) | 8,130 |
+| 2026-12-26 06:18:08 | [Good Daughter, Gubok](https://en.wikipedia.org/wiki/Good_Daughter%2C_Gubok) | [Aidillia](https://en.wikipedia.org/wiki/User:Aidillia) | 6,027 |
+| 2026-12-26 06:20:24 | [Buddy Blevins](https://en.wikipedia.org/wiki/Buddy_Blevins) | [Centurion Seraph](https://en.wikipedia.org/wiki/User:Centurion_Seraph) | 4,526 |
