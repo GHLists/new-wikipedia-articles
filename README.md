@@ -13,44 +13,47 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-26 00:20 UTC](data/en/new-articles-2026-12-26T00-20-29Z.csv) | 12 |
-| Japanese | `ja` | [2026-12-26 00:20 UTC](data/ja/new-articles-2026-12-26T00-20-29Z.csv) | 8 |
-| Chinese | `zh` | [2026-12-26 00:20 UTC](data/zh/new-articles-2026-12-26T00-20-29Z.csv) | 3 |
-| French | `fr` | [2026-12-26 00:20 UTC](data/fr/new-articles-2026-12-26T00-20-29Z.csv) | 8 |
-| German | `de` | [2026-12-26 00:20 UTC](data/de/new-articles-2026-12-26T00-20-29Z.csv) | 9 |
-| Russian | `ru` | [2026-12-26 00:20 UTC](data/ru/new-articles-2026-12-26T00-20-29Z.csv) | 5 |
-| Spanish | `es` | [2026-12-26 00:20 UTC](data/es/new-articles-2026-12-26T00-20-29Z.csv) | 9 |
-| Italian | `it` | [2026-12-26 00:20 UTC](data/it/new-articles-2026-12-26T00-20-29Z.csv) | 3 |
-| Portuguese | `pt` | [2026-12-26 00:20 UTC](data/pt/new-articles-2026-12-26T00-20-29Z.csv) | 2 |
-| Polish | `pl` | [2026-12-26 00:20 UTC](data/pl/new-articles-2026-12-26T00-20-29Z.csv) | 5 |
-| Arabic | `ar` | [2026-12-26 00:20 UTC](data/ar/new-articles-2026-12-26T00-20-29Z.csv) | 14 |
-| Persian | `fa` | [2026-12-26 00:20 UTC](data/fa/new-articles-2026-12-26T00-20-29Z.csv) | 4 |
-| Turkish | `tr` | [2026-12-26 00:20 UTC](data/tr/new-articles-2026-12-26T00-20-29Z.csv) | 6 |
+| English | `en` | [2026-12-26 01:22 UTC](data/en/new-articles-2026-12-26T01-22-06Z.csv) | 15 |
+| Japanese | `ja` | [2026-12-26 01:22 UTC](data/ja/new-articles-2026-12-26T01-22-06Z.csv) | 12 |
+| Chinese | `zh` | [2026-12-26 01:22 UTC](data/zh/new-articles-2026-12-26T01-22-06Z.csv) | 3 |
+| French | `fr` | [2026-12-26 01:22 UTC](data/fr/new-articles-2026-12-26T01-22-06Z.csv) | 5 |
+| German | `de` | [2026-12-26 01:22 UTC](data/de/new-articles-2026-12-26T01-22-06Z.csv) | 13 |
+| Russian | `ru` | [2026-12-26 01:22 UTC](data/ru/new-articles-2026-12-26T01-22-06Z.csv) | 10 |
+| Spanish | `es` | [2026-12-26 01:22 UTC](data/es/new-articles-2026-12-26T01-22-06Z.csv) | 13 |
+| Italian | `it` | [2026-12-26 01:22 UTC](data/it/new-articles-2026-12-26T01-22-06Z.csv) | 2 |
+| Portuguese | `pt` | [2026-12-26 01:22 UTC](data/pt/new-articles-2026-12-26T01-22-06Z.csv) | 5 |
+| Polish | `pl` | [2026-12-26 01:22 UTC](data/pl/new-articles-2026-12-26T01-22-06Z.csv) | 1 |
+| Arabic | `ar` | [2026-12-26 01:22 UTC](data/ar/new-articles-2026-12-26T01-22-06Z.csv) | 3 |
+| Persian | `fa` | [2026-12-26 01:22 UTC](data/fa/new-articles-2026-12-26T01-22-06Z.csv) | 3 |
+| Turkish | `tr` | [2026-12-26 01:22 UTC](data/tr/new-articles-2026-12-26T01-22-06Z.csv) | 1 |
 | Hebrew | `he` | [2026-12-26 00:20 UTC](data/he/new-articles-2026-12-26T00-20-29Z.csv) | 1 |
 | Swedish | `sv` | [2026-12-25 23:18 UTC](data/sv/new-articles-2026-12-25T23-18-52Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-26 00:20 UTC](data/nl/new-articles-2026-12-26T00-20-29Z.csv) | 13 |
-| Korean | `ko` | [2026-12-26 00:20 UTC](data/ko/new-articles-2026-12-26T00-20-29Z.csv) | 1 |
-| Indonesian | `id` | [2026-12-25 23:18 UTC](data/id/new-articles-2026-12-25T23-18-52Z.csv) | 1 |
-| Ukrainian | `uk` | [2026-12-26 00:20 UTC](data/uk/new-articles-2026-12-26T00-20-29Z.csv) | 5 |
-| Vietnamese | `vi` | [2026-12-25 22:20 UTC](data/vi/new-articles-2026-12-25T22-20-22Z.csv) | 1 |
+| Dutch | `nl` | [2026-12-26 01:22 UTC](data/nl/new-articles-2026-12-26T01-22-06Z.csv) | 2 |
+| Korean | `ko` | [2026-12-26 01:22 UTC](data/ko/new-articles-2026-12-26T01-22-06Z.csv) | 1 |
+| Indonesian | `id` | [2026-12-26 01:22 UTC](data/id/new-articles-2026-12-26T01-22-06Z.csv) | 3 |
+| Ukrainian | `uk` | [2026-12-26 01:22 UTC](data/uk/new-articles-2026-12-26T01-22-06Z.csv) | 4 |
+| Vietnamese | `vi` | [2026-12-26 01:22 UTC](data/vi/new-articles-2026-12-26T01-22-06Z.csv) | 1 |
 
-## English (en) — 2026-12-26 00:20 UTC
+## English (en) — 2026-12-26 01:22 UTC
 
-New articles created between 2026-12-25 23:18 UTC and 2026-12-26 00:20 UTC.
+New articles created between 2026-12-26 00:20 UTC and 2026-12-26 01:22 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-26T00-20-29Z.csv)
+[Full CSV](data/en/new-articles-2026-12-26T01-22-06Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-25 23:19:32 | [HMS Roebuck (1704)](https://en.wikipedia.org/wiki/HMS_Roebuck_%281704%29) | [Sturmvogel 66](https://en.wikipedia.org/wiki/User:Sturmvogel_66) | 3,371 |
-| 2026-12-25 23:20:27 | [Promethei Mons](https://en.wikipedia.org/wiki/Promethei_Mons) | [WXchaser](https://en.wikipedia.org/wiki/User:WXchaser) | 1,089 |
-| 2026-12-25 23:28:13 | [Marcel Budală](https://en.wikipedia.org/wiki/Marcel_Budal%C4%83) | [Raduspak](https://en.wikipedia.org/wiki/User:Raduspak) | 6,783 |
-| 2026-12-25 23:31:38 | [The Flying Sword](https://en.wikipedia.org/wiki/The_Flying_Sword) | [Sevilledade](https://en.wikipedia.org/wiki/User:Sevilledade) | 1,665 |
-| 2026-12-25 23:34:55 | [Laroprovstat](https://en.wikipedia.org/wiki/Laroprovstat) | [Buidhe](https://en.wikipedia.org/wiki/User:Buidhe) | 1,689 |
-| 2026-12-25 23:39:24 | [2026–27 Svenska Cupen](https://en.wikipedia.org/wiki/2026%E2%80%9327_Svenska_Cupen) | [LajurPustaka](https://en.wikipedia.org/wiki/User:LajurPustaka) | 1,319 |
-| 2026-12-25 23:48:05 | [UFC Fight Night 301](https://en.wikipedia.org/wiki/UFC_Fight_Night_301) | [Marty2Hotty](https://en.wikipedia.org/wiki/User:Marty2Hotty) | 2,908 |
-| 2026-12-25 23:58:11 | [James Harvey Robertson](https://en.wikipedia.org/wiki/James_Harvey_Robertson) | [Guerreroast](https://en.wikipedia.org/wiki/User:Guerreroast) | 11,110 |
-| 2026-12-26 00:02:34 | [Strange Torpedo](https://en.wikipedia.org/wiki/Strange_Torpedo) | [Lofi Gurl](https://en.wikipedia.org/wiki/User:Lofi_Gurl) | 1,627 |
-| 2026-12-26 00:05:00 | [Conor O'Driscoll](https://en.wikipedia.org/wiki/Conor_O%27Driscoll) | [CorkMan](https://en.wikipedia.org/wiki/User:CorkMan) | 6,000 |
-| 2026-12-26 00:06:07 | [The Enchanted Dates](https://en.wikipedia.org/wiki/The_Enchanted_Dates) | [Sevilledade](https://en.wikipedia.org/wiki/User:Sevilledade) | 1,879 |
-| 2026-12-26 00:08:59 | [Cecil Johnson (American football, born 1921)](https://en.wikipedia.org/wiki/Cecil_Johnson_%28American_football%2C_born_1921%29) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 3,303 |
+| 2026-12-26 00:37:56 | [The Iron Tree (Deng novel)](https://en.wikipedia.org/wiki/The_Iron_Tree_%28Deng_novel%29) | [Sevilledade](https://en.wikipedia.org/wiki/User:Sevilledade) | 2,187 |
+| 2026-12-26 00:48:55 | [Співають всі](https://en.wikipedia.org/wiki/%D0%A1%D0%BF%D1%96%D0%B2%D0%B0%D1%8E%D1%82%D1%8C_%D0%B2%D1%81%D1%96) | [ЛюБарсика*^](https://en.wikipedia.org/wiki/User:%D0%9B%D1%8E%D0%91%D0%B0%D1%80%D1%81%D0%B8%D0%BA%D0%B0%2A%5E) | 14,015 |
+| 2026-12-26 00:53:00 | [Jin-seok](https://en.wikipedia.org/wiki/Jin-seok) | [Explicit](https://en.wikipedia.org/wiki/User:Explicit) | 474 |
+| 2026-12-26 00:55:23 | [Laurie Joseph Vitt](https://en.wikipedia.org/wiki/Laurie_Joseph_Vitt) | [UtherSRG](https://en.wikipedia.org/wiki/User:UtherSRG) | 88 |
+| 2026-12-26 00:55:33 | [Adrian Antonio Garda](https://en.wikipedia.org/wiki/Adrian_Antonio_Garda) | [UtherSRG](https://en.wikipedia.org/wiki/User:UtherSRG) | 88 |
+| 2026-12-26 00:55:35 | [Daniel Oliveira Mesquita](https://en.wikipedia.org/wiki/Daniel_Oliveira_Mesquita) | [UtherSRG](https://en.wikipedia.org/wiki/User:UtherSRG) | 88 |
+| 2026-12-26 00:55:36 | [Frederico Gustavo Rodrigues França](https://en.wikipedia.org/wiki/Frederico_Gustavo_Rodrigues_Fran%C3%A7a) | [UtherSRG](https://en.wikipedia.org/wiki/User:UtherSRG) | 88 |
+| 2026-12-26 00:59:57 | [Niggerfish](https://en.wikipedia.org/wiki/Niggerfish) | [ToBeFree](https://en.wikipedia.org/wiki/User:ToBeFree) | 0 |
+| 2026-12-26 01:10:22 | [Hour and Twenty](https://en.wikipedia.org/wiki/Hour_and_Twenty) | [Asqueladd](https://en.wikipedia.org/wiki/User:Asqueladd) | 4,978 |
+| 2026-12-26 01:11:34 | [Patrick Sangwa](https://en.wikipedia.org/wiki/Patrick_Sangwa) | [NouveauSarfas](https://en.wikipedia.org/wiki/User:NouveauSarfas) | 6,314 |
+| 2026-12-26 01:15:23 | [Santiago J. Sánchez-Pacheco](https://en.wikipedia.org/wiki/Santiago_J._S%C3%A1nchez-Pacheco) | [UtherSRG](https://en.wikipedia.org/wiki/User:UtherSRG) | 88 |
+| 2026-12-26 01:15:25 | [Vanessa Aguirre-Peñafiel](https://en.wikipedia.org/wiki/Vanessa_Aguirre-Pe%C3%B1afiel) | [UtherSRG](https://en.wikipedia.org/wiki/User:UtherSRG) | 88 |
+| 2026-12-26 01:17:33 | [Tiffany M. Doan](https://en.wikipedia.org/wiki/Tiffany_M._Doan) | [UtherSRG](https://en.wikipedia.org/wiki/User:UtherSRG) | 88 |
+| 2026-12-26 01:17:35 | [Laura Verrastro](https://en.wikipedia.org/wiki/Laura_Verrastro) | [UtherSRG](https://en.wikipedia.org/wiki/User:UtherSRG) | 88 |
+| 2026-12-26 01:18:23 | [Billy Wilson (American football, born 1911)](https://en.wikipedia.org/wiki/Billy_Wilson_%28American_football%2C_born_1911%29) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 3,208 |
