@@ -13,50 +13,49 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-26 21:18 UTC](data/en/new-articles-2026-12-26T21-18-41Z.csv) | 18 |
-| Japanese | `ja` | [2026-12-26 21:18 UTC](data/ja/new-articles-2026-12-26T21-18-41Z.csv) | 14 |
-| Chinese | `zh` | [2026-12-26 21:18 UTC](data/zh/new-articles-2026-12-26T21-18-41Z.csv) | 3 |
-| French | `fr` | [2026-12-26 21:18 UTC](data/fr/new-articles-2026-12-26T21-18-41Z.csv) | 6 |
-| German | `de` | [2026-12-26 21:18 UTC](data/de/new-articles-2026-12-26T21-18-41Z.csv) | 19 |
-| Russian | `ru` | [2026-12-26 21:18 UTC](data/ru/new-articles-2026-12-26T21-18-41Z.csv) | 12 |
-| Spanish | `es` | [2026-12-26 21:18 UTC](data/es/new-articles-2026-12-26T21-18-41Z.csv) | 9 |
-| Italian | `it` | [2026-12-26 21:18 UTC](data/it/new-articles-2026-12-26T21-18-41Z.csv) | 6 |
-| Portuguese | `pt` | [2026-12-26 21:18 UTC](data/pt/new-articles-2026-12-26T21-18-41Z.csv) | 7 |
-| Polish | `pl` | [2026-12-26 21:18 UTC](data/pl/new-articles-2026-12-26T21-18-41Z.csv) | 6 |
-| Arabic | `ar` | [2026-12-26 21:18 UTC](data/ar/new-articles-2026-12-26T21-18-41Z.csv) | 18 |
-| Persian | `fa` | [2026-12-26 21:18 UTC](data/fa/new-articles-2026-12-26T21-18-41Z.csv) | 11 |
-| Turkish | `tr` | [2026-12-26 21:18 UTC](data/tr/new-articles-2026-12-26T21-18-41Z.csv) | 3 |
-| Hebrew | `he` | [2026-12-26 21:18 UTC](data/he/new-articles-2026-12-26T21-18-41Z.csv) | 13 |
-| Swedish | `sv` | [2026-12-26 21:18 UTC](data/sv/new-articles-2026-12-26T21-18-41Z.csv) | 2 |
-| Dutch | `nl` | [2026-12-26 21:18 UTC](data/nl/new-articles-2026-12-26T21-18-41Z.csv) | 7 |
+| English | `en` | [2026-12-26 22:21 UTC](data/en/new-articles-2026-12-26T22-21-16Z.csv) | 17 |
+| Japanese | `ja` | [2026-12-26 22:21 UTC](data/ja/new-articles-2026-12-26T22-21-16Z.csv) | 5 |
+| Chinese | `zh` | [2026-12-26 22:21 UTC](data/zh/new-articles-2026-12-26T22-21-16Z.csv) | 7 |
+| French | `fr` | [2026-12-26 22:21 UTC](data/fr/new-articles-2026-12-26T22-21-16Z.csv) | 9 |
+| German | `de` | [2026-12-26 22:21 UTC](data/de/new-articles-2026-12-26T22-21-16Z.csv) | 19 |
+| Russian | `ru` | [2026-12-26 22:21 UTC](data/ru/new-articles-2026-12-26T22-21-16Z.csv) | 7 |
+| Spanish | `es` | [2026-12-26 22:21 UTC](data/es/new-articles-2026-12-26T22-21-16Z.csv) | 23 |
+| Italian | `it` | [2026-12-26 22:21 UTC](data/it/new-articles-2026-12-26T22-21-16Z.csv) | 3 |
+| Portuguese | `pt` | [2026-12-26 22:21 UTC](data/pt/new-articles-2026-12-26T22-21-16Z.csv) | 5 |
+| Polish | `pl` | [2026-12-26 22:21 UTC](data/pl/new-articles-2026-12-26T22-21-16Z.csv) | 7 |
+| Arabic | `ar` | [2026-12-26 22:21 UTC](data/ar/new-articles-2026-12-26T22-21-16Z.csv) | 25 |
+| Persian | `fa` | [2026-12-26 22:21 UTC](data/fa/new-articles-2026-12-26T22-21-16Z.csv) | 3 |
+| Turkish | `tr` | [2026-12-26 22:21 UTC](data/tr/new-articles-2026-12-26T22-21-16Z.csv) | 4 |
+| Hebrew | `he` | [2026-12-26 22:21 UTC](data/he/new-articles-2026-12-26T22-21-16Z.csv) | 3 |
+| Swedish | `sv` | [2026-12-26 22:21 UTC](data/sv/new-articles-2026-12-26T22-21-16Z.csv) | 4 |
+| Dutch | `nl` | [2026-12-26 22:21 UTC](data/nl/new-articles-2026-12-26T22-21-16Z.csv) | 6 |
 | Korean | `ko` | [2026-12-26 17:20 UTC](data/ko/new-articles-2026-12-26T17-20-11Z.csv) | 1 |
-| Indonesian | `id` | [2026-12-26 17:20 UTC](data/id/new-articles-2026-12-26T17-20-11Z.csv) | 4 |
-| Ukrainian | `uk` | [2026-12-26 21:18 UTC](data/uk/new-articles-2026-12-26T21-18-41Z.csv) | 22 |
+| Indonesian | `id` | [2026-12-26 22:21 UTC](data/id/new-articles-2026-12-26T22-21-16Z.csv) | 1 |
+| Ukrainian | `uk` | [2026-12-26 22:21 UTC](data/uk/new-articles-2026-12-26T22-21-16Z.csv) | 29 |
 | Vietnamese | `vi` | [2026-12-26 20:22 UTC](data/vi/new-articles-2026-12-26T20-22-10Z.csv) | 1 |
 
-## English (en) — 2026-12-26 21:18 UTC
+## English (en) — 2026-12-26 22:21 UTC
 
-New articles created between 2026-12-26 20:22 UTC and 2026-12-26 21:18 UTC.
+New articles created between 2026-12-26 21:18 UTC and 2026-12-26 22:21 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-26T21-18-41Z.csv)
+[Full CSV](data/en/new-articles-2026-12-26T22-21-16Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-26 20:26:24 | [USCGC Cuttyhunk (WPB-1322)](https://en.wikipedia.org/wiki/USCGC_Cuttyhunk_%28WPB-1322%29) | [Zackmann08](https://en.wikipedia.org/wiki/User:Zackmann08) | 7,115 |
-| 2026-12-26 20:26:33 | [Yu Cheng (statistician)](https://en.wikipedia.org/wiki/Yu_Cheng_%28statistician%29) | [David Eppstein](https://en.wikipedia.org/wiki/User:David_Eppstein) | 3,080 |
-| 2026-12-26 20:27:03 | [John J. Volk](https://en.wikipedia.org/wiki/John_J._Volk) | [Penale52](https://en.wikipedia.org/wiki/User:Penale52) | 5,079 |
-| 2026-12-26 20:33:43 | [Wales Congress in Support of Mining Communities](https://en.wikipedia.org/wiki/Wales_Congress_in_Support_of_Mining_Communities) | [JacGawr](https://en.wikipedia.org/wiki/User:JacGawr) | 11,109 |
-| 2026-12-26 20:34:21 | [Lowndes Shingler](https://en.wikipedia.org/wiki/Lowndes_Shingler) | [Cbl62](https://en.wikipedia.org/wiki/User:Cbl62) | 3,282 |
-| 2026-12-26 20:36:51 | [Trapezium-type multiple system](https://en.wikipedia.org/wiki/Trapezium-type_multiple_system) | [Shocksingularity](https://en.wikipedia.org/wiki/User:Shocksingularity) | 8,855 |
-| 2026-12-26 20:38:33 | [Henry Hubbell](https://en.wikipedia.org/wiki/Henry_Hubbell) | [Tassedethe](https://en.wikipedia.org/wiki/User:Tassedethe) | 275 |
-| 2026-12-26 20:39:32 | [Big Eight Conference Men's Basketball Coach of the Year](https://en.wikipedia.org/wiki/Big_Eight_Conference_Men%27s_Basketball_Coach_of_the_Year) | [SportsGuy789](https://en.wikipedia.org/wiki/User:SportsGuy789) | 36,196 |
-| 2026-12-26 20:39:44 | [Ming Yu](https://en.wikipedia.org/wiki/Ming_Yu) | [Expandinglight5](https://en.wikipedia.org/wiki/User:Expandinglight5) | 3,556 |
-| 2026-12-26 20:44:26 | [Ganos Fault](https://en.wikipedia.org/wiki/Ganos_Fault) | [Muhammet Fatih Doğan](https://en.wikipedia.org/wiki/User:Muhammet_Fatih_Do%C4%9Fan) | 2,499 |
-| 2026-12-26 20:52:30 | [GIRLJUNK MIXTAPE](https://en.wikipedia.org/wiki/GIRLJUNK_MIXTAPE) | [Trainsskyscrapers](https://en.wikipedia.org/wiki/User:Trainsskyscrapers) | 4,065 |
-| 2026-12-26 20:56:55 | [2023 British Junior Supersport Championship](https://en.wikipedia.org/wiki/2023_British_Junior_Supersport_Championship) | [TreeRoot6663](https://en.wikipedia.org/wiki/User:TreeRoot6663) | 22,573 |
-| 2026-12-26 20:57:38 | [Emmeline Cadbury](https://en.wikipedia.org/wiki/Emmeline_Cadbury) | [BJCHK](https://en.wikipedia.org/wiki/User:BJCHK) | 11,392 |
-| 2026-12-26 21:04:41 | [2005–06 FC Zürich season](https://en.wikipedia.org/wiki/2005%E2%80%9306_FC_Z%C3%BCrich_season) | [Huligan0](https://en.wikipedia.org/wiki/User:Huligan0) | 9,215 |
-| 2026-12-26 21:08:01 | [Herad, Buskerud](https://en.wikipedia.org/wiki/Herad%2C_Buskerud) | [Jay1279](https://en.wikipedia.org/wiki/User:Jay1279) | 2,351 |
-| 2026-12-26 21:08:44 | [Mara Guil](https://en.wikipedia.org/wiki/Mara_Guil) | [Asqueladd](https://en.wikipedia.org/wiki/User:Asqueladd) | 7,465 |
-| 2026-12-26 21:11:54 | [Max de Diesbach](https://en.wikipedia.org/wiki/Max_de_Diesbach) | [Theanonymoustypist](https://en.wikipedia.org/wiki/User:Theanonymoustypist) | 3,478 |
-| 2026-12-26 21:18:09 | [Elaine Heffner](https://en.wikipedia.org/wiki/Elaine_Heffner) | [Thriley](https://en.wikipedia.org/wiki/User:Thriley) | 443 |
+| 2026-12-26 21:19:27 | [Cystobactamid](https://en.wikipedia.org/wiki/Cystobactamid) | [Meodipt](https://en.wikipedia.org/wiki/User:Meodipt) | 7,828 |
+| 2026-12-26 21:25:34 | [Peter Remigius](https://en.wikipedia.org/wiki/Peter_Remigius) | [Thriley](https://en.wikipedia.org/wiki/User:Thriley) | 421 |
+| 2026-12-26 21:28:26 | [2022 WPT Argentina Master](https://en.wikipedia.org/wiki/2022_WPT_Argentina_Master) | [ForçaSLB](https://en.wikipedia.org/wiki/User:For%C3%A7aSLB) | 25,306 |
+| 2026-12-26 21:28:27 | [Chad Todhunter](https://en.wikipedia.org/wiki/Chad_Todhunter) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 4,274 |
+| 2026-12-26 21:29:07 | [Henry Northrop](https://en.wikipedia.org/wiki/Henry_Northrop) | [Tassedethe](https://en.wikipedia.org/wiki/User:Tassedethe) | 215 |
+| 2026-12-26 21:31:59 | [Levan Tielidze](https://en.wikipedia.org/wiki/Levan_Tielidze) | [GagaMumladze2020](https://en.wikipedia.org/wiki/User:GagaMumladze2020) | 1,226 |
+| 2026-12-26 21:33:24 | [Doyle Willis](https://en.wikipedia.org/wiki/Doyle_Willis) | [Koala15](https://en.wikipedia.org/wiki/User:Koala15) | 2,924 |
+| 2026-12-26 21:38:27 | [Idoia Sagastizabal](https://en.wikipedia.org/wiki/Idoia_Sagastizabal) | [Obi2canibe](https://en.wikipedia.org/wiki/User:Obi2canibe) | 6,425 |
+| 2026-12-26 21:45:54 | [Selin Cemal](https://en.wikipedia.org/wiki/Selin_Cemal) | [24Anonymous](https://en.wikipedia.org/wiki/User:24Anonymous) | 9,630 |
+| 2026-12-26 21:47:47 | [Rob Woods (American football)](https://en.wikipedia.org/wiki/Rob_Woods_%28American_football%29) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 10,273 |
+| 2026-12-26 21:49:46 | [The Beech](https://en.wikipedia.org/wiki/The_Beech) | [Mmberney](https://en.wikipedia.org/wiki/User:Mmberney) | 7,604 |
+| 2026-12-26 21:50:35 | [2026–27 Championnat National 2](https://en.wikipedia.org/wiki/2026%E2%80%9327_Championnat_National_2) | [LajurPustaka](https://en.wikipedia.org/wiki/User:LajurPustaka) | 2,803 |
+| 2026-12-26 21:59:04 | [Stefanie Wernet](https://en.wikipedia.org/wiki/Stefanie_Wernet) | [Cilidus](https://en.wikipedia.org/wiki/User:Cilidus) | 1,823 |
+| 2026-12-26 22:11:58 | [List of video games released in 1981](https://en.wikipedia.org/wiki/List_of_video_games_released_in_1981) | [Andrzejbanas](https://en.wikipedia.org/wiki/User:Andrzejbanas) | 14,453 |
+| 2026-12-26 22:15:16 | [Shenzhen Cloud of Innovation Center](https://en.wikipedia.org/wiki/Shenzhen_Cloud_of_Innovation_Center) | [JeyReydar97](https://en.wikipedia.org/wiki/User:JeyReydar97) | 7,575 |
+| 2026-12-26 22:20:21 | [Athanasia (disambiguation)](https://en.wikipedia.org/wiki/Athanasia_%28disambiguation%29) | [Mahagaja](https://en.wikipedia.org/wiki/User:Mahagaja) | 288 |
+| 2026-12-26 22:20:49 | [List of UCLA Bruins starting quarterbacks](https://en.wikipedia.org/wiki/List_of_UCLA_Bruins_starting_quarterbacks) | [Cbl62](https://en.wikipedia.org/wiki/User:Cbl62) | 4,279 |
