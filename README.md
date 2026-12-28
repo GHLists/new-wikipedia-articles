@@ -13,67 +13,45 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-28 10:18 UTC](data/en/new-articles-2026-12-28T10-18-40Z.csv) | 35 |
-| Japanese | `ja` | [2026-12-28 10:18 UTC](data/ja/new-articles-2026-12-28T10-18-40Z.csv) | 11 |
-| Chinese | `zh` | [2026-12-28 10:18 UTC](data/zh/new-articles-2026-12-28T10-18-40Z.csv) | 8 |
-| French | `fr` | [2026-12-28 10:18 UTC](data/fr/new-articles-2026-12-28T10-18-40Z.csv) | 11 |
-| German | `de` | [2026-12-28 10:18 UTC](data/de/new-articles-2026-12-28T10-18-40Z.csv) | 11 |
-| Russian | `ru` | [2026-12-28 10:18 UTC](data/ru/new-articles-2026-12-28T10-18-40Z.csv) | 14 |
-| Spanish | `es` | [2026-12-28 10:18 UTC](data/es/new-articles-2026-12-28T10-18-40Z.csv) | 6 |
-| Italian | `it` | [2026-12-28 10:18 UTC](data/it/new-articles-2026-12-28T10-18-40Z.csv) | 9 |
+| English | `en` | [2026-12-28 11:19 UTC](data/en/new-articles-2026-12-28T11-19-57Z.csv) | 13 |
+| Japanese | `ja` | [2026-12-28 11:19 UTC](data/ja/new-articles-2026-12-28T11-19-57Z.csv) | 9 |
+| Chinese | `zh` | [2026-12-28 11:19 UTC](data/zh/new-articles-2026-12-28T11-19-57Z.csv) | 48 |
+| French | `fr` | [2026-12-28 11:19 UTC](data/fr/new-articles-2026-12-28T11-19-57Z.csv) | 6 |
+| German | `de` | [2026-12-28 11:19 UTC](data/de/new-articles-2026-12-28T11-19-57Z.csv) | 21 |
+| Russian | `ru` | [2026-12-28 11:19 UTC](data/ru/new-articles-2026-12-28T11-19-57Z.csv) | 9 |
+| Spanish | `es` | [2026-12-28 11:19 UTC](data/es/new-articles-2026-12-28T11-19-57Z.csv) | 3 |
+| Italian | `it` | [2026-12-28 11:19 UTC](data/it/new-articles-2026-12-28T11-19-57Z.csv) | 10 |
 | Portuguese | `pt` | [2026-12-28 08:19 UTC](data/pt/new-articles-2026-12-28T08-19-38Z.csv) | 1 |
-| Polish | `pl` | [2026-12-28 10:18 UTC](data/pl/new-articles-2026-12-28T10-18-40Z.csv) | 5 |
-| Arabic | `ar` | [2026-12-28 10:18 UTC](data/ar/new-articles-2026-12-28T10-18-40Z.csv) | 12 |
-| Persian | `fa` | [2026-12-28 10:18 UTC](data/fa/new-articles-2026-12-28T10-18-40Z.csv) | 9 |
-| Turkish | `tr` | [2026-12-28 10:18 UTC](data/tr/new-articles-2026-12-28T10-18-40Z.csv) | 3 |
-| Hebrew | `he` | [2026-12-28 10:18 UTC](data/he/new-articles-2026-12-28T10-18-40Z.csv) | 7 |
-| Swedish | `sv` | [2026-12-28 10:18 UTC](data/sv/new-articles-2026-12-28T10-18-40Z.csv) | 4 |
-| Dutch | `nl` | [2026-12-28 10:18 UTC](data/nl/new-articles-2026-12-28T10-18-40Z.csv) | 11 |
-| Korean | `ko` | [2026-12-28 10:18 UTC](data/ko/new-articles-2026-12-28T10-18-40Z.csv) | 25 |
-| Indonesian | `id` | [2026-12-28 10:18 UTC](data/id/new-articles-2026-12-28T10-18-40Z.csv) | 7 |
-| Ukrainian | `uk` | [2026-12-28 10:18 UTC](data/uk/new-articles-2026-12-28T10-18-40Z.csv) | 7 |
-| Vietnamese | `vi` | [2026-12-28 10:18 UTC](data/vi/new-articles-2026-12-28T10-18-40Z.csv) | 3 |
+| Polish | `pl` | [2026-12-28 11:19 UTC](data/pl/new-articles-2026-12-28T11-19-57Z.csv) | 4 |
+| Arabic | `ar` | [2026-12-28 11:19 UTC](data/ar/new-articles-2026-12-28T11-19-57Z.csv) | 16 |
+| Persian | `fa` | [2026-12-28 11:19 UTC](data/fa/new-articles-2026-12-28T11-19-57Z.csv) | 4 |
+| Turkish | `tr` | [2026-12-28 11:19 UTC](data/tr/new-articles-2026-12-28T11-19-57Z.csv) | 72 |
+| Hebrew | `he` | [2026-12-28 11:19 UTC](data/he/new-articles-2026-12-28T11-19-57Z.csv) | 4 |
+| Swedish | `sv` | [2026-12-28 11:19 UTC](data/sv/new-articles-2026-12-28T11-19-57Z.csv) | 5 |
+| Dutch | `nl` | [2026-12-28 11:19 UTC](data/nl/new-articles-2026-12-28T11-19-57Z.csv) | 8 |
+| Korean | `ko` | [2026-12-28 11:19 UTC](data/ko/new-articles-2026-12-28T11-19-57Z.csv) | 2 |
+| Indonesian | `id` | [2026-12-28 11:19 UTC](data/id/new-articles-2026-12-28T11-19-57Z.csv) | 8 |
+| Ukrainian | `uk` | [2026-12-28 11:19 UTC](data/uk/new-articles-2026-12-28T11-19-57Z.csv) | 23 |
+| Vietnamese | `vi` | [2026-12-28 11:19 UTC](data/vi/new-articles-2026-12-28T11-19-57Z.csv) | 5 |
 
-## English (en) — 2026-12-28 10:18 UTC
+## English (en) — 2026-12-28 11:19 UTC
 
-New articles created between 2026-12-28 09:19 UTC and 2026-12-28 10:18 UTC.
+New articles created between 2026-12-28 10:18 UTC and 2026-12-28 11:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-28T10-18-40Z.csv)
+[Full CSV](data/en/new-articles-2026-12-28T11-19-57Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-28 09:21:44 | [Jonathan Burke (jockey)](https://en.wikipedia.org/wiki/Jonathan_Burke_%28jockey%29) | [Southdevonian](https://en.wikipedia.org/wiki/User:Southdevonian) | 6,394 |
-| 2026-12-28 09:24:40 | [Volleyball at the 2025 Summer World University Games – Men's tournament](https://en.wikipedia.org/wiki/Volleyball_at_the_2025_Summer_World_University_Games_%E2%80%93_Men%27s_tournament) | [Stojan212](https://en.wikipedia.org/wiki/User:Stojan212) | 26,758 |
-| 2026-12-28 09:25:13 | [Volleyball at the 2025 Summer World University Games – Women's tournament](https://en.wikipedia.org/wiki/Volleyball_at_the_2025_Summer_World_University_Games_%E2%80%93_Women%27s_tournament) | [Stojan212](https://en.wikipedia.org/wiki/User:Stojan212) | 27,550 |
-| 2026-12-28 09:26:26 | [Kurayoshi Takara](https://en.wikipedia.org/wiki/Kurayoshi_Takara) | [Vietanh2507](https://en.wikipedia.org/wiki/User:Vietanh2507) | 14,176 |
-| 2026-12-28 09:26:41 | [Mike Toomey](https://en.wikipedia.org/wiki/Mike_Toomey) | [Koala15](https://en.wikipedia.org/wiki/User:Koala15) | 1,216 |
-| 2026-12-28 09:27:17 | [Aname nigrochelicera](https://en.wikipedia.org/wiki/Aname_nigrochelicera) | [Bhinkins](https://en.wikipedia.org/wiki/User:Bhinkins) | 1,380 |
-| 2026-12-28 09:27:21 | [Pawan Reley](https://en.wikipedia.org/wiki/Pawan_Reley) | [The BO77!](https://en.wikipedia.org/wiki/User:The_BO77%21) | 3,235 |
-| 2026-12-28 09:28:05 | [Aname nigrotarsa](https://en.wikipedia.org/wiki/Aname_nigrotarsa) | [Bhinkins](https://en.wikipedia.org/wiki/User:Bhinkins) | 1,368 |
-| 2026-12-28 09:28:39 | [Aname occivillosa](https://en.wikipedia.org/wiki/Aname_occivillosa) | [Bhinkins](https://en.wikipedia.org/wiki/User:Bhinkins) | 1,371 |
-| 2026-12-28 09:28:56 | [Better Late Than Never (Romeo Santos and Prince Royce song)](https://en.wikipedia.org/wiki/Better_Late_Than_Never_%28Romeo_Santos_and_Prince_Royce_song%29) | [DominicanWikiEdit1996](https://en.wikipedia.org/wiki/User:DominicanWikiEdit1996) | 2,591 |
-| 2026-12-28 09:29:20 | [Aname olkola](https://en.wikipedia.org/wiki/Aname_olkola) | [Bhinkins](https://en.wikipedia.org/wiki/User:Bhinkins) | 1,356 |
-| 2026-12-28 09:30:12 | [Aname platensis](https://en.wikipedia.org/wiki/Aname_platensis) | [Bhinkins](https://en.wikipedia.org/wiki/User:Bhinkins) | 1,365 |
-| 2026-12-28 09:30:59 | [Aname pyroensis](https://en.wikipedia.org/wiki/Aname_pyroensis) | [Bhinkins](https://en.wikipedia.org/wiki/User:Bhinkins) | 1,365 |
-| 2026-12-28 09:31:53 | [Aname rubrochelicera](https://en.wikipedia.org/wiki/Aname_rubrochelicera) | [Bhinkins](https://en.wikipedia.org/wiki/User:Bhinkins) | 1,380 |
-| 2026-12-28 09:32:46 | [Aname rupicola](https://en.wikipedia.org/wiki/Aname_rupicola) | [Bhinkins](https://en.wikipedia.org/wiki/User:Bhinkins) | 1,362 |
-| 2026-12-28 09:33:29 | [Aname savannella](https://en.wikipedia.org/wiki/Aname_savannella) | [Bhinkins](https://en.wikipedia.org/wiki/User:Bhinkins) | 1,368 |
-| 2026-12-28 09:34:14 | [Aname savannensis](https://en.wikipedia.org/wiki/Aname_savannensis) | [Bhinkins](https://en.wikipedia.org/wiki/User:Bhinkins) | 1,371 |
-| 2026-12-28 09:34:44 | [Aname scutitheca](https://en.wikipedia.org/wiki/Aname_scutitheca) | [Bhinkins](https://en.wikipedia.org/wiki/User:Bhinkins) | 1,368 |
-| 2026-12-28 09:34:47 | [Grenner Gambatula](https://en.wikipedia.org/wiki/Grenner_Gambatula) | [Victuallers](https://en.wikipedia.org/wiki/User:Victuallers) | 2,778 |
-| 2026-12-28 09:35:21 | [Aname serpentina](https://en.wikipedia.org/wiki/Aname_serpentina) | [Bhinkins](https://en.wikipedia.org/wiki/User:Bhinkins) | 1,368 |
-| 2026-12-28 09:35:57 | [Aname tropicana](https://en.wikipedia.org/wiki/Aname_tropicana) | [Bhinkins](https://en.wikipedia.org/wiki/User:Bhinkins) | 1,365 |
-| 2026-12-28 09:36:30 | [Aname truncata](https://en.wikipedia.org/wiki/Aname_truncata) | [Bhinkins](https://en.wikipedia.org/wiki/User:Bhinkins) | 1,362 |
-| 2026-12-28 09:37:03 | [Aname vigilata](https://en.wikipedia.org/wiki/Aname_vigilata) | [Bhinkins](https://en.wikipedia.org/wiki/User:Bhinkins) | 1,362 |
-| 2026-12-28 09:37:33 | [Aname viridiensis](https://en.wikipedia.org/wiki/Aname_viridiensis) | [Bhinkins](https://en.wikipedia.org/wiki/User:Bhinkins) | 1,371 |
-| 2026-12-28 09:37:47 | [Arman Hairullin](https://en.wikipedia.org/wiki/Arman_Hairullin) | [Айдос Сақбергенұлы](https://en.wikipedia.org/wiki/User:%D0%90%D0%B9%D0%B4%D0%BE%D1%81_%D0%A1%D0%B0%D2%9B%D0%B1%D0%B5%D1%80%D0%B3%D0%B5%D0%BD%D2%B1%D0%BB%D1%8B) | 9,161 |
-| 2026-12-28 09:37:55 | [2028 African Women's Handball Championship](https://en.wikipedia.org/wiki/2028_African_Women%27s_Handball_Championship) | [Kante4](https://en.wikipedia.org/wiki/User:Kante4) | 1,749 |
-| 2026-12-28 09:38:03 | [Aname warrego](https://en.wikipedia.org/wiki/Aname_warrego) | [Bhinkins](https://en.wikipedia.org/wiki/User:Bhinkins) | 1,359 |
-| 2026-12-28 09:40:23 | [McLaren MCL41](https://en.wikipedia.org/wiki/McLaren_MCL41) | [5225C](https://en.wikipedia.org/wiki/User:5225C) | 1,336 |
-| 2026-12-28 09:43:09 | [Carlo Angelo Ceresa](https://en.wikipedia.org/wiki/Carlo_Angelo_Ceresa) | [Murray Nozick](https://en.wikipedia.org/wiki/User:Murray_Nozick) | 7,973 |
-| 2026-12-28 09:46:32 | [Saramsa railway station](https://en.wikipedia.org/wiki/Saramsa_railway_station) | [Rohann333](https://en.wikipedia.org/wiki/User:Rohann333) | 1,677 |
-| 2026-12-28 09:47:09 | [Together Again (Bob Wills album)](https://en.wikipedia.org/wiki/Together_Again_%28Bob_Wills_album%29) | [Andre666](https://en.wikipedia.org/wiki/User:Andre666) | 5,329 |
-| 2026-12-28 09:50:42 | [Jezabel (song)](https://en.wikipedia.org/wiki/Jezabel_%28song%29) | [DominicanWikiEdit1996](https://en.wikipedia.org/wiki/User:DominicanWikiEdit1996) | 2,518 |
-| 2026-12-28 10:05:17 | [Bandwagon (Singaporean magazine)](https://en.wikipedia.org/wiki/Bandwagon_%28Singaporean_magazine%29) | [Goobab](https://en.wikipedia.org/wiki/User:Goobab) | 2,184 |
-| 2026-12-28 10:10:48 | [SS Wilson B. Keene](https://en.wikipedia.org/wiki/SS_Wilson_B._Keene) | [TYbloxthegamedev](https://en.wikipedia.org/wiki/User:TYbloxthegamedev) | 5,251 |
-| 2026-12-28 10:12:05 | [HMS Fowey (1709)](https://en.wikipedia.org/wiki/HMS_Fowey_%281709%29) | [Sturmvogel 66](https://en.wikipedia.org/wiki/User:Sturmvogel_66) | 4,108 |
+| 2026-12-28 10:21:48 | [La Amaré](https://en.wikipedia.org/wiki/La_Amar%C3%A9) | [DominicanWikiEdit1996](https://en.wikipedia.org/wiki/User:DominicanWikiEdit1996) | 2,394 |
+| 2026-12-28 10:23:41 | [Tegan Williamson](https://en.wikipedia.org/wiki/Tegan_Williamson) | [Servite et contribuere](https://en.wikipedia.org/wiki/User:Servite_et_contribuere) | 745 |
+| 2026-12-28 10:27:20 | [Haviland (surname)](https://en.wikipedia.org/wiki/Haviland_%28surname%29) | [Charles Matthews](https://en.wikipedia.org/wiki/User:Charles_Matthews) | 1,779 |
+| 2026-12-28 10:28:12 | [The Black Boy, Avery Hill](https://en.wikipedia.org/wiki/The_Black_Boy%2C_Avery_Hill) | [Mmberney](https://en.wikipedia.org/wiki/User:Mmberney) | 5,095 |
+| 2026-12-28 10:33:51 | [Avanti Nagrath](https://en.wikipedia.org/wiki/Avanti_Nagrath) | [Savannah125](https://en.wikipedia.org/wiki/User:Savannah125) | 947 |
+| 2026-12-28 10:37:22 | [Cypriot Men's Volleyball Super Cup](https://en.wikipedia.org/wiki/Cypriot_Men%27s_Volleyball_Super_Cup) | [Michalis2504](https://en.wikipedia.org/wiki/User:Michalis2504) | 11,039 |
+| 2026-12-28 10:37:31 | [HMS Launceston (1711)](https://en.wikipedia.org/wiki/HMS_Launceston_%281711%29) | [Sturmvogel 66](https://en.wikipedia.org/wiki/User:Sturmvogel_66) | 3,884 |
+| 2026-12-28 10:48:16 | [Hazelwood Terraces](https://en.wikipedia.org/wiki/Hazelwood_Terraces) | [Rangasyd](https://en.wikipedia.org/wiki/User:Rangasyd) | 10,012 |
+| 2026-12-28 10:49:08 | [Muratie](https://en.wikipedia.org/wiki/Muratie) | [DrewZAct](https://en.wikipedia.org/wiki/User:DrewZAct) | 4,302 |
+| 2026-12-28 10:50:59 | [Elvis Graham](https://en.wikipedia.org/wiki/Elvis_Graham) | [Danisummary](https://en.wikipedia.org/wiki/User:Danisummary) | 649 |
+| 2026-12-28 10:51:50 | [Randa Kreator](https://en.wikipedia.org/wiki/Randa_Kreator) | [Anakpariaman2026](https://en.wikipedia.org/wiki/User:Anakpariaman2026) | 4,174 |
+| 2026-12-28 11:02:10 | [Rohit Ranjan Agarwal](https://en.wikipedia.org/wiki/Rohit_Ranjan_Agarwal) | [The BO77!](https://en.wikipedia.org/wiki/User:The_BO77%21) | 1,087 |
+| 2026-12-28 11:06:58 | [Electoral history of Benigno Aquino III](https://en.wikipedia.org/wiki/Electoral_history_of_Benigno_Aquino_III) | [ResPoliticae](https://en.wikipedia.org/wiki/User:ResPoliticae) | 17,516 |
