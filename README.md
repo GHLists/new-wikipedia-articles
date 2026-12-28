@@ -13,49 +13,50 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-28 06:18 UTC](data/en/new-articles-2026-12-28T06-18-35Z.csv) | 17 |
-| Japanese | `ja` | [2026-12-28 06:18 UTC](data/ja/new-articles-2026-12-28T06-18-35Z.csv) | 15 |
-| Chinese | `zh` | [2026-12-28 06:18 UTC](data/zh/new-articles-2026-12-28T06-18-35Z.csv) | 4 |
-| French | `fr` | [2026-12-28 06:18 UTC](data/fr/new-articles-2026-12-28T06-18-35Z.csv) | 5 |
-| German | `de` | [2026-12-28 06:18 UTC](data/de/new-articles-2026-12-28T06-18-35Z.csv) | 4 |
-| Russian | `ru` | [2026-12-28 06:18 UTC](data/ru/new-articles-2026-12-28T06-18-35Z.csv) | 4 |
-| Spanish | `es` | [2026-12-28 06:18 UTC](data/es/new-articles-2026-12-28T06-18-35Z.csv) | 7 |
-| Italian | `it` | [2026-12-28 06:18 UTC](data/it/new-articles-2026-12-28T06-18-35Z.csv) | 3 |
-| Portuguese | `pt` | [2026-12-28 06:18 UTC](data/pt/new-articles-2026-12-28T06-18-35Z.csv) | 5 |
-| Polish | `pl` | [2026-12-28 06:18 UTC](data/pl/new-articles-2026-12-28T06-18-35Z.csv) | 6 |
-| Arabic | `ar` | [2026-12-28 06:18 UTC](data/ar/new-articles-2026-12-28T06-18-35Z.csv) | 2 |
-| Persian | `fa` | [2026-12-28 06:18 UTC](data/fa/new-articles-2026-12-28T06-18-35Z.csv) | 5 |
+| English | `en` | [2026-12-28 07:22 UTC](data/en/new-articles-2026-12-28T07-22-50Z.csv) | 18 |
+| Japanese | `ja` | [2026-12-28 07:22 UTC](data/ja/new-articles-2026-12-28T07-22-50Z.csv) | 7 |
+| Chinese | `zh` | [2026-12-28 07:22 UTC](data/zh/new-articles-2026-12-28T07-22-50Z.csv) | 10 |
+| French | `fr` | [2026-12-28 07:22 UTC](data/fr/new-articles-2026-12-28T07-22-50Z.csv) | 5 |
+| German | `de` | [2026-12-28 07:22 UTC](data/de/new-articles-2026-12-28T07-22-50Z.csv) | 4 |
+| Russian | `ru` | [2026-12-28 07:22 UTC](data/ru/new-articles-2026-12-28T07-22-50Z.csv) | 10 |
+| Spanish | `es` | [2026-12-28 07:22 UTC](data/es/new-articles-2026-12-28T07-22-50Z.csv) | 5 |
+| Italian | `it` | [2026-12-28 07:22 UTC](data/it/new-articles-2026-12-28T07-22-50Z.csv) | 1 |
+| Portuguese | `pt` | [2026-12-28 07:22 UTC](data/pt/new-articles-2026-12-28T07-22-50Z.csv) | 1 |
+| Polish | `pl` | [2026-12-28 07:22 UTC](data/pl/new-articles-2026-12-28T07-22-50Z.csv) | 3 |
+| Arabic | `ar` | [2026-12-28 07:22 UTC](data/ar/new-articles-2026-12-28T07-22-50Z.csv) | 8 |
+| Persian | `fa` | [2026-12-28 07:22 UTC](data/fa/new-articles-2026-12-28T07-22-50Z.csv) | 56 |
 | Turkish | `tr` | [2026-12-28 06:18 UTC](data/tr/new-articles-2026-12-28T06-18-35Z.csv) | 2 |
-| Hebrew | `he` | [2026-12-28 06:18 UTC](data/he/new-articles-2026-12-28T06-18-35Z.csv) | 1 |
-| Swedish | `sv` | [2026-12-28 06:18 UTC](data/sv/new-articles-2026-12-28T06-18-35Z.csv) | 1 |
-| Dutch | `nl` | [2026-12-28 06:18 UTC](data/nl/new-articles-2026-12-28T06-18-35Z.csv) | 1 |
-| Korean | `ko` | [2026-12-28 06:18 UTC](data/ko/new-articles-2026-12-28T06-18-35Z.csv) | 6 |
-| Indonesian | `id` | [2026-12-28 06:18 UTC](data/id/new-articles-2026-12-28T06-18-35Z.csv) | 5 |
-| Ukrainian | `uk` | [2026-12-28 06:18 UTC](data/uk/new-articles-2026-12-28T06-18-35Z.csv) | 1 |
-| Vietnamese | `vi` | [2026-12-28 05:21 UTC](data/vi/new-articles-2026-12-28T05-21-00Z.csv) | 1 |
+| Hebrew | `he` | [2026-12-28 07:22 UTC](data/he/new-articles-2026-12-28T07-22-50Z.csv) | 1 |
+| Swedish | `sv` | [2026-12-28 07:22 UTC](data/sv/new-articles-2026-12-28T07-22-50Z.csv) | 1 |
+| Dutch | `nl` | [2026-12-28 07:22 UTC](data/nl/new-articles-2026-12-28T07-22-50Z.csv) | 1 |
+| Korean | `ko` | [2026-12-28 07:22 UTC](data/ko/new-articles-2026-12-28T07-22-50Z.csv) | 34 |
+| Indonesian | `id` | [2026-12-28 07:22 UTC](data/id/new-articles-2026-12-28T07-22-50Z.csv) | 12 |
+| Ukrainian | `uk` | [2026-12-28 07:22 UTC](data/uk/new-articles-2026-12-28T07-22-50Z.csv) | 3 |
+| Vietnamese | `vi` | [2026-12-28 07:22 UTC](data/vi/new-articles-2026-12-28T07-22-50Z.csv) | 5 |
 
-## English (en) — 2026-12-28 06:18 UTC
+## English (en) — 2026-12-28 07:22 UTC
 
-New articles created between 2026-12-28 05:21 UTC and 2026-12-28 06:18 UTC.
+New articles created between 2026-12-28 06:18 UTC and 2026-12-28 07:22 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-28T06-18-35Z.csv)
+[Full CSV](data/en/new-articles-2026-12-28T07-22-50Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-28 05:22:08 | [Agabus alexandrae](https://en.wikipedia.org/wiki/Agabus_alexandrae) | [TheUltimateGrass](https://en.wikipedia.org/wiki/User:TheUltimateGrass) | 3,089 |
-| 2026-12-28 05:22:26 | [William Gelletly](https://en.wikipedia.org/wiki/William_Gelletly) | [Leonstojka](https://en.wikipedia.org/wiki/User:Leonstojka) | 2,153 |
-| 2026-12-28 05:23:02 | [David ibn Yahya ben Joseph](https://en.wikipedia.org/wiki/David_ibn_Yahya_ben_Joseph) | [IAmJew1](https://en.wikipedia.org/wiki/User:IAmJew1) | 3,017 |
-| 2026-12-28 05:29:34 | [2021 Urbana, Illinois mayoral election](https://en.wikipedia.org/wiki/2021_Urbana%2C_Illinois_mayoral_election) | [Srekcins](https://en.wikipedia.org/wiki/User:Srekcins) | 4,916 |
-| 2026-12-28 05:31:49 | [1:30](https://en.wikipedia.org/wiki/1%3A30) | [VeryLazy1313](https://en.wikipedia.org/wiki/User:VeryLazy1313) | 8,353 |
-| 2026-12-28 05:34:23 | [A Christmas Carol (South Korean musical)](https://en.wikipedia.org/wiki/A_Christmas_Carol_%28South_Korean_musical%29) | [Jpbarrass](https://en.wikipedia.org/wiki/User:Jpbarrass) | 8,575 |
-| 2026-12-28 05:34:38 | [Robert J. Spry](https://en.wikipedia.org/wiki/Robert_J._Spry) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 2,412 |
-| 2026-12-28 05:35:28 | [Erqi Memorial Hall](https://en.wikipedia.org/wiki/Erqi_Memorial_Hall) | [FaceTissue](https://en.wikipedia.org/wiki/User:FaceTissue) | 13,701 |
-| 2026-12-28 05:35:42 | [Tom Moffatt (concert promoter)](https://en.wikipedia.org/wiki/Tom_Moffatt_%28concert_promoter%29) | [Cielquiparle](https://en.wikipedia.org/wiki/User:Cielquiparle) | 952 |
-| 2026-12-28 05:40:06 | [Xue Jixuan](https://en.wikipedia.org/wiki/Xue_Jixuan) | [AsianStuff03](https://en.wikipedia.org/wiki/User:AsianStuff03) | 3,329 |
-| 2026-12-28 05:43:32 | [Veracruz (Mon Laferte song)](https://en.wikipedia.org/wiki/Veracruz_%28Mon_Laferte_song%29) | [VeryLazy1313](https://en.wikipedia.org/wiki/User:VeryLazy1313) | 8,848 |
-| 2026-12-28 05:45:00 | [Dasyu Mohan](https://en.wikipedia.org/wiki/Dasyu_Mohan) | [Pinakpani](https://en.wikipedia.org/wiki/User:Pinakpani) | 1,871 |
-| 2026-12-28 05:48:39 | [Cazira verrucosa](https://en.wikipedia.org/wiki/Cazira_verrucosa) | [Shyamal](https://en.wikipedia.org/wiki/User:Shyamal) | 1,306 |
-| 2026-12-28 05:55:12 | [Silver (Deadlock)](https://en.wikipedia.org/wiki/Silver_%28Deadlock%29) | [Kung Fu Man](https://en.wikipedia.org/wiki/User:Kung_Fu_Man) | 19,840 |
-| 2026-12-28 05:55:41 | [Vida Normal](https://en.wikipedia.org/wiki/Vida_Normal) | [VeryLazy1313](https://en.wikipedia.org/wiki/User:VeryLazy1313) | 9,157 |
-| 2026-12-28 06:06:40 | [Mi Hombre](https://en.wikipedia.org/wiki/Mi_Hombre) | [VeryLazy1313](https://en.wikipedia.org/wiki/User:VeryLazy1313) | 7,982 |
-| 2026-12-28 06:15:24 | [Lasioglossum lineatum](https://en.wikipedia.org/wiki/Lasioglossum_lineatum) | [Maias](https://en.wikipedia.org/wiki/User:Maias) | 2,567 |
+| 2026-12-28 06:20:43 | [2017 Urbana, Illinois mayoral election](https://en.wikipedia.org/wiki/2017_Urbana%2C_Illinois_mayoral_election) | [Srekcins](https://en.wikipedia.org/wiki/User:Srekcins) | 5,399 |
+| 2026-12-28 06:21:05 | [List of Kannada films of 2027](https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2027) | [Bangwiki](https://en.wikipedia.org/wiki/User:Bangwiki) | 15,263 |
+| 2026-12-28 06:27:16 | [Bhikhabhai Joshi](https://en.wikipedia.org/wiki/Bhikhabhai_Joshi) | [Davidindia](https://en.wikipedia.org/wiki/User:Davidindia) | 2,611 |
+| 2026-12-28 06:29:41 | [Preston Mangum](https://en.wikipedia.org/wiki/Preston_Mangum) | [Koala15](https://en.wikipedia.org/wiki/User:Koala15) | 1,366 |
+| 2026-12-28 06:39:48 | [Bartosz Naskręcki](https://en.wikipedia.org/wiki/Bartosz_Naskr%C4%99cki) | [Melchoir](https://en.wikipedia.org/wiki/User:Melchoir) | 15,772 |
+| 2026-12-28 06:40:30 | [Bijay Anand](https://en.wikipedia.org/wiki/Bijay_Anand) | [Humandxx](https://en.wikipedia.org/wiki/User:Humandxx) | 27,185 |
+| 2026-12-28 06:49:30 | [Park You-been](https://en.wikipedia.org/wiki/Park_You-been) | [TracyFleuryFan](https://en.wikipedia.org/wiki/User:TracyFleuryFan) | 15,152 |
+| 2026-12-28 06:55:09 | [Hirai Gonpachi](https://en.wikipedia.org/wiki/Hirai_Gonpachi) | [インなんとかさん](https://en.wikipedia.org/wiki/User:%E3%82%A4%E3%83%B3%E3%81%AA%E3%82%93%E3%81%A8%E3%81%8B%E3%81%95%E3%82%93) | 10,472 |
+| 2026-12-28 06:55:50 | [Ike Carriere](https://en.wikipedia.org/wiki/Ike_Carriere) | [MisterCake](https://en.wikipedia.org/wiki/User:MisterCake) | 1,136 |
+| 2026-12-28 06:56:21 | [Siamese invasion of Temasek](https://en.wikipedia.org/wiki/Siamese_invasion_of_Temasek) | [Bestiea192](https://en.wikipedia.org/wiki/User:Bestiea192) | 12,574 |
+| 2026-12-28 06:58:50 | [Industrias Metalúrgicas S.A.](https://en.wikipedia.org/wiki/Industrias_Metal%C3%BArgicas_S.A.) | [LeDroider](https://en.wikipedia.org/wiki/User:LeDroider) | 2,045 |
+| 2026-12-28 06:59:46 | [1995 Denver Albertsons shooting](https://en.wikipedia.org/wiki/1995_Denver_Albertsons_shooting) | [Zagathee](https://en.wikipedia.org/wiki/User:Zagathee) | 9,439 |
+| 2026-12-28 07:12:12 | [Publication Board, Assam](https://en.wikipedia.org/wiki/Publication_Board%2C_Assam) | [Ishanjyotibora](https://en.wikipedia.org/wiki/User:Ishanjyotibora) | 448 |
+| 2026-12-28 07:14:38 | [Rajesh Gohil](https://en.wikipedia.org/wiki/Rajesh_Gohil) | [Davidindia](https://en.wikipedia.org/wiki/User:Davidindia) | 1,579 |
+| 2026-12-28 07:15:13 | [Shelby Post](https://en.wikipedia.org/wiki/Shelby_Post) | [MisterCake](https://en.wikipedia.org/wiki/User:MisterCake) | 998 |
+| 2026-12-28 07:15:35 | [Green Valley Creek (Solano County)](https://en.wikipedia.org/wiki/Green_Valley_Creek_%28Solano_County%29) | [Schmiebel](https://en.wikipedia.org/wiki/User:Schmiebel) | 4,868 |
+| 2026-12-28 07:16:50 | [Ahmad Bakhsh Khan](https://en.wikipedia.org/wiki/Ahmad_Bakhsh_Khan) | [WikiWhizKid1999](https://en.wikipedia.org/wiki/User:WikiWhizKid1999) | 8,616 |
+| 2026-12-28 07:20:50 | [2026 Havana explosions](https://en.wikipedia.org/wiki/2026_Havana_explosions) | [PeacockSociety](https://en.wikipedia.org/wiki/User:PeacockSociety) | 133 |
