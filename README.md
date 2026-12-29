@@ -13,53 +13,51 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-29 11:21 UTC](data/en/new-articles-2026-12-29T11-21-33Z.csv) | 21 |
-| Japanese | `ja` | [2026-12-29 11:21 UTC](data/ja/new-articles-2026-12-29T11-21-33Z.csv) | 8 |
-| Chinese | `zh` | [2026-12-29 11:21 UTC](data/zh/new-articles-2026-12-29T11-21-33Z.csv) | 3 |
-| French | `fr` | [2026-12-29 11:21 UTC](data/fr/new-articles-2026-12-29T11-21-33Z.csv) | 5 |
-| German | `de` | [2026-12-29 11:21 UTC](data/de/new-articles-2026-12-29T11-21-33Z.csv) | 20 |
-| Russian | `ru` | [2026-12-29 11:21 UTC](data/ru/new-articles-2026-12-29T11-21-33Z.csv) | 11 |
-| Spanish | `es` | [2026-12-29 11:21 UTC](data/es/new-articles-2026-12-29T11-21-33Z.csv) | 8 |
-| Italian | `it` | [2026-12-29 11:21 UTC](data/it/new-articles-2026-12-29T11-21-33Z.csv) | 8 |
-| Portuguese | `pt` | [2026-12-29 11:21 UTC](data/pt/new-articles-2026-12-29T11-21-33Z.csv) | 3 |
-| Polish | `pl` | [2026-12-29 11:21 UTC](data/pl/new-articles-2026-12-29T11-21-33Z.csv) | 9 |
-| Arabic | `ar` | [2026-12-29 11:21 UTC](data/ar/new-articles-2026-12-29T11-21-33Z.csv) | 12 |
-| Persian | `fa` | [2026-12-29 11:21 UTC](data/fa/new-articles-2026-12-29T11-21-33Z.csv) | 6 |
-| Turkish | `tr` | [2026-12-29 11:21 UTC](data/tr/new-articles-2026-12-29T11-21-33Z.csv) | 3 |
-| Hebrew | `he` | [2026-12-29 11:21 UTC](data/he/new-articles-2026-12-29T11-21-33Z.csv) | 3 |
-| Swedish | `sv` | [2026-12-29 11:21 UTC](data/sv/new-articles-2026-12-29T11-21-33Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-29 11:21 UTC](data/nl/new-articles-2026-12-29T11-21-33Z.csv) | 12 |
-| Korean | `ko` | [2026-12-29 11:21 UTC](data/ko/new-articles-2026-12-29T11-21-33Z.csv) | 4 |
-| Indonesian | `id` | [2026-12-29 11:21 UTC](data/id/new-articles-2026-12-29T11-21-33Z.csv) | 11 |
-| Ukrainian | `uk` | [2026-12-29 11:21 UTC](data/uk/new-articles-2026-12-29T11-21-33Z.csv) | 14 |
-| Vietnamese | `vi` | [2026-12-29 10:23 UTC](data/vi/new-articles-2026-12-29T10-23-54Z.csv) | 1 |
+| English | `en` | [2026-12-29 12:19 UTC](data/en/new-articles-2026-12-29T12-19-47Z.csv) | 19 |
+| Japanese | `ja` | [2026-12-29 12:19 UTC](data/ja/new-articles-2026-12-29T12-19-47Z.csv) | 26 |
+| Chinese | `zh` | [2026-12-29 12:19 UTC](data/zh/new-articles-2026-12-29T12-19-47Z.csv) | 3 |
+| French | `fr` | [2026-12-29 12:19 UTC](data/fr/new-articles-2026-12-29T12-19-47Z.csv) | 13 |
+| German | `de` | [2026-12-29 12:19 UTC](data/de/new-articles-2026-12-29T12-19-47Z.csv) | 16 |
+| Russian | `ru` | [2026-12-29 12:19 UTC](data/ru/new-articles-2026-12-29T12-19-47Z.csv) | 10 |
+| Spanish | `es` | [2026-12-29 12:19 UTC](data/es/new-articles-2026-12-29T12-19-47Z.csv) | 9 |
+| Italian | `it` | [2026-12-29 12:19 UTC](data/it/new-articles-2026-12-29T12-19-47Z.csv) | 5 |
+| Portuguese | `pt` | [2026-12-29 12:19 UTC](data/pt/new-articles-2026-12-29T12-19-47Z.csv) | 9 |
+| Polish | `pl` | [2026-12-29 12:19 UTC](data/pl/new-articles-2026-12-29T12-19-47Z.csv) | 4 |
+| Arabic | `ar` | [2026-12-29 12:19 UTC](data/ar/new-articles-2026-12-29T12-19-47Z.csv) | 9 |
+| Persian | `fa` | [2026-12-29 12:19 UTC](data/fa/new-articles-2026-12-29T12-19-47Z.csv) | 12 |
+| Turkish | `tr` | [2026-12-29 12:19 UTC](data/tr/new-articles-2026-12-29T12-19-47Z.csv) | 2 |
+| Hebrew | `he` | [2026-12-29 12:19 UTC](data/he/new-articles-2026-12-29T12-19-47Z.csv) | 6 |
+| Swedish | `sv` | [2026-12-29 12:19 UTC](data/sv/new-articles-2026-12-29T12-19-47Z.csv) | 13 |
+| Dutch | `nl` | [2026-12-29 12:19 UTC](data/nl/new-articles-2026-12-29T12-19-47Z.csv) | 8 |
+| Korean | `ko` | [2026-12-29 12:19 UTC](data/ko/new-articles-2026-12-29T12-19-47Z.csv) | 11 |
+| Indonesian | `id` | [2026-12-29 12:19 UTC](data/id/new-articles-2026-12-29T12-19-47Z.csv) | 5 |
+| Ukrainian | `uk` | [2026-12-29 12:19 UTC](data/uk/new-articles-2026-12-29T12-19-47Z.csv) | 17 |
+| Vietnamese | `vi` | [2026-12-29 12:19 UTC](data/vi/new-articles-2026-12-29T12-19-47Z.csv) | 1 |
 
-## English (en) — 2026-12-29 11:21 UTC
+## English (en) — 2026-12-29 12:19 UTC
 
-New articles created between 2026-12-29 10:23 UTC and 2026-12-29 11:21 UTC.
+New articles created between 2026-12-29 11:21 UTC and 2026-12-29 12:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-29T11-21-33Z.csv)
+[Full CSV](data/en/new-articles-2026-12-29T12-19-47Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-29 10:32:53 | [Philippe Brasseur](https://en.wikipedia.org/wiki/Philippe_Brasseur) | [Andreas Philopater](https://en.wikipedia.org/wiki/User:Andreas_Philopater) | 1,592 |
-| 2026-12-29 10:44:37 | [Juan de Vera (musician)](https://en.wikipedia.org/wiki/Juan_de_Vera_%28musician%29) | [Lubberland](https://en.wikipedia.org/wiki/User:Lubberland) | 17,267 |
-| 2026-12-29 10:44:39 | [Super Singer 12](https://en.wikipedia.org/wiki/Super_Singer_12) | [மகிழ்கலைஞன்](https://en.wikipedia.org/wiki/User:%E0%AE%AE%E0%AE%95%E0%AE%BF%E0%AE%B4%E0%AF%8D%E0%AE%95%E0%AE%B2%E0%AF%88%E0%AE%9E%E0%AE%A9%E0%AF%8D) | 6,006 |
-| 2026-12-29 10:45:48 | [Mohammad Mehdi Shahriari](https://en.wikipedia.org/wiki/Mohammad_Mehdi_Shahriari) | [Wikinewis1377q](https://en.wikipedia.org/wiki/User:Wikinewis1377q) | 1,946 |
-| 2026-12-29 10:50:06 | [Cleso](https://en.wikipedia.org/wiki/Cleso) | [Markx121993](https://en.wikipedia.org/wiki/User:Markx121993) | 816 |
-| 2026-12-29 10:50:39 | [Yara Khdair](https://en.wikipedia.org/wiki/Yara_Khdair) | [Moral edits](https://en.wikipedia.org/wiki/User:Moral_edits) | 9,809 |
-| 2026-12-29 10:51:33 | [Épiphanie Dionrang](https://en.wikipedia.org/wiki/%C3%89piphanie_Dionrang) | [Animaliak](https://en.wikipedia.org/wiki/User:Animaliak) | 8,424 |
-| 2026-12-29 10:52:48 | [Geoffrey Bawa Awards for Excellence in Architecture](https://en.wikipedia.org/wiki/Geoffrey_Bawa_Awards_for_Excellence_in_Architecture) | [Blackknight12](https://en.wikipedia.org/wiki/User:Blackknight12) | 9,604 |
-| 2026-12-29 10:52:57 | [Jones Coliseu](https://en.wikipedia.org/wiki/Jones_Coliseu) | [Fixer88](https://en.wikipedia.org/wiki/User:Fixer88) | 5,248 |
-| 2026-12-29 10:54:04 | [Ptenothrix castanea](https://en.wikipedia.org/wiki/Ptenothrix_castanea) | [Lark999](https://en.wikipedia.org/wiki/User:Lark999) | 2,125 |
-| 2026-12-29 10:55:34 | [Onitis ion](https://en.wikipedia.org/wiki/Onitis_ion) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,199 |
-| 2026-12-29 10:58:06 | [Kadhal Kadhal Kadhal](https://en.wikipedia.org/wiki/Kadhal_Kadhal_Kadhal) | [மகிழ்கலைஞன்](https://en.wikipedia.org/wiki/User:%E0%AE%AE%E0%AE%95%E0%AE%BF%E0%AE%B4%E0%AF%8D%E0%AE%95%E0%AE%B2%E0%AF%88%E0%AE%9E%E0%AE%A9%E0%AF%8D) | 6,334 |
-| 2026-12-29 10:59:13 | [Onitis ezechias](https://en.wikipedia.org/wiki/Onitis_ezechias) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,010 |
-| 2026-12-29 11:00:14 | [Sadao Yoshioka](https://en.wikipedia.org/wiki/Sadao_Yoshioka) | [Šemsi-begBranković](https://en.wikipedia.org/wiki/User:%C5%A0emsi-begBrankovi%C4%87) | 11,523 |
-| 2026-12-29 11:00:50 | [Mamluk ranks](https://en.wikipedia.org/wiki/Mamluk_ranks) | [Ashashyou](https://en.wikipedia.org/wiki/User:Ashashyou) | 423 |
-| 2026-12-29 11:02:48 | [List of number-one singles of 2027 (Poland)](https://en.wikipedia.org/wiki/List_of_number-one_singles_of_2027_%28Poland%29) | [Dzony336](https://en.wikipedia.org/wiki/User:Dzony336) | 2,342 |
-| 2026-12-29 11:03:12 | [Onitis nubiensis](https://en.wikipedia.org/wiki/Onitis_nubiensis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,941 |
-| 2026-12-29 11:06:12 | [Onitis guineensis](https://en.wikipedia.org/wiki/Onitis_guineensis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,931 |
-| 2026-12-29 11:06:27 | [UN40](https://en.wikipedia.org/wiki/UN40) | [PQR01](https://en.wikipedia.org/wiki/User:PQR01) | 7,142 |
-| 2026-12-29 11:10:14 | [Luca Carrick-Smith](https://en.wikipedia.org/wiki/Luca_Carrick-Smith) | [PyotrRossetti](https://en.wikipedia.org/wiki/User:PyotrRossetti) | 4,626 |
-| 2026-12-29 11:19:03 | [R.C.R.](https://en.wikipedia.org/wiki/R.C.R.) | [Tajotep](https://en.wikipedia.org/wiki/User:Tajotep) | 15,198 |
+| 2026-12-29 11:21:35 | [List of Billboard Adult Contemporary number ones of 2027](https://en.wikipedia.org/wiki/List_of_Billboard_Adult_Contemporary_number_ones_of_2027) | [DanTheMusicMan2](https://en.wikipedia.org/wiki/User:DanTheMusicMan2) | 1,320 |
+| 2026-12-29 11:25:08 | [Bubas bison](https://en.wikipedia.org/wiki/Bubas_bison) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,343 |
+| 2026-12-29 11:25:51 | [Plenty River (Tasmania)](https://en.wikipedia.org/wiki/Plenty_River_%28Tasmania%29) | [Shirt58](https://en.wikipedia.org/wiki/User:Shirt58) | 1,381 |
+| 2026-12-29 11:26:58 | [Tauropolis](https://en.wikipedia.org/wiki/Tauropolis) | [Markx121993](https://en.wikipedia.org/wiki/User:Markx121993) | 873 |
+| 2026-12-29 11:32:01 | [Inanke cave](https://en.wikipedia.org/wiki/Inanke_cave) | [Babakathy](https://en.wikipedia.org/wiki/User:Babakathy) | 2,206 |
+| 2026-12-29 11:40:46 | [Cholok-Tuma](https://en.wikipedia.org/wiki/Cholok-Tuma) | [Thermokarst](https://en.wikipedia.org/wiki/User:Thermokarst) | 2,634 |
+| 2026-12-29 11:44:12 | [Sinodrepanus](https://en.wikipedia.org/wiki/Sinodrepanus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,857 |
+| 2026-12-29 11:46:53 | [Örüktü-Say](https://en.wikipedia.org/wiki/%C3%96r%C3%BCkt%C3%BC-Say) | [Thermokarst](https://en.wikipedia.org/wiki/User:Thermokarst) | 2,636 |
+| 2026-12-29 11:47:58 | [Father (2027 film)](https://en.wikipedia.org/wiki/Father_%282027_film%29) | [Bangwiki](https://en.wikipedia.org/wiki/User:Bangwiki) | 5,190 |
+| 2026-12-29 11:49:26 | [Sinodrepanus rex](https://en.wikipedia.org/wiki/Sinodrepanus_rex) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,149 |
+| 2026-12-29 11:53:24 | [Sapalak](https://en.wikipedia.org/wiki/Sapalak) | [Thermokarst](https://en.wikipedia.org/wiki/User:Thermokarst) | 2,616 |
+| 2026-12-29 11:54:22 | [Santa (butterfly)](https://en.wikipedia.org/wiki/Santa_%28butterfly%29) | [Cakelot1](https://en.wikipedia.org/wiki/User:Cakelot1) | 725 |
+| 2026-12-29 12:01:10 | [2027 Nigerian Senate elections in Abia State](https://en.wikipedia.org/wiki/2027_Nigerian_Senate_elections_in_Abia_State) | [Josedimaria](https://en.wikipedia.org/wiki/User:Josedimaria) | 19,776 |
+| 2026-12-29 12:04:02 | [Yzar](https://en.wikipedia.org/wiki/Yzar) | [Thermokarst](https://en.wikipedia.org/wiki/User:Thermokarst) | 2,597 |
+| 2026-12-29 12:04:09 | [Electoral history of Jejomar Binay](https://en.wikipedia.org/wiki/Electoral_history_of_Jejomar_Binay) | [ResPoliticae](https://en.wikipedia.org/wiki/User:ResPoliticae) | 14,155 |
+| 2026-12-29 12:04:59 | [Olmo Figueredo González-Quevedo](https://en.wikipedia.org/wiki/Olmo_Figueredo_Gonz%C3%A1lez-Quevedo) | [Asqueladd](https://en.wikipedia.org/wiki/User:Asqueladd) | 4,918 |
+| 2026-12-29 12:05:22 | [Kenneth Bosworth](https://en.wikipedia.org/wiki/Kenneth_Bosworth) | [Birdlab](https://en.wikipedia.org/wiki/User:Birdlab) | 3,078 |
+| 2026-12-29 12:07:48 | [List of Top Country Albums number ones of 2027](https://en.wikipedia.org/wiki/List_of_Top_Country_Albums_number_ones_of_2027) | [DanTheMusicMan2](https://en.wikipedia.org/wiki/User:DanTheMusicMan2) | 1,173 |
+| 2026-12-29 12:16:11 | [Euastacus fetzneri](https://en.wikipedia.org/wiki/Euastacus_fetzneri) | [Bhinkins](https://en.wikipedia.org/wiki/User:Bhinkins) | 2,085 |
