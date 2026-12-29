@@ -13,49 +13,44 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-29 02:21 UTC](data/en/new-articles-2026-12-29T02-21-21Z.csv) | 17 |
-| Japanese | `ja` | [2026-12-29 02:21 UTC](data/ja/new-articles-2026-12-29T02-21-21Z.csv) | 5 |
-| Chinese | `zh` | [2026-12-29 02:21 UTC](data/zh/new-articles-2026-12-29T02-21-21Z.csv) | 2 |
+| English | `en` | [2026-12-29 03:20 UTC](data/en/new-articles-2026-12-29T03-20-17Z.csv) | 12 |
+| Japanese | `ja` | [2026-12-29 03:20 UTC](data/ja/new-articles-2026-12-29T03-20-17Z.csv) | 9 |
+| Chinese | `zh` | [2026-12-29 03:20 UTC](data/zh/new-articles-2026-12-29T03-20-17Z.csv) | 11 |
 | French | `fr` | [2026-12-29 02:21 UTC](data/fr/new-articles-2026-12-29T02-21-21Z.csv) | 4 |
-| German | `de` | [2026-12-29 02:21 UTC](data/de/new-articles-2026-12-29T02-21-21Z.csv) | 1 |
-| Russian | `ru` | [2026-12-29 02:21 UTC](data/ru/new-articles-2026-12-29T02-21-21Z.csv) | 6 |
-| Spanish | `es` | [2026-12-29 02:21 UTC](data/es/new-articles-2026-12-29T02-21-21Z.csv) | 6 |
-| Italian | `it` | [2026-12-29 02:21 UTC](data/it/new-articles-2026-12-29T02-21-21Z.csv) | 1 |
-| Portuguese | `pt` | [2026-12-29 02:21 UTC](data/pt/new-articles-2026-12-29T02-21-21Z.csv) | 4 |
+| German | `de` | [2026-12-29 03:20 UTC](data/de/new-articles-2026-12-29T03-20-17Z.csv) | 2 |
+| Russian | `ru` | [2026-12-29 03:20 UTC](data/ru/new-articles-2026-12-29T03-20-17Z.csv) | 7 |
+| Spanish | `es` | [2026-12-29 03:20 UTC](data/es/new-articles-2026-12-29T03-20-17Z.csv) | 9 |
+| Italian | `it` | [2026-12-29 03:20 UTC](data/it/new-articles-2026-12-29T03-20-17Z.csv) | 2 |
+| Portuguese | `pt` | [2026-12-29 03:20 UTC](data/pt/new-articles-2026-12-29T03-20-17Z.csv) | 1 |
 | Polish | `pl` | [2026-12-29 02:21 UTC](data/pl/new-articles-2026-12-29T02-21-21Z.csv) | 3 |
-| Arabic | `ar` | [2026-12-29 02:21 UTC](data/ar/new-articles-2026-12-29T02-21-21Z.csv) | 6 |
-| Persian | `fa` | [2026-12-29 01:21 UTC](data/fa/new-articles-2026-12-29T01-21-29Z.csv) | 2 |
+| Arabic | `ar` | [2026-12-29 03:20 UTC](data/ar/new-articles-2026-12-29T03-20-17Z.csv) | 3 |
+| Persian | `fa` | [2026-12-29 03:20 UTC](data/fa/new-articles-2026-12-29T03-20-17Z.csv) | 2 |
 | Turkish | `tr` | [2026-12-29 02:21 UTC](data/tr/new-articles-2026-12-29T02-21-21Z.csv) | 1 |
-| Hebrew | `he` | [2026-12-29 00:18 UTC](data/he/new-articles-2026-12-29T00-18-43Z.csv) | 1 |
+| Hebrew | `he` | [2026-12-29 03:20 UTC](data/he/new-articles-2026-12-29T03-20-17Z.csv) | 2 |
 | Swedish | `sv` | [2026-12-29 02:21 UTC](data/sv/new-articles-2026-12-29T02-21-21Z.csv) | 1 |
-| Dutch | `nl` | [2026-12-29 02:21 UTC](data/nl/new-articles-2026-12-29T02-21-21Z.csv) | 5 |
-| Korean | `ko` | [2026-12-29 02:21 UTC](data/ko/new-articles-2026-12-29T02-21-21Z.csv) | 9 |
-| Indonesian | `id` | [2026-12-29 02:21 UTC](data/id/new-articles-2026-12-29T02-21-21Z.csv) | 8 |
-| Ukrainian | `uk` | [2026-12-29 02:21 UTC](data/uk/new-articles-2026-12-29T02-21-21Z.csv) | 8 |
-| Vietnamese | `vi` | [2026-12-29 02:21 UTC](data/vi/new-articles-2026-12-29T02-21-21Z.csv) | 1 |
+| Dutch | `nl` | [2026-12-29 03:20 UTC](data/nl/new-articles-2026-12-29T03-20-17Z.csv) | 4 |
+| Korean | `ko` | [2026-12-29 03:20 UTC](data/ko/new-articles-2026-12-29T03-20-17Z.csv) | 2 |
+| Indonesian | `id` | [2026-12-29 03:20 UTC](data/id/new-articles-2026-12-29T03-20-17Z.csv) | 6 |
+| Ukrainian | `uk` | [2026-12-29 03:20 UTC](data/uk/new-articles-2026-12-29T03-20-17Z.csv) | 8 |
+| Vietnamese | `vi` | [2026-12-29 03:20 UTC](data/vi/new-articles-2026-12-29T03-20-17Z.csv) | 1 |
 
-## English (en) — 2026-12-29 02:21 UTC
+## English (en) — 2026-12-29 03:20 UTC
 
-New articles created between 2026-12-29 01:21 UTC and 2026-12-29 02:21 UTC.
+New articles created between 2026-12-29 02:21 UTC and 2026-12-29 03:20 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-29T02-21-21Z.csv)
+[Full CSV](data/en/new-articles-2026-12-29T03-20-17Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-29 01:22:25 | [Svara (yeshiva)](https://en.wikipedia.org/wiki/Svara_%28yeshiva%29) | [Hylameixiaoweisileyi](https://en.wikipedia.org/wiki/User:Hylameixiaoweisileyi) | 3,977 |
-| 2026-12-29 01:27:21 | [Taiwan–Arab League relations](https://en.wikipedia.org/wiki/Taiwan%E2%80%93Arab_League_relations) | [Heeheemalu](https://en.wikipedia.org/wiki/User:Heeheemalu) | 15,295 |
-| 2026-12-29 01:36:14 | [Dhirajlal](https://en.wikipedia.org/wiki/Dhirajlal) | [Electron230](https://en.wikipedia.org/wiki/User:Electron230) | 249 |
-| 2026-12-29 01:37:19 | [1973 Arun District Council election](https://en.wikipedia.org/wiki/1973_Arun_District_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 6,564 |
-| 2026-12-29 01:39:32 | [IKeda (musician)](https://en.wikipedia.org/wiki/IKeda_%28musician%29) | [Chase m88](https://en.wikipedia.org/wiki/User:Chase_m88) | 12,028 |
-| 2026-12-29 01:41:48 | [Almarhum](https://en.wikipedia.org/wiki/Almarhum) | [Electron230](https://en.wikipedia.org/wiki/User:Electron230) | 1,953 |
-| 2026-12-29 01:41:50 | [Battle of Klečka](https://en.wikipedia.org/wiki/Battle_of_Kle%C4%8Dka) | [Shqiptar1999](https://en.wikipedia.org/wiki/User:Shqiptar1999) | 1,108 |
-| 2026-12-29 01:42:27 | [Ikenna Ezeogu](https://en.wikipedia.org/wiki/Ikenna_Ezeogu) | [Butters.From.SouthPark](https://en.wikipedia.org/wiki/User:Butters.From.SouthPark) | 3,663 |
-| 2026-12-29 01:46:38 | [Tomb of Zheng Chenggong](https://en.wikipedia.org/wiki/Tomb_of_Zheng_Chenggong) | [FaceTissue](https://en.wikipedia.org/wiki/User:FaceTissue) | 15,112 |
-| 2026-12-29 01:53:50 | [1976 Arun District Council election](https://en.wikipedia.org/wiki/1976_Arun_District_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 6,349 |
-| 2026-12-29 01:54:40 | [Colonial education in Hong Kong before 1872](https://en.wikipedia.org/wiki/Colonial_education_in_Hong_Kong_before_1872) | [劉山青](https://en.wikipedia.org/wiki/User:%E5%8A%89%E5%B1%B1%E9%9D%92) | 1,588 |
-| 2026-12-29 01:58:53 | [Tindal people](https://en.wikipedia.org/wiki/Tindal_people) | [Night Lantern](https://en.wikipedia.org/wiki/User:Night_Lantern) | 48,901 |
-| 2026-12-29 02:00:06 | [Shel Maala](https://en.wikipedia.org/wiki/Shel_Maala) | [Hylameixiaoweisileyi](https://en.wikipedia.org/wiki/User:Hylameixiaoweisileyi) | 3,022 |
-| 2026-12-29 02:08:29 | [Deki Alem](https://en.wikipedia.org/wiki/Deki_Alem) | [Chase m88](https://en.wikipedia.org/wiki/User:Chase_m88) | 13,187 |
-| 2026-12-29 02:09:00 | [Yanci (name)](https://en.wikipedia.org/wiki/Yanci_%28name%29) | [Jehnny Jahnsen John](https://en.wikipedia.org/wiki/User:Jehnny_Jahnsen_John) | 596 |
-| 2026-12-29 02:11:48 | [Adirley Queirós](https://en.wikipedia.org/wiki/Adirley_Queir%C3%B3s) | [Vietanh2507](https://en.wikipedia.org/wiki/User:Vietanh2507) | 19,343 |
-| 2026-12-29 02:20:52 | [1979 Arun District Council election](https://en.wikipedia.org/wiki/1979_Arun_District_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 7,026 |
+| 2026-12-29 02:26:22 | [Domenic DiVincentiis](https://en.wikipedia.org/wiki/Domenic_DiVincentiis) | [SFGiants](https://en.wikipedia.org/wiki/User:SFGiants) | 1,409 |
+| 2026-12-29 02:34:40 | [Hongyuan Cao](https://en.wikipedia.org/wiki/Hongyuan_Cao) | [David Eppstein](https://en.wikipedia.org/wiki/User:David_Eppstein) | 3,712 |
+| 2026-12-29 02:35:23 | [Rudolf Schiller](https://en.wikipedia.org/wiki/Rudolf_Schiller) | [JoeyDirigo](https://en.wikipedia.org/wiki/User:JoeyDirigo) | 1,893 |
+| 2026-12-29 02:35:32 | [List of songs recorded by Crystal Castles](https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Crystal_Castles) | [Skyshifter](https://en.wikipedia.org/wiki/User:Skyshifter) | 16,983 |
+| 2026-12-29 02:47:15 | [Joe Thurman](https://en.wikipedia.org/wiki/Joe_Thurman) | [Chase m88](https://en.wikipedia.org/wiki/User:Chase_m88) | 11,577 |
+| 2026-12-29 02:56:49 | [Amanda Cook discography](https://en.wikipedia.org/wiki/Amanda_Cook_discography) | [Loveclubxo](https://en.wikipedia.org/wiki/User:Loveclubxo) | 663 |
+| 2026-12-29 02:57:15 | [List of Billboard Digital Song Sales number ones of 2027](https://en.wikipedia.org/wiki/List_of_Billboard_Digital_Song_Sales_number_ones_of_2027) | [DiegoF 1996](https://en.wikipedia.org/wiki/User:DiegoF_1996) | 1,476 |
+| 2026-12-29 03:02:17 | [List of Billboard Streaming Songs number ones of 2027](https://en.wikipedia.org/wiki/List_of_Billboard_Streaming_Songs_number_ones_of_2027) | [DiegoF 1996](https://en.wikipedia.org/wiki/User:DiegoF_1996) | 1,063 |
+| 2026-12-29 03:04:05 | [Aleksandr Gavrin](https://en.wikipedia.org/wiki/Aleksandr_Gavrin) | [Ivan Milenin](https://en.wikipedia.org/wiki/User:Ivan_Milenin) | 8,273 |
+| 2026-12-29 03:06:58 | [Quaker Settlement, Whanganui](https://en.wikipedia.org/wiki/Quaker_Settlement%2C_Whanganui) | [DrThneed](https://en.wikipedia.org/wiki/User:DrThneed) | 4,913 |
+| 2026-12-29 03:09:34 | [Cécile Reims](https://en.wikipedia.org/wiki/C%C3%A9cile_Reims) | [Thriley](https://en.wikipedia.org/wiki/User:Thriley) | 725 |
+| 2026-12-29 03:10:57 | [Gallium(I,III) chloride](https://en.wikipedia.org/wiki/Gallium%28I%2CIII%29_chloride) | [Keresluna](https://en.wikipedia.org/wiki/User:Keresluna) | 11,843 |
