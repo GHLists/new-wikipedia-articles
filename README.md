@@ -13,53 +13,65 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-29 20:19 UTC](data/en/new-articles-2026-12-29T20-19-57Z.csv) | 21 |
-| Japanese | `ja` | [2026-12-29 20:19 UTC](data/ja/new-articles-2026-12-29T20-19-57Z.csv) | 1 |
-| Chinese | `zh` | [2026-12-29 20:19 UTC](data/zh/new-articles-2026-12-29T20-19-57Z.csv) | 3 |
-| French | `fr` | [2026-12-29 20:19 UTC](data/fr/new-articles-2026-12-29T20-19-57Z.csv) | 18 |
-| German | `de` | [2026-12-29 20:19 UTC](data/de/new-articles-2026-12-29T20-19-57Z.csv) | 15 |
-| Russian | `ru` | [2026-12-29 20:19 UTC](data/ru/new-articles-2026-12-29T20-19-57Z.csv) | 8 |
-| Spanish | `es` | [2026-12-29 20:19 UTC](data/es/new-articles-2026-12-29T20-19-57Z.csv) | 27 |
-| Italian | `it` | [2026-12-29 20:19 UTC](data/it/new-articles-2026-12-29T20-19-57Z.csv) | 7 |
-| Portuguese | `pt` | [2026-12-29 20:19 UTC](data/pt/new-articles-2026-12-29T20-19-57Z.csv) | 1 |
-| Polish | `pl` | [2026-12-29 20:19 UTC](data/pl/new-articles-2026-12-29T20-19-57Z.csv) | 9 |
-| Arabic | `ar` | [2026-12-29 20:19 UTC](data/ar/new-articles-2026-12-29T20-19-57Z.csv) | 17 |
-| Persian | `fa` | [2026-12-29 20:19 UTC](data/fa/new-articles-2026-12-29T20-19-57Z.csv) | 3 |
-| Turkish | `tr` | [2026-12-29 20:19 UTC](data/tr/new-articles-2026-12-29T20-19-57Z.csv) | 6 |
-| Hebrew | `he` | [2026-12-29 20:19 UTC](data/he/new-articles-2026-12-29T20-19-57Z.csv) | 5 |
-| Swedish | `sv` | [2026-12-29 20:19 UTC](data/sv/new-articles-2026-12-29T20-19-57Z.csv) | 2 |
-| Dutch | `nl` | [2026-12-29 20:19 UTC](data/nl/new-articles-2026-12-29T20-19-57Z.csv) | 4 |
-| Korean | `ko` | [2026-12-29 17:20 UTC](data/ko/new-articles-2026-12-29T17-20-25Z.csv) | 3 |
-| Indonesian | `id` | [2026-12-29 18:23 UTC](data/id/new-articles-2026-12-29T18-23-27Z.csv) | 1 |
-| Ukrainian | `uk` | [2026-12-29 20:19 UTC](data/uk/new-articles-2026-12-29T20-19-57Z.csv) | 3 |
+| English | `en` | [2026-12-29 21:21 UTC](data/en/new-articles-2026-12-29T21-21-41Z.csv) | 33 |
+| Japanese | `ja` | [2026-12-29 21:21 UTC](data/ja/new-articles-2026-12-29T21-21-41Z.csv) | 1 |
+| Chinese | `zh` | [2026-12-29 21:21 UTC](data/zh/new-articles-2026-12-29T21-21-41Z.csv) | 2 |
+| French | `fr` | [2026-12-29 21:21 UTC](data/fr/new-articles-2026-12-29T21-21-41Z.csv) | 21 |
+| German | `de` | [2026-12-29 21:21 UTC](data/de/new-articles-2026-12-29T21-21-41Z.csv) | 28 |
+| Russian | `ru` | [2026-12-29 21:21 UTC](data/ru/new-articles-2026-12-29T21-21-41Z.csv) | 3 |
+| Spanish | `es` | [2026-12-29 21:21 UTC](data/es/new-articles-2026-12-29T21-21-41Z.csv) | 19 |
+| Italian | `it` | [2026-12-29 21:21 UTC](data/it/new-articles-2026-12-29T21-21-41Z.csv) | 6 |
+| Portuguese | `pt` | [2026-12-29 21:21 UTC](data/pt/new-articles-2026-12-29T21-21-41Z.csv) | 4 |
+| Polish | `pl` | [2026-12-29 21:21 UTC](data/pl/new-articles-2026-12-29T21-21-41Z.csv) | 10 |
+| Arabic | `ar` | [2026-12-29 21:21 UTC](data/ar/new-articles-2026-12-29T21-21-41Z.csv) | 19 |
+| Persian | `fa` | [2026-12-29 21:21 UTC](data/fa/new-articles-2026-12-29T21-21-41Z.csv) | 7 |
+| Turkish | `tr` | [2026-12-29 21:21 UTC](data/tr/new-articles-2026-12-29T21-21-41Z.csv) | 5 |
+| Hebrew | `he` | [2026-12-29 21:21 UTC](data/he/new-articles-2026-12-29T21-21-41Z.csv) | 2 |
+| Swedish | `sv` | [2026-12-29 21:21 UTC](data/sv/new-articles-2026-12-29T21-21-41Z.csv) | 3 |
+| Dutch | `nl` | [2026-12-29 21:21 UTC](data/nl/new-articles-2026-12-29T21-21-41Z.csv) | 9 |
+| Korean | `ko` | [2026-12-29 21:21 UTC](data/ko/new-articles-2026-12-29T21-21-41Z.csv) | 1 |
+| Indonesian | `id` | [2026-12-29 21:21 UTC](data/id/new-articles-2026-12-29T21-21-41Z.csv) | 1 |
+| Ukrainian | `uk` | [2026-12-29 21:21 UTC](data/uk/new-articles-2026-12-29T21-21-41Z.csv) | 4 |
 | Vietnamese | `vi` | [2026-12-29 20:19 UTC](data/vi/new-articles-2026-12-29T20-19-57Z.csv) | 2 |
 
-## English (en) — 2026-12-29 20:19 UTC
+## English (en) — 2026-12-29 21:21 UTC
 
-New articles created between 2026-12-29 19:20 UTC and 2026-12-29 20:19 UTC.
+New articles created between 2026-12-29 20:19 UTC and 2026-12-29 21:21 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-29T20-19-57Z.csv)
+[Full CSV](data/en/new-articles-2026-12-29T21-21-41Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-29 19:21:08 | [Begê Semûr](https://en.wikipedia.org/wiki/Beg%C3%AA_Sem%C3%BBr) | [Nobedarê Dunav](https://en.wikipedia.org/wiki/User:Nobedar%C3%AA_Dunav) | 16,724 |
-| 2026-12-29 19:21:41 | [Naval warfare in World War II](https://en.wikipedia.org/wiki/Naval_warfare_in_World_War_II) | [I like dodos](https://en.wikipedia.org/wiki/User:I_like_dodos) | 425 |
-| 2026-12-29 19:24:24 | [ब्योमकेश बक्शी](https://en.wikipedia.org/wiki/%E0%A4%AC%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%AE%E0%A4%95%E0%A5%87%E0%A4%B6_%E0%A4%AC%E0%A4%95%E0%A5%8D%E0%A4%B6%E0%A5%80) | [ViratChokli](https://en.wikipedia.org/wiki/User:ViratChokli) | 33,548 |
-| 2026-12-29 19:35:28 | [Tanarctus bubulubus](https://en.wikipedia.org/wiki/Tanarctus_bubulubus) | [Scourgezoned](https://en.wikipedia.org/wiki/User:Scourgezoned) | 8,214 |
-| 2026-12-29 19:36:03 | [Metconazole](https://en.wikipedia.org/wiki/Metconazole) | [Minihaa](https://en.wikipedia.org/wiki/User:Minihaa) | 5,662 |
-| 2026-12-29 19:36:23 | [Ethidimuron](https://en.wikipedia.org/wiki/Ethidimuron) | [Minihaa](https://en.wikipedia.org/wiki/User:Minihaa) | 2,689 |
-| 2026-12-29 19:39:46 | [Basque pelota at the 2027 Pan American Games](https://en.wikipedia.org/wiki/Basque_pelota_at_the_2027_Pan_American_Games) | [JuliánLeiva66](https://en.wikipedia.org/wiki/User:Juli%C3%A1nLeiva66) | 4,211 |
-| 2026-12-29 19:40:22 | [Basque pelota at the 2027 Pan American Games – Qualification](https://en.wikipedia.org/wiki/Basque_pelota_at_the_2027_Pan_American_Games_%E2%80%93_Qualification) | [JuliánLeiva66](https://en.wikipedia.org/wiki/User:Juli%C3%A1nLeiva66) | 5,036 |
-| 2026-12-29 19:43:17 | [2027 Mississippi State Bulldogs football team](https://en.wikipedia.org/wiki/2027_Mississippi_State_Bulldogs_football_team) | [Jpp858](https://en.wikipedia.org/wiki/User:Jpp858) | 6,923 |
-| 2026-12-29 19:47:21 | [1997 Portuguese Communities Council election](https://en.wikipedia.org/wiki/1997_Portuguese_Communities_Council_election) | [DiogoTheCoder](https://en.wikipedia.org/wiki/User:DiogoTheCoder) | 33,088 |
-| 2026-12-29 19:52:54 | [Portuguese Communities Council elections](https://en.wikipedia.org/wiki/Portuguese_Communities_Council_elections) | [DiogoTheCoder](https://en.wikipedia.org/wiki/User:DiogoTheCoder) | 13,565 |
-| 2026-12-29 19:52:54 | [2027 Charlotte mayoral election](https://en.wikipedia.org/wiki/2027_Charlotte_mayoral_election) | [02rufus02](https://en.wikipedia.org/wiki/User:02rufus02) | 3,440 |
-| 2026-12-29 19:55:53 | [Silvana Piro](https://en.wikipedia.org/wiki/Silvana_Piro) | [Alsor97](https://en.wikipedia.org/wiki/User:Alsor97) | 6,407 |
-| 2026-12-29 19:56:57 | [1974 UCI Road World Championships – Women's road race](https://en.wikipedia.org/wiki/1974_UCI_Road_World_Championships_%E2%80%93_Women%27s_road_race) | [Kiwipete](https://en.wikipedia.org/wiki/User:Kiwipete) | 4,996 |
-| 2026-12-29 20:02:28 | [Letter to a Hostage](https://en.wikipedia.org/wiki/Letter_to_a_Hostage) | [Seloloving](https://en.wikipedia.org/wiki/User:Seloloving) | 4,408 |
-| 2026-12-29 20:04:36 | [Jeff Ifrah (Attorney)](https://en.wikipedia.org/wiki/Jeff_Ifrah_%28Attorney%29) | [Aitseath](https://en.wikipedia.org/wiki/User:Aitseath) | 5,290 |
-| 2026-12-29 20:10:14 | [Kong Xiangzhen](https://en.wikipedia.org/wiki/Kong_Xiangzhen) | [RevolutionaryAppreciator](https://en.wikipedia.org/wiki/User:RevolutionaryAppreciator) | 20,027 |
-| 2026-12-29 20:15:47 | [Desman Stephens II](https://en.wikipedia.org/wiki/Desman_Stephens_II) | [Butters.From.SouthPark](https://en.wikipedia.org/wiki/User:Butters.From.SouthPark) | 4,545 |
-| 2026-12-29 20:16:42 | [Hempt](https://en.wikipedia.org/wiki/Hempt) | [Rakeck](https://en.wikipedia.org/wiki/User:Rakeck) | 168 |
-| 2026-12-29 20:17:27 | [Mali women's national 3x3 team](https://en.wikipedia.org/wiki/Mali_women%27s_national_3x3_team) | [Kante4](https://en.wikipedia.org/wiki/User:Kante4) | 2,751 |
-| 2026-12-29 20:18:18 | [Adrián López Molina](https://en.wikipedia.org/wiki/Adri%C3%A1n_L%C3%B3pez_Molina) | [BrazilianDude70](https://en.wikipedia.org/wiki/User:BrazilianDude70) | 6,073 |
+| 2026-12-29 20:20:33 | [List of Brooklyn Dodgers starting quarterbacks](https://en.wikipedia.org/wiki/List_of_Brooklyn_Dodgers_starting_quarterbacks) | [MisterCake](https://en.wikipedia.org/wiki/User:MisterCake) | 11,825 |
+| 2026-12-29 20:23:09 | [Adrián López (disambiguation)](https://en.wikipedia.org/wiki/Adri%C3%A1n_L%C3%B3pez_%28disambiguation%29) | [BrazilianDude70](https://en.wikipedia.org/wiki/User:BrazilianDude70) | 473 |
+| 2026-12-29 20:26:17 | [2027 K League 2](https://en.wikipedia.org/wiki/2027_K_League_2) | [Jaanklaas](https://en.wikipedia.org/wiki/User:Jaanklaas) | 27,874 |
+| 2026-12-29 20:26:34 | [Siege of Civitella](https://en.wikipedia.org/wiki/Siege_of_Civitella) | [Baal Nautes](https://en.wikipedia.org/wiki/User:Baal_Nautes) | 5,747 |
+| 2026-12-29 20:31:16 | [Playaz Only Live Once](https://en.wikipedia.org/wiki/Playaz_Only_Live_Once) | [Vvenom974](https://en.wikipedia.org/wiki/User:Vvenom974) | 8,939 |
+| 2026-12-29 20:32:16 | [List of Billboard Top R&B/Hip-Hop Albums number ones of 2027](https://en.wikipedia.org/wiki/List_of_Billboard_Top_R%26B/Hip-Hop_Albums_number_ones_of_2027) | [Afavoritaweb](https://en.wikipedia.org/wiki/User:Afavoritaweb) | 2,361 |
+| 2026-12-29 20:32:40 | [The Lion Queen](https://en.wikipedia.org/wiki/The_Lion_Queen) | [Cinemacriterion](https://en.wikipedia.org/wiki/User:Cinemacriterion) | 3,688 |
+| 2026-12-29 20:34:16 | [Algeria women's national 3x3 team](https://en.wikipedia.org/wiki/Algeria_women%27s_national_3x3_team) | [Kante4](https://en.wikipedia.org/wiki/User:Kante4) | 2,488 |
+| 2026-12-29 20:34:22 | [Nakkaştepe Jewish Cemetery](https://en.wikipedia.org/wiki/Nakka%C5%9Ftepe_Jewish_Cemetery) | [Evangelidis](https://en.wikipedia.org/wiki/User:Evangelidis) | 3,371 |
+| 2026-12-29 20:38:41 | [Jawayd Saba](https://en.wikipedia.org/wiki/Jawayd_Saba) | [Panjab Wala](https://en.wikipedia.org/wiki/User:Panjab_Wala) | 4,782 |
+| 2026-12-29 20:41:59 | [Climatize (company)](https://en.wikipedia.org/wiki/Climatize_%28company%29) | [Physical Time Warper](https://en.wikipedia.org/wiki/User:Physical_Time_Warper) | 6,046 |
+| 2026-12-29 20:42:27 | [Admiral's Tower](https://en.wikipedia.org/wiki/Admiral%27s_Tower) | [Plumbago Capensis](https://en.wikipedia.org/wiki/User:Plumbago_Capensis) | 3,333 |
+| 2026-12-29 20:42:38 | [2027 New Year Honours (New Zealand)](https://en.wikipedia.org/wiki/2027_New_Year_Honours_%28New_Zealand%29) | [Paora](https://en.wikipedia.org/wiki/User:Paora) | 2,674 |
+| 2026-12-29 20:43:30 | [Benin women's national 3x3 team](https://en.wikipedia.org/wiki/Benin_women%27s_national_3x3_team) | [Kante4](https://en.wikipedia.org/wiki/User:Kante4) | 2,503 |
+| 2026-12-29 20:45:28 | [List of Billboard Hot R&B/Hip-Hop Songs number ones of 2027](https://en.wikipedia.org/wiki/List_of_Billboard_Hot_R%26B/Hip-Hop_Songs_number_ones_of_2027) | [Afavoritaweb](https://en.wikipedia.org/wiki/User:Afavoritaweb) | 2,684 |
+| 2026-12-29 20:47:14 | [The Blue Ship](https://en.wikipedia.org/wiki/The_Blue_Ship) | [Mmberney](https://en.wikipedia.org/wiki/User:Mmberney) | 7,288 |
+| 2026-12-29 20:47:15 | [Rizieri Buonopane](https://en.wikipedia.org/wiki/Rizieri_Buonopane) | [Alienautic](https://en.wikipedia.org/wiki/User:Alienautic) | 3,741 |
+| 2026-12-29 20:48:18 | [Kenya women's national 3x3 team](https://en.wikipedia.org/wiki/Kenya_women%27s_national_3x3_team) | [Kante4](https://en.wikipedia.org/wiki/User:Kante4) | 2,852 |
+| 2026-12-29 20:48:21 | [Forkan Mallik](https://en.wikipedia.org/wiki/Forkan_Mallik) | [Vinegarymass911](https://en.wikipedia.org/wiki/User:Vinegarymass911) | 6,815 |
+| 2026-12-29 20:52:32 | [Atlantic City Fire Station No. 4](https://en.wikipedia.org/wiki/Atlantic_City_Fire_Station_No._4) | [Zeete](https://en.wikipedia.org/wiki/User:Zeete) | 4,108 |
+| 2026-12-29 20:57:04 | [Vokić](https://en.wikipedia.org/wiki/Voki%C4%87) | [Rakeck](https://en.wikipedia.org/wiki/User:Rakeck) | 244 |
+| 2026-12-29 20:59:17 | [Muara Abab, Rantau Bayur](https://en.wikipedia.org/wiki/Muara_Abab%2C_Rantau_Bayur) | [MealycupSage](https://en.wikipedia.org/wiki/User:MealycupSage) | 3,229 |
+| 2026-12-29 20:59:45 | [Martin C. Battestin](https://en.wikipedia.org/wiki/Martin_C._Battestin) | [Oh-Fortuna!](https://en.wikipedia.org/wiki/User:Oh-Fortuna%21) | 3,157 |
+| 2026-12-29 21:00:49 | [Pagar Bulan, Rantau Bayur](https://en.wikipedia.org/wiki/Pagar_Bulan%2C_Rantau_Bayur) | [MealycupSage](https://en.wikipedia.org/wiki/User:MealycupSage) | 3,241 |
+| 2026-12-29 21:03:22 | [Subcomandante Moisés](https://en.wikipedia.org/wiki/Subcomandante_Mois%C3%A9s) | [JoeyDirigo](https://en.wikipedia.org/wiki/User:JoeyDirigo) | 4,370 |
+| 2026-12-29 21:03:36 | [Kavkaz (newspaper)](https://en.wikipedia.org/wiki/Kavkaz_%28newspaper%29) | [Cavidaga](https://en.wikipedia.org/wiki/User:Cavidaga) | 5,336 |
+| 2026-12-29 21:07:48 | [Morocco women's national 3x3 team](https://en.wikipedia.org/wiki/Morocco_women%27s_national_3x3_team) | [Kante4](https://en.wikipedia.org/wiki/User:Kante4) | 2,647 |
+| 2026-12-29 21:08:12 | [Thaura (AI)](https://en.wikipedia.org/wiki/Thaura_%28AI%29) | [Saippuakauppias](https://en.wikipedia.org/wiki/User:Saippuakauppias) | 12,625 |
+| 2026-12-29 21:09:54 | [Togo women's national 3x3 team](https://en.wikipedia.org/wiki/Togo_women%27s_national_3x3_team) | [Kante4](https://en.wikipedia.org/wiki/User:Kante4) | 2,515 |
+| 2026-12-29 21:11:49 | [Bislimi](https://en.wikipedia.org/wiki/Bislimi) | [Rakeck](https://en.wikipedia.org/wiki/User:Rakeck) | 379 |
+| 2026-12-29 21:13:26 | [Angola women's national 3x3 team](https://en.wikipedia.org/wiki/Angola_women%27s_national_3x3_team) | [Kante4](https://en.wikipedia.org/wiki/User:Kante4) | 3,953 |
+| 2026-12-29 21:15:16 | [Xiao Shumin](https://en.wikipedia.org/wiki/Xiao_Shumin) | [David Eppstein](https://en.wikipedia.org/wiki/User:David_Eppstein) | 2,791 |
+| 2026-12-29 21:15:27 | [Comoros women's national 3x3 team](https://en.wikipedia.org/wiki/Comoros_women%27s_national_3x3_team) | [Kante4](https://en.wikipedia.org/wiki/User:Kante4) | 2,462 |
