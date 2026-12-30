@@ -13,51 +13,60 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-30 16:21 UTC](data/en/new-articles-2026-12-30T16-21-03Z.csv) | 19 |
-| Japanese | `ja` | [2026-12-30 16:21 UTC](data/ja/new-articles-2026-12-30T16-21-03Z.csv) | 8 |
-| Chinese | `zh` | [2026-12-30 16:21 UTC](data/zh/new-articles-2026-12-30T16-21-03Z.csv) | 31 |
-| French | `fr` | [2026-12-30 16:21 UTC](data/fr/new-articles-2026-12-30T16-21-03Z.csv) | 7 |
-| German | `de` | [2026-12-30 16:21 UTC](data/de/new-articles-2026-12-30T16-21-03Z.csv) | 16 |
-| Russian | `ru` | [2026-12-30 16:21 UTC](data/ru/new-articles-2026-12-30T16-21-03Z.csv) | 11 |
-| Spanish | `es` | [2026-12-30 16:21 UTC](data/es/new-articles-2026-12-30T16-21-03Z.csv) | 18 |
-| Italian | `it` | [2026-12-30 16:21 UTC](data/it/new-articles-2026-12-30T16-21-03Z.csv) | 16 |
-| Portuguese | `pt` | [2026-12-30 16:21 UTC](data/pt/new-articles-2026-12-30T16-21-03Z.csv) | 5 |
-| Polish | `pl` | [2026-12-30 16:21 UTC](data/pl/new-articles-2026-12-30T16-21-03Z.csv) | 5 |
-| Arabic | `ar` | [2026-12-30 16:21 UTC](data/ar/new-articles-2026-12-30T16-21-03Z.csv) | 20 |
-| Persian | `fa` | [2026-12-30 16:21 UTC](data/fa/new-articles-2026-12-30T16-21-03Z.csv) | 16 |
-| Turkish | `tr` | [2026-12-30 16:21 UTC](data/tr/new-articles-2026-12-30T16-21-03Z.csv) | 2 |
-| Hebrew | `he` | [2026-12-30 16:21 UTC](data/he/new-articles-2026-12-30T16-21-03Z.csv) | 5 |
-| Swedish | `sv` | [2026-12-30 16:21 UTC](data/sv/new-articles-2026-12-30T16-21-03Z.csv) | 8 |
-| Dutch | `nl` | [2026-12-30 16:21 UTC](data/nl/new-articles-2026-12-30T16-21-03Z.csv) | 9 |
-| Korean | `ko` | [2026-12-30 16:21 UTC](data/ko/new-articles-2026-12-30T16-21-03Z.csv) | 8 |
-| Indonesian | `id` | [2026-12-30 16:21 UTC](data/id/new-articles-2026-12-30T16-21-03Z.csv) | 2 |
-| Ukrainian | `uk` | [2026-12-30 16:21 UTC](data/uk/new-articles-2026-12-30T16-21-03Z.csv) | 4 |
+| English | `en` | [2026-12-30 17:22 UTC](data/en/new-articles-2026-12-30T17-22-33Z.csv) | 28 |
+| Japanese | `ja` | [2026-12-30 17:22 UTC](data/ja/new-articles-2026-12-30T17-22-33Z.csv) | 7 |
+| Chinese | `zh` | [2026-12-30 17:22 UTC](data/zh/new-articles-2026-12-30T17-22-33Z.csv) | 9 |
+| French | `fr` | [2026-12-30 17:22 UTC](data/fr/new-articles-2026-12-30T17-22-33Z.csv) | 14 |
+| German | `de` | [2026-12-30 17:22 UTC](data/de/new-articles-2026-12-30T17-22-33Z.csv) | 30 |
+| Russian | `ru` | [2026-12-30 17:22 UTC](data/ru/new-articles-2026-12-30T17-22-33Z.csv) | 6 |
+| Spanish | `es` | [2026-12-30 17:22 UTC](data/es/new-articles-2026-12-30T17-22-33Z.csv) | 19 |
+| Italian | `it` | [2026-12-30 17:22 UTC](data/it/new-articles-2026-12-30T17-22-33Z.csv) | 10 |
+| Portuguese | `pt` | [2026-12-30 17:22 UTC](data/pt/new-articles-2026-12-30T17-22-33Z.csv) | 3 |
+| Polish | `pl` | [2026-12-30 17:22 UTC](data/pl/new-articles-2026-12-30T17-22-33Z.csv) | 9 |
+| Arabic | `ar` | [2026-12-30 17:22 UTC](data/ar/new-articles-2026-12-30T17-22-33Z.csv) | 9 |
+| Persian | `fa` | [2026-12-30 17:22 UTC](data/fa/new-articles-2026-12-30T17-22-33Z.csv) | 15 |
+| Turkish | `tr` | [2026-12-30 17:22 UTC](data/tr/new-articles-2026-12-30T17-22-33Z.csv) | 5 |
+| Hebrew | `he` | [2026-12-30 17:22 UTC](data/he/new-articles-2026-12-30T17-22-33Z.csv) | 3 |
+| Swedish | `sv` | [2026-12-30 17:22 UTC](data/sv/new-articles-2026-12-30T17-22-33Z.csv) | 6 |
+| Dutch | `nl` | [2026-12-30 17:22 UTC](data/nl/new-articles-2026-12-30T17-22-33Z.csv) | 10 |
+| Korean | `ko` | [2026-12-30 17:22 UTC](data/ko/new-articles-2026-12-30T17-22-33Z.csv) | 2 |
+| Indonesian | `id` | [2026-12-30 17:22 UTC](data/id/new-articles-2026-12-30T17-22-33Z.csv) | 2 |
+| Ukrainian | `uk` | [2026-12-30 17:22 UTC](data/uk/new-articles-2026-12-30T17-22-33Z.csv) | 8 |
 | Vietnamese | `vi` | [2026-12-30 16:21 UTC](data/vi/new-articles-2026-12-30T16-21-03Z.csv) | 2 |
 
-## English (en) — 2026-12-30 16:21 UTC
+## English (en) — 2026-12-30 17:22 UTC
 
-New articles created between 2026-12-30 15:22 UTC and 2026-12-30 16:21 UTC.
+New articles created between 2026-12-30 16:21 UTC and 2026-12-30 17:22 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-30T16-21-03Z.csv)
+[Full CSV](data/en/new-articles-2026-12-30T17-22-33Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-30 15:26:04 | [Caccobius denticollis](https://en.wikipedia.org/wiki/Caccobius_denticollis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,447 |
-| 2026-12-30 15:29:00 | [Tsering Jampa](https://en.wikipedia.org/wiki/Tsering_Jampa) | [Azad-xorasan](https://en.wikipedia.org/wiki/User:Azad-xorasan) | 1,940 |
-| 2026-12-30 15:31:42 | [The Quiet Ones (2024 film)](https://en.wikipedia.org/wiki/The_Quiet_Ones_%282024_film%29) | [Kejo](https://en.wikipedia.org/wiki/User:Kejo) | 2,787 |
-| 2026-12-30 15:34:52 | [Next Telangana Legislative Assembly election](https://en.wikipedia.org/wiki/Next_Telangana_Legislative_Assembly_election) | [DELTAKURCH](https://en.wikipedia.org/wiki/User:DELTAKURCH) | 5,124 |
-| 2026-12-30 15:39:01 | [Nuengtida Sophon](https://en.wikipedia.org/wiki/Nuengtida_Sophon) | [Matchabake](https://en.wikipedia.org/wiki/User:Matchabake) | 33,716 |
-| 2026-12-30 15:39:13 | [Mehak Tere Ishq Ki](https://en.wikipedia.org/wiki/Mehak_Tere_Ishq_Ki) | [Atmatkf](https://en.wikipedia.org/wiki/User:Atmatkf) | 508 |
-| 2026-12-30 15:39:47 | [Serhii Lysenko (director)](https://en.wikipedia.org/wiki/Serhii_Lysenko_%28director%29) | [Roger Belmar](https://en.wikipedia.org/wiki/User:Roger_Belmar) | 3,220 |
-| 2026-12-30 15:41:20 | [Caccobius pantherinus](https://en.wikipedia.org/wiki/Caccobius_pantherinus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,279 |
-| 2026-12-30 15:42:40 | [Dark romantic (disambiguation)](https://en.wikipedia.org/wiki/Dark_romantic_%28disambiguation%29) | [BDD](https://en.wikipedia.org/wiki/User:BDD) | 333 |
-| 2026-12-30 15:45:09 | [Diego Velázquez House](https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez_House) | [Staticshakedown](https://en.wikipedia.org/wiki/User:Staticshakedown) | 1,849 |
-| 2026-12-30 15:47:51 | [2027 AC Grand Rapids Season](https://en.wikipedia.org/wiki/2027_AC_Grand_Rapids_Season) | [Logan Z Man 2022!](https://en.wikipedia.org/wiki/User:Logan_Z_Man_2022%21) | 14,643 |
-| 2026-12-30 15:49:56 | [Waiian](https://en.wikipedia.org/wiki/Waiian) | [AdobongPogi](https://en.wikipedia.org/wiki/User:AdobongPogi) | 9,001 |
-| 2026-12-30 15:50:38 | [Carrozzeria Coggiola](https://en.wikipedia.org/wiki/Carrozzeria_Coggiola) | [Mustang208](https://en.wikipedia.org/wiki/User:Mustang208) | 5,138 |
-| 2026-12-30 15:50:51 | [Vorozhba urban hromada](https://en.wikipedia.org/wiki/Vorozhba_urban_hromada) | [Almanbet Janışev](https://en.wikipedia.org/wiki/User:Almanbet_Jan%C4%B1%C5%9Fev) | 3,437 |
-| 2026-12-30 15:55:09 | [Jovica Milovanović](https://en.wikipedia.org/wiki/Jovica_Milovanovi%C4%87) | [Zoupan](https://en.wikipedia.org/wiki/User:Zoupan) | 3,754 |
-| 2026-12-30 15:59:09 | [2026 Women's IHF Nations Trophy](https://en.wikipedia.org/wiki/2026_Women%27s_IHF_Nations_Trophy) | [Lunar Spectrum96](https://en.wikipedia.org/wiki/User:Lunar_Spectrum96) | 18,252 |
-| 2026-12-30 16:07:31 | [Logan Grosdidier](https://en.wikipedia.org/wiki/Logan_Grosdidier) | [PyotrRossetti](https://en.wikipedia.org/wiki/User:PyotrRossetti) | 4,899 |
-| 2026-12-30 16:14:54 | [RMPL](https://en.wikipedia.org/wiki/RMPL) | [Mikepascoe](https://en.wikipedia.org/wiki/User:Mikepascoe) | 241 |
-| 2026-12-30 16:19:29 | [Shi Moujun](https://en.wikipedia.org/wiki/Shi_Moujun) | [Shwangtianyuan](https://en.wikipedia.org/wiki/User:Shwangtianyuan) | 7,987 |
+| 2026-12-30 16:23:07 | [Ravi Landge](https://en.wikipedia.org/wiki/Ravi_Landge) | [Independent26](https://en.wikipedia.org/wiki/User:Independent26) | 4,420 |
+| 2026-12-30 16:23:52 | [Souad Labbize](https://en.wikipedia.org/wiki/Souad_Labbize) | [Idris1965](https://en.wikipedia.org/wiki/User:Idris1965) | 1,115 |
+| 2026-12-30 16:24:48 | [Crypto ISAC](https://en.wikipedia.org/wiki/Crypto_ISAC) | [Mikeblas](https://en.wikipedia.org/wiki/User:Mikeblas) | 2,547 |
+| 2026-12-30 16:26:42 | [Milisav Petrović](https://en.wikipedia.org/wiki/Milisav_Petrovi%C4%87) | [Zoupan](https://en.wikipedia.org/wiki/User:Zoupan) | 4,826 |
+| 2026-12-30 16:37:40 | [Beryslav urban hromada](https://en.wikipedia.org/wiki/Beryslav_urban_hromada) | [Almanbet Janışev](https://en.wikipedia.org/wiki/User:Almanbet_Jan%C4%B1%C5%9Fev) | 3,736 |
+| 2026-12-30 16:47:31 | [2027 in Scottish television](https://en.wikipedia.org/wiki/2027_in_Scottish_television) | [Drchriswilliams](https://en.wikipedia.org/wiki/User:Drchriswilliams) | 2,736 |
+| 2026-12-30 16:47:32 | [Mahananda (1984 film)](https://en.wikipedia.org/wiki/Mahananda_%281984_film%29) | [Dharmadhyaksha](https://en.wikipedia.org/wiki/User:Dharmadhyaksha) | 5,299 |
+| 2026-12-30 16:49:30 | [Astound](https://en.wikipedia.org/wiki/Astound) | [BDD](https://en.wikipedia.org/wiki/User:BDD) | 358 |
+| 2026-12-30 16:50:48 | [Adam Long (politician)](https://en.wikipedia.org/wiki/Adam_Long_%28politician%29) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 2,423 |
+| 2026-12-30 16:53:01 | [Thionyl chloride fluoride](https://en.wikipedia.org/wiki/Thionyl_chloride_fluoride) | [Lamro](https://en.wikipedia.org/wiki/User:Lamro) | 2,072 |
+| 2026-12-30 16:54:21 | [Miloš Kos](https://en.wikipedia.org/wiki/Milo%C5%A1_Kos) | [Zdremon](https://en.wikipedia.org/wiki/User:Zdremon) | 7,071 |
+| 2026-12-30 16:55:32 | [Bonnie Small](https://en.wikipedia.org/wiki/Bonnie_Small) | [Justinc](https://en.wikipedia.org/wiki/User:Justinc) | 3,579 |
+| 2026-12-30 16:58:29 | [Absecon Police Department](https://en.wikipedia.org/wiki/Absecon_Police_Department) | [PAPD Radio Motor Patrol 53913](https://en.wikipedia.org/wiki/User:PAPD_Radio_Motor_Patrol_53913) | 3,893 |
+| 2026-12-30 17:00:00 | [Todd Wilkinson (politician)](https://en.wikipedia.org/wiki/Todd_Wilkinson_%28politician%29) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 2,138 |
+| 2026-12-30 17:01:49 | [Maria Ehrenberg](https://en.wikipedia.org/wiki/Maria_Ehrenberg) | [Thriley](https://en.wikipedia.org/wiki/User:Thriley) | 390 |
+| 2026-12-30 17:02:07 | [2021 Arizona Wildcats softball team](https://en.wikipedia.org/wiki/2021_Arizona_Wildcats_softball_team) | [Billcasey905](https://en.wikipedia.org/wiki/User:Billcasey905) | 4,612 |
+| 2026-12-30 17:02:53 | [The Day Before Tomorrow](https://en.wikipedia.org/wiki/The_Day_Before_Tomorrow) | [MrPersonHumanGuy](https://en.wikipedia.org/wiki/User:MrPersonHumanGuy) | 624 |
+| 2026-12-30 17:03:35 | [Miryam Djangala-Fall](https://en.wikipedia.org/wiki/Miryam_Djangala-Fall) | [Animaliak](https://en.wikipedia.org/wiki/User:Animaliak) | 11,154 |
+| 2026-12-30 17:05:00 | [Jon Nelson (South Dakota politician)](https://en.wikipedia.org/wiki/Jon_Nelson_%28South_Dakota_politician%29) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 2,138 |
+| 2026-12-30 17:07:16 | [Pakistan Public Works Department FC](https://en.wikipedia.org/wiki/Pakistan_Public_Works_Department_FC) | [JayFT047](https://en.wikipedia.org/wiki/User:JayFT047) | 13,418 |
+| 2026-12-30 17:08:23 | [Philip G. Bowker](https://en.wikipedia.org/wiki/Philip_G._Bowker) | [1brianm7](https://en.wikipedia.org/wiki/User:1brianm7) | 1,270 |
+| 2026-12-30 17:08:41 | [Lichchavi University](https://en.wikipedia.org/wiki/Lichchavi_University) | [Sntshkumar750](https://en.wikipedia.org/wiki/User:Sntshkumar750) | 2,175 |
+| 2026-12-30 17:10:25 | [Talang Kemang, Rantau Bayur](https://en.wikipedia.org/wiki/Talang_Kemang%2C_Rantau_Bayur) | [MealycupSage](https://en.wikipedia.org/wiki/User:MealycupSage) | 3,376 |
+| 2026-12-30 17:11:21 | [Tanjung Menang, Rantau Bayur](https://en.wikipedia.org/wiki/Tanjung_Menang%2C_Rantau_Bayur) | [MealycupSage](https://en.wikipedia.org/wiki/User:MealycupSage) | 3,273 |
+| 2026-12-30 17:11:23 | [Thevally Bridge](https://en.wikipedia.org/wiki/Thevally_Bridge) | [Akhilan](https://en.wikipedia.org/wiki/User:Akhilan) | 1,608 |
+| 2026-12-30 17:11:40 | [Lincoln County School District (Nevada)](https://en.wikipedia.org/wiki/Lincoln_County_School_District_%28Nevada%29) | [Dmhll](https://en.wikipedia.org/wiki/User:Dmhll) | 12,790 |
+| 2026-12-30 17:12:52 | [Tanjung Pasir, Rantau Bayur](https://en.wikipedia.org/wiki/Tanjung_Pasir%2C_Rantau_Bayur) | [MealycupSage](https://en.wikipedia.org/wiki/User:MealycupSage) | 3,270 |
+| 2026-12-30 17:14:13 | [Tanjung Tiga, Rantau Bayur](https://en.wikipedia.org/wiki/Tanjung_Tiga%2C_Rantau_Bayur) | [MealycupSage](https://en.wikipedia.org/wiki/User:MealycupSage) | 3,265 |
