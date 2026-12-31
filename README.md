@@ -13,46 +13,54 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-31 01:19 UTC](data/en/new-articles-2026-12-31T01-19-42Z.csv) | 14 |
-| Japanese | `ja` | [2026-12-31 01:19 UTC](data/ja/new-articles-2026-12-31T01-19-42Z.csv) | 5 |
-| Chinese | `zh` | [2026-12-31 01:19 UTC](data/zh/new-articles-2026-12-31T01-19-42Z.csv) | 2 |
-| French | `fr` | [2026-12-31 01:19 UTC](data/fr/new-articles-2026-12-31T01-19-42Z.csv) | 5 |
-| German | `de` | [2026-12-31 01:19 UTC](data/de/new-articles-2026-12-31T01-19-42Z.csv) | 8 |
-| Russian | `ru` | [2026-12-31 01:19 UTC](data/ru/new-articles-2026-12-31T01-19-42Z.csv) | 2 |
-| Spanish | `es` | [2026-12-31 01:19 UTC](data/es/new-articles-2026-12-31T01-19-42Z.csv) | 11 |
-| Italian | `it` | [2026-12-31 01:19 UTC](data/it/new-articles-2026-12-31T01-19-42Z.csv) | 6 |
-| Portuguese | `pt` | [2026-12-31 01:19 UTC](data/pt/new-articles-2026-12-31T01-19-42Z.csv) | 6 |
-| Polish | `pl` | [2026-12-31 01:19 UTC](data/pl/new-articles-2026-12-31T01-19-42Z.csv) | 6 |
-| Arabic | `ar` | [2026-12-31 01:19 UTC](data/ar/new-articles-2026-12-31T01-19-42Z.csv) | 7 |
-| Persian | `fa` | [2026-12-31 01:19 UTC](data/fa/new-articles-2026-12-31T01-19-42Z.csv) | 7 |
+| English | `en` | [2026-12-31 02:19 UTC](data/en/new-articles-2026-12-31T02-19-38Z.csv) | 22 |
+| Japanese | `ja` | [2026-12-31 02:19 UTC](data/ja/new-articles-2026-12-31T02-19-38Z.csv) | 9 |
+| Chinese | `zh` | [2026-12-31 02:19 UTC](data/zh/new-articles-2026-12-31T02-19-38Z.csv) | 5 |
+| French | `fr` | [2026-12-31 02:19 UTC](data/fr/new-articles-2026-12-31T02-19-38Z.csv) | 5 |
+| German | `de` | [2026-12-31 02:19 UTC](data/de/new-articles-2026-12-31T02-19-38Z.csv) | 4 |
+| Russian | `ru` | [2026-12-31 02:19 UTC](data/ru/new-articles-2026-12-31T02-19-38Z.csv) | 3 |
+| Spanish | `es` | [2026-12-31 02:19 UTC](data/es/new-articles-2026-12-31T02-19-38Z.csv) | 5 |
+| Italian | `it` | [2026-12-31 02:19 UTC](data/it/new-articles-2026-12-31T02-19-38Z.csv) | 2 |
+| Portuguese | `pt` | [2026-12-31 02:19 UTC](data/pt/new-articles-2026-12-31T02-19-38Z.csv) | 10 |
+| Polish | `pl` | [2026-12-31 02:19 UTC](data/pl/new-articles-2026-12-31T02-19-38Z.csv) | 3 |
+| Arabic | `ar` | [2026-12-31 02:19 UTC](data/ar/new-articles-2026-12-31T02-19-38Z.csv) | 4 |
+| Persian | `fa` | [2026-12-31 02:19 UTC](data/fa/new-articles-2026-12-31T02-19-38Z.csv) | 2 |
 | Turkish | `tr` | [2026-12-30 23:18 UTC](data/tr/new-articles-2026-12-30T23-18-48Z.csv) | 3 |
-| Hebrew | `he` | [2026-12-31 00:20 UTC](data/he/new-articles-2026-12-31T00-20-37Z.csv) | 1 |
-| Swedish | `sv` | [2026-12-31 01:19 UTC](data/sv/new-articles-2026-12-31T01-19-42Z.csv) | 3 |
-| Dutch | `nl` | [2026-12-31 01:19 UTC](data/nl/new-articles-2026-12-31T01-19-42Z.csv) | 2 |
-| Korean | `ko` | [2026-12-31 00:20 UTC](data/ko/new-articles-2026-12-31T00-20-37Z.csv) | 3 |
-| Indonesian | `id` | [2026-12-31 01:19 UTC](data/id/new-articles-2026-12-31T01-19-42Z.csv) | 4 |
-| Ukrainian | `uk` | [2026-12-31 01:19 UTC](data/uk/new-articles-2026-12-31T01-19-42Z.csv) | 5 |
+| Hebrew | `he` | [2026-12-31 02:19 UTC](data/he/new-articles-2026-12-31T02-19-38Z.csv) | 2 |
+| Swedish | `sv` | [2026-12-31 02:19 UTC](data/sv/new-articles-2026-12-31T02-19-38Z.csv) | 3 |
+| Dutch | `nl` | [2026-12-31 02:19 UTC](data/nl/new-articles-2026-12-31T02-19-38Z.csv) | 1 |
+| Korean | `ko` | [2026-12-31 02:19 UTC](data/ko/new-articles-2026-12-31T02-19-38Z.csv) | 3 |
+| Indonesian | `id` | [2026-12-31 02:19 UTC](data/id/new-articles-2026-12-31T02-19-38Z.csv) | 24 |
+| Ukrainian | `uk` | [2026-12-31 02:19 UTC](data/uk/new-articles-2026-12-31T02-19-38Z.csv) | 1 |
 | Vietnamese | `vi` | [2026-12-30 20:19 UTC](data/vi/new-articles-2026-12-30T20-19-59Z.csv) | 1 |
 
-## English (en) — 2026-12-31 01:19 UTC
+## English (en) — 2026-12-31 02:19 UTC
 
-New articles created between 2026-12-31 00:20 UTC and 2026-12-31 01:19 UTC.
+New articles created between 2026-12-31 01:19 UTC and 2026-12-31 02:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-31T01-19-42Z.csv)
+[Full CSV](data/en/new-articles-2026-12-31T02-19-38Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-31 00:24:24 | [1996 CIAU football season](https://en.wikipedia.org/wiki/1996_CIAU_football_season) | [ElWiki94](https://en.wikipedia.org/wiki/User:ElWiki94) | 3,467 |
-| 2026-12-31 00:28:08 | [Le Vent Se Leve](https://en.wikipedia.org/wiki/Le_Vent_Se_Leve) | [Lowyat Slyder](https://en.wikipedia.org/wiki/User:Lowyat_Slyder) | 25,804 |
-| 2026-12-31 00:32:21 | [Leverkusen House collapse](https://en.wikipedia.org/wiki/Leverkusen_House_collapse) | [ChrisBuczak2007](https://en.wikipedia.org/wiki/User:ChrisBuczak2007) | 210 |
-| 2026-12-31 00:33:30 | [Health Communism](https://en.wikipedia.org/wiki/Health_Communism) | [Voice over LTE](https://en.wikipedia.org/wiki/User:Voice_over_LTE) | 1,632 |
-| 2026-12-31 00:39:44 | [Waiting to Cross](https://en.wikipedia.org/wiki/Waiting_to_Cross) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 2,189 |
-| 2026-12-31 00:53:15 | [1641 in Belgium](https://en.wikipedia.org/wiki/1641_in_Belgium) | [Andreas Philopater](https://en.wikipedia.org/wiki/User:Andreas_Philopater) | 14,917 |
-| 2026-12-31 00:55:31 | [1972 UCI Road World Championships – Women's road race](https://en.wikipedia.org/wiki/1972_UCI_Road_World_Championships_%E2%80%93_Women%27s_road_race) | [Kiwipete](https://en.wikipedia.org/wiki/User:Kiwipete) | 5,781 |
-| 2026-12-31 00:57:42 | [Turbinmicin](https://en.wikipedia.org/wiki/Turbinmicin) | [Meodipt](https://en.wikipedia.org/wiki/User:Meodipt) | 3,648 |
-| 2026-12-31 00:57:46 | [3-Fluorophenetrazine](https://en.wikipedia.org/wiki/3-Fluorophenetrazine) | [Dmhll](https://en.wikipedia.org/wiki/User:Dmhll) | 3,290 |
-| 2026-12-31 00:57:47 | [Morolic acid](https://en.wikipedia.org/wiki/Morolic_acid) | [Beland](https://en.wikipedia.org/wiki/User:Beland) | 725 |
-| 2026-12-31 00:57:53 | [Glenn Shea](https://en.wikipedia.org/wiki/Glenn_Shea) | [Laterthanyouthink](https://en.wikipedia.org/wiki/User:Laterthanyouthink) | 256 |
-| 2026-12-31 01:05:44 | [Road to One America Tour](https://en.wikipedia.org/wiki/Road_to_One_America_Tour) | [Goombster](https://en.wikipedia.org/wiki/User:Goombster) | 2,374 |
-| 2026-12-31 01:10:08 | [Timeline of the 2026 Yemen offensives](https://en.wikipedia.org/wiki/Timeline_of_the_2026_Yemen_offensives) | [Amalgame2](https://en.wikipedia.org/wiki/User:Amalgame2) | 307,572 |
-| 2026-12-31 01:12:44 | [Alex Manske](https://en.wikipedia.org/wiki/Alex_Manske) | [Butters.From.SouthPark](https://en.wikipedia.org/wiki/User:Butters.From.SouthPark) | 4,552 |
+| 2026-12-31 01:28:46 | [Yi Dangping](https://en.wikipedia.org/wiki/Yi_Dangping) | [FaceTissue](https://en.wikipedia.org/wiki/User:FaceTissue) | 13,383 |
+| 2026-12-31 01:29:27 | [Bob's Burgers season 17](https://en.wikipedia.org/wiki/Bob%27s_Burgers_season_17) | [JustinBoy203](https://en.wikipedia.org/wiki/User:JustinBoy203) | 1,921 |
+| 2026-12-31 01:30:25 | [Anita Daniel](https://en.wikipedia.org/wiki/Anita_Daniel) | [Hmarcuse](https://en.wikipedia.org/wiki/User:Hmarcuse) | 8,791 |
+| 2026-12-31 01:32:36 | [Damascus Road](https://en.wikipedia.org/wiki/Damascus_Road) | [Javajourney](https://en.wikipedia.org/wiki/User:Javajourney) | 49,404 |
+| 2026-12-31 01:32:54 | [Brian Lattimore](https://en.wikipedia.org/wiki/Brian_Lattimore) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 7,666 |
+| 2026-12-31 01:35:36 | [2026 Nigeria crowd crushes](https://en.wikipedia.org/wiki/2026_Nigeria_crowd_crushes) | [ArionStar](https://en.wikipedia.org/wiki/User:ArionStar) | 14,627 |
+| 2026-12-31 01:38:35 | [American Dad! season 23](https://en.wikipedia.org/wiki/American_Dad%21_season_23) | [JustinBoy203](https://en.wikipedia.org/wiki/User:JustinBoy203) | 2,837 |
+| 2026-12-31 01:40:34 | [Anderson Castle](https://en.wikipedia.org/wiki/Anderson_Castle) | [Nirvanaedits](https://en.wikipedia.org/wiki/User:Nirvanaedits) | 9,339 |
+| 2026-12-31 01:46:57 | [Anemoia (disambiguation)](https://en.wikipedia.org/wiki/Anemoia_%28disambiguation%29) | [Pppery](https://en.wikipedia.org/wiki/User:Pppery) | 292 |
+| 2026-12-31 01:49:58 | [Sitora (film)](https://en.wikipedia.org/wiki/Sitora_%28film%29) | [Cinemacriterion](https://en.wikipedia.org/wiki/User:Cinemacriterion) | 4,139 |
+| 2026-12-31 01:50:58 | [Cigarettes @Sunset](https://en.wikipedia.org/wiki/Cigarettes_%40Sunset) | [Nirvanaedits](https://en.wikipedia.org/wiki/User:Nirvanaedits) | 9,485 |
+| 2026-12-31 01:51:31 | [Lasioglossum hamatum](https://en.wikipedia.org/wiki/Lasioglossum_hamatum) | [Maias](https://en.wikipedia.org/wiki/User:Maias) | 2,863 |
+| 2026-12-31 01:54:24 | [Ralph V. Clampit](https://en.wikipedia.org/wiki/Ralph_V._Clampit) | [1brianm7](https://en.wikipedia.org/wiki/User:1brianm7) | 2,220 |
+| 2026-12-31 01:58:12 | [2026–27 Liga Dominicana de Fútbol season](https://en.wikipedia.org/wiki/2026%E2%80%9327_Liga_Dominicana_de_F%C3%BAtbol_season) | [Yeahimaboss413](https://en.wikipedia.org/wiki/User:Yeahimaboss413) | 1,944 |
+| 2026-12-31 02:00:57 | [Love Redeemed](https://en.wikipedia.org/wiki/Love_Redeemed) | [Perry Middlemiss](https://en.wikipedia.org/wiki/User:Perry_Middlemiss) | 3,365 |
+| 2026-12-31 02:02:27 | [Jordan Lyle](https://en.wikipedia.org/wiki/Jordan_Lyle) | [Butters.From.SouthPark](https://en.wikipedia.org/wiki/User:Butters.From.SouthPark) | 4,739 |
+| 2026-12-31 02:04:02 | [Weiqing](https://en.wikipedia.org/wiki/Weiqing) | [Duckmather](https://en.wikipedia.org/wiki/User:Duckmather) | 270 |
+| 2026-12-31 02:05:14 | [Martha Root (hacker)](https://en.wikipedia.org/wiki/Martha_Root_%28hacker%29) | [Casspedia](https://en.wikipedia.org/wiki/User:Casspedia) | 5,860 |
+| 2026-12-31 02:05:38 | [Cangbian Road station](https://en.wikipedia.org/wiki/Cangbian_Road_station) | [GMB205](https://en.wikipedia.org/wiki/User:GMB205) | 11,599 |
+| 2026-12-31 02:08:39 | [Royal Australian Corps of Signals Drill Hall](https://en.wikipedia.org/wiki/Royal_Australian_Corps_of_Signals_Drill_Hall) | [Rangasyd](https://en.wikipedia.org/wiki/User:Rangasyd) | 12,105 |
+| 2026-12-31 02:09:15 | [Yandun](https://en.wikipedia.org/wiki/Yandun) | [FaceTissue](https://en.wikipedia.org/wiki/User:FaceTissue) | 13,174 |
+| 2026-12-31 02:11:06 | [Kosh-Almurut](https://en.wikipedia.org/wiki/Kosh-Almurut) | [Thermokarst](https://en.wikipedia.org/wiki/User:Thermokarst) | 3,423 |
