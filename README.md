@@ -13,55 +13,56 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-31 12:23 UTC](data/en/new-articles-2026-12-31T12-23-04Z.csv) | 23 |
-| Japanese | `ja` | [2026-12-31 12:23 UTC](data/ja/new-articles-2026-12-31T12-23-04Z.csv) | 20 |
-| Chinese | `zh` | [2026-12-31 12:23 UTC](data/zh/new-articles-2026-12-31T12-23-04Z.csv) | 4 |
-| French | `fr` | [2026-12-31 12:23 UTC](data/fr/new-articles-2026-12-31T12-23-04Z.csv) | 13 |
-| German | `de` | [2026-12-31 12:23 UTC](data/de/new-articles-2026-12-31T12-23-04Z.csv) | 21 |
-| Russian | `ru` | [2026-12-31 12:23 UTC](data/ru/new-articles-2026-12-31T12-23-04Z.csv) | 7 |
-| Spanish | `es` | [2026-12-31 12:23 UTC](data/es/new-articles-2026-12-31T12-23-04Z.csv) | 22 |
-| Italian | `it` | [2026-12-31 12:23 UTC](data/it/new-articles-2026-12-31T12-23-04Z.csv) | 5 |
-| Portuguese | `pt` | [2026-12-31 12:23 UTC](data/pt/new-articles-2026-12-31T12-23-04Z.csv) | 5 |
-| Polish | `pl` | [2026-12-31 12:23 UTC](data/pl/new-articles-2026-12-31T12-23-04Z.csv) | 20 |
-| Arabic | `ar` | [2026-12-31 12:23 UTC](data/ar/new-articles-2026-12-31T12-23-04Z.csv) | 17 |
-| Persian | `fa` | [2026-12-31 12:23 UTC](data/fa/new-articles-2026-12-31T12-23-04Z.csv) | 3 |
-| Turkish | `tr` | [2026-12-31 12:23 UTC](data/tr/new-articles-2026-12-31T12-23-04Z.csv) | 5 |
-| Hebrew | `he` | [2026-12-31 12:23 UTC](data/he/new-articles-2026-12-31T12-23-04Z.csv) | 11 |
-| Swedish | `sv` | [2026-12-31 12:23 UTC](data/sv/new-articles-2026-12-31T12-23-04Z.csv) | 4 |
-| Dutch | `nl` | [2026-12-31 12:23 UTC](data/nl/new-articles-2026-12-31T12-23-04Z.csv) | 7 |
-| Korean | `ko` | [2026-12-31 12:23 UTC](data/ko/new-articles-2026-12-31T12-23-04Z.csv) | 7 |
-| Indonesian | `id` | [2026-12-31 12:23 UTC](data/id/new-articles-2026-12-31T12-23-04Z.csv) | 3 |
-| Ukrainian | `uk` | [2026-12-31 12:23 UTC](data/uk/new-articles-2026-12-31T12-23-04Z.csv) | 6 |
-| Vietnamese | `vi` | [2026-12-31 12:23 UTC](data/vi/new-articles-2026-12-31T12-23-04Z.csv) | 1 |
+| English | `en` | [2026-12-31 13:21 UTC](data/en/new-articles-2026-12-31T13-21-36Z.csv) | 24 |
+| Japanese | `ja` | [2026-12-31 13:21 UTC](data/ja/new-articles-2026-12-31T13-21-36Z.csv) | 12 |
+| Chinese | `zh` | [2026-12-31 13:21 UTC](data/zh/new-articles-2026-12-31T13-21-36Z.csv) | 2 |
+| French | `fr` | [2026-12-31 13:21 UTC](data/fr/new-articles-2026-12-31T13-21-36Z.csv) | 25 |
+| German | `de` | [2026-12-31 13:21 UTC](data/de/new-articles-2026-12-31T13-21-36Z.csv) | 22 |
+| Russian | `ru` | [2026-12-31 13:21 UTC](data/ru/new-articles-2026-12-31T13-21-36Z.csv) | 15 |
+| Spanish | `es` | [2026-12-31 13:21 UTC](data/es/new-articles-2026-12-31T13-21-36Z.csv) | 33 |
+| Italian | `it` | [2026-12-31 13:21 UTC](data/it/new-articles-2026-12-31T13-21-36Z.csv) | 8 |
+| Portuguese | `pt` | [2026-12-31 13:21 UTC](data/pt/new-articles-2026-12-31T13-21-36Z.csv) | 3 |
+| Polish | `pl` | [2026-12-31 13:21 UTC](data/pl/new-articles-2026-12-31T13-21-36Z.csv) | 15 |
+| Arabic | `ar` | [2026-12-31 13:21 UTC](data/ar/new-articles-2026-12-31T13-21-36Z.csv) | 14 |
+| Persian | `fa` | [2026-12-31 13:21 UTC](data/fa/new-articles-2026-12-31T13-21-36Z.csv) | 7 |
+| Turkish | `tr` | [2026-12-31 13:21 UTC](data/tr/new-articles-2026-12-31T13-21-36Z.csv) | 1 |
+| Hebrew | `he` | [2026-12-31 13:21 UTC](data/he/new-articles-2026-12-31T13-21-36Z.csv) | 6 |
+| Swedish | `sv` | [2026-12-31 13:21 UTC](data/sv/new-articles-2026-12-31T13-21-36Z.csv) | 6 |
+| Dutch | `nl` | [2026-12-31 13:21 UTC](data/nl/new-articles-2026-12-31T13-21-36Z.csv) | 3 |
+| Korean | `ko` | [2026-12-31 13:21 UTC](data/ko/new-articles-2026-12-31T13-21-36Z.csv) | 4 |
+| Indonesian | `id` | [2026-12-31 13:21 UTC](data/id/new-articles-2026-12-31T13-21-36Z.csv) | 3 |
+| Ukrainian | `uk` | [2026-12-31 13:21 UTC](data/uk/new-articles-2026-12-31T13-21-36Z.csv) | 9 |
+| Vietnamese | `vi` | [2026-12-31 13:21 UTC](data/vi/new-articles-2026-12-31T13-21-36Z.csv) | 3 |
 
-## English (en) — 2026-12-31 12:23 UTC
+## English (en) — 2026-12-31 13:21 UTC
 
-New articles created between 2026-12-31 11:18 UTC and 2026-12-31 12:23 UTC.
+New articles created between 2026-12-31 12:23 UTC and 2026-12-31 13:21 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-31T12-23-04Z.csv)
+[Full CSV](data/en/new-articles-2026-12-31T13-21-36Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-31 11:19:32 | [2021 British Junior Supersport Championship](https://en.wikipedia.org/wiki/2021_British_Junior_Supersport_Championship) | [TreeRoot6663](https://en.wikipedia.org/wiki/User:TreeRoot6663) | 19,894 |
-| 2026-12-31 11:20:19 | [Vidiyum Kaathiru](https://en.wikipedia.org/wiki/Vidiyum_Kaathiru) | [Kailash29792](https://en.wikipedia.org/wiki/User:Kailash29792) | 2,328 |
-| 2026-12-31 11:23:29 | [Tarquin and Lucretia (Rubens)](https://en.wikipedia.org/wiki/Tarquin_and_Lucretia_%28Rubens%29) | [Google909](https://en.wikipedia.org/wiki/User:Google909) | 12,608 |
-| 2026-12-31 11:23:46 | [Operations at Rajang Basin](https://en.wikipedia.org/wiki/Operations_at_Rajang_Basin) | [Bestiea192](https://en.wikipedia.org/wiki/User:Bestiea192) | 10,004 |
-| 2026-12-31 11:24:03 | [White Out, Black In](https://en.wikipedia.org/wiki/White_Out%2C_Black_In) | [DanGFSouza](https://en.wikipedia.org/wiki/User:DanGFSouza) | 10,476 |
-| 2026-12-31 11:27:40 | [David Andrews (naval architect)](https://en.wikipedia.org/wiki/David_Andrews_%28naval_architect%29) | [DMK1960](https://en.wikipedia.org/wiki/User:DMK1960) | 326 |
-| 2026-12-31 11:29:05 | [Kehilat Kol HaNeshama](https://en.wikipedia.org/wiki/Kehilat_Kol_HaNeshama) | [Teatreez](https://en.wikipedia.org/wiki/User:Teatreez) | 8,995 |
-| 2026-12-31 11:29:41 | [When I Was 12](https://en.wikipedia.org/wiki/When_I_Was_12) | [Skaboi14](https://en.wikipedia.org/wiki/User:Skaboi14) | 4,846 |
-| 2026-12-31 11:30:02 | [2-Bromomethcathinone](https://en.wikipedia.org/wiki/2-Bromomethcathinone) | [Miko3002](https://en.wikipedia.org/wiki/User:Miko3002) | 3,837 |
-| 2026-12-31 11:35:58 | [Uí Ailello](https://en.wikipedia.org/wiki/U%C3%AD_Ailello) | [Sir-IceCream](https://en.wikipedia.org/wiki/User:Sir-IceCream) | 376 |
-| 2026-12-31 11:39:05 | [CS-6](https://en.wikipedia.org/wiki/CS-6) | [A.Hekspoor](https://en.wikipedia.org/wiki/User:A.Hekspoor) | 2,345 |
-| 2026-12-31 11:46:01 | [Go-Go Town!](https://en.wikipedia.org/wiki/Go-Go_Town%21) | [Emiya Mulzomdao](https://en.wikipedia.org/wiki/User:Emiya_Mulzomdao) | 5,990 |
-| 2026-12-31 11:46:43 | [Leevon PPK](https://en.wikipedia.org/wiki/Leevon_PPK) | [KJH09](https://en.wikipedia.org/wiki/User:KJH09) | 15,136 |
-| 2026-12-31 11:47:32 | [Arm Champs](https://en.wikipedia.org/wiki/Arm_Champs) | [RandomMe98](https://en.wikipedia.org/wiki/User:RandomMe98) | 2,826 |
-| 2026-12-31 11:48:47 | [Cleptocaccobius scrofa](https://en.wikipedia.org/wiki/Cleptocaccobius_scrofa) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,217 |
-| 2026-12-31 11:50:31 | [1986 Maidstone Borough Council election](https://en.wikipedia.org/wiki/1986_Maidstone_Borough_Council_election) | [Into oblivion](https://en.wikipedia.org/wiki/User:Into_oblivion) | 7,096 |
-| 2026-12-31 11:52:23 | [Adelio Márquez](https://en.wikipedia.org/wiki/Adelio_M%C3%A1rquez) | [Pietaster](https://en.wikipedia.org/wiki/User:Pietaster) | 4,556 |
-| 2026-12-31 12:00:04 | [Pinyo Pannui](https://en.wikipedia.org/wiki/Pinyo_Pannui) | [Skaterlight2013](https://en.wikipedia.org/wiki/User:Skaterlight2013) | 7,012 |
-| 2026-12-31 12:03:45 | [Govardhan Dangi](https://en.wikipedia.org/wiki/Govardhan_Dangi) | [Davidindia](https://en.wikipedia.org/wiki/User:Davidindia) | 1,209 |
-| 2026-12-31 12:09:22 | [2027 IFK Göteborg season](https://en.wikipedia.org/wiki/2027_IFK_G%C3%B6teborg_season) | [Mattias321](https://en.wikipedia.org/wiki/User:Mattias321) | 13,922 |
-| 2026-12-31 12:11:56 | [Omany](https://en.wikipedia.org/wiki/Omany) | [Sir-IceCream](https://en.wikipedia.org/wiki/User:Sir-IceCream) | 3,930 |
-| 2026-12-31 12:15:52 | [Ri Kyong-chol (politician)](https://en.wikipedia.org/wiki/Ri_Kyong-chol_%28politician%29) | [Rakoon](https://en.wikipedia.org/wiki/User:Rakoon) | 5,631 |
-| 2026-12-31 12:19:02 | [Coastal Fortified Network of South Eastern Arabia](https://en.wikipedia.org/wiki/Coastal_Fortified_Network_of_South_Eastern_Arabia) | [Freedom's Falcon (WIR)](https://en.wikipedia.org/wiki/User:Freedom%27s_Falcon_%28WIR%29) | 4,436 |
+| 2026-12-31 12:28:00 | [Moyhee](https://en.wikipedia.org/wiki/Moyhee) | [Sir-IceCream](https://en.wikipedia.org/wiki/User:Sir-IceCream) | 3,472 |
+| 2026-12-31 12:28:30 | [Min Sung-chol](https://en.wikipedia.org/wiki/Min_Sung-chol) | [Rakoon](https://en.wikipedia.org/wiki/User:Rakoon) | 2,908 |
+| 2026-12-31 12:30:38 | [Embassy of France, Kinshasa](https://en.wikipedia.org/wiki/Embassy_of_France%2C_Kinshasa) | [Theeverywhereperson](https://en.wikipedia.org/wiki/User:Theeverywhereperson) | 9,353 |
+| 2026-12-31 12:34:19 | [2027 PGA Tour Americas](https://en.wikipedia.org/wiki/2027_PGA_Tour_Americas) | [Jimmymci234](https://en.wikipedia.org/wiki/User:Jimmymci234) | 4,795 |
+| 2026-12-31 12:35:05 | [King's Cantreds](https://en.wikipedia.org/wiki/King%27s_Cantreds) | [Sir-IceCream](https://en.wikipedia.org/wiki/User:Sir-IceCream) | 3,344 |
+| 2026-12-31 12:37:08 | [Cecilia Malm](https://en.wikipedia.org/wiki/Cecilia_Malm) | [CeeGee](https://en.wikipedia.org/wiki/User:CeeGee) | 4,490 |
+| 2026-12-31 12:47:53 | [Kirat Young](https://en.wikipedia.org/wiki/Kirat_Young) | [Savannah125](https://en.wikipedia.org/wiki/User:Savannah125) | 888 |
+| 2026-12-31 12:48:00 | [List of BYU Cougars starting quarterbacks](https://en.wikipedia.org/wiki/List_of_BYU_Cougars_starting_quarterbacks) | [Cbl62](https://en.wikipedia.org/wiki/User:Cbl62) | 5,717 |
+| 2026-12-31 12:52:08 | [List of large retail failures in the United Kingdom](https://en.wikipedia.org/wiki/List_of_large_retail_failures_in_the_United_Kingdom) | [Jonathan Peter](https://en.wikipedia.org/wiki/User:Jonathan_Peter) | 17,478 |
+| 2026-12-31 12:52:57 | [2026–27 SS Arezzo season](https://en.wikipedia.org/wiki/2026%E2%80%9327_SS_Arezzo_season) | [Boro12Fan](https://en.wikipedia.org/wiki/User:Boro12Fan) | 1,091 |
+| 2026-12-31 12:55:09 | [Lasioglossum bullatum](https://en.wikipedia.org/wiki/Lasioglossum_bullatum) | [Maias](https://en.wikipedia.org/wiki/User:Maias) | 2,707 |
+| 2026-12-31 12:57:54 | [Made in USA (2004 non-fiction book)](https://en.wikipedia.org/wiki/Made_in_USA_%282004_non-fiction_book%29) | [Piotrus](https://en.wikipedia.org/wiki/User:Piotrus) | 11,644 |
+| 2026-12-31 12:59:15 | [Port Melbourne Court House, Police Station and Lock-up](https://en.wikipedia.org/wiki/Port_Melbourne_Court_House%2C_Police_Station_and_Lock-up) | [Rangasyd](https://en.wikipedia.org/wiki/User:Rangasyd) | 10,509 |
+| 2026-12-31 13:01:56 | [The Bulls Head, Wrockwardine Wood](https://en.wikipedia.org/wiki/The_Bulls_Head%2C_Wrockwardine_Wood) | [Mmberney](https://en.wikipedia.org/wiki/User:Mmberney) | 4,799 |
+| 2026-12-31 13:04:00 | [PKS 1546+027](https://en.wikipedia.org/wiki/PKS_1546%2B027) | [Galaxybeing](https://en.wikipedia.org/wiki/User:Galaxybeing) | 11,172 |
+| 2026-12-31 13:06:39 | [Polar Pest](https://en.wikipedia.org/wiki/Polar_Pest) | [Go D. Usopp](https://en.wikipedia.org/wiki/User:Go_D._Usopp) | 3,486 |
+| 2026-12-31 13:11:22 | [Propazine](https://en.wikipedia.org/wiki/Propazine) | [Minihaa](https://en.wikipedia.org/wiki/User:Minihaa) | 2,696 |
+| 2026-12-31 13:11:45 | [Tolclofos-methyl](https://en.wikipedia.org/wiki/Tolclofos-methyl) | [Minihaa](https://en.wikipedia.org/wiki/User:Minihaa) | 4,637 |
+| 2026-12-31 13:11:57 | [Bal Barbarik](https://en.wikipedia.org/wiki/Bal_Barbarik) | [DavidDiscoverer](https://en.wikipedia.org/wiki/User:DavidDiscoverer) | 4,218 |
+| 2026-12-31 13:12:05 | [Actinomycins](https://en.wikipedia.org/wiki/Actinomycins) | [Minihaa](https://en.wikipedia.org/wiki/User:Minihaa) | 4,496 |
+| 2026-12-31 13:12:25 | [Iprovalicarb](https://en.wikipedia.org/wiki/Iprovalicarb) | [Minihaa](https://en.wikipedia.org/wiki/User:Minihaa) | 4,644 |
+| 2026-12-31 13:12:45 | [Cyflumetofen](https://en.wikipedia.org/wiki/Cyflumetofen) | [Minihaa](https://en.wikipedia.org/wiki/User:Minihaa) | 4,431 |
+| 2026-12-31 13:14:59 | [Zentangle](https://en.wikipedia.org/wiki/Zentangle) | [TheSwagger13](https://en.wikipedia.org/wiki/User:TheSwagger13) | 8,699 |
+| 2026-12-31 13:20:53 | [Embassy of the Democratic Republic of the Congo, Paris](https://en.wikipedia.org/wiki/Embassy_of_the_Democratic_Republic_of_the_Congo%2C_Paris) | [Theeverywhereperson](https://en.wikipedia.org/wiki/User:Theeverywhereperson) | 4,397 |
