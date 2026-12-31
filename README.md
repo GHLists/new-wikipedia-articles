@@ -13,48 +13,43 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2026-12-31 22:19 UTC](data/en/new-articles-2026-12-31T22-19-58Z.csv) | 16 |
-| Japanese | `ja` | [2026-12-31 22:19 UTC](data/ja/new-articles-2026-12-31T22-19-58Z.csv) | 2 |
-| Chinese | `zh` | [2026-12-31 22:19 UTC](data/zh/new-articles-2026-12-31T22-19-58Z.csv) | 1 |
-| French | `fr` | [2026-12-31 22:19 UTC](data/fr/new-articles-2026-12-31T22-19-58Z.csv) | 9 |
-| German | `de` | [2026-12-31 22:19 UTC](data/de/new-articles-2026-12-31T22-19-58Z.csv) | 9 |
-| Russian | `ru` | [2026-12-31 22:19 UTC](data/ru/new-articles-2026-12-31T22-19-58Z.csv) | 1 |
-| Spanish | `es` | [2026-12-31 22:19 UTC](data/es/new-articles-2026-12-31T22-19-58Z.csv) | 1 |
-| Italian | `it` | [2026-12-31 22:19 UTC](data/it/new-articles-2026-12-31T22-19-58Z.csv) | 1 |
-| Portuguese | `pt` | [2026-12-31 22:19 UTC](data/pt/new-articles-2026-12-31T22-19-58Z.csv) | 9 |
-| Polish | `pl` | [2026-12-31 22:19 UTC](data/pl/new-articles-2026-12-31T22-19-58Z.csv) | 2 |
-| Arabic | `ar` | [2026-12-31 22:19 UTC](data/ar/new-articles-2026-12-31T22-19-58Z.csv) | 13 |
-| Persian | `fa` | [2026-12-31 22:19 UTC](data/fa/new-articles-2026-12-31T22-19-58Z.csv) | 2 |
-| Turkish | `tr` | [2026-12-31 22:19 UTC](data/tr/new-articles-2026-12-31T22-19-58Z.csv) | 3 |
-| Hebrew | `he` | [2026-12-31 22:19 UTC](data/he/new-articles-2026-12-31T22-19-58Z.csv) | 7 |
-| Swedish | `sv` | [2026-12-31 22:19 UTC](data/sv/new-articles-2026-12-31T22-19-58Z.csv) | 2 |
-| Dutch | `nl` | [2026-12-31 22:19 UTC](data/nl/new-articles-2026-12-31T22-19-58Z.csv) | 2 |
+| English | `en` | [2026-12-31 23:19 UTC](data/en/new-articles-2026-12-31T23-19-49Z.csv) | 11 |
+| Japanese | `ja` | [2026-12-31 23:19 UTC](data/ja/new-articles-2026-12-31T23-19-49Z.csv) | 2 |
+| Chinese | `zh` | [2026-12-31 23:19 UTC](data/zh/new-articles-2026-12-31T23-19-49Z.csv) | 1 |
+| French | `fr` | [2026-12-31 23:19 UTC](data/fr/new-articles-2026-12-31T23-19-49Z.csv) | 8 |
+| German | `de` | [2026-12-31 23:19 UTC](data/de/new-articles-2026-12-31T23-19-49Z.csv) | 12 |
+| Russian | `ru` | [2026-12-31 23:19 UTC](data/ru/new-articles-2026-12-31T23-19-49Z.csv) | 4 |
+| Spanish | `es` | [2026-12-31 23:19 UTC](data/es/new-articles-2026-12-31T23-19-49Z.csv) | 8 |
+| Italian | `it` | [2026-12-31 23:19 UTC](data/it/new-articles-2026-12-31T23-19-49Z.csv) | 5 |
+| Portuguese | `pt` | [2026-12-31 23:19 UTC](data/pt/new-articles-2026-12-31T23-19-49Z.csv) | 2 |
+| Polish | `pl` | [2026-12-31 23:19 UTC](data/pl/new-articles-2026-12-31T23-19-49Z.csv) | 8 |
+| Arabic | `ar` | [2026-12-31 23:19 UTC](data/ar/new-articles-2026-12-31T23-19-49Z.csv) | 12 |
+| Persian | `fa` | [2026-12-31 23:19 UTC](data/fa/new-articles-2026-12-31T23-19-49Z.csv) | 5 |
+| Turkish | `tr` | [2026-12-31 23:19 UTC](data/tr/new-articles-2026-12-31T23-19-49Z.csv) | 1 |
+| Hebrew | `he` | [2026-12-31 23:19 UTC](data/he/new-articles-2026-12-31T23-19-49Z.csv) | 2 |
+| Swedish | `sv` | [2026-12-31 23:19 UTC](data/sv/new-articles-2026-12-31T23-19-49Z.csv) | 9 |
+| Dutch | `nl` | [2026-12-31 23:19 UTC](data/nl/new-articles-2026-12-31T23-19-49Z.csv) | 6 |
 | Korean | `ko` | [2026-12-31 16:23 UTC](data/ko/new-articles-2026-12-31T16-23-01Z.csv) | 7 |
 | Indonesian | `id` | [2026-12-31 22:19 UTC](data/id/new-articles-2026-12-31T22-19-58Z.csv) | 1 |
-| Ukrainian | `uk` | [2026-12-31 22:19 UTC](data/uk/new-articles-2026-12-31T22-19-58Z.csv) | 11 |
-| Vietnamese | `vi` | [2026-12-31 22:19 UTC](data/vi/new-articles-2026-12-31T22-19-58Z.csv) | 1 |
+| Ukrainian | `uk` | [2026-12-31 23:19 UTC](data/uk/new-articles-2026-12-31T23-19-49Z.csv) | 1 |
+| Vietnamese | `vi` | [2026-12-31 23:19 UTC](data/vi/new-articles-2026-12-31T23-19-49Z.csv) | 1 |
 
-## English (en) — 2026-12-31 22:19 UTC
+## English (en) — 2026-12-31 23:19 UTC
 
-New articles created between 2026-12-31 21:21 UTC and 2026-12-31 22:19 UTC.
+New articles created between 2026-12-31 22:19 UTC and 2026-12-31 23:19 UTC.
 
-[Full CSV](data/en/new-articles-2026-12-31T22-19-58Z.csv)
+[Full CSV](data/en/new-articles-2026-12-31T23-19-49Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2026-12-31 21:23:19 | [Australian Ninja Warrior season 7](https://en.wikipedia.org/wiki/Australian_Ninja_Warrior_season_7) | [DiaMali](https://en.wikipedia.org/wiki/User:DiaMali) | 1,321 |
-| 2026-12-31 21:27:17 | [2026 Searsmont lumber mill fire](https://en.wikipedia.org/wiki/2026_Searsmont_lumber_mill_fire) | [JoeyDirigo](https://en.wikipedia.org/wiki/User:JoeyDirigo) | 9,064 |
-| 2026-12-31 21:32:29 | [Cho Chang-jo](https://en.wikipedia.org/wiki/Cho_Chang-jo) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 1,916 |
-| 2026-12-31 21:39:40 | [Begonia peltata](https://en.wikipedia.org/wiki/Begonia_peltata) | [Maberjay](https://en.wikipedia.org/wiki/User:Maberjay) | 7,166 |
-| 2026-12-31 21:42:46 | [Guillermo de la Peña Cusi](https://en.wikipedia.org/wiki/Guillermo_de_la_Pe%C3%B1a_Cusi) | [Sundostund](https://en.wikipedia.org/wiki/User:Sundostund) | 5,657 |
-| 2026-12-31 21:48:36 | [21,39 Jeddah Arts](https://en.wikipedia.org/wiki/21%2C39_Jeddah_Arts) | [AmeerAlbahouht](https://en.wikipedia.org/wiki/User:AmeerAlbahouht) | 10,594 |
-| 2026-12-31 21:51:44 | [Jan Garden Castro](https://en.wikipedia.org/wiki/Jan_Garden_Castro) | [Strattonsmith](https://en.wikipedia.org/wiki/User:Strattonsmith) | 1,104 |
-| 2026-12-31 21:55:21 | [Jep Fuller](https://en.wikipedia.org/wiki/Jep_Fuller) | [Koala15](https://en.wikipedia.org/wiki/User:Koala15) | 1,642 |
-| 2026-12-31 21:59:15 | [Taizimylus](https://en.wikipedia.org/wiki/Taizimylus) | [Anteosaurus magnificus](https://en.wikipedia.org/wiki/User:Anteosaurus_magnificus) | 1,632 |
-| 2026-12-31 22:04:26 | [Meranti, Suak Tapeh](https://en.wikipedia.org/wiki/Meranti%2C_Suak_Tapeh) | [MealycupSage](https://en.wikipedia.org/wiki/User:MealycupSage) | 3,247 |
-| 2026-12-31 22:05:20 | [Jonathon L. and Elizabeth H. Wadsworth Noyes House](https://en.wikipedia.org/wiki/Jonathon_L._and_Elizabeth_H._Wadsworth_Noyes_House) | [McGhiever](https://en.wikipedia.org/wiki/User:McGhiever) | 2,546 |
-| 2026-12-31 22:07:37 | [Rimba Terap](https://en.wikipedia.org/wiki/Rimba_Terap) | [MealycupSage](https://en.wikipedia.org/wiki/User:MealycupSage) | 3,254 |
-| 2026-12-31 22:07:46 | [Jeff Swickard](https://en.wikipedia.org/wiki/Jeff_Swickard) | [Another Believer](https://en.wikipedia.org/wiki/User:Another_Believer) | 2,074 |
-| 2026-12-31 22:09:06 | [Sedang, Suak Tapeh](https://en.wikipedia.org/wiki/Sedang%2C_Suak_Tapeh) | [MealycupSage](https://en.wikipedia.org/wiki/User:MealycupSage) | 3,239 |
-| 2026-12-31 22:11:11 | [Talang Ipuh](https://en.wikipedia.org/wiki/Talang_Ipuh) | [MealycupSage](https://en.wikipedia.org/wiki/User:MealycupSage) | 3,253 |
-| 2026-12-31 22:11:47 | [Laurence Bibot](https://en.wikipedia.org/wiki/Laurence_Bibot) | [Jibblesnark86](https://en.wikipedia.org/wiki/User:Jibblesnark86) | 8,225 |
+| 2026-12-31 22:24:43 | [Kingdom of Tendaya](https://en.wikipedia.org/wiki/Kingdom_of_Tendaya) | [Rene Bascos Sarabia Jr.](https://en.wikipedia.org/wiki/User:Rene_Bascos_Sarabia_Jr.) | 7,351 |
+| 2026-12-31 22:25:21 | [Justin Folk](https://en.wikipedia.org/wiki/Justin_Folk) | [Off and running](https://en.wikipedia.org/wiki/User:Off_and_running) | 1,270 |
+| 2026-12-31 22:27:41 | [Puer natus: Ein Kind geborn](https://en.wikipedia.org/wiki/Puer_natus%3A_Ein_Kind_geborn) | [Gerda Arendt](https://en.wikipedia.org/wiki/User:Gerda_Arendt) | 8,151 |
+| 2026-12-31 22:28:53 | [Josephine Maria Hyde](https://en.wikipedia.org/wiki/Josephine_Maria_Hyde) | [Penny Richards](https://en.wikipedia.org/wiki/User:Penny_Richards) | 8,742 |
+| 2026-12-31 22:45:35 | [Connecticut Technical Conference](https://en.wikipedia.org/wiki/Connecticut_Technical_Conference) | [Masonpatriot](https://en.wikipedia.org/wiki/User:Masonpatriot) | 5,879 |
+| 2026-12-31 22:50:34 | [Chororatherium](https://en.wikipedia.org/wiki/Chororatherium) | [Anteosaurus magnificus](https://en.wikipedia.org/wiki/User:Anteosaurus_magnificus) | 2,026 |
+| 2026-12-31 22:57:41 | [Bobartia indica](https://en.wikipedia.org/wiki/Bobartia_indica) | [Dwergenpaartje](https://en.wikipedia.org/wiki/User:Dwergenpaartje) | 9,085 |
+| 2026-12-31 23:00:36 | [Chittaranjan (disambiguation)](https://en.wikipedia.org/wiki/Chittaranjan_%28disambiguation%29) | [Jax 0677](https://en.wikipedia.org/wiki/User:Jax_0677) | 205 |
+| 2026-12-31 23:05:41 | [Vreng](https://en.wikipedia.org/wiki/Vreng) | [Denis.arnaud](https://en.wikipedia.org/wiki/User:Denis.arnaud) | 6,193 |
+| 2026-12-31 23:14:48 | [Abbondandolo](https://en.wikipedia.org/wiki/Abbondandolo) | [Electron230](https://en.wikipedia.org/wiki/User:Electron230) | 132 |
+| 2026-12-31 23:15:57 | [Ginanjar](https://en.wikipedia.org/wiki/Ginanjar) | [Electron230](https://en.wikipedia.org/wiki/User:Electron230) | 165 |
