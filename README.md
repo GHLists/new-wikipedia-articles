@@ -13,45 +13,47 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2027-01-01 13:24 UTC](data/en/new-articles-2027-01-01T13-24-37Z.csv) | 13 |
-| Japanese | `ja` | [2027-01-01 13:24 UTC](data/ja/new-articles-2027-01-01T13-24-37Z.csv) | 11 |
-| Chinese | `zh` | [2027-01-01 13:24 UTC](data/zh/new-articles-2027-01-01T13-24-37Z.csv) | 11 |
-| French | `fr` | [2027-01-01 13:24 UTC](data/fr/new-articles-2027-01-01T13-24-37Z.csv) | 14 |
-| German | `de` | [2027-01-01 13:24 UTC](data/de/new-articles-2027-01-01T13-24-37Z.csv) | 36 |
-| Russian | `ru` | [2027-01-01 13:24 UTC](data/ru/new-articles-2027-01-01T13-24-37Z.csv) | 21 |
-| Spanish | `es` | [2027-01-01 13:24 UTC](data/es/new-articles-2027-01-01T13-24-37Z.csv) | 13 |
-| Italian | `it` | [2027-01-01 13:24 UTC](data/it/new-articles-2027-01-01T13-24-37Z.csv) | 3 |
-| Portuguese | `pt` | [2027-01-01 13:24 UTC](data/pt/new-articles-2027-01-01T13-24-37Z.csv) | 4 |
-| Polish | `pl` | [2027-01-01 13:24 UTC](data/pl/new-articles-2027-01-01T13-24-37Z.csv) | 11 |
-| Arabic | `ar` | [2027-01-01 13:24 UTC](data/ar/new-articles-2027-01-01T13-24-37Z.csv) | 19 |
-| Persian | `fa` | [2027-01-01 13:24 UTC](data/fa/new-articles-2027-01-01T13-24-37Z.csv) | 11 |
-| Turkish | `tr` | [2027-01-01 13:24 UTC](data/tr/new-articles-2027-01-01T13-24-37Z.csv) | 2 |
-| Hebrew | `he` | [2027-01-01 13:24 UTC](data/he/new-articles-2027-01-01T13-24-37Z.csv) | 6 |
-| Swedish | `sv` | [2027-01-01 13:24 UTC](data/sv/new-articles-2027-01-01T13-24-37Z.csv) | 9 |
-| Dutch | `nl` | [2027-01-01 13:24 UTC](data/nl/new-articles-2027-01-01T13-24-37Z.csv) | 12 |
-| Korean | `ko` | [2027-01-01 13:24 UTC](data/ko/new-articles-2027-01-01T13-24-37Z.csv) | 11 |
-| Indonesian | `id` | [2027-01-01 13:24 UTC](data/id/new-articles-2027-01-01T13-24-37Z.csv) | 9 |
-| Ukrainian | `uk` | [2027-01-01 13:24 UTC](data/uk/new-articles-2027-01-01T13-24-37Z.csv) | 18 |
-| Vietnamese | `vi` | [2027-01-01 13:24 UTC](data/vi/new-articles-2027-01-01T13-24-37Z.csv) | 3 |
+| English | `en` | [2027-01-01 14:19 UTC](data/en/new-articles-2027-01-01T14-19-55Z.csv) | 15 |
+| Japanese | `ja` | [2027-01-01 14:19 UTC](data/ja/new-articles-2027-01-01T14-19-55Z.csv) | 9 |
+| Chinese | `zh` | [2027-01-01 14:19 UTC](data/zh/new-articles-2027-01-01T14-19-55Z.csv) | 5 |
+| French | `fr` | [2027-01-01 14:19 UTC](data/fr/new-articles-2027-01-01T14-19-55Z.csv) | 11 |
+| German | `de` | [2027-01-01 14:19 UTC](data/de/new-articles-2027-01-01T14-19-55Z.csv) | 19 |
+| Russian | `ru` | [2027-01-01 14:19 UTC](data/ru/new-articles-2027-01-01T14-19-55Z.csv) | 11 |
+| Spanish | `es` | [2027-01-01 14:19 UTC](data/es/new-articles-2027-01-01T14-19-55Z.csv) | 8 |
+| Italian | `it` | [2027-01-01 14:19 UTC](data/it/new-articles-2027-01-01T14-19-55Z.csv) | 7 |
+| Portuguese | `pt` | [2027-01-01 14:19 UTC](data/pt/new-articles-2027-01-01T14-19-55Z.csv) | 5 |
+| Polish | `pl` | [2027-01-01 14:19 UTC](data/pl/new-articles-2027-01-01T14-19-55Z.csv) | 6 |
+| Arabic | `ar` | [2027-01-01 14:19 UTC](data/ar/new-articles-2027-01-01T14-19-55Z.csv) | 17 |
+| Persian | `fa` | [2027-01-01 14:19 UTC](data/fa/new-articles-2027-01-01T14-19-55Z.csv) | 7 |
+| Turkish | `tr` | [2027-01-01 14:19 UTC](data/tr/new-articles-2027-01-01T14-19-55Z.csv) | 1 |
+| Hebrew | `he` | [2027-01-01 14:19 UTC](data/he/new-articles-2027-01-01T14-19-55Z.csv) | 2 |
+| Swedish | `sv` | [2027-01-01 14:19 UTC](data/sv/new-articles-2027-01-01T14-19-55Z.csv) | 9 |
+| Dutch | `nl` | [2027-01-01 14:19 UTC](data/nl/new-articles-2027-01-01T14-19-55Z.csv) | 11 |
+| Korean | `ko` | [2027-01-01 14:19 UTC](data/ko/new-articles-2027-01-01T14-19-55Z.csv) | 11 |
+| Indonesian | `id` | [2027-01-01 14:19 UTC](data/id/new-articles-2027-01-01T14-19-55Z.csv) | 17 |
+| Ukrainian | `uk` | [2027-01-01 14:19 UTC](data/uk/new-articles-2027-01-01T14-19-55Z.csv) | 20 |
+| Vietnamese | `vi` | [2027-01-01 14:19 UTC](data/vi/new-articles-2027-01-01T14-19-55Z.csv) | 2 |
 
-## English (en) — 2027-01-01 13:24 UTC
+## English (en) — 2027-01-01 14:19 UTC
 
-New articles created between 2027-01-01 12:21 UTC and 2027-01-01 13:24 UTC.
+New articles created between 2027-01-01 13:24 UTC and 2027-01-01 14:19 UTC.
 
-[Full CSV](data/en/new-articles-2027-01-01T13-24-37Z.csv)
+[Full CSV](data/en/new-articles-2027-01-01T14-19-55Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2027-01-01 12:31:35 | [Manfred Lütz](https://en.wikipedia.org/wiki/Manfred_L%C3%BCtz) | [Gamgee](https://en.wikipedia.org/wiki/User:Gamgee) | 13,419 |
-| 2027-01-01 12:33:37 | [2021 bangkok spree shooting](https://en.wikipedia.org/wiki/2021_bangkok_spree_shooting) | [Phuwasit 980](https://en.wikipedia.org/wiki/User:Phuwasit_980) | 9,210 |
-| 2027-01-01 12:39:02 | [Killing of Sihayo's wives](https://en.wikipedia.org/wiki/Killing_of_Sihayo%27s_wives) | [JASpencer](https://en.wikipedia.org/wiki/User:JASpencer) | 15,088 |
-| 2027-01-01 12:47:26 | [Rōnin Fútbol Club](https://en.wikipedia.org/wiki/R%C5%8Dnin_F%C3%BAtbol_Club) | [Oakland Cumbiero](https://en.wikipedia.org/wiki/User:Oakland_Cumbiero) | 4,351 |
-| 2027-01-01 12:52:15 | [Eduardo Vassoura](https://en.wikipedia.org/wiki/Eduardo_Vassoura) | [Svartner](https://en.wikipedia.org/wiki/User:Svartner) | 2,165 |
-| 2027-01-01 12:59:24 | [Euthanasia (disambiguation)](https://en.wikipedia.org/wiki/Euthanasia_%28disambiguation%29) | [Paradoctor](https://en.wikipedia.org/wiki/User:Paradoctor) | 613 |
-| 2027-01-01 13:00:09 | [Ballygawley House](https://en.wikipedia.org/wiki/Ballygawley_House) | [ItsShandog](https://en.wikipedia.org/wiki/User:ItsShandog) | 3,909 |
-| 2027-01-01 13:02:05 | [Pirineus United FC](https://en.wikipedia.org/wiki/Pirineus_United_FC) | [Oakland Cumbiero](https://en.wikipedia.org/wiki/User:Oakland_Cumbiero) | 10,723 |
-| 2027-01-01 13:03:19 | [Mary Senex](https://en.wikipedia.org/wiki/Mary_Senex) | [Not-cheesewhisk3rs](https://en.wikipedia.org/wiki/User:Not-cheesewhisk3rs) | 1,233 |
-| 2027-01-01 13:03:54 | [Electoral history of Diosdado Macapagal](https://en.wikipedia.org/wiki/Electoral_history_of_Diosdado_Macapagal) | [ResPoliticae](https://en.wikipedia.org/wiki/User:ResPoliticae) | 10,830 |
-| 2027-01-01 13:05:56 | [Sudarsono](https://en.wikipedia.org/wiki/Sudarsono) | [Electron230](https://en.wikipedia.org/wiki/User:Electron230) | 302 |
-| 2027-01-01 13:08:35 | [Aafiya Sayed](https://en.wikipedia.org/wiki/Aafiya_Sayed) | [The Ajan](https://en.wikipedia.org/wiki/User:The_Ajan) | 6,206 |
-| 2027-01-01 13:10:05 | [French regiment in the Latin East](https://en.wikipedia.org/wiki/French_regiment_in_the_Latin_East) | [عبدالرحمن4132](https://en.wikipedia.org/wiki/User:%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%864132) | 17,631 |
+| 2027-01-01 13:35:41 | [Mysaa](https://en.wikipedia.org/wiki/Mysaa) | [Jayanthkumar123](https://en.wikipedia.org/wiki/User:Jayanthkumar123) | 8,664 |
+| 2027-01-01 13:42:34 | [J'ai deux passions: la fanfare, la révolution](https://en.wikipedia.org/wiki/J%27ai_deux_passions%3A_la_fanfare%2C_la_r%C3%A9volution) | [Pickled Pigeon](https://en.wikipedia.org/wiki/User:Pickled_Pigeon) | 8,051 |
+| 2027-01-01 13:48:35 | [2027 in Israel](https://en.wikipedia.org/wiki/2027_in_Israel) | [Borgenland](https://en.wikipedia.org/wiki/User:Borgenland) | 1,982 |
+| 2027-01-01 13:49:54 | [The Cardinal's Hat, Worcester](https://en.wikipedia.org/wiki/The_Cardinal%27s_Hat%2C_Worcester) | [Mmberney](https://en.wikipedia.org/wiki/User:Mmberney) | 7,479 |
+| 2027-01-01 13:53:29 | [City of Independence](https://en.wikipedia.org/wiki/City_of_Independence) | [Akkaş2014](https://en.wikipedia.org/wiki/User:Akka%C5%9F2014) | 880 |
+| 2027-01-01 13:54:42 | [Prism IIT Academy, Sikar](https://en.wikipedia.org/wiki/Prism_IIT_Academy%2C_Sikar) | [Aditya Bijarniya](https://en.wikipedia.org/wiki/User:Aditya_Bijarniya) | 5,047 |
+| 2027-01-01 13:55:18 | [Diana Moseley](https://en.wikipedia.org/wiki/Diana_Moseley) | [Edwardx](https://en.wikipedia.org/wiki/User:Edwardx) | 1,180 |
+| 2027-01-01 13:57:57 | [2027 in Cyprus](https://en.wikipedia.org/wiki/2027_in_Cyprus) | [Borgenland](https://en.wikipedia.org/wiki/User:Borgenland) | 2,708 |
+| 2027-01-01 14:04:48 | [2027 in chess](https://en.wikipedia.org/wiki/2027_in_chess) | [Tibetal Buddhist](https://en.wikipedia.org/wiki/User:Tibetal_Buddhist) | 6,262 |
+| 2027-01-01 14:08:41 | [Phil Sirvid](https://en.wikipedia.org/wiki/Phil_Sirvid) | [Mill 1](https://en.wikipedia.org/wiki/User:Mill_1) | 135 |
+| 2027-01-01 14:10:59 | [Monkey parade](https://en.wikipedia.org/wiki/Monkey_parade) | [B800h](https://en.wikipedia.org/wiki/User:B800h) | 6,545 |
+| 2027-01-01 14:15:52 | [2027 in Trinidad and Tobago](https://en.wikipedia.org/wiki/2027_in_Trinidad_and_Tobago) | [Borgenland](https://en.wikipedia.org/wiki/User:Borgenland) | 2,450 |
+| 2027-01-01 14:16:36 | [Qinghai Atomic Complex](https://en.wikipedia.org/wiki/Qinghai_Atomic_Complex) | [Rakoon](https://en.wikipedia.org/wiki/User:Rakoon) | 5,571 |
+| 2027-01-01 14:16:42 | [RoadBlock](https://en.wikipedia.org/wiki/RoadBlock) | [Piotrus](https://en.wikipedia.org/wiki/User:Piotrus) | 8,391 |
+| 2027-01-01 14:19:30 | [Danka (film)](https://en.wikipedia.org/wiki/Danka_%28film%29) | [LivingLife1976](https://en.wikipedia.org/wiki/User:LivingLife1976) | 1,137 |
