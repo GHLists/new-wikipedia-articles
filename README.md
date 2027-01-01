@@ -13,49 +13,48 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2027-01-01 03:20 UTC](data/en/new-articles-2027-01-01T03-20-36Z.csv) | 17 |
-| Japanese | `ja` | [2027-01-01 03:20 UTC](data/ja/new-articles-2027-01-01T03-20-36Z.csv) | 12 |
-| Chinese | `zh` | [2027-01-01 03:20 UTC](data/zh/new-articles-2027-01-01T03-20-36Z.csv) | 7 |
-| French | `fr` | [2027-01-01 02:23 UTC](data/fr/new-articles-2027-01-01T02-23-13Z.csv) | 4 |
-| German | `de` | [2027-01-01 03:20 UTC](data/de/new-articles-2027-01-01T03-20-36Z.csv) | 3 |
-| Russian | `ru` | [2027-01-01 03:20 UTC](data/ru/new-articles-2027-01-01T03-20-36Z.csv) | 2 |
-| Spanish | `es` | [2027-01-01 03:20 UTC](data/es/new-articles-2027-01-01T03-20-36Z.csv) | 4 |
+| English | `en` | [2027-01-01 04:21 UTC](data/en/new-articles-2027-01-01T04-21-17Z.csv) | 16 |
+| Japanese | `ja` | [2027-01-01 04:21 UTC](data/ja/new-articles-2027-01-01T04-21-17Z.csv) | 4 |
+| Chinese | `zh` | [2027-01-01 04:21 UTC](data/zh/new-articles-2027-01-01T04-21-17Z.csv) | 9 |
+| French | `fr` | [2027-01-01 04:21 UTC](data/fr/new-articles-2027-01-01T04-21-17Z.csv) | 3 |
+| German | `de` | [2027-01-01 04:21 UTC](data/de/new-articles-2027-01-01T04-21-17Z.csv) | 2 |
+| Russian | `ru` | [2027-01-01 04:21 UTC](data/ru/new-articles-2027-01-01T04-21-17Z.csv) | 1 |
+| Spanish | `es` | [2027-01-01 04:21 UTC](data/es/new-articles-2027-01-01T04-21-17Z.csv) | 6 |
 | Italian | `it` | [2027-01-01 03:20 UTC](data/it/new-articles-2027-01-01T03-20-36Z.csv) | 1 |
-| Portuguese | `pt` | [2027-01-01 03:20 UTC](data/pt/new-articles-2027-01-01T03-20-36Z.csv) | 3 |
-| Polish | `pl` | [2027-01-01 03:20 UTC](data/pl/new-articles-2027-01-01T03-20-36Z.csv) | 1 |
-| Arabic | `ar` | [2027-01-01 03:20 UTC](data/ar/new-articles-2027-01-01T03-20-36Z.csv) | 10 |
-| Persian | `fa` | [2027-01-01 03:20 UTC](data/fa/new-articles-2027-01-01T03-20-36Z.csv) | 1 |
+| Portuguese | `pt` | [2027-01-01 04:21 UTC](data/pt/new-articles-2027-01-01T04-21-17Z.csv) | 3 |
+| Polish | `pl` | [2027-01-01 04:21 UTC](data/pl/new-articles-2027-01-01T04-21-17Z.csv) | 1 |
+| Arabic | `ar` | [2027-01-01 04:21 UTC](data/ar/new-articles-2027-01-01T04-21-17Z.csv) | 13 |
+| Persian | `fa` | [2027-01-01 04:21 UTC](data/fa/new-articles-2027-01-01T04-21-17Z.csv) | 1 |
 | Turkish | `tr` | [2027-01-01 00:22 UTC](data/tr/new-articles-2027-01-01T00-22-47Z.csv) | 1 |
-| Hebrew | `he` | [2027-01-01 03:20 UTC](data/he/new-articles-2027-01-01T03-20-36Z.csv) | 2 |
+| Hebrew | `he` | [2027-01-01 04:21 UTC](data/he/new-articles-2027-01-01T04-21-17Z.csv) | 1 |
 | Swedish | `sv` | [2027-01-01 02:23 UTC](data/sv/new-articles-2027-01-01T02-23-13Z.csv) | 2 |
-| Dutch | `nl` | [2027-01-01 01:21 UTC](data/nl/new-articles-2027-01-01T01-21-04Z.csv) | 1 |
-| Korean | `ko` | [2026-12-31 16:23 UTC](data/ko/new-articles-2026-12-31T16-23-01Z.csv) | 7 |
-| Indonesian | `id` | [2027-01-01 03:20 UTC](data/id/new-articles-2027-01-01T03-20-36Z.csv) | 21 |
-| Ukrainian | `uk` | [2027-01-01 03:20 UTC](data/uk/new-articles-2027-01-01T03-20-36Z.csv) | 3 |
-| Vietnamese | `vi` | [2027-01-01 02:23 UTC](data/vi/new-articles-2027-01-01T02-23-13Z.csv) | 1 |
+| Dutch | `nl` | [2027-01-01 04:21 UTC](data/nl/new-articles-2027-01-01T04-21-17Z.csv) | 1 |
+| Korean | `ko` | [2027-01-01 04:21 UTC](data/ko/new-articles-2027-01-01T04-21-17Z.csv) | 1 |
+| Indonesian | `id` | [2027-01-01 04:21 UTC](data/id/new-articles-2027-01-01T04-21-17Z.csv) | 19 |
+| Ukrainian | `uk` | [2027-01-01 04:21 UTC](data/uk/new-articles-2027-01-01T04-21-17Z.csv) | 77 |
+| Vietnamese | `vi` | [2027-01-01 04:21 UTC](data/vi/new-articles-2027-01-01T04-21-17Z.csv) | 1 |
 
-## English (en) — 2027-01-01 03:20 UTC
+## English (en) — 2027-01-01 04:21 UTC
 
-New articles created between 2027-01-01 02:23 UTC and 2027-01-01 03:20 UTC.
+New articles created between 2027-01-01 03:20 UTC and 2027-01-01 04:21 UTC.
 
-[Full CSV](data/en/new-articles-2027-01-01T03-20-36Z.csv)
+[Full CSV](data/en/new-articles-2027-01-01T04-21-17Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2027-01-01 02:25:51 | [2026–27 Northeastern Huskies women's basketball team](https://en.wikipedia.org/wiki/2026%E2%80%9327_Northeastern_Huskies_women%27s_basketball_team) | [Colorado001](https://en.wikipedia.org/wiki/User:Colorado001) | 28,821 |
-| 2027-01-01 02:33:00 | [Ptenothrix hawaiiensis](https://en.wikipedia.org/wiki/Ptenothrix_hawaiiensis) | [Lark999](https://en.wikipedia.org/wiki/User:Lark999) | 722 |
-| 2027-01-01 02:36:20 | [Saddam (chimpanzee)](https://en.wikipedia.org/wiki/Saddam_%28chimpanzee%29) | [RajanD100](https://en.wikipedia.org/wiki/User:RajanD100) | 3,877 |
-| 2027-01-01 02:39:07 | [Delulu (disambiguation)](https://en.wikipedia.org/wiki/Delulu_%28disambiguation%29) | [Tbhotch](https://en.wikipedia.org/wiki/User:Tbhotch) | 345 |
-| 2027-01-01 02:41:18 | [Ptenothrix vittata](https://en.wikipedia.org/wiki/Ptenothrix_vittata) | [Lark999](https://en.wikipedia.org/wiki/User:Lark999) | 1,064 |
-| 2027-01-01 02:44:46 | [Mueblerías Berríos](https://en.wikipedia.org/wiki/Muebler%C3%ADas_Berr%C3%ADos) | [Yeahimaboss413](https://en.wikipedia.org/wiki/User:Yeahimaboss413) | 6,646 |
-| 2027-01-01 02:46:18 | [2027 Special Honours (Australia)](https://en.wikipedia.org/wiki/2027_Special_Honours_%28Australia%29) | [Nford24](https://en.wikipedia.org/wiki/User:Nford24) | 1,866 |
-| 2027-01-01 02:52:01 | [Ptenothrix taiwanensis](https://en.wikipedia.org/wiki/Ptenothrix_taiwanensis) | [Lark999](https://en.wikipedia.org/wiki/User:Lark999) | 938 |
-| 2027-01-01 02:54:16 | [Ventspils Battery](https://en.wikipedia.org/wiki/Ventspils_Battery) | [DnieperSniper](https://en.wikipedia.org/wiki/User:DnieperSniper) | 3,838 |
-| 2027-01-01 02:55:33 | [Galih](https://en.wikipedia.org/wiki/Galih) | [Electron230](https://en.wikipedia.org/wiki/User:Electron230) | 306 |
-| 2027-01-01 02:56:17 | [World's largest Coca-Cola can](https://en.wikipedia.org/wiki/World%27s_largest_Coca-Cola_can) | [Quintin Soloviev](https://en.wikipedia.org/wiki/User:Quintin_Soloviev) | 4,975 |
-| 2027-01-01 03:00:13 | [Lasioglossum castor](https://en.wikipedia.org/wiki/Lasioglossum_castor) | [Maias](https://en.wikipedia.org/wiki/User:Maias) | 3,436 |
-| 2027-01-01 03:11:13 | [2027 Brisbane International – Men's doubles](https://en.wikipedia.org/wiki/2027_Brisbane_International_%E2%80%93_Men%27s_doubles) | [Miijumaaru](https://en.wikipedia.org/wiki/User:Miijumaaru) | 9,312 |
-| 2027-01-01 03:14:38 | [2027 in Afghanistan](https://en.wikipedia.org/wiki/2027_in_Afghanistan) | [Win Kyaw](https://en.wikipedia.org/wiki/User:Win_Kyaw) | 3,625 |
-| 2027-01-01 03:15:25 | [Calvatomina superba](https://en.wikipedia.org/wiki/Calvatomina_superba) | [Lark999](https://en.wikipedia.org/wiki/User:Lark999) | 730 |
-| 2027-01-01 03:16:53 | [Various Small Flames](https://en.wikipedia.org/wiki/Various_Small_Flames) | [Beltsfortheboys](https://en.wikipedia.org/wiki/User:Beltsfortheboys) | 18,173 |
-| 2027-01-01 03:19:25 | [List of Serial Murders in Italy](https://en.wikipedia.org/wiki/List_of_Serial_Murders_in_Italy) | [Trevor1296](https://en.wikipedia.org/wiki/User:Trevor1296) | 31 |
+| 2027-01-01 03:21:06 | [2026–27 Sacred Heart Pioneers men's basketball team](https://en.wikipedia.org/wiki/2026%E2%80%9327_Sacred_Heart_Pioneers_men%27s_basketball_team) | [RedSox39](https://en.wikipedia.org/wiki/User:RedSox39) | 22,029 |
+| 2027-01-01 03:26:24 | [Mostro Di Bargagli](https://en.wikipedia.org/wiki/Mostro_Di_Bargagli) | [Trevor1296](https://en.wikipedia.org/wiki/User:Trevor1296) | 32 |
+| 2027-01-01 03:26:45 | [2027 in Japanese music](https://en.wikipedia.org/wiki/2027_in_Japanese_music) | [Win Kyaw](https://en.wikipedia.org/wiki/User:Win_Kyaw) | 1,118 |
+| 2027-01-01 03:34:23 | [Megaxestodes](https://en.wikipedia.org/wiki/Megaxestodes) | [Bhinkins](https://en.wikipedia.org/wiki/User:Bhinkins) | 1,791 |
+| 2027-01-01 03:35:20 | [Mostro di Bargagli](https://en.wikipedia.org/wiki/Mostro_di_Bargagli) | [Trevor1296](https://en.wikipedia.org/wiki/User:Trevor1296) | 25 |
+| 2027-01-01 03:36:49 | [Misteri di Alleghe](https://en.wikipedia.org/wiki/Misteri_di_Alleghe) | [Trevor1296](https://en.wikipedia.org/wiki/User:Trevor1296) | 25 |
+| 2027-01-01 03:54:06 | [Paul Dillon (actor)](https://en.wikipedia.org/wiki/Paul_Dillon_%28actor%29) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 3,797 |
+| 2027-01-01 03:55:47 | [List of Philippines Hot 100 number ones of 2025](https://en.wikipedia.org/wiki/List_of_Philippines_Hot_100_number_ones_of_2025) | [Royiswariii](https://en.wikipedia.org/wiki/User:Royiswariii) | 3,760 |
+| 2027-01-01 03:57:01 | [Lasioglossum pollux](https://en.wikipedia.org/wiki/Lasioglossum_pollux) | [Maias](https://en.wikipedia.org/wiki/User:Maias) | 2,915 |
+| 2027-01-01 04:04:51 | [List of Air Transat destinations](https://en.wikipedia.org/wiki/List_of_Air_Transat_destinations) | [Thisusernameisprivate (why)](https://en.wikipedia.org/wiki/User:Thisusernameisprivate_%28why%29) | 2,566 |
+| 2027-01-01 04:05:22 | [Disrupt Degrade & Devastate](https://en.wikipedia.org/wiki/Disrupt_Degrade_%26_Devastate) | [Dungeonsynthh](https://en.wikipedia.org/wiki/User:Dungeonsynthh) | 3,332 |
+| 2027-01-01 04:06:14 | [Hexapinus](https://en.wikipedia.org/wiki/Hexapinus) | [Agus Damanik](https://en.wikipedia.org/wiki/User:Agus_Damanik) | 1,919 |
+| 2027-01-01 04:08:43 | [TravisMathew](https://en.wikipedia.org/wiki/TravisMathew) | [Collin W. Mertz](https://en.wikipedia.org/wiki/User:Collin_W._Mertz) | 21,173 |
+| 2027-01-01 04:18:43 | [OAK OKC](https://en.wikipedia.org/wiki/OAK_OKC) | [Kervonov](https://en.wikipedia.org/wiki/User:Kervonov) | 1,606 |
+| 2027-01-01 04:19:12 | [2025 Turismo Carretera](https://en.wikipedia.org/wiki/2025_Turismo_Carretera) | [LoremIpsum423](https://en.wikipedia.org/wiki/User:LoremIpsum423) | 75,584 |
+| 2027-01-01 04:20:07 | [Crocanthemum bicknellii](https://en.wikipedia.org/wiki/Crocanthemum_bicknellii) | [MtBotany](https://en.wikipedia.org/wiki/User:MtBotany) | 8,069 |
