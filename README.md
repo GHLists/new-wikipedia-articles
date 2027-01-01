@@ -13,52 +13,56 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2027-01-01 20:18 UTC](data/en/new-articles-2027-01-01T20-18-43Z.csv) | 20 |
-| Japanese | `ja` | [2027-01-01 20:18 UTC](data/ja/new-articles-2027-01-01T20-18-43Z.csv) | 3 |
-| Chinese | `zh` | [2027-01-01 20:18 UTC](data/zh/new-articles-2027-01-01T20-18-43Z.csv) | 2 |
-| French | `fr` | [2027-01-01 20:18 UTC](data/fr/new-articles-2027-01-01T20-18-43Z.csv) | 15 |
-| German | `de` | [2027-01-01 20:18 UTC](data/de/new-articles-2027-01-01T20-18-43Z.csv) | 24 |
-| Russian | `ru` | [2027-01-01 20:18 UTC](data/ru/new-articles-2027-01-01T20-18-43Z.csv) | 4 |
-| Spanish | `es` | [2027-01-01 20:18 UTC](data/es/new-articles-2027-01-01T20-18-43Z.csv) | 13 |
-| Italian | `it` | [2027-01-01 20:18 UTC](data/it/new-articles-2027-01-01T20-18-43Z.csv) | 4 |
-| Portuguese | `pt` | [2027-01-01 20:18 UTC](data/pt/new-articles-2027-01-01T20-18-43Z.csv) | 10 |
-| Polish | `pl` | [2027-01-01 20:18 UTC](data/pl/new-articles-2027-01-01T20-18-43Z.csv) | 18 |
-| Arabic | `ar` | [2027-01-01 20:18 UTC](data/ar/new-articles-2027-01-01T20-18-43Z.csv) | 12 |
-| Persian | `fa` | [2027-01-01 20:18 UTC](data/fa/new-articles-2027-01-01T20-18-43Z.csv) | 7 |
-| Turkish | `tr` | [2027-01-01 20:18 UTC](data/tr/new-articles-2027-01-01T20-18-43Z.csv) | 3 |
-| Hebrew | `he` | [2027-01-01 20:18 UTC](data/he/new-articles-2027-01-01T20-18-43Z.csv) | 5 |
-| Swedish | `sv` | [2027-01-01 20:18 UTC](data/sv/new-articles-2027-01-01T20-18-43Z.csv) | 6 |
-| Dutch | `nl` | [2027-01-01 20:18 UTC](data/nl/new-articles-2027-01-01T20-18-43Z.csv) | 8 |
+| English | `en` | [2027-01-01 21:18 UTC](data/en/new-articles-2027-01-01T21-18-41Z.csv) | 24 |
+| Japanese | `ja` | [2027-01-01 21:18 UTC](data/ja/new-articles-2027-01-01T21-18-41Z.csv) | 3 |
+| Chinese | `zh` | [2027-01-01 21:18 UTC](data/zh/new-articles-2027-01-01T21-18-41Z.csv) | 1 |
+| French | `fr` | [2027-01-01 21:18 UTC](data/fr/new-articles-2027-01-01T21-18-41Z.csv) | 11 |
+| German | `de` | [2027-01-01 21:18 UTC](data/de/new-articles-2027-01-01T21-18-41Z.csv) | 12 |
+| Russian | `ru` | [2027-01-01 21:18 UTC](data/ru/new-articles-2027-01-01T21-18-41Z.csv) | 10 |
+| Spanish | `es` | [2027-01-01 21:18 UTC](data/es/new-articles-2027-01-01T21-18-41Z.csv) | 11 |
+| Italian | `it` | [2027-01-01 21:18 UTC](data/it/new-articles-2027-01-01T21-18-41Z.csv) | 6 |
+| Portuguese | `pt` | [2027-01-01 21:18 UTC](data/pt/new-articles-2027-01-01T21-18-41Z.csv) | 9 |
+| Polish | `pl` | [2027-01-01 21:18 UTC](data/pl/new-articles-2027-01-01T21-18-41Z.csv) | 18 |
+| Arabic | `ar` | [2027-01-01 21:18 UTC](data/ar/new-articles-2027-01-01T21-18-41Z.csv) | 12 |
+| Persian | `fa` | [2027-01-01 21:18 UTC](data/fa/new-articles-2027-01-01T21-18-41Z.csv) | 5 |
+| Turkish | `tr` | [2027-01-01 21:18 UTC](data/tr/new-articles-2027-01-01T21-18-41Z.csv) | 14 |
+| Hebrew | `he` | [2027-01-01 21:18 UTC](data/he/new-articles-2027-01-01T21-18-41Z.csv) | 6 |
+| Swedish | `sv` | [2027-01-01 21:18 UTC](data/sv/new-articles-2027-01-01T21-18-41Z.csv) | 3 |
+| Dutch | `nl` | [2027-01-01 21:18 UTC](data/nl/new-articles-2027-01-01T21-18-41Z.csv) | 4 |
 | Korean | `ko` | [2027-01-01 20:18 UTC](data/ko/new-articles-2027-01-01T20-18-43Z.csv) | 1 |
-| Indonesian | `id` | [2027-01-01 19:19 UTC](data/id/new-articles-2027-01-01T19-19-52Z.csv) | 6 |
-| Ukrainian | `uk` | [2027-01-01 20:18 UTC](data/uk/new-articles-2027-01-01T20-18-43Z.csv) | 21 |
+| Indonesian | `id` | [2027-01-01 21:18 UTC](data/id/new-articles-2027-01-01T21-18-41Z.csv) | 2 |
+| Ukrainian | `uk` | [2027-01-01 21:18 UTC](data/uk/new-articles-2027-01-01T21-18-41Z.csv) | 17 |
 | Vietnamese | `vi` | [2027-01-01 20:18 UTC](data/vi/new-articles-2027-01-01T20-18-43Z.csv) | 2 |
 
-## English (en) — 2027-01-01 20:18 UTC
+## English (en) — 2027-01-01 21:18 UTC
 
-New articles created between 2027-01-01 19:19 UTC and 2027-01-01 20:18 UTC.
+New articles created between 2027-01-01 20:18 UTC and 2027-01-01 21:18 UTC.
 
-[Full CSV](data/en/new-articles-2027-01-01T20-18-43Z.csv)
+[Full CSV](data/en/new-articles-2027-01-01T21-18-41Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2027-01-01 19:22:14 | [Soltani (surname)](https://en.wikipedia.org/wiki/Soltani_%28surname%29) | [Duckmather](https://en.wikipedia.org/wiki/User:Duckmather) | 1,037 |
-| 2027-01-01 19:23:07 | [Argaliatherium](https://en.wikipedia.org/wiki/Argaliatherium) | [Anteosaurus magnificus](https://en.wikipedia.org/wiki/User:Anteosaurus_magnificus) | 1,900 |
-| 2027-01-01 19:24:06 | [Sikh History Society](https://en.wikipedia.org/wiki/Sikh_History_Society) | [MaplesyrupSushi](https://en.wikipedia.org/wiki/User:MaplesyrupSushi) | 4,479 |
-| 2027-01-01 19:25:14 | [Carl Mayes](https://en.wikipedia.org/wiki/Carl_Mayes) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 8,623 |
-| 2027-01-01 19:35:47 | [Yvonne E Kennedy](https://en.wikipedia.org/wiki/Yvonne_E_Kennedy) | [Rockycape](https://en.wikipedia.org/wiki/User:Rockycape) | 6,639 |
-| 2027-01-01 19:36:23 | [Netherlands's national rhythmic gymnastics team](https://en.wikipedia.org/wiki/Netherlands%27s_national_rhythmic_gymnastics_team) | [Maniakilljoy97](https://en.wikipedia.org/wiki/User:Maniakilljoy97) | 4,316 |
-| 2027-01-01 19:38:28 | [St Nicholas' Church, Brockenhurst](https://en.wikipedia.org/wiki/St_Nicholas%27_Church%2C_Brockenhurst) | [PamD](https://en.wikipedia.org/wiki/User:PamD) | 3,138 |
-| 2027-01-01 19:41:46 | [Battle of Tezeen](https://en.wikipedia.org/wiki/Battle_of_Tezeen) | [Wazir Akbar Khan 2.0](https://en.wikipedia.org/wiki/User:Wazir_Akbar_Khan_2.0) | 4,732 |
-| 2027-01-01 19:41:58 | [Bouguerra (name)](https://en.wikipedia.org/wiki/Bouguerra_%28name%29) | [Duckmather](https://en.wikipedia.org/wiki/User:Duckmather) | 600 |
-| 2027-01-01 19:42:14 | [Balkis Naz Mirza](https://en.wikipedia.org/wiki/Balkis_Naz_Mirza) | [VelvetWords](https://en.wikipedia.org/wiki/User:VelvetWords) | 4,124 |
-| 2027-01-01 19:42:30 | [Heather Baily](https://en.wikipedia.org/wiki/Heather_Baily) | [Jesswade88](https://en.wikipedia.org/wiki/User:Jesswade88) | 6,297 |
-| 2027-01-01 19:42:31 | [Sasayamamylos](https://en.wikipedia.org/wiki/Sasayamamylos) | [Anteosaurus magnificus](https://en.wikipedia.org/wiki/User:Anteosaurus_magnificus) | 2,432 |
-| 2027-01-01 19:52:23 | [Shellmouth, Manitoba](https://en.wikipedia.org/wiki/Shellmouth%2C_Manitoba) | [MuzikMachine](https://en.wikipedia.org/wiki/User:MuzikMachine) | 1,916 |
-| 2027-01-01 19:56:43 | [Paloma Alta Battery](https://en.wikipedia.org/wiki/Paloma_Alta_Battery) | [DnieperSniper](https://en.wikipedia.org/wiki/User:DnieperSniper) | 4,086 |
-| 2027-01-01 20:09:21 | [Captain America: The Great Gold Steal](https://en.wikipedia.org/wiki/Captain_America%3A_The_Great_Gold_Steal) | [DragonflySixtyseven](https://en.wikipedia.org/wiki/User:DragonflySixtyseven) | 2,865 |
-| 2027-01-01 20:09:56 | [Liubomyr Buniak](https://en.wikipedia.org/wiki/Liubomyr_Buniak) | [Thief-River-Faller](https://en.wikipedia.org/wiki/User:Thief-River-Faller) | 2,096 |
-| 2027-01-01 20:15:13 | [Café Manhattan](https://en.wikipedia.org/wiki/Caf%C3%A9_Manhattan) | [Lefcentreright](https://en.wikipedia.org/wiki/User:Lefcentreright) | 3,378 |
-| 2027-01-01 20:15:42 | [2027 Bolton Council election](https://en.wikipedia.org/wiki/2027_Bolton_Council_election) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 2,353 |
-| 2027-01-01 20:16:18 | [Personal Number (Greece)](https://en.wikipedia.org/wiki/Personal_Number_%28Greece%29) | [Jeofe](https://en.wikipedia.org/wiki/User:Jeofe) | 10,083 |
-| 2027-01-01 20:16:27 | [First ladies and gentlemen of Tennessee](https://en.wikipedia.org/wiki/First_ladies_and_gentlemen_of_Tennessee) | [NicholasGian25](https://en.wikipedia.org/wiki/User:NicholasGian25) | 9,220 |
+| 2027-01-01 20:21:28 | [Richard G. Hildreth](https://en.wikipedia.org/wiki/Richard_G._Hildreth) | [Troutwiki](https://en.wikipedia.org/wiki/User:Troutwiki) | 28,280 |
+| 2027-01-01 20:25:35 | [Henri Rhéaume](https://en.wikipedia.org/wiki/Henri_Rh%C3%A9aume) | [Earl Andrew](https://en.wikipedia.org/wiki/User:Earl_Andrew) | 19,713 |
+| 2027-01-01 20:27:22 | [Execution of Shahzadi Khan](https://en.wikipedia.org/wiki/Execution_of_Shahzadi_Khan) | [Notsonotoriousbig](https://en.wikipedia.org/wiki/User:Notsonotoriousbig) | 12,414 |
+| 2027-01-01 20:28:06 | [2027 in British radio](https://en.wikipedia.org/wiki/2027_in_British_radio) | [This is Paul](https://en.wikipedia.org/wiki/User:This_is_Paul) | 407 |
+| 2027-01-01 20:32:17 | [Der Unverzagte](https://en.wikipedia.org/wiki/Der_Unverzagte) | [Srnec](https://en.wikipedia.org/wiki/User:Srnec) | 3,690 |
+| 2027-01-01 20:32:25 | [Crossroads Shopping Center (Walnut Creek, California)](https://en.wikipedia.org/wiki/Crossroads_Shopping_Center_%28Walnut_Creek%2C_California%29) | [Thomasfan1916](https://en.wikipedia.org/wiki/User:Thomasfan1916) | 6,870 |
+| 2027-01-01 20:36:04 | [List of top 10 singles in 2027 (France)](https://en.wikipedia.org/wiki/List_of_top_10_singles_in_2027_%28France%29) | [Pierremar](https://en.wikipedia.org/wiki/User:Pierremar) | 1,191 |
+| 2027-01-01 20:38:07 | [2027 City of Bradford Metropolitan District Council election](https://en.wikipedia.org/wiki/2027_City_of_Bradford_Metropolitan_District_Council_election) | [Moondragon21](https://en.wikipedia.org/wiki/User:Moondragon21) | 2,346 |
+| 2027-01-01 20:40:05 | [Ryszard Abramowski](https://en.wikipedia.org/wiki/Ryszard_Abramowski) | [Marcelus](https://en.wikipedia.org/wiki/User:Marcelus) | 3,349 |
+| 2027-01-01 20:41:45 | [2027 in United Kingdom politics and government](https://en.wikipedia.org/wiki/2027_in_United_Kingdom_politics_and_government) | [This is Paul](https://en.wikipedia.org/wiki/User:This_is_Paul) | 473 |
+| 2027-01-01 20:43:48 | [Kgalagadi (Botswana constituency)](https://en.wikipedia.org/wiki/Kgalagadi_%28Botswana_constituency%29) | [FelipeRev](https://en.wikipedia.org/wiki/User:FelipeRev) | 11,013 |
+| 2027-01-01 20:45:16 | [Anoctus myrmecophilus](https://en.wikipedia.org/wiki/Anoctus_myrmecophilus) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,355 |
+| 2027-01-01 20:46:03 | [Volia UAV Special Company](https://en.wikipedia.org/wiki/Volia_UAV_Special_Company) | [Czalex](https://en.wikipedia.org/wiki/User:Czalex) | 9,330 |
+| 2027-01-01 20:49:08 | [Anoctus siamensis](https://en.wikipedia.org/wiki/Anoctus_siamensis) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 2,064 |
+| 2027-01-01 20:51:19 | [Marija Bjelobrk](https://en.wikipedia.org/wiki/Marija_Bjelobrk) | [CJCurrie](https://en.wikipedia.org/wiki/User:CJCurrie) | 4,001 |
+| 2027-01-01 20:52:16 | [Cyobius](https://en.wikipedia.org/wiki/Cyobius) | [B33tleMania12](https://en.wikipedia.org/wiki/User:B33tleMania12) | 1,563 |
+| 2027-01-01 20:56:51 | [New Group (film)](https://en.wikipedia.org/wiki/New_Group_%28film%29) | [Null morpheme](https://en.wikipedia.org/wiki/User:Null_morpheme) | 3,480 |
+| 2027-01-01 20:58:01 | [2026 cyberattack on Moldova](https://en.wikipedia.org/wiki/2026_cyberattack_on_Moldova) | [Super Dromaeosaurus](https://en.wikipedia.org/wiki/User:Super_Dromaeosaurus) | 8,469 |
+| 2027-01-01 20:58:47 | [Dr Bayter](https://en.wikipedia.org/wiki/Dr_Bayter) | [AstraBR17](https://en.wikipedia.org/wiki/User:AstraBR17) | 10,291 |
+| 2027-01-01 20:59:10 | [Garridomys](https://en.wikipedia.org/wiki/Garridomys) | [Anteosaurus magnificus](https://en.wikipedia.org/wiki/User:Anteosaurus_magnificus) | 2,055 |
+| 2027-01-01 20:59:24 | [Tobi Bamtefa](https://en.wikipedia.org/wiki/Tobi_Bamtefa) | [MoviesandTelevisionFan](https://en.wikipedia.org/wiki/User:MoviesandTelevisionFan) | 3,259 |
+| 2027-01-01 21:05:23 | [Thevar (restaurant)](https://en.wikipedia.org/wiki/Thevar_%28restaurant%29) | [Another Believer](https://en.wikipedia.org/wiki/User:Another_Believer) | 2,043 |
+| 2027-01-01 21:11:13 | [Church of Santi Pietro e Paolo, Mesocco](https://en.wikipedia.org/wiki/Church_of_Santi_Pietro_e_Paolo%2C_Mesocco) | [Julius Barclay](https://en.wikipedia.org/wiki/User:Julius_Barclay) | 3,790 |
+| 2027-01-01 21:16:06 | [William Frederick Gericke](https://en.wikipedia.org/wiki/William_Frederick_Gericke) | [Indeblues](https://en.wikipedia.org/wiki/User:Indeblues) | 8,818 |
