@@ -13,59 +13,62 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2027-01-01 22:21 UTC](data/en/new-articles-2027-01-01T22-21-15Z.csv) | 27 |
-| Japanese | `ja` | [2027-01-01 22:21 UTC](data/ja/new-articles-2027-01-01T22-21-15Z.csv) | 6 |
-| Chinese | `zh` | [2027-01-01 22:21 UTC](data/zh/new-articles-2027-01-01T22-21-15Z.csv) | 2 |
-| French | `fr` | [2027-01-01 22:21 UTC](data/fr/new-articles-2027-01-01T22-21-15Z.csv) | 8 |
-| German | `de` | [2027-01-01 22:21 UTC](data/de/new-articles-2027-01-01T22-21-15Z.csv) | 11 |
-| Russian | `ru` | [2027-01-01 22:21 UTC](data/ru/new-articles-2027-01-01T22-21-15Z.csv) | 6 |
-| Spanish | `es` | [2027-01-01 22:21 UTC](data/es/new-articles-2027-01-01T22-21-15Z.csv) | 14 |
-| Italian | `it` | [2027-01-01 22:21 UTC](data/it/new-articles-2027-01-01T22-21-15Z.csv) | 12 |
-| Portuguese | `pt` | [2027-01-01 22:21 UTC](data/pt/new-articles-2027-01-01T22-21-15Z.csv) | 23 |
-| Polish | `pl` | [2027-01-01 22:21 UTC](data/pl/new-articles-2027-01-01T22-21-15Z.csv) | 19 |
-| Arabic | `ar` | [2027-01-01 22:21 UTC](data/ar/new-articles-2027-01-01T22-21-15Z.csv) | 30 |
-| Persian | `fa` | [2027-01-01 22:21 UTC](data/fa/new-articles-2027-01-01T22-21-15Z.csv) | 2 |
-| Turkish | `tr` | [2027-01-01 22:21 UTC](data/tr/new-articles-2027-01-01T22-21-15Z.csv) | 5 |
-| Hebrew | `he` | [2027-01-01 22:21 UTC](data/he/new-articles-2027-01-01T22-21-15Z.csv) | 2 |
-| Swedish | `sv` | [2027-01-01 22:21 UTC](data/sv/new-articles-2027-01-01T22-21-15Z.csv) | 1 |
-| Dutch | `nl` | [2027-01-01 22:21 UTC](data/nl/new-articles-2027-01-01T22-21-15Z.csv) | 4 |
-| Korean | `ko` | [2027-01-01 20:18 UTC](data/ko/new-articles-2027-01-01T20-18-43Z.csv) | 1 |
+| English | `en` | [2027-01-01 23:20 UTC](data/en/new-articles-2027-01-01T23-20-42Z.csv) | 30 |
+| Japanese | `ja` | [2027-01-01 23:20 UTC](data/ja/new-articles-2027-01-01T23-20-42Z.csv) | 1 |
+| Chinese | `zh` | [2027-01-01 23:20 UTC](data/zh/new-articles-2027-01-01T23-20-42Z.csv) | 2 |
+| French | `fr` | [2027-01-01 23:20 UTC](data/fr/new-articles-2027-01-01T23-20-42Z.csv) | 7 |
+| German | `de` | [2027-01-01 23:20 UTC](data/de/new-articles-2027-01-01T23-20-42Z.csv) | 11 |
+| Russian | `ru` | [2027-01-01 23:20 UTC](data/ru/new-articles-2027-01-01T23-20-42Z.csv) | 4 |
+| Spanish | `es` | [2027-01-01 23:20 UTC](data/es/new-articles-2027-01-01T23-20-42Z.csv) | 11 |
+| Italian | `it` | [2027-01-01 23:20 UTC](data/it/new-articles-2027-01-01T23-20-42Z.csv) | 7 |
+| Portuguese | `pt` | [2027-01-01 23:20 UTC](data/pt/new-articles-2027-01-01T23-20-42Z.csv) | 11 |
+| Polish | `pl` | [2027-01-01 23:20 UTC](data/pl/new-articles-2027-01-01T23-20-42Z.csv) | 7 |
+| Arabic | `ar` | [2027-01-01 23:20 UTC](data/ar/new-articles-2027-01-01T23-20-42Z.csv) | 27 |
+| Persian | `fa` | [2027-01-01 23:20 UTC](data/fa/new-articles-2027-01-01T23-20-42Z.csv) | 3 |
+| Turkish | `tr` | [2027-01-01 23:20 UTC](data/tr/new-articles-2027-01-01T23-20-42Z.csv) | 2 |
+| Hebrew | `he` | [2027-01-01 23:20 UTC](data/he/new-articles-2027-01-01T23-20-42Z.csv) | 1 |
+| Swedish | `sv` | [2027-01-01 23:20 UTC](data/sv/new-articles-2027-01-01T23-20-42Z.csv) | 4 |
+| Dutch | `nl` | [2027-01-01 23:20 UTC](data/nl/new-articles-2027-01-01T23-20-42Z.csv) | 4 |
+| Korean | `ko` | [2027-01-01 23:20 UTC](data/ko/new-articles-2027-01-01T23-20-42Z.csv) | 1 |
 | Indonesian | `id` | [2027-01-01 22:21 UTC](data/id/new-articles-2027-01-01T22-21-15Z.csv) | 1 |
-| Ukrainian | `uk` | [2027-01-01 22:21 UTC](data/uk/new-articles-2027-01-01T22-21-15Z.csv) | 7 |
-| Vietnamese | `vi` | [2027-01-01 20:18 UTC](data/vi/new-articles-2027-01-01T20-18-43Z.csv) | 2 |
+| Ukrainian | `uk` | [2027-01-01 23:20 UTC](data/uk/new-articles-2027-01-01T23-20-42Z.csv) | 11 |
+| Vietnamese | `vi` | [2027-01-01 23:20 UTC](data/vi/new-articles-2027-01-01T23-20-42Z.csv) | 1 |
 
-## English (en) — 2027-01-01 22:21 UTC
+## English (en) — 2027-01-01 23:20 UTC
 
-New articles created between 2027-01-01 21:18 UTC and 2027-01-01 22:21 UTC.
+New articles created between 2027-01-01 22:21 UTC and 2027-01-01 23:20 UTC.
 
-[Full CSV](data/en/new-articles-2027-01-01T22-21-15Z.csv)
+[Full CSV](data/en/new-articles-2027-01-01T23-20-42Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2027-01-01 21:19:10 | [SS Spes & Fides](https://en.wikipedia.org/wiki/SS_Spes_%26_Fides) | [Murray Nozick](https://en.wikipedia.org/wiki/User:Murray_Nozick) | 7,557 |
-| 2027-01-01 21:21:07 | [Royal Academy Exhibition of 1885](https://en.wikipedia.org/wiki/Royal_Academy_Exhibition_of_1885) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 3,693 |
-| 2027-01-01 21:22:18 | [Sebina/Gweta](https://en.wikipedia.org/wiki/Sebina/Gweta) | [FelipeRev](https://en.wikipedia.org/wiki/User:FelipeRev) | 13,062 |
-| 2027-01-01 21:26:19 | [Dirty Girls (2000 film)](https://en.wikipedia.org/wiki/Dirty_Girls_%282000_film%29) | [Crunchydillpickle](https://en.wikipedia.org/wiki/User:Crunchydillpickle) | 5,031 |
-| 2027-01-01 21:28:06 | [George Staines](https://en.wikipedia.org/wiki/George_Staines) | [NONONSENSEDEFENDING](https://en.wikipedia.org/wiki/User:NONONSENSEDEFENDING) | 11,654 |
-| 2027-01-01 21:31:28 | [2005–06 FC Aarau season](https://en.wikipedia.org/wiki/2005%E2%80%9306_FC_Aarau_season) | [Huligan0](https://en.wikipedia.org/wiki/User:Huligan0) | 10,434 |
-| 2027-01-01 21:32:35 | [Park Row Synagogue, Bristol](https://en.wikipedia.org/wiki/Park_Row_Synagogue%2C_Bristol) | [Julius Barclay](https://en.wikipedia.org/wiki/User:Julius_Barclay) | 4,098 |
-| 2027-01-01 21:33:09 | [Benevolent ableism](https://en.wikipedia.org/wiki/Benevolent_ableism) | [KyleWii](https://en.wikipedia.org/wiki/User:KyleWii) | 7,411 |
-| 2027-01-01 21:35:47 | [Rosemondy](https://en.wikipedia.org/wiki/Rosemondy) | [Cilidus](https://en.wikipedia.org/wiki/User:Cilidus) | 7,648 |
-| 2027-01-01 21:37:20 | [St. Marien, Limburg](https://en.wikipedia.org/wiki/St._Marien%2C_Limburg) | [Gerda Arendt](https://en.wikipedia.org/wiki/User:Gerda_Arendt) | 2,629 |
-| 2027-01-01 21:38:34 | [2026–27 Quinnipiac Bobcats men's basketball team](https://en.wikipedia.org/wiki/2026%E2%80%9327_Quinnipiac_Bobcats_men%27s_basketball_team) | [RedSox39](https://en.wikipedia.org/wiki/User:RedSox39) | 21,139 |
-| 2027-01-01 21:49:24 | [Chloe Schwenke](https://en.wikipedia.org/wiki/Chloe_Schwenke) | [Oh-Fortuna!](https://en.wikipedia.org/wiki/User:Oh-Fortuna%21) | 5,867 |
-| 2027-01-01 21:52:45 | [Tiendas Capri](https://en.wikipedia.org/wiki/Tiendas_Capri) | [Yeahimaboss413](https://en.wikipedia.org/wiki/User:Yeahimaboss413) | 3,340 |
-| 2027-01-01 21:53:08 | [Witch It](https://en.wikipedia.org/wiki/Witch_It) | [Noobius2](https://en.wikipedia.org/wiki/User:Noobius2) | 16,435 |
-| 2027-01-01 21:53:26 | [Micah Gifford](https://en.wikipedia.org/wiki/Micah_Gifford) | [Butters.From.SouthPark](https://en.wikipedia.org/wiki/User:Butters.From.SouthPark) | 5,523 |
-| 2027-01-01 21:56:59 | [Wayne Wagonseller](https://en.wikipedia.org/wiki/Wayne_Wagonseller) | [Koala15](https://en.wikipedia.org/wiki/User:Koala15) | 2,041 |
-| 2027-01-01 21:59:14 | [Clynderwen and Cardiganshire Farmers](https://en.wikipedia.org/wiki/Clynderwen_and_Cardiganshire_Farmers) | [Blythwood](https://en.wikipedia.org/wiki/User:Blythwood) | 2,999 |
-| 2027-01-01 22:01:19 | [Lizo Njenje](https://en.wikipedia.org/wiki/Lizo_Njenje) | [Jlalbion](https://en.wikipedia.org/wiki/User:Jlalbion) | 21,557 |
-| 2027-01-01 22:01:33 | [15th Shorty Awards](https://en.wikipedia.org/wiki/15th_Shorty_Awards) | [Rainydaywindows](https://en.wikipedia.org/wiki/User:Rainydaywindows) | 95,369 |
-| 2027-01-01 22:03:43 | [Josephine E. Herron Hyde](https://en.wikipedia.org/wiki/Josephine_E._Herron_Hyde) | [Penny Richards](https://en.wikipedia.org/wiki/User:Penny_Richards) | 8,301 |
-| 2027-01-01 22:04:22 | [List of Irish Independent Albums Chart number ones of 2027](https://en.wikipedia.org/wiki/List_of_Irish_Independent_Albums_Chart_number_ones_of_2027) | [DanTheMusicMan2](https://en.wikipedia.org/wiki/User:DanTheMusicMan2) | 1,117 |
-| 2027-01-01 22:04:24 | [Paraskevidekatriaphobia (Inside No. 9 episode)](https://en.wikipedia.org/wiki/Paraskevidekatriaphobia_%28Inside_No._9_episode%29) | [Rockboy421](https://en.wikipedia.org/wiki/User:Rockboy421) | 9,431 |
-| 2027-01-01 22:04:57 | [Alfred Prior Wozencraft](https://en.wikipedia.org/wiki/Alfred_Prior_Wozencraft) | [Guerreroast](https://en.wikipedia.org/wiki/User:Guerreroast) | 3,576 |
-| 2027-01-01 22:06:40 | [Ben Norman](https://en.wikipedia.org/wiki/Ben_Norman) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 7,358 |
-| 2027-01-01 22:13:14 | [16th Shorty Awards](https://en.wikipedia.org/wiki/16th_Shorty_Awards) | [Rainydaywindows](https://en.wikipedia.org/wiki/User:Rainydaywindows) | 95,581 |
-| 2027-01-01 22:15:13 | [Jan Baczewski](https://en.wikipedia.org/wiki/Jan_Baczewski) | [Marcelus](https://en.wikipedia.org/wiki/User:Marcelus) | 20,013 |
-| 2027-01-01 22:21:09 | [Ivan Gonçalves](https://en.wikipedia.org/wiki/Ivan_Gon%C3%A7alves) | [Cilidus](https://en.wikipedia.org/wiki/User:Cilidus) | 2,613 |
+| 2027-01-01 22:23:51 | [Kate Couriel](https://en.wikipedia.org/wiki/Kate_Couriel) | [Plumerianer](https://en.wikipedia.org/wiki/User:Plumerianer) | 4,634 |
+| 2027-01-01 22:27:04 | [Gerardo Delgado](https://en.wikipedia.org/wiki/Gerardo_Delgado) | [SuperSkaterDude45](https://en.wikipedia.org/wiki/User:SuperSkaterDude45) | 9,112 |
+| 2027-01-01 22:37:03 | [Ruatangata railway station](https://en.wikipedia.org/wiki/Ruatangata_railway_station) | [Its-mrb](https://en.wikipedia.org/wiki/User:Its-mrb) | 15,360 |
+| 2027-01-01 22:38:08 | [Wangaehu railway station](https://en.wikipedia.org/wiki/Wangaehu_railway_station) | [Its-mrb](https://en.wikipedia.org/wiki/User:Its-mrb) | 17,244 |
+| 2027-01-01 22:39:36 | [Omar Ouhdadi](https://en.wikipedia.org/wiki/Omar_Ouhdadi) | [BrazilianDude70](https://en.wikipedia.org/wiki/User:BrazilianDude70) | 6,806 |
+| 2027-01-01 22:40:41 | [1970 UCI Road World Championships – Women's road race](https://en.wikipedia.org/wiki/1970_UCI_Road_World_Championships_%E2%80%93_Women%27s_road_race) | [Kiwipete](https://en.wikipedia.org/wiki/User:Kiwipete) | 5,375 |
+| 2027-01-01 22:42:05 | [List of UK Dance Singles Chart number ones of 2027](https://en.wikipedia.org/wiki/List_of_UK_Dance_Singles_Chart_number_ones_of_2027) | [DanTheMusicMan2](https://en.wikipedia.org/wiki/User:DanTheMusicMan2) | 2,167 |
+| 2027-01-01 22:49:27 | [2027 Iran explosions](https://en.wikipedia.org/wiki/2027_Iran_explosions) | [IlanMask](https://en.wikipedia.org/wiki/User:IlanMask) | 54 |
+| 2027-01-01 22:50:29 | [January 2027 strikes on Iran](https://en.wikipedia.org/wiki/January_2027_strikes_on_Iran) | [PopularGames](https://en.wikipedia.org/wiki/User:PopularGames) | 1 |
+| 2027-01-01 22:51:40 | [Helpmeet (novella)](https://en.wikipedia.org/wiki/Helpmeet_%28novella%29) | [Michelangelo1992](https://en.wikipedia.org/wiki/User:Michelangelo1992) | 8,272 |
+| 2027-01-01 22:52:20 | [List of UK Dance Albums Chart number ones of 2027](https://en.wikipedia.org/wiki/List_of_UK_Dance_Albums_Chart_number_ones_of_2027) | [DanTheMusicMan2](https://en.wikipedia.org/wiki/User:DanTheMusicMan2) | 1,813 |
+| 2027-01-01 22:55:53 | [Soviet modernist architecture in Armenia](https://en.wikipedia.org/wiki/Soviet_modernist_architecture_in_Armenia) | [Nckdrmn](https://en.wikipedia.org/wiki/User:Nckdrmn) | 2,191 |
+| 2027-01-01 22:59:02 | [Dejaun Naidoo](https://en.wikipedia.org/wiki/Dejaun_Naidoo) | [SpinningSevens7](https://en.wikipedia.org/wiki/User:SpinningSevens7) | 9,793 |
+| 2027-01-01 22:59:29 | [List of UK Independent Singles Chart number ones of 2027](https://en.wikipedia.org/wiki/List_of_UK_Independent_Singles_Chart_number_ones_of_2027) | [DanTheMusicMan2](https://en.wikipedia.org/wiki/User:DanTheMusicMan2) | 1,871 |
+| 2027-01-01 23:02:40 | [17th Shorty Awards](https://en.wikipedia.org/wiki/17th_Shorty_Awards) | [Rainydaywindows](https://en.wikipedia.org/wiki/User:Rainydaywindows) | 95,328 |
+| 2027-01-01 23:03:50 | [Chasan Imamoglou](https://en.wikipedia.org/wiki/Chasan_Imamoglou) | [Bestlaunen](https://en.wikipedia.org/wiki/User:Bestlaunen) | 2,919 |
+| 2027-01-01 23:08:44 | [Scaldiporia](https://en.wikipedia.org/wiki/Scaldiporia) | [Anteosaurus magnificus](https://en.wikipedia.org/wiki/User:Anteosaurus_magnificus) | 2,191 |
+| 2027-01-01 23:09:59 | [List of UK Independent Albums Chart number ones of 2027](https://en.wikipedia.org/wiki/List_of_UK_Independent_Albums_Chart_number_ones_of_2027) | [DanTheMusicMan2](https://en.wikipedia.org/wiki/User:DanTheMusicMan2) | 1,344 |
+| 2027-01-01 23:10:57 | [Martin Schweizer](https://en.wikipedia.org/wiki/Martin_Schweizer) | [Tensorproduct](https://en.wikipedia.org/wiki/User:Tensorproduct) | 5,806 |
+| 2027-01-01 23:11:47 | [Bill Clinton's nominating speech for Barack Obama at the 2012 Democraric National Convention](https://en.wikipedia.org/wiki/Bill_Clinton%27s_nominating_speech_for_Barack_Obama_at_the_2012_Democraric_National_Convention) | [SecretName101](https://en.wikipedia.org/wiki/User:SecretName101) | 77 |
+| 2027-01-01 23:12:01 | [Rachael Ambury](https://en.wikipedia.org/wiki/Rachael_Ambury) | [David Eppstein](https://en.wikipedia.org/wiki/User:David_Eppstein) | 3,164 |
+| 2027-01-01 23:12:14 | [Bill Clinton nominating speech for Barack Obama at the 2012 Democraric National Convention](https://en.wikipedia.org/wiki/Bill_Clinton_nominating_speech_for_Barack_Obama_at_the_2012_Democraric_National_Convention) | [SecretName101](https://en.wikipedia.org/wiki/User:SecretName101) | 77 |
+| 2027-01-01 23:12:30 | [Bill Clinton nominating address for Barack Obama at the 2012 Democraric National Convention](https://en.wikipedia.org/wiki/Bill_Clinton_nominating_address_for_Barack_Obama_at_the_2012_Democraric_National_Convention) | [SecretName101](https://en.wikipedia.org/wiki/User:SecretName101) | 77 |
+| 2027-01-01 23:13:32 | [2026–27 LIU Sharks women's basketball team](https://en.wikipedia.org/wiki/2026%E2%80%9327_LIU_Sharks_women%27s_basketball_team) | [Colorado001](https://en.wikipedia.org/wiki/User:Colorado001) | 28,751 |
+| 2027-01-01 23:13:40 | [Bill Clinton's nominating address for Barack Obama at the 2012 Democraric National Convention](https://en.wikipedia.org/wiki/Bill_Clinton%27s_nominating_address_for_Barack_Obama_at_the_2012_Democraric_National_Convention) | [SecretName101](https://en.wikipedia.org/wiki/User:SecretName101) | 77 |
+| 2027-01-01 23:16:45 | [18th Shorty Awards](https://en.wikipedia.org/wiki/18th_Shorty_Awards) | [Rainydaywindows](https://en.wikipedia.org/wiki/User:Rainydaywindows) | 89,269 |
+| 2027-01-01 23:17:41 | [Giovanbattista Guidotti](https://en.wikipedia.org/wiki/Giovanbattista_Guidotti) | [In Vitrio](https://en.wikipedia.org/wiki/User:In_Vitrio) | 5,992 |
+| 2027-01-01 23:18:33 | [Luohanshan station](https://en.wikipedia.org/wiki/Luohanshan_station) | [Noeiel17](https://en.wikipedia.org/wiki/User:Noeiel17) | 1,994 |
+| 2027-01-01 23:19:12 | [2027 Australian electoral calendar](https://en.wikipedia.org/wiki/2027_Australian_electoral_calendar) | [TheLoyalOrder](https://en.wikipedia.org/wiki/User:TheLoyalOrder) | 3,885 |
+| 2027-01-01 23:20:31 | [Louisville Bridge and Terminal Railway](https://en.wikipedia.org/wiki/Louisville_Bridge_and_Terminal_Railway) | [Mackensen](https://en.wikipedia.org/wiki/User:Mackensen) | 4,722 |
