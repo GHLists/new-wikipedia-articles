@@ -13,51 +13,51 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2027-01-02 02:19 UTC](data/en/new-articles-2027-01-02T02-19-09Z.csv) | 19 |
-| Japanese | `ja` | [2027-01-02 02:19 UTC](data/ja/new-articles-2027-01-02T02-19-09Z.csv) | 12 |
-| Chinese | `zh` | [2027-01-02 02:19 UTC](data/zh/new-articles-2027-01-02T02-19-09Z.csv) | 2 |
-| French | `fr` | [2027-01-02 02:19 UTC](data/fr/new-articles-2027-01-02T02-19-09Z.csv) | 8 |
-| German | `de` | [2027-01-02 02:19 UTC](data/de/new-articles-2027-01-02T02-19-09Z.csv) | 3 |
-| Russian | `ru` | [2027-01-02 02:19 UTC](data/ru/new-articles-2027-01-02T02-19-09Z.csv) | 4 |
-| Spanish | `es` | [2027-01-02 02:19 UTC](data/es/new-articles-2027-01-02T02-19-09Z.csv) | 7 |
-| Italian | `it` | [2027-01-02 02:19 UTC](data/it/new-articles-2027-01-02T02-19-09Z.csv) | 1 |
-| Portuguese | `pt` | [2027-01-02 02:19 UTC](data/pt/new-articles-2027-01-02T02-19-09Z.csv) | 8 |
-| Polish | `pl` | [2027-01-02 02:19 UTC](data/pl/new-articles-2027-01-02T02-19-09Z.csv) | 4 |
-| Arabic | `ar` | [2027-01-02 02:19 UTC](data/ar/new-articles-2027-01-02T02-19-09Z.csv) | 6 |
-| Persian | `fa` | [2027-01-02 02:19 UTC](data/fa/new-articles-2027-01-02T02-19-09Z.csv) | 2 |
+| English | `en` | [2027-01-02 03:22 UTC](data/en/new-articles-2027-01-02T03-22-39Z.csv) | 19 |
+| Japanese | `ja` | [2027-01-02 03:22 UTC](data/ja/new-articles-2027-01-02T03-22-39Z.csv) | 12 |
+| Chinese | `zh` | [2027-01-02 03:22 UTC](data/zh/new-articles-2027-01-02T03-22-39Z.csv) | 11 |
+| French | `fr` | [2027-01-02 03:22 UTC](data/fr/new-articles-2027-01-02T03-22-39Z.csv) | 4 |
+| German | `de` | [2027-01-02 03:22 UTC](data/de/new-articles-2027-01-02T03-22-39Z.csv) | 1 |
+| Russian | `ru` | [2027-01-02 03:22 UTC](data/ru/new-articles-2027-01-02T03-22-39Z.csv) | 4 |
+| Spanish | `es` | [2027-01-02 03:22 UTC](data/es/new-articles-2027-01-02T03-22-39Z.csv) | 5 |
+| Italian | `it` | [2027-01-02 03:22 UTC](data/it/new-articles-2027-01-02T03-22-39Z.csv) | 3 |
+| Portuguese | `pt` | [2027-01-02 03:22 UTC](data/pt/new-articles-2027-01-02T03-22-39Z.csv) | 8 |
+| Polish | `pl` | [2027-01-02 03:22 UTC](data/pl/new-articles-2027-01-02T03-22-39Z.csv) | 2 |
+| Arabic | `ar` | [2027-01-02 03:22 UTC](data/ar/new-articles-2027-01-02T03-22-39Z.csv) | 5 |
+| Persian | `fa` | [2027-01-02 03:22 UTC](data/fa/new-articles-2027-01-02T03-22-39Z.csv) | 7 |
 | Turkish | `tr` | [2027-01-02 01:20 UTC](data/tr/new-articles-2027-01-02T01-20-28Z.csv) | 1 |
-| Hebrew | `he` | [2027-01-02 02:19 UTC](data/he/new-articles-2027-01-02T02-19-09Z.csv) | 3 |
+| Hebrew | `he` | [2027-01-02 03:22 UTC](data/he/new-articles-2027-01-02T03-22-39Z.csv) | 1 |
 | Swedish | `sv` | [2027-01-02 02:19 UTC](data/sv/new-articles-2027-01-02T02-19-09Z.csv) | 1 |
 | Dutch | `nl` | [2027-01-02 02:19 UTC](data/nl/new-articles-2027-01-02T02-19-09Z.csv) | 4 |
-| Korean | `ko` | [2027-01-02 02:19 UTC](data/ko/new-articles-2027-01-02T02-19-09Z.csv) | 2 |
-| Indonesian | `id` | [2027-01-02 02:19 UTC](data/id/new-articles-2027-01-02T02-19-09Z.csv) | 2 |
+| Korean | `ko` | [2027-01-02 03:22 UTC](data/ko/new-articles-2027-01-02T03-22-39Z.csv) | 4 |
+| Indonesian | `id` | [2027-01-02 03:22 UTC](data/id/new-articles-2027-01-02T03-22-39Z.csv) | 3 |
 | Ukrainian | `uk` | [2027-01-02 02:19 UTC](data/uk/new-articles-2027-01-02T02-19-09Z.csv) | 2 |
-| Vietnamese | `vi` | [2027-01-02 02:19 UTC](data/vi/new-articles-2027-01-02T02-19-09Z.csv) | 2 |
+| Vietnamese | `vi` | [2027-01-02 03:22 UTC](data/vi/new-articles-2027-01-02T03-22-39Z.csv) | 1 |
 
-## English (en) — 2027-01-02 02:19 UTC
+## English (en) — 2027-01-02 03:22 UTC
 
-New articles created between 2027-01-02 01:20 UTC and 2027-01-02 02:19 UTC.
+New articles created between 2027-01-02 02:19 UTC and 2027-01-02 03:22 UTC.
 
-[Full CSV](data/en/new-articles-2027-01-02T02-19-09Z.csv)
+[Full CSV](data/en/new-articles-2027-01-02T03-22-39Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2027-01-02 01:25:52 | [Lasioglossum ochrochilum](https://en.wikipedia.org/wiki/Lasioglossum_ochrochilum) | [Maias](https://en.wikipedia.org/wiki/User:Maias) | 3,048 |
-| 2027-01-02 01:26:21 | [Marco Hoffmann](https://en.wikipedia.org/wiki/Marco_Hoffmann) | [Das osmnezz](https://en.wikipedia.org/wiki/User:Das_osmnezz) | 3,463 |
-| 2027-01-02 01:29:39 | [Seattle Film Critics Society Award for Best Actor](https://en.wikipedia.org/wiki/Seattle_Film_Critics_Society_Award_for_Best_Actor) | [Jabberwocky7297](https://en.wikipedia.org/wiki/User:Jabberwocky7297) | 13,525 |
-| 2027-01-02 01:30:50 | [Alma-Bel](https://en.wikipedia.org/wiki/Alma-Bel) | [Thermokarst](https://en.wikipedia.org/wiki/User:Thermokarst) | 4,010 |
-| 2027-01-02 01:34:15 | [2026 Sydney to Hobart Yacht Race](https://en.wikipedia.org/wiki/2026_Sydney_to_Hobart_Yacht_Race) | [Sinkers009](https://en.wikipedia.org/wiki/User:Sinkers009) | 29,338 |
-| 2027-01-02 01:37:01 | [Without fear or favor](https://en.wikipedia.org/wiki/Without_fear_or_favor) | [T g7](https://en.wikipedia.org/wiki/User:T_g7) | 962 |
-| 2027-01-02 01:37:15 | [Philippe Briand (naval architect)](https://en.wikipedia.org/wiki/Philippe_Briand_%28naval_architect%29) | [Bastobasto](https://en.wikipedia.org/wiki/User:Bastobasto) | 4,036 |
-| 2027-01-02 01:40:10 | [Jangy-Shaar](https://en.wikipedia.org/wiki/Jangy-Shaar) | [Thermokarst](https://en.wikipedia.org/wiki/User:Thermokarst) | 4,026 |
-| 2027-01-02 01:47:04 | [Entophilidae](https://en.wikipedia.org/wiki/Entophilidae) | [Bhinkins](https://en.wikipedia.org/wiki/User:Bhinkins) | 692 |
-| 2027-01-02 01:47:05 | [List of songs recorded by Beach House](https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Beach_House) | [Floppykart](https://en.wikipedia.org/wiki/User:Floppykart) | 35,615 |
-| 2027-01-02 01:49:30 | [Home-Along, Evening](https://en.wikipedia.org/wiki/Home-Along%2C_Evening) | [Lord Cornwallis](https://en.wikipedia.org/wiki/User:Lord_Cornwallis) | 2,211 |
-| 2027-01-02 01:49:54 | [Kara-Üngkür, Ala-Buka District](https://en.wikipedia.org/wiki/Kara-%C3%9Cngk%C3%BCr%2C_Ala-Buka_District) | [Thermokarst](https://en.wikipedia.org/wiki/User:Thermokarst) | 3,954 |
-| 2027-01-02 01:54:13 | [2027 Colorado State Rams football team](https://en.wikipedia.org/wiki/2027_Colorado_State_Rams_football_team) | [CrusaderInReverence](https://en.wikipedia.org/wiki/User:CrusaderInReverence) | 1,943 |
-| 2027-01-02 01:56:25 | [Sovet-Say](https://en.wikipedia.org/wiki/Sovet-Say) | [Thermokarst](https://en.wikipedia.org/wiki/User:Thermokarst) | 4,020 |
-| 2027-01-02 02:01:52 | [Manu Le Malin](https://en.wikipedia.org/wiki/Manu_Le_Malin) | [Jibblesnark86](https://en.wikipedia.org/wiki/User:Jibblesnark86) | 11,801 |
-| 2027-01-02 02:02:54 | [Porunthal](https://en.wikipedia.org/wiki/Porunthal) | [Prabhunkl](https://en.wikipedia.org/wiki/User:Prabhunkl) | 2,707 |
-| 2027-01-02 02:11:14 | [Tainisopidae](https://en.wikipedia.org/wiki/Tainisopidae) | [Bhinkins](https://en.wikipedia.org/wiki/User:Bhinkins) | 794 |
-| 2027-01-02 02:14:29 | [Bill Sabatino](https://en.wikipedia.org/wiki/Bill_Sabatino) | [KerbHopper](https://en.wikipedia.org/wiki/User:KerbHopper) | 8,233 |
-| 2027-01-02 02:16:32 | [Irving L. Peddrew III](https://en.wikipedia.org/wiki/Irving_L._Peddrew_III) | [Lamacha9617](https://en.wikipedia.org/wiki/User:Lamacha9617) | 4,315 |
+| 2027-01-02 02:23:33 | [Timeline of the Sudanese civil war (2027)](https://en.wikipedia.org/wiki/Timeline_of_the_Sudanese_civil_war_%282027%29) | [SDUpdates32349](https://en.wikipedia.org/wiki/User:SDUpdates32349) | 830 |
+| 2027-01-02 02:24:12 | [Anushirvan Ebrahimi](https://en.wikipedia.org/wiki/Anushirvan_Ebrahimi) | [Salamander724](https://en.wikipedia.org/wiki/User:Salamander724) | 1,264 |
+| 2027-01-02 02:25:25 | [Alfie Lindsey](https://en.wikipedia.org/wiki/Alfie_Lindsey) | [Ieatseatbelts](https://en.wikipedia.org/wiki/User:Ieatseatbelts) | 12,417 |
+| 2027-01-02 02:28:58 | [Japan Chess Federation](https://en.wikipedia.org/wiki/Japan_Chess_Federation) | [Chessnew](https://en.wikipedia.org/wiki/User:Chessnew) | 6,033 |
+| 2027-01-02 02:32:19 | [USCGC Staten Island (WPB-1345)](https://en.wikipedia.org/wiki/USCGC_Staten_Island_%28WPB-1345%29) | [Zackmann08](https://en.wikipedia.org/wiki/User:Zackmann08) | 6,854 |
+| 2027-01-02 02:35:12 | [Burberry Coat](https://en.wikipedia.org/wiki/Burberry_Coat) | [Eggpot](https://en.wikipedia.org/wiki/User:Eggpot) | 2,123 |
+| 2027-01-02 02:35:26 | [2027 ASB Classic – Women's doubles](https://en.wikipedia.org/wiki/2027_ASB_Classic_%E2%80%93_Women%27s_doubles) | [Miijumaaru](https://en.wikipedia.org/wiki/User:Miijumaaru) | 5,768 |
+| 2027-01-02 02:43:42 | [Lawrence MacEwen](https://en.wikipedia.org/wiki/Lawrence_MacEwen) | [Ganesha811](https://en.wikipedia.org/wiki/User:Ganesha811) | 8,794 |
+| 2027-01-02 02:44:39 | [Budhi Achmadi](https://en.wikipedia.org/wiki/Budhi_Achmadi) | [Jeromi Mikhael](https://en.wikipedia.org/wiki/User:Jeromi_Mikhael) | 23,568 |
+| 2027-01-02 02:45:02 | [Pygolabis](https://en.wikipedia.org/wiki/Pygolabis) | [Shirt58](https://en.wikipedia.org/wiki/User:Shirt58) | 980 |
+| 2027-01-02 02:51:29 | [Yuancun Shanding station](https://en.wikipedia.org/wiki/Yuancun_Shanding_station) | [GMB205](https://en.wikipedia.org/wiki/User:GMB205) | 9,564 |
+| 2027-01-02 02:51:48 | [Coryphantha poselgeriana](https://en.wikipedia.org/wiki/Coryphantha_poselgeriana) | [Betagamma5](https://en.wikipedia.org/wiki/User:Betagamma5) | 9,180 |
+| 2027-01-02 02:52:52 | [Observational equivalence (computer science)](https://en.wikipedia.org/wiki/Observational_equivalence_%28computer_science%29) | [Voice over LTE](https://en.wikipedia.org/wiki/User:Voice_over_LTE) | 1,243 |
+| 2027-01-02 02:56:41 | [List of video games released in 1982](https://en.wikipedia.org/wiki/List_of_video_games_released_in_1982) | [Andrzejbanas](https://en.wikipedia.org/wiki/User:Andrzejbanas) | 24,956 |
+| 2027-01-02 03:01:45 | [2027 in Iraq](https://en.wikipedia.org/wiki/2027_in_Iraq) | [Borgenland](https://en.wikipedia.org/wiki/User:Borgenland) | 2,848 |
+| 2027-01-02 03:11:49 | [2027 Portland Thorns FC season](https://en.wikipedia.org/wiki/2027_Portland_Thorns_FC_season) | [Louelle.ivy](https://en.wikipedia.org/wiki/User:Louelle.ivy) | 35,945 |
+| 2027-01-02 03:13:24 | [2027 Grêmio FBPA season](https://en.wikipedia.org/wiki/2027_Gr%C3%AAmio_FBPA_season) | [Di Lazzari](https://en.wikipedia.org/wiki/User:Di_Lazzari) | 10,598 |
+| 2027-01-02 03:17:26 | [Japa-Saldy](https://en.wikipedia.org/wiki/Japa-Saldy) | [Thermokarst](https://en.wikipedia.org/wiki/User:Thermokarst) | 4,303 |
+| 2027-01-02 03:22:30 | [Lori Koch](https://en.wikipedia.org/wiki/Lori_Koch) | [Curiousgirl007](https://en.wikipedia.org/wiki/User:Curiousgirl007) | 3,417 |
