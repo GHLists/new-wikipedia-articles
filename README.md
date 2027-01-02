@@ -13,44 +13,46 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2027-01-02 06:19 UTC](data/en/new-articles-2027-01-02T06-19-47Z.csv) | 12 |
-| Japanese | `ja` | [2027-01-02 06:19 UTC](data/ja/new-articles-2027-01-02T06-19-47Z.csv) | 6 |
-| Chinese | `zh` | [2027-01-02 06:19 UTC](data/zh/new-articles-2027-01-02T06-19-47Z.csv) | 4 |
-| French | `fr` | [2027-01-02 06:19 UTC](data/fr/new-articles-2027-01-02T06-19-47Z.csv) | 2 |
-| German | `de` | [2027-01-02 06:19 UTC](data/de/new-articles-2027-01-02T06-19-47Z.csv) | 4 |
-| Russian | `ru` | [2027-01-02 06:19 UTC](data/ru/new-articles-2027-01-02T06-19-47Z.csv) | 1 |
-| Spanish | `es` | [2027-01-02 06:19 UTC](data/es/new-articles-2027-01-02T06-19-47Z.csv) | 5 |
-| Italian | `it` | [2027-01-02 06:19 UTC](data/it/new-articles-2027-01-02T06-19-47Z.csv) | 1 |
+| English | `en` | [2027-01-02 07:21 UTC](data/en/new-articles-2027-01-02T07-21-09Z.csv) | 14 |
+| Japanese | `ja` | [2027-01-02 07:21 UTC](data/ja/new-articles-2027-01-02T07-21-09Z.csv) | 11 |
+| Chinese | `zh` | [2027-01-02 07:21 UTC](data/zh/new-articles-2027-01-02T07-21-09Z.csv) | 8 |
+| French | `fr` | [2027-01-02 07:21 UTC](data/fr/new-articles-2027-01-02T07-21-09Z.csv) | 1 |
+| German | `de` | [2027-01-02 07:21 UTC](data/de/new-articles-2027-01-02T07-21-09Z.csv) | 4 |
+| Russian | `ru` | [2027-01-02 07:21 UTC](data/ru/new-articles-2027-01-02T07-21-09Z.csv) | 4 |
+| Spanish | `es` | [2027-01-02 07:21 UTC](data/es/new-articles-2027-01-02T07-21-09Z.csv) | 9 |
+| Italian | `it` | [2027-01-02 07:21 UTC](data/it/new-articles-2027-01-02T07-21-09Z.csv) | 5 |
 | Portuguese | `pt` | [2027-01-02 06:19 UTC](data/pt/new-articles-2027-01-02T06-19-47Z.csv) | 7 |
-| Polish | `pl` | [2027-01-02 05:18 UTC](data/pl/new-articles-2027-01-02T05-18-38Z.csv) | 2 |
-| Arabic | `ar` | [2027-01-02 06:19 UTC](data/ar/new-articles-2027-01-02T06-19-47Z.csv) | 1 |
+| Polish | `pl` | [2027-01-02 07:21 UTC](data/pl/new-articles-2027-01-02T07-21-09Z.csv) | 4 |
+| Arabic | `ar` | [2027-01-02 07:21 UTC](data/ar/new-articles-2027-01-02T07-21-09Z.csv) | 8 |
 | Persian | `fa` | [2027-01-02 06:19 UTC](data/fa/new-articles-2027-01-02T06-19-47Z.csv) | 5 |
-| Turkish | `tr` | [2027-01-02 05:18 UTC](data/tr/new-articles-2027-01-02T05-18-38Z.csv) | 1 |
-| Hebrew | `he` | [2027-01-02 06:19 UTC](data/he/new-articles-2027-01-02T06-19-47Z.csv) | 9 |
-| Swedish | `sv` | [2027-01-02 05:18 UTC](data/sv/new-articles-2027-01-02T05-18-38Z.csv) | 1 |
+| Turkish | `tr` | [2027-01-02 07:21 UTC](data/tr/new-articles-2027-01-02T07-21-09Z.csv) | 2 |
+| Hebrew | `he` | [2027-01-02 07:21 UTC](data/he/new-articles-2027-01-02T07-21-09Z.csv) | 10 |
+| Swedish | `sv` | [2027-01-02 07:21 UTC](data/sv/new-articles-2027-01-02T07-21-09Z.csv) | 2 |
 | Dutch | `nl` | [2027-01-02 05:18 UTC](data/nl/new-articles-2027-01-02T05-18-38Z.csv) | 3 |
-| Korean | `ko` | [2027-01-02 06:19 UTC](data/ko/new-articles-2027-01-02T06-19-47Z.csv) | 10 |
-| Indonesian | `id` | [2027-01-02 06:19 UTC](data/id/new-articles-2027-01-02T06-19-47Z.csv) | 4 |
+| Korean | `ko` | [2027-01-02 07:21 UTC](data/ko/new-articles-2027-01-02T07-21-09Z.csv) | 11 |
+| Indonesian | `id` | [2027-01-02 07:21 UTC](data/id/new-articles-2027-01-02T07-21-09Z.csv) | 6 |
 | Ukrainian | `uk` | [2027-01-02 06:19 UTC](data/uk/new-articles-2027-01-02T06-19-47Z.csv) | 1 |
-| Vietnamese | `vi` | [2027-01-02 06:19 UTC](data/vi/new-articles-2027-01-02T06-19-47Z.csv) | 5 |
+| Vietnamese | `vi` | [2027-01-02 07:21 UTC](data/vi/new-articles-2027-01-02T07-21-09Z.csv) | 4 |
 
-## English (en) — 2027-01-02 06:19 UTC
+## English (en) — 2027-01-02 07:21 UTC
 
-New articles created between 2027-01-02 05:18 UTC and 2027-01-02 06:19 UTC.
+New articles created between 2027-01-02 06:19 UTC and 2027-01-02 07:21 UTC.
 
-[Full CSV](data/en/new-articles-2027-01-02T06-19-47Z.csv)
+[Full CSV](data/en/new-articles-2027-01-02T07-21-09Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2027-01-02 05:21:56 | [Embassy Pictures (1942-1968](https://en.wikipedia.org/wiki/Embassy_Pictures_%281942-1968) | [Ykm.matthew](https://en.wikipedia.org/wiki/User:Ykm.matthew) | 55 |
-| 2027-01-02 05:24:33 | [Copiapoa esmeraldana](https://en.wikipedia.org/wiki/Copiapoa_esmeraldana) | [Betagamma5](https://en.wikipedia.org/wiki/User:Betagamma5) | 6,856 |
-| 2027-01-02 05:34:59 | [Aryssa Mahrt](https://en.wikipedia.org/wiki/Aryssa_Mahrt) | [24Anonymous](https://en.wikipedia.org/wiki/User:24Anonymous) | 14,693 |
-| 2027-01-02 05:41:36 | [Barni Union](https://en.wikipedia.org/wiki/Barni_Union) | [Vinegarymass911](https://en.wikipedia.org/wiki/User:Vinegarymass911) | 4,676 |
-| 2027-01-02 05:47:36 | [Murt O'Donoghue](https://en.wikipedia.org/wiki/Murt_O%27Donoghue) | [Grokus](https://en.wikipedia.org/wiki/User:Grokus) | 2,954 |
-| 2027-01-02 05:59:27 | [Dumuria Union, Tungipara](https://en.wikipedia.org/wiki/Dumuria_Union%2C_Tungipara) | [Vinegarymass911](https://en.wikipedia.org/wiki/User:Vinegarymass911) | 3,361 |
-| 2027-01-02 05:59:32 | [Feel Like a Stranger](https://en.wikipedia.org/wiki/Feel_Like_a_Stranger) | [Newtatoryd222](https://en.wikipedia.org/wiki/User:Newtatoryd222) | 4,966 |
-| 2027-01-02 06:07:59 | [Gopalpur Union](https://en.wikipedia.org/wiki/Gopalpur_Union) | [Vinegarymass911](https://en.wikipedia.org/wiki/User:Vinegarymass911) | 3,358 |
-| 2027-01-02 06:11:40 | [Kushli Union](https://en.wikipedia.org/wiki/Kushli_Union) | [Vinegarymass911](https://en.wikipedia.org/wiki/User:Vinegarymass911) | 3,335 |
-| 2027-01-02 06:15:30 | [Encounter at L-5](https://en.wikipedia.org/wiki/Encounter_at_L-5) | [Whipmywillows](https://en.wikipedia.org/wiki/User:Whipmywillows) | 6,932 |
-| 2027-01-02 06:16:04 | [Patgati Union](https://en.wikipedia.org/wiki/Patgati_Union) | [Vinegarymass911](https://en.wikipedia.org/wiki/User:Vinegarymass911) | 3,349 |
-| 2027-01-02 06:18:51 | [Kashmiri calendar](https://en.wikipedia.org/wiki/Kashmiri_calendar) | [Humzah Rouf Phu](https://en.wikipedia.org/wiki/User:Humzah_Rouf_Phu) | 591 |
+| 2027-01-02 06:22:17 | [Heliocapensis chikangawanus](https://en.wikipedia.org/wiki/Heliocapensis_chikangawanus) | [Simongraham](https://en.wikipedia.org/wiki/User:Simongraham) | 1,133 |
+| 2027-01-02 06:27:43 | [Paragal Khan Dighi](https://en.wikipedia.org/wiki/Paragal_Khan_Dighi) | [Borhan](https://en.wikipedia.org/wiki/User:Borhan) | 3,804 |
+| 2027-01-02 06:29:28 | [2026 Daejeon Hana Citizen season](https://en.wikipedia.org/wiki/2026_Daejeon_Hana_Citizen_season) | [Reysol78](https://en.wikipedia.org/wiki/User:Reysol78) | 62,374 |
+| 2027-01-02 06:31:24 | [2027 Daejeon Hana Citizen season](https://en.wikipedia.org/wiki/2027_Daejeon_Hana_Citizen_season) | [Reysol78](https://en.wikipedia.org/wiki/User:Reysol78) | 23,504 |
+| 2027-01-02 06:38:58 | [Mrs. India](https://en.wikipedia.org/wiki/Mrs._India) | [Sharpdoc007](https://en.wikipedia.org/wiki/User:Sharpdoc007) | 536 |
+| 2027-01-02 06:43:40 | [Kin (KMRU album)](https://en.wikipedia.org/wiki/Kin_%28KMRU_album%29) | [Cathodography](https://en.wikipedia.org/wiki/User:Cathodography) | 3,111 |
+| 2027-01-02 06:43:51 | [Thelphusula](https://en.wikipedia.org/wiki/Thelphusula) | [Agus Damanik](https://en.wikipedia.org/wiki/User:Agus_Damanik) | 3,855 |
+| 2027-01-02 06:49:57 | [Action for AIDS](https://en.wikipedia.org/wiki/Action_for_AIDS) | [Robertsky](https://en.wikipedia.org/wiki/User:Robertsky) | 6,447 |
+| 2027-01-02 07:03:12 | [White kiwi of Pūkaha National Wildlife Centre](https://en.wikipedia.org/wiki/White_kiwi_of_P%C5%ABkaha_National_Wildlife_Centre) | [Emberglorosia](https://en.wikipedia.org/wiki/User:Emberglorosia) | 137 |
+| 2027-01-02 07:03:41 | [Electoral history of Juan Ponce Enrile](https://en.wikipedia.org/wiki/Electoral_history_of_Juan_Ponce_Enrile) | [ResPoliticae](https://en.wikipedia.org/wiki/User:ResPoliticae) | 12,362 |
+| 2027-01-02 07:09:23 | [Maho Horiguchi](https://en.wikipedia.org/wiki/Maho_Horiguchi) | [Turniner](https://en.wikipedia.org/wiki/User:Turniner) | 3,847 |
+| 2027-01-02 07:11:15 | [The stamps quartet](https://en.wikipedia.org/wiki/The_stamps_quartet) | [Lion1407](https://en.wikipedia.org/wiki/User:Lion1407) | 36,158 |
+| 2027-01-02 07:15:05 | [Liwiusz Ilasz](https://en.wikipedia.org/wiki/Liwiusz_Ilasz) | [Brat Forelli](https://en.wikipedia.org/wiki/User:Brat_Forelli) | 12,461 |
+| 2027-01-02 07:18:50 | [Teodoro Wuchi](https://en.wikipedia.org/wiki/Teodoro_Wuchi) | [SuperSkaterDude45](https://en.wikipedia.org/wiki/User:SuperSkaterDude45) | 7,430 |
