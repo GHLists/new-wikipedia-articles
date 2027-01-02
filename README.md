@@ -13,43 +13,46 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2027-01-02 12:21 UTC](data/en/new-articles-2027-01-02T12-21-03Z.csv) | 11 |
-| Japanese | `ja` | [2027-01-02 12:21 UTC](data/ja/new-articles-2027-01-02T12-21-03Z.csv) | 9 |
-| Chinese | `zh` | [2027-01-02 12:21 UTC](data/zh/new-articles-2027-01-02T12-21-03Z.csv) | 10 |
-| French | `fr` | [2027-01-02 12:21 UTC](data/fr/new-articles-2027-01-02T12-21-03Z.csv) | 23 |
-| German | `de` | [2027-01-02 12:21 UTC](data/de/new-articles-2027-01-02T12-21-03Z.csv) | 26 |
-| Russian | `ru` | [2027-01-02 12:21 UTC](data/ru/new-articles-2027-01-02T12-21-03Z.csv) | 13 |
-| Spanish | `es` | [2027-01-02 12:21 UTC](data/es/new-articles-2027-01-02T12-21-03Z.csv) | 9 |
-| Italian | `it` | [2027-01-02 12:21 UTC](data/it/new-articles-2027-01-02T12-21-03Z.csv) | 9 |
-| Portuguese | `pt` | [2027-01-02 12:21 UTC](data/pt/new-articles-2027-01-02T12-21-03Z.csv) | 3 |
-| Polish | `pl` | [2027-01-02 12:21 UTC](data/pl/new-articles-2027-01-02T12-21-03Z.csv) | 5 |
-| Arabic | `ar` | [2027-01-02 12:21 UTC](data/ar/new-articles-2027-01-02T12-21-03Z.csv) | 13 |
+| English | `en` | [2027-01-02 13:22 UTC](data/en/new-articles-2027-01-02T13-22-42Z.csv) | 14 |
+| Japanese | `ja` | [2027-01-02 13:22 UTC](data/ja/new-articles-2027-01-02T13-22-42Z.csv) | 13 |
+| Chinese | `zh` | [2027-01-02 13:22 UTC](data/zh/new-articles-2027-01-02T13-22-42Z.csv) | 26 |
+| French | `fr` | [2027-01-02 13:22 UTC](data/fr/new-articles-2027-01-02T13-22-42Z.csv) | 20 |
+| German | `de` | [2027-01-02 13:22 UTC](data/de/new-articles-2027-01-02T13-22-42Z.csv) | 19 |
+| Russian | `ru` | [2027-01-02 13:22 UTC](data/ru/new-articles-2027-01-02T13-22-42Z.csv) | 19 |
+| Spanish | `es` | [2027-01-02 13:22 UTC](data/es/new-articles-2027-01-02T13-22-42Z.csv) | 14 |
+| Italian | `it` | [2027-01-02 13:22 UTC](data/it/new-articles-2027-01-02T13-22-42Z.csv) | 8 |
+| Portuguese | `pt` | [2027-01-02 13:22 UTC](data/pt/new-articles-2027-01-02T13-22-42Z.csv) | 2 |
+| Polish | `pl` | [2027-01-02 13:22 UTC](data/pl/new-articles-2027-01-02T13-22-42Z.csv) | 11 |
+| Arabic | `ar` | [2027-01-02 13:22 UTC](data/ar/new-articles-2027-01-02T13-22-42Z.csv) | 14 |
 | Persian | `fa` | [2027-01-02 12:21 UTC](data/fa/new-articles-2027-01-02T12-21-03Z.csv) | 4 |
-| Turkish | `tr` | [2027-01-02 12:21 UTC](data/tr/new-articles-2027-01-02T12-21-03Z.csv) | 4 |
+| Turkish | `tr` | [2027-01-02 13:22 UTC](data/tr/new-articles-2027-01-02T13-22-42Z.csv) | 4 |
 | Hebrew | `he` | [2027-01-02 12:21 UTC](data/he/new-articles-2027-01-02T12-21-03Z.csv) | 4 |
-| Swedish | `sv` | [2027-01-02 12:21 UTC](data/sv/new-articles-2027-01-02T12-21-03Z.csv) | 4 |
-| Dutch | `nl` | [2027-01-02 12:21 UTC](data/nl/new-articles-2027-01-02T12-21-03Z.csv) | 7 |
-| Korean | `ko` | [2027-01-02 12:21 UTC](data/ko/new-articles-2027-01-02T12-21-03Z.csv) | 3 |
-| Indonesian | `id` | [2027-01-02 12:21 UTC](data/id/new-articles-2027-01-02T12-21-03Z.csv) | 9 |
-| Ukrainian | `uk` | [2027-01-02 12:21 UTC](data/uk/new-articles-2027-01-02T12-21-03Z.csv) | 7 |
-| Vietnamese | `vi` | [2027-01-02 12:21 UTC](data/vi/new-articles-2027-01-02T12-21-03Z.csv) | 2 |
+| Swedish | `sv` | [2027-01-02 13:22 UTC](data/sv/new-articles-2027-01-02T13-22-42Z.csv) | 5 |
+| Dutch | `nl` | [2027-01-02 13:22 UTC](data/nl/new-articles-2027-01-02T13-22-42Z.csv) | 7 |
+| Korean | `ko` | [2027-01-02 13:22 UTC](data/ko/new-articles-2027-01-02T13-22-42Z.csv) | 6 |
+| Indonesian | `id` | [2027-01-02 13:22 UTC](data/id/new-articles-2027-01-02T13-22-42Z.csv) | 5 |
+| Ukrainian | `uk` | [2027-01-02 13:22 UTC](data/uk/new-articles-2027-01-02T13-22-42Z.csv) | 11 |
+| Vietnamese | `vi` | [2027-01-02 13:22 UTC](data/vi/new-articles-2027-01-02T13-22-42Z.csv) | 4 |
 
-## English (en) — 2027-01-02 12:21 UTC
+## English (en) — 2027-01-02 13:22 UTC
 
-New articles created between 2027-01-02 11:18 UTC and 2027-01-02 12:21 UTC.
+New articles created between 2027-01-02 12:21 UTC and 2027-01-02 13:22 UTC.
 
-[Full CSV](data/en/new-articles-2027-01-02T12-21-03Z.csv)
+[Full CSV](data/en/new-articles-2027-01-02T13-22-42Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2027-01-02 11:25:39 | [Takht-i Qajar](https://en.wikipedia.org/wiki/Takht-i_Qajar) | [Supersian](https://en.wikipedia.org/wiki/User:Supersian) | 1,067 |
-| 2027-01-02 11:37:36 | [Christoph D. Schubart](https://en.wikipedia.org/wiki/Christoph_D._Schubart) | [Agus Damanik](https://en.wikipedia.org/wiki/User:Agus_Damanik) | 4,439 |
-| 2027-01-02 11:39:12 | [Computicket](https://en.wikipedia.org/wiki/Computicket) | [Husskeyy](https://en.wikipedia.org/wiki/User:Husskeyy) | 12,077 |
-| 2027-01-02 11:52:50 | [List of Qajar-era structures demolished during the Pahlavi era](https://en.wikipedia.org/wiki/List_of_Qajar-era_structures_demolished_during_the_Pahlavi_era) | [Supersian](https://en.wikipedia.org/wiki/User:Supersian) | 2,646 |
-| 2027-01-02 11:52:54 | [Xu Jianzhong](https://en.wikipedia.org/wiki/Xu_Jianzhong) | [Skaterlight2013](https://en.wikipedia.org/wiki/User:Skaterlight2013) | 6,161 |
-| 2027-01-02 12:00:31 | [Maurice Berkeley, 4th Baron Berkeley](https://en.wikipedia.org/wiki/Maurice_Berkeley%2C_4th_Baron_Berkeley) | [GlosJan](https://en.wikipedia.org/wiki/User:GlosJan) | 1,782 |
-| 2027-01-02 12:02:13 | [Eduard Sarapyan](https://en.wikipedia.org/wiki/Eduard_Sarapyan) | [Nckdrmn](https://en.wikipedia.org/wiki/User:Nckdrmn) | 2,621 |
-| 2027-01-02 12:09:44 | [2024 GR Cup](https://en.wikipedia.org/wiki/2024_GR_Cup) | [SquirrelIAm](https://en.wikipedia.org/wiki/User:SquirrelIAm) | 24,434 |
-| 2027-01-02 12:15:22 | [Akshar Forum](https://en.wikipedia.org/wiki/Akshar_Forum) | [I'mEaston](https://en.wikipedia.org/wiki/User:I%27mEaston) | 731 |
-| 2027-01-02 12:16:06 | [Herbert Qedusizi Msimang](https://en.wikipedia.org/wiki/Herbert_Qedusizi_Msimang) | [Jlalbion](https://en.wikipedia.org/wiki/User:Jlalbion) | 12,440 |
-| 2027-01-02 12:18:48 | [Fora de Hora](https://en.wikipedia.org/wiki/Fora_de_Hora) | [Leandro Monte 2019](https://en.wikipedia.org/wiki/User:Leandro_Monte_2019) | 38,182 |
+| 2027-01-02 12:21:42 | [Crucified (rapper)](https://en.wikipedia.org/wiki/Crucified_%28rapper%29) | [Tommyda3rd](https://en.wikipedia.org/wiki/User:Tommyda3rd) | 1,384 |
+| 2027-01-02 12:26:25 | [Ludvig Tidstrand](https://en.wikipedia.org/wiki/Ludvig_Tidstrand) | [Geschichte](https://en.wikipedia.org/wiki/User:Geschichte) | 3,810 |
+| 2027-01-02 12:27:10 | [The Beacon School, Amersham](https://en.wikipedia.org/wiki/The_Beacon_School%2C_Amersham) | [Marlarkey](https://en.wikipedia.org/wiki/User:Marlarkey) | 6,129 |
+| 2027-01-02 12:30:53 | [Understanding Technology in the Context of National Development: Critical Reflections](https://en.wikipedia.org/wiki/Understanding_Technology_in_the_Context_of_National_Development%3A_Critical_Reflections) | [KernelCurious](https://en.wikipedia.org/wiki/User:KernelCurious) | 6,245 |
+| 2027-01-02 12:35:57 | [Chmielnik Wschodni railway station](https://en.wikipedia.org/wiki/Chmielnik_Wschodni_railway_station) | [Fortek67](https://en.wikipedia.org/wiki/User:Fortek67) | 2,519 |
+| 2027-01-02 12:40:44 | [The Christmas Album (Jimmy Roselli album)](https://en.wikipedia.org/wiki/The_Christmas_Album_%28Jimmy_Roselli_album%29) | [HazelAlbertSheriff](https://en.wikipedia.org/wiki/User:HazelAlbertSheriff) | 13,634 |
+| 2027-01-02 12:43:46 | [JetBlue Flight 1784](https://en.wikipedia.org/wiki/JetBlue_Flight_1784) | [RehmanK786](https://en.wikipedia.org/wiki/User:RehmanK786) | 6,495 |
+| 2027-01-02 12:46:10 | [Sebastián Montivero](https://en.wikipedia.org/wiki/Sebasti%C3%A1n_Montivero) | [BrazilianDude70](https://en.wikipedia.org/wiki/User:BrazilianDude70) | 10,482 |
+| 2027-01-02 12:48:35 | [Josie Christodoulou](https://en.wikipedia.org/wiki/Josie_Christodoulou) | [Animaliak](https://en.wikipedia.org/wiki/User:Animaliak) | 14,170 |
+| 2027-01-02 12:57:12 | [Tobias Álvares da Silva](https://en.wikipedia.org/wiki/Tobias_%C3%81lvares_da_Silva) | [L'Éclipse](https://en.wikipedia.org/wiki/User:L%27%C3%89clipse) | 1,240 |
+| 2027-01-02 13:04:52 | [Romania's national rhythmic gymnastics team](https://en.wikipedia.org/wiki/Romania%27s_national_rhythmic_gymnastics_team) | [Maniakilljoy97](https://en.wikipedia.org/wiki/User:Maniakilljoy97) | 5,213 |
+| 2027-01-02 13:05:46 | [Raczyce railway station](https://en.wikipedia.org/wiki/Raczyce_railway_station) | [Fortek67](https://en.wikipedia.org/wiki/User:Fortek67) | 3,248 |
+| 2027-01-02 13:05:58 | [Diego Orecchioni](https://en.wikipedia.org/wiki/Diego_Orecchioni) | [BurningBlaze05](https://en.wikipedia.org/wiki/User:BurningBlaze05) | 1,208 |
+| 2027-01-02 13:18:14 | [Podlesie Tuczępy railway station](https://en.wikipedia.org/wiki/Podlesie_Tucz%C4%99py_railway_station) | [Fortek67](https://en.wikipedia.org/wiki/User:Fortek67) | 2,902 |
