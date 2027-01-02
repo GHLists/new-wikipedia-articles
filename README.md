@@ -13,43 +13,42 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2027-01-02 08:21 UTC](data/en/new-articles-2027-01-02T08-21-17Z.csv) | 11 |
-| Japanese | `ja` | [2027-01-02 08:21 UTC](data/ja/new-articles-2027-01-02T08-21-17Z.csv) | 4 |
-| Chinese | `zh` | [2027-01-02 08:21 UTC](data/zh/new-articles-2027-01-02T08-21-17Z.csv) | 7 |
-| French | `fr` | [2027-01-02 08:21 UTC](data/fr/new-articles-2027-01-02T08-21-17Z.csv) | 2 |
-| German | `de` | [2027-01-02 08:21 UTC](data/de/new-articles-2027-01-02T08-21-17Z.csv) | 8 |
-| Russian | `ru` | [2027-01-02 08:21 UTC](data/ru/new-articles-2027-01-02T08-21-17Z.csv) | 11 |
-| Spanish | `es` | [2027-01-02 08:21 UTC](data/es/new-articles-2027-01-02T08-21-17Z.csv) | 7 |
-| Italian | `it` | [2027-01-02 08:21 UTC](data/it/new-articles-2027-01-02T08-21-17Z.csv) | 8 |
+| English | `en` | [2027-01-02 09:20 UTC](data/en/new-articles-2027-01-02T09-20-50Z.csv) | 10 |
+| Japanese | `ja` | [2027-01-02 09:20 UTC](data/ja/new-articles-2027-01-02T09-20-50Z.csv) | 11 |
+| Chinese | `zh` | [2027-01-02 09:20 UTC](data/zh/new-articles-2027-01-02T09-20-50Z.csv) | 5 |
+| French | `fr` | [2027-01-02 09:20 UTC](data/fr/new-articles-2027-01-02T09-20-50Z.csv) | 4 |
+| German | `de` | [2027-01-02 09:20 UTC](data/de/new-articles-2027-01-02T09-20-50Z.csv) | 6 |
+| Russian | `ru` | [2027-01-02 09:20 UTC](data/ru/new-articles-2027-01-02T09-20-50Z.csv) | 6 |
+| Spanish | `es` | [2027-01-02 09:20 UTC](data/es/new-articles-2027-01-02T09-20-50Z.csv) | 3 |
+| Italian | `it` | [2027-01-02 09:20 UTC](data/it/new-articles-2027-01-02T09-20-50Z.csv) | 3 |
 | Portuguese | `pt` | [2027-01-02 08:21 UTC](data/pt/new-articles-2027-01-02T08-21-17Z.csv) | 2 |
-| Polish | `pl` | [2027-01-02 08:21 UTC](data/pl/new-articles-2027-01-02T08-21-17Z.csv) | 4 |
-| Arabic | `ar` | [2027-01-02 08:21 UTC](data/ar/new-articles-2027-01-02T08-21-17Z.csv) | 5 |
-| Persian | `fa` | [2027-01-02 08:21 UTC](data/fa/new-articles-2027-01-02T08-21-17Z.csv) | 3 |
-| Turkish | `tr` | [2027-01-02 08:21 UTC](data/tr/new-articles-2027-01-02T08-21-17Z.csv) | 3 |
-| Hebrew | `he` | [2027-01-02 08:21 UTC](data/he/new-articles-2027-01-02T08-21-17Z.csv) | 9 |
-| Swedish | `sv` | [2027-01-02 08:21 UTC](data/sv/new-articles-2027-01-02T08-21-17Z.csv) | 4 |
-| Dutch | `nl` | [2027-01-02 08:21 UTC](data/nl/new-articles-2027-01-02T08-21-17Z.csv) | 4 |
-| Korean | `ko` | [2027-01-02 08:21 UTC](data/ko/new-articles-2027-01-02T08-21-17Z.csv) | 8 |
-| Indonesian | `id` | [2027-01-02 08:21 UTC](data/id/new-articles-2027-01-02T08-21-17Z.csv) | 13 |
-| Ukrainian | `uk` | [2027-01-02 08:21 UTC](data/uk/new-articles-2027-01-02T08-21-17Z.csv) | 9 |
-| Vietnamese | `vi` | [2027-01-02 08:21 UTC](data/vi/new-articles-2027-01-02T08-21-17Z.csv) | 2 |
+| Polish | `pl` | [2027-01-02 09:20 UTC](data/pl/new-articles-2027-01-02T09-20-50Z.csv) | 1 |
+| Arabic | `ar` | [2027-01-02 09:20 UTC](data/ar/new-articles-2027-01-02T09-20-50Z.csv) | 3 |
+| Persian | `fa` | [2027-01-02 09:20 UTC](data/fa/new-articles-2027-01-02T09-20-50Z.csv) | 4 |
+| Turkish | `tr` | [2027-01-02 09:20 UTC](data/tr/new-articles-2027-01-02T09-20-50Z.csv) | 2 |
+| Hebrew | `he` | [2027-01-02 09:20 UTC](data/he/new-articles-2027-01-02T09-20-50Z.csv) | 9 |
+| Swedish | `sv` | [2027-01-02 09:20 UTC](data/sv/new-articles-2027-01-02T09-20-50Z.csv) | 7 |
+| Dutch | `nl` | [2027-01-02 09:20 UTC](data/nl/new-articles-2027-01-02T09-20-50Z.csv) | 5 |
+| Korean | `ko` | [2027-01-02 09:20 UTC](data/ko/new-articles-2027-01-02T09-20-50Z.csv) | 5 |
+| Indonesian | `id` | [2027-01-02 09:20 UTC](data/id/new-articles-2027-01-02T09-20-50Z.csv) | 10 |
+| Ukrainian | `uk` | [2027-01-02 09:20 UTC](data/uk/new-articles-2027-01-02T09-20-50Z.csv) | 28 |
+| Vietnamese | `vi` | [2027-01-02 09:20 UTC](data/vi/new-articles-2027-01-02T09-20-50Z.csv) | 2 |
 
-## English (en) — 2027-01-02 08:21 UTC
+## English (en) — 2027-01-02 09:20 UTC
 
-New articles created between 2027-01-02 07:21 UTC and 2027-01-02 08:21 UTC.
+New articles created between 2027-01-02 08:21 UTC and 2027-01-02 09:20 UTC.
 
-[Full CSV](data/en/new-articles-2027-01-02T08-21-17Z.csv)
+[Full CSV](data/en/new-articles-2027-01-02T09-20-50Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2027-01-02 07:21:22 | [Andy Lok (Malaysian singer)](https://en.wikipedia.org/wiki/Andy_Lok_%28Malaysian_singer%29) | [Khooshell](https://en.wikipedia.org/wiki/User:Khooshell) | 4,606 |
-| 2027-01-02 07:24:11 | [Warplock](https://en.wikipedia.org/wiki/Warplock) | [Whipmywillows](https://en.wikipedia.org/wiki/User:Whipmywillows) | 5,968 |
-| 2027-01-02 07:25:52 | [Late Loop](https://en.wikipedia.org/wiki/Late_Loop) | [フランベ](https://en.wikipedia.org/wiki/User:%E3%83%95%E3%83%A9%E3%83%B3%E3%83%99) | 8,332 |
-| 2027-01-02 07:26:11 | [Gennadiy Vinnitsa](https://en.wikipedia.org/wiki/Gennadiy_Vinnitsa) | [Malplab](https://en.wikipedia.org/wiki/User:Malplab) | 8,752 |
-| 2027-01-02 07:30:21 | [2nd iKON Awards](https://en.wikipedia.org/wiki/2nd_iKON_Awards) | [Ugawood18](https://en.wikipedia.org/wiki/User:Ugawood18) | 9,571 |
-| 2027-01-02 08:00:38 | [One Last Shot (film)](https://en.wikipedia.org/wiki/One_Last_Shot_%28film%29) | [H2226](https://en.wikipedia.org/wiki/User:H2226) | 7,951 |
-| 2027-01-02 08:01:01 | [Brandeis Forum](https://en.wikipedia.org/wiki/Brandeis_Forum) | [SidP](https://en.wikipedia.org/wiki/User:SidP) | 4,145 |
-| 2027-01-02 08:02:22 | [Amolops chayuensis](https://en.wikipedia.org/wiki/Amolops_chayuensis) | [Hylameixiaoweisileyi](https://en.wikipedia.org/wiki/User:Hylameixiaoweisileyi) | 1,597 |
-| 2027-01-02 08:07:57 | [Dragon Red](https://en.wikipedia.org/wiki/Dragon_Red) | [VixililyS](https://en.wikipedia.org/wiki/User:VixililyS) | 7,545 |
-| 2027-01-02 08:10:19 | [WISEA J113735.01+065627.5](https://en.wikipedia.org/wiki/WISEA_J113735.01%2B065627.5) | [Galaxybeing](https://en.wikipedia.org/wiki/User:Galaxybeing) | 7,911 |
-| 2027-01-02 08:17:39 | [Amolops compotrix](https://en.wikipedia.org/wiki/Amolops_compotrix) | [Hylameixiaoweisileyi](https://en.wikipedia.org/wiki/User:Hylameixiaoweisileyi) | 2,054 |
+| 2027-01-02 08:23:59 | [The Central, Gateshead](https://en.wikipedia.org/wiki/The_Central%2C_Gateshead) | [Mmberney](https://en.wikipedia.org/wiki/User:Mmberney) | 6,176 |
+| 2027-01-02 08:27:02 | [Amolops cucae](https://en.wikipedia.org/wiki/Amolops_cucae) | [Hylameixiaoweisileyi](https://en.wikipedia.org/wiki/User:Hylameixiaoweisileyi) | 1,308 |
+| 2027-01-02 08:38:08 | [Hakone (train)](https://en.wikipedia.org/wiki/Hakone_%28train%29) | [Hms1103](https://en.wikipedia.org/wiki/User:Hms1103) | 3,303 |
+| 2027-01-02 08:42:22 | [Amolops dafangensis](https://en.wikipedia.org/wiki/Amolops_dafangensis) | [Hylameixiaoweisileyi](https://en.wikipedia.org/wiki/User:Hylameixiaoweisileyi) | 1,437 |
+| 2027-01-02 08:43:15 | [Leüthenhaven](https://en.wikipedia.org/wiki/Le%C3%BCthenhaven) | [Arsenikk](https://en.wikipedia.org/wiki/User:Arsenikk) | 10,236 |
+| 2027-01-02 08:45:07 | [Requiem for a Tribe](https://en.wikipedia.org/wiki/Requiem_for_a_Tribe) | [Aharon Levy](https://en.wikipedia.org/wiki/User:Aharon_Levy) | 3,360 |
+| 2027-01-02 08:50:33 | [2027 Rome municipal election](https://en.wikipedia.org/wiki/2027_Rome_municipal_election) | [Junip23](https://en.wikipedia.org/wiki/User:Junip23) | 4,483 |
+| 2027-01-02 09:06:26 | [University Way, Launceston](https://en.wikipedia.org/wiki/University_Way%2C_Launceston) | [1Ink](https://en.wikipedia.org/wiki/User:1Ink) | 2,810 |
+| 2027-01-02 09:17:23 | [Villiam Granath](https://en.wikipedia.org/wiki/Villiam_Granath) | [Geschichte](https://en.wikipedia.org/wiki/User:Geschichte) | 5,516 |
+| 2027-01-02 09:20:36 | [Pokito (song)](https://en.wikipedia.org/wiki/Pokito_%28song%29) | [DalekonEarth](https://en.wikipedia.org/wiki/User:DalekonEarth) | 661 |
