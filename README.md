@@ -13,51 +13,44 @@ further down.
 
 | Language | Code | Latest list | Articles |
 | :------- | :--- | :---------- | -------: |
-| English | `en` | [2027-01-02 03:22 UTC](data/en/new-articles-2027-01-02T03-22-39Z.csv) | 19 |
-| Japanese | `ja` | [2027-01-02 03:22 UTC](data/ja/new-articles-2027-01-02T03-22-39Z.csv) | 12 |
-| Chinese | `zh` | [2027-01-02 03:22 UTC](data/zh/new-articles-2027-01-02T03-22-39Z.csv) | 11 |
+| English | `en` | [2027-01-02 04:21 UTC](data/en/new-articles-2027-01-02T04-21-56Z.csv) | 12 |
+| Japanese | `ja` | [2027-01-02 04:21 UTC](data/ja/new-articles-2027-01-02T04-21-56Z.csv) | 11 |
+| Chinese | `zh` | [2027-01-02 04:21 UTC](data/zh/new-articles-2027-01-02T04-21-56Z.csv) | 3 |
 | French | `fr` | [2027-01-02 03:22 UTC](data/fr/new-articles-2027-01-02T03-22-39Z.csv) | 4 |
-| German | `de` | [2027-01-02 03:22 UTC](data/de/new-articles-2027-01-02T03-22-39Z.csv) | 1 |
-| Russian | `ru` | [2027-01-02 03:22 UTC](data/ru/new-articles-2027-01-02T03-22-39Z.csv) | 4 |
-| Spanish | `es` | [2027-01-02 03:22 UTC](data/es/new-articles-2027-01-02T03-22-39Z.csv) | 5 |
+| German | `de` | [2027-01-02 04:21 UTC](data/de/new-articles-2027-01-02T04-21-56Z.csv) | 4 |
+| Russian | `ru` | [2027-01-02 04:21 UTC](data/ru/new-articles-2027-01-02T04-21-56Z.csv) | 4 |
+| Spanish | `es` | [2027-01-02 04:21 UTC](data/es/new-articles-2027-01-02T04-21-56Z.csv) | 3 |
 | Italian | `it` | [2027-01-02 03:22 UTC](data/it/new-articles-2027-01-02T03-22-39Z.csv) | 3 |
-| Portuguese | `pt` | [2027-01-02 03:22 UTC](data/pt/new-articles-2027-01-02T03-22-39Z.csv) | 8 |
+| Portuguese | `pt` | [2027-01-02 04:21 UTC](data/pt/new-articles-2027-01-02T04-21-56Z.csv) | 4 |
 | Polish | `pl` | [2027-01-02 03:22 UTC](data/pl/new-articles-2027-01-02T03-22-39Z.csv) | 2 |
-| Arabic | `ar` | [2027-01-02 03:22 UTC](data/ar/new-articles-2027-01-02T03-22-39Z.csv) | 5 |
-| Persian | `fa` | [2027-01-02 03:22 UTC](data/fa/new-articles-2027-01-02T03-22-39Z.csv) | 7 |
+| Arabic | `ar` | [2027-01-02 04:21 UTC](data/ar/new-articles-2027-01-02T04-21-56Z.csv) | 14 |
+| Persian | `fa` | [2027-01-02 04:21 UTC](data/fa/new-articles-2027-01-02T04-21-56Z.csv) | 6 |
 | Turkish | `tr` | [2027-01-02 01:20 UTC](data/tr/new-articles-2027-01-02T01-20-28Z.csv) | 1 |
-| Hebrew | `he` | [2027-01-02 03:22 UTC](data/he/new-articles-2027-01-02T03-22-39Z.csv) | 1 |
-| Swedish | `sv` | [2027-01-02 02:19 UTC](data/sv/new-articles-2027-01-02T02-19-09Z.csv) | 1 |
-| Dutch | `nl` | [2027-01-02 02:19 UTC](data/nl/new-articles-2027-01-02T02-19-09Z.csv) | 4 |
-| Korean | `ko` | [2027-01-02 03:22 UTC](data/ko/new-articles-2027-01-02T03-22-39Z.csv) | 4 |
-| Indonesian | `id` | [2027-01-02 03:22 UTC](data/id/new-articles-2027-01-02T03-22-39Z.csv) | 3 |
+| Hebrew | `he` | [2027-01-02 04:21 UTC](data/he/new-articles-2027-01-02T04-21-56Z.csv) | 1 |
+| Swedish | `sv` | [2027-01-02 04:21 UTC](data/sv/new-articles-2027-01-02T04-21-56Z.csv) | 1 |
+| Dutch | `nl` | [2027-01-02 04:21 UTC](data/nl/new-articles-2027-01-02T04-21-56Z.csv) | 2 |
+| Korean | `ko` | [2027-01-02 04:21 UTC](data/ko/new-articles-2027-01-02T04-21-56Z.csv) | 3 |
+| Indonesian | `id` | [2027-01-02 04:21 UTC](data/id/new-articles-2027-01-02T04-21-56Z.csv) | 9 |
 | Ukrainian | `uk` | [2027-01-02 02:19 UTC](data/uk/new-articles-2027-01-02T02-19-09Z.csv) | 2 |
-| Vietnamese | `vi` | [2027-01-02 03:22 UTC](data/vi/new-articles-2027-01-02T03-22-39Z.csv) | 1 |
+| Vietnamese | `vi` | [2027-01-02 04:21 UTC](data/vi/new-articles-2027-01-02T04-21-56Z.csv) | 6 |
 
-## English (en) — 2027-01-02 03:22 UTC
+## English (en) — 2027-01-02 04:21 UTC
 
-New articles created between 2027-01-02 02:19 UTC and 2027-01-02 03:22 UTC.
+New articles created between 2027-01-02 03:22 UTC and 2027-01-02 04:21 UTC.
 
-[Full CSV](data/en/new-articles-2027-01-02T03-22-39Z.csv)
+[Full CSV](data/en/new-articles-2027-01-02T04-21-56Z.csv)
 
 | Created (UTC) | Article | Creator | Bytes |
 | :------------ | :------ | :------ | ----: |
-| 2027-01-02 02:23:33 | [Timeline of the Sudanese civil war (2027)](https://en.wikipedia.org/wiki/Timeline_of_the_Sudanese_civil_war_%282027%29) | [SDUpdates32349](https://en.wikipedia.org/wiki/User:SDUpdates32349) | 830 |
-| 2027-01-02 02:24:12 | [Anushirvan Ebrahimi](https://en.wikipedia.org/wiki/Anushirvan_Ebrahimi) | [Salamander724](https://en.wikipedia.org/wiki/User:Salamander724) | 1,264 |
-| 2027-01-02 02:25:25 | [Alfie Lindsey](https://en.wikipedia.org/wiki/Alfie_Lindsey) | [Ieatseatbelts](https://en.wikipedia.org/wiki/User:Ieatseatbelts) | 12,417 |
-| 2027-01-02 02:28:58 | [Japan Chess Federation](https://en.wikipedia.org/wiki/Japan_Chess_Federation) | [Chessnew](https://en.wikipedia.org/wiki/User:Chessnew) | 6,033 |
-| 2027-01-02 02:32:19 | [USCGC Staten Island (WPB-1345)](https://en.wikipedia.org/wiki/USCGC_Staten_Island_%28WPB-1345%29) | [Zackmann08](https://en.wikipedia.org/wiki/User:Zackmann08) | 6,854 |
-| 2027-01-02 02:35:12 | [Burberry Coat](https://en.wikipedia.org/wiki/Burberry_Coat) | [Eggpot](https://en.wikipedia.org/wiki/User:Eggpot) | 2,123 |
-| 2027-01-02 02:35:26 | [2027 ASB Classic – Women's doubles](https://en.wikipedia.org/wiki/2027_ASB_Classic_%E2%80%93_Women%27s_doubles) | [Miijumaaru](https://en.wikipedia.org/wiki/User:Miijumaaru) | 5,768 |
-| 2027-01-02 02:43:42 | [Lawrence MacEwen](https://en.wikipedia.org/wiki/Lawrence_MacEwen) | [Ganesha811](https://en.wikipedia.org/wiki/User:Ganesha811) | 8,794 |
-| 2027-01-02 02:44:39 | [Budhi Achmadi](https://en.wikipedia.org/wiki/Budhi_Achmadi) | [Jeromi Mikhael](https://en.wikipedia.org/wiki/User:Jeromi_Mikhael) | 23,568 |
-| 2027-01-02 02:45:02 | [Pygolabis](https://en.wikipedia.org/wiki/Pygolabis) | [Shirt58](https://en.wikipedia.org/wiki/User:Shirt58) | 980 |
-| 2027-01-02 02:51:29 | [Yuancun Shanding station](https://en.wikipedia.org/wiki/Yuancun_Shanding_station) | [GMB205](https://en.wikipedia.org/wiki/User:GMB205) | 9,564 |
-| 2027-01-02 02:51:48 | [Coryphantha poselgeriana](https://en.wikipedia.org/wiki/Coryphantha_poselgeriana) | [Betagamma5](https://en.wikipedia.org/wiki/User:Betagamma5) | 9,180 |
-| 2027-01-02 02:52:52 | [Observational equivalence (computer science)](https://en.wikipedia.org/wiki/Observational_equivalence_%28computer_science%29) | [Voice over LTE](https://en.wikipedia.org/wiki/User:Voice_over_LTE) | 1,243 |
-| 2027-01-02 02:56:41 | [List of video games released in 1982](https://en.wikipedia.org/wiki/List_of_video_games_released_in_1982) | [Andrzejbanas](https://en.wikipedia.org/wiki/User:Andrzejbanas) | 24,956 |
-| 2027-01-02 03:01:45 | [2027 in Iraq](https://en.wikipedia.org/wiki/2027_in_Iraq) | [Borgenland](https://en.wikipedia.org/wiki/User:Borgenland) | 2,848 |
-| 2027-01-02 03:11:49 | [2027 Portland Thorns FC season](https://en.wikipedia.org/wiki/2027_Portland_Thorns_FC_season) | [Louelle.ivy](https://en.wikipedia.org/wiki/User:Louelle.ivy) | 35,945 |
-| 2027-01-02 03:13:24 | [2027 Grêmio FBPA season](https://en.wikipedia.org/wiki/2027_Gr%C3%AAmio_FBPA_season) | [Di Lazzari](https://en.wikipedia.org/wiki/User:Di_Lazzari) | 10,598 |
-| 2027-01-02 03:17:26 | [Japa-Saldy](https://en.wikipedia.org/wiki/Japa-Saldy) | [Thermokarst](https://en.wikipedia.org/wiki/User:Thermokarst) | 4,303 |
-| 2027-01-02 03:22:30 | [Lori Koch](https://en.wikipedia.org/wiki/Lori_Koch) | [Curiousgirl007](https://en.wikipedia.org/wiki/User:Curiousgirl007) | 3,417 |
+| 2027-01-02 03:25:34 | [Logan Bartley](https://en.wikipedia.org/wiki/Logan_Bartley) | [Butters.From.SouthPark](https://en.wikipedia.org/wiki/User:Butters.From.SouthPark) | 3,955 |
+| 2027-01-02 03:30:39 | [447th Unmanned Systems Battalion](https://en.wikipedia.org/wiki/447th_Unmanned_Systems_Battalion) | [Wyvern-999](https://en.wikipedia.org/wiki/User:Wyvern-999) | 6,105 |
+| 2027-01-02 03:32:48 | [Ruggero Ruggeri (politician)](https://en.wikipedia.org/wiki/Ruggero_Ruggeri_%28politician%29) | [Thriley](https://en.wikipedia.org/wiki/User:Thriley) | 412 |
+| 2027-01-02 03:41:03 | [Battle of Fidar-Madfoun](https://en.wikipedia.org/wiki/Battle_of_Fidar-Madfoun) | [Red Phoenician](https://en.wikipedia.org/wiki/User:Red_Phoenician) | 8,757 |
+| 2027-01-02 03:42:35 | [Padek, Kyrgyzstan](https://en.wikipedia.org/wiki/Padek%2C_Kyrgyzstan) | [Thermokarst](https://en.wikipedia.org/wiki/User:Thermokarst) | 5,348 |
+| 2027-01-02 03:45:12 | [2026–27 Wagner Seahawks women's basketball team](https://en.wikipedia.org/wiki/2026%E2%80%9327_Wagner_Seahawks_women%27s_basketball_team) | [Colorado001](https://en.wikipedia.org/wiki/User:Colorado001) | 24,629 |
+| 2027-01-02 03:46:55 | [2026–27 Rider Broncs men's basketball team](https://en.wikipedia.org/wiki/2026%E2%80%9327_Rider_Broncs_men%27s_basketball_team) | [RedSox39](https://en.wikipedia.org/wiki/User:RedSox39) | 20,961 |
+| 2027-01-02 03:52:20 | [Anika Luna](https://en.wikipedia.org/wiki/Anika_Luna) | [Trippnthelight](https://en.wikipedia.org/wiki/User:Trippnthelight) | 3,226 |
+| 2027-01-02 04:04:02 | [Frailea amerhauseri](https://en.wikipedia.org/wiki/Frailea_amerhauseri) | [Betagamma5](https://en.wikipedia.org/wiki/User:Betagamma5) | 7,956 |
+| 2027-01-02 04:11:37 | [2027 RME Women of the Rings](https://en.wikipedia.org/wiki/2027_RME_Women_of_the_Rings) | [TracyFleuryFan](https://en.wikipedia.org/wiki/User:TracyFleuryFan) | 14,725 |
+| 2027-01-02 04:12:27 | [Girl in New Orleans](https://en.wikipedia.org/wiki/Girl_in_New_Orleans) | [ChrisTofu11961](https://en.wikipedia.org/wiki/User:ChrisTofu11961) | 4,494 |
+| 2027-01-02 04:18:38 | [Blackhaven (video game)](https://en.wikipedia.org/wiki/Blackhaven_%28video_game%29) | [Vrxces](https://en.wikipedia.org/wiki/User:Vrxces) | 3,414 |
